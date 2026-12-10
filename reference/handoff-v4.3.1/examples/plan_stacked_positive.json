@@ -1,0 +1,200 @@
+{
+  "kind": "Plan",
+  "schema_version": "0.2.0",
+  "source": {
+    "job_id": "SYN-V431-STACKED-POSITIVE",
+    "job_revision": 1,
+    "job_hash": "79fd17878c091afa0af59f551d70d6ed88b21badadc7e012586ff699a8de1b4c",
+    "run_id": "RUN-SYN-V431-STACKED-POSITIVE"
+  },
+  "validation_policy_version": "pilot-box-model-v42-1",
+  "placements": [
+    {
+      "uid": "STACK-A-001",
+      "body_origin_mm": [
+        5,
+        5,
+        0
+      ],
+      "body_size_mm": [
+        580,
+        430,
+        300
+      ],
+      "orientation": "XYZ"
+    },
+    {
+      "uid": "STACK-A-002",
+      "body_origin_mm": [
+        605,
+        5,
+        0
+      ],
+      "body_size_mm": [
+        580,
+        430,
+        300
+      ],
+      "orientation": "XYZ"
+    },
+    {
+      "uid": "STACK-A-003",
+      "body_origin_mm": [
+        5,
+        455,
+        0
+      ],
+      "body_size_mm": [
+        580,
+        430,
+        300
+      ],
+      "orientation": "XYZ"
+    },
+    {
+      "uid": "STACK-B-001",
+      "body_origin_mm": [
+        605,
+        455,
+        0
+      ],
+      "body_size_mm": [
+        580,
+        430,
+        300
+      ],
+      "orientation": "XYZ"
+    },
+    {
+      "uid": "STACK-B-002",
+      "body_origin_mm": [
+        5,
+        5,
+        300
+      ],
+      "body_size_mm": [
+        580,
+        430,
+        300
+      ],
+      "orientation": "XYZ"
+    }
+  ],
+  "unplaced": [],
+  "checks": [
+    {
+      "id": "G01",
+      "status": "PASS",
+      "required": true,
+      "method": "finite-reference-fixture-check",
+      "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+    },
+    {
+      "id": "G02",
+      "status": "PASS",
+      "required": true,
+      "method": "finite-reference-fixture-check",
+      "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+    },
+    {
+      "id": "G03",
+      "status": "PASS",
+      "required": true,
+      "method": "finite-reference-fixture-check",
+      "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+    },
+    {
+      "id": "GOAL01",
+      "status": "PASS",
+      "required": true,
+      "method": "finite-reference-fixture-check",
+      "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+    },
+    {
+      "id": "I01",
+      "status": "PASS",
+      "required": true,
+      "method": "finite-reference-fixture-check",
+      "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+    },
+    {
+      "id": "I02",
+      "status": "PASS",
+      "required": true,
+      "method": "finite-reference-fixture-check",
+      "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+    },
+    {
+      "id": "I03",
+      "status": "PASS",
+      "required": true,
+      "method": "finite-reference-fixture-check",
+      "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+    },
+    {
+      "id": "R01",
+      "status": "PASS",
+      "required": true,
+      "method": "finite-reference-fixture-check",
+      "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+    },
+    {
+      "id": "S01",
+      "status": "PASS",
+      "required": true,
+      "method": "finite-reference-fixture-check",
+      "evidence": "Four BODY boxes stand on the floor. STACK-B-002 at z=300 has its full 580x430 mm base supported by STACK-A-001 with exactly coincident BODY faces; virtual Z reserve and vertical gap are zero."
+    },
+    {
+      "id": "S02",
+      "status": "PASS",
+      "required": true,
+      "method": "FULL_UNIQUE_DESCENDANTS_PER_SUPPORT",
+      "evidence": "STACK-A-001 carries the unique descendant STACK-B-002: 12.000 kg <= 40.000 kg. Every other placed UID has zero load above and a known limit (A: 40.000 kg; B: 30.000 kg). All limits are synthetic declared values."
+    },
+    {
+      "id": "W01",
+      "status": "PASS",
+      "required": true,
+      "method": "finite-reference-fixture-check",
+      "evidence": "3 x 10.000 kg + 2 x 12.000 kg = 54.000 kg <= synthetic payload 150.000 kg."
+    },
+    {
+      "id": "E01",
+      "status": "NOT_CHECKED",
+      "required": false,
+      "method": "none",
+      "evidence": "Outside this hand-authored reference QA; no native solver, motion, floor-pressure or field execution evidence."
+    },
+    {
+      "id": "D02",
+      "status": "NOT_CHECKED",
+      "required": false,
+      "method": "none",
+      "evidence": "Outside this hand-authored reference QA; no native solver, motion, floor-pressure or field execution evidence."
+    },
+    {
+      "id": "FLOOR01",
+      "status": "NOT_CHECKED",
+      "required": false,
+      "method": "none",
+      "evidence": "Outside this hand-authored reference QA; no native solver, motion, floor-pressure or field execution evidence."
+    },
+    {
+      "id": "T01",
+      "status": "NOT_CHECKED",
+      "required": false,
+      "method": "none",
+      "evidence": "Outside this hand-authored reference QA; no native solver, motion, floor-pressure or field execution evidence."
+    }
+  ],
+  "goal_result": "ALL_TARGET_UNITS_PLACED",
+  "plan_validation": "VALIDATED_DECLARED_CHECKS",
+  "evidence_kind": "SYNTHETIC_HAND_AUTHORED",
+  "disclosure": [
+    "SYNTHETIC_FIXTURE_NOT_SOLVER_OUTPUT",
+    "OPERATIONAL_SAFETY_NOT_CERTIFIED",
+    "UNVERIFIED_LOADING_PATH"
+  ],
+  "plan_hash": "f90b8e30c1cb704e9c7701632dab67b0068e7984a635026872ecd61d31cd712e"
+}

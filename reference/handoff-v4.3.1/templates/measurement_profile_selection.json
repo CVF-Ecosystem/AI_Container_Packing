@@ -1,0 +1,36 @@
+{
+  "support_record_version": "1.0.0",
+  "artifact_kind": "MEASUREMENT_PROFILE_SELECTION",
+  "record_status": "EMPTY_TEMPLATE",
+  "record_id": null,
+  "record_revision": null,
+  "sku": null,
+  "lot": null,
+  "profile_revision": null,
+  "raw_sources": [],
+  "selected_observation_ids": [],
+  "selected_physical_sample_ids": [],
+  "excluded_observations_with_reasons": [],
+  "unresolved_data_issues": [],
+  "selection_rule": null,
+  "selection_rule_version": null,
+  "selection_reason": null,
+  "selected_outer_mm": null,
+  "sample_count": null,
+  "selected_observation_count": null,
+  "last_selected_observation_at": null,
+  "prepared_by": null,
+  "prepared_at": null,
+  "limitations": [],
+  "canonical_mapping_preview": {
+    "dimension_mode": null,
+    "measured_outer_mm": null,
+    "profile_revision": null,
+    "measurement_source": {
+      "kind": null,
+      "reference": null,
+      "sample_count": null,
+      "measured_at": null
+    }
+  }
+}

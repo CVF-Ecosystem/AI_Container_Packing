@@ -1,0 +1,80 @@
+{
+  "package": "AI_Container_Packing_Research_Complete_v4_1",
+  "updated": "2026-11-18",
+  "base": "v4",
+  "status": "DESIGN_DIRECTION_USER_CONFIRMED_SPEC_DRAFT_NO_BUILD",
+  "files": {
+    "01_RESEARCH_AUDIT_FINAL.md": {
+      "sha256": "cc53ceabd4534282c1908cd74869735b6ee0402c36e8786c63d1d31dc08b2176",
+      "bytes": 24922
+    },
+    "02_TECHNICAL_BLUEPRINT.md": {
+      "sha256": "be0791f841f34156898885d10ee63024bab5c03dd8c02de18aad31948d9b4c1a",
+      "bytes": 11036
+    },
+    "03_DECISION_AND_ACCEPTANCE.md": {
+      "sha256": "b4d264593c45815c84ae97d9bd943e50a2966fbfdef681f9b7baa70836a629e7",
+      "bytes": 7640
+    },
+    "04_LOCAL_AGENT_HANDOFF.md": {
+      "sha256": "c36bbd3990290f2f9c61a71d6d2702e7c372e2b26c2977c845b4e6791cfd1778",
+      "bytes": 5960
+    },
+    "05_PRODUCT_INTENT_AND_REQUIREMENTS.md": {
+      "sha256": "491995ca0c67e60176427031764b959cba6418f665be86d0048ec3edbd1f35c1",
+      "bytes": 8548
+    },
+    "06_PRACTICAL_PACKING_SPEC.md": {
+      "sha256": "1044f85d7cfd330534150c3ac34ec227e12783a39c14bc80f28311a044c4dd32",
+      "bytes": 5439
+    },
+    "07_UX_WORKFLOW_AND_REPORTING.md": {
+      "sha256": "9dee9f1e79eb5ef5b93871ee3a950dd64374da9d47b1bd83ace3e05fe81f1aff",
+      "bytes": 6924
+    },
+    "08_CVF_ROADMAP_AND_GATES.md": {
+      "sha256": "591e6f67907ec9ce5eba36f8affbd64ff39ea38f9f1288c10688cf9ae85bf681",
+      "bytes": 5008
+    },
+    "09_CONVERSATION_TRACEABILITY.md": {
+      "sha256": "16560c7ef05b872b6a26f76368728a40eb06f21827222353361932550b45c284",
+      "bytes": 7219
+    },
+    "10_ORIGINAL_WORKFLOW_RECONCILIATION.md": {
+      "sha256": "4dc4f0dd542ea6325d75c63c626d31e12368c5dbd2c3a6663750f10a7a713cee",
+      "bytes": 8330
+    },
+    "11_INITIAL_BRIEF_SELECTIVE_INTEGRATION.md": {
+      "sha256": "49d610ae9e0fee709bb777a3cdf7a0970511505a0327f53c6095d8f90a9b8d49",
+      "bytes": 11408
+    },
+    "12_INDEPENDENT_CRITICAL_REVIEW.md": {
+      "sha256": "0f3e260418d0e2087c875c86a2d1dbe8132ad701f7ebc65d8cce119cfbbb02ac",
+      "bytes": 20588
+    },
+    "13_SPEC_DELTA_DESIGN_DIRECTION.md": {
+      "sha256": "16a98fa267adec7abf99e105c04f6f9f5e3a045aa5abba09c0e031ee17ff7faf",
+      "bytes": 11446
+    },
+    "14_PILOT_EVALUATION_PROTOCOL.md": {
+      "sha256": "501a591737e72cb0669e1d1f70ee036fc13321c27b4aac81c09e18be3e4a7c9f",
+      "bytes": 3883
+    },
+    "15_CANONICAL_CONTRACT_EXAMPLES_DRAFT.md": {
+      "sha256": "5353bb31ec3f633246e7f745efa221fe896dc13f58b1bcfe414be9c2d5f02e04",
+      "bytes": 6284
+    },
+    "16_OPTIONAL_AI_AGENT_EXTENSION_CONTRACT.md": {
+      "sha256": "17f3247414b45826fae0ba49911da39b5cd54f0c691c9f2035b00ff8673cd988",
+      "bytes": 7931
+    },
+    "17_DATA_DRIVEN_3D_SIMULATION_CONTRACT.md": {
+      "sha256": "47cbd4174ed42da194db0beaccf9925666361a48f7effd82ef6d71715275dc8b",
+      "bytes": 9493
+    },
+    "README.md": {
+      "sha256": "bfea9e7a84abcfc7262331f6f8f7857f1d168f5c9ef9a5cd6b983298c9872dea",
+      "bytes": 4293
+    }
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "kind": "DiagnosticExamples",
+  "artifact_version": "v4.3-1",
+  "core_schema_version_unchanged": "0.2.0",
+  "evidence_kind": "SYNTHETIC_DIAGNOSTIC_VECTOR",
+  "scope_note": "All facts, including run-state examples, are authored vectors for testing presentation rules. No real solver run, physical measurement, UI test or field proof is claimed. Live diagnostics must resolve actual snapshot/evidence references.",
+  "cases": [
+    {
+      "case_id": "D_INPUT_MASS",
+      "source": {
+        "kind": "SYNTHETIC",
+        "scenario_id": "D_INPUT_MASS",
+        "scenario_revision": "SYN-1",
+        "reference": "Hand-authored support vector; no physical observation or solver execution.",
+        "job_ref": null,
+        "run_ref": null,
+        "plan_ref": null
+      },
+      "evidence": {
+        "kind": "MISSING_INPUT_FIELD",
+        "scope": "INPUT",
+        "field": "gross_mass_kg",
+        "field_value": null,
+        "affected_uids": [
+          "A-001"
+        ],
+        "input_row": 3
+      },
+      "expected": {
+        "category": "INPUT_DATA",
+        "reason_code": "INPUT_MASS_REQUIRED",
+        "scope": "INPUT",
+        "affected_uids": [
+          "A-001"
+        ],
+        "proves_goal_impossible": false,
+        "unplaced_cause": "NOT_APPLICABLE",
+        "message_vi": "Dòng 3 thiếu khối lượng cả bì của kiện A-001; chưa đủ dữ liệu để kiểm tra tải trọng.",
+        "next_action_vi": "Bổ sung kg từ nguồn của lô hàng, rồi tạo revision hợp lệ."
+      }
+    },
+    {
+      "case_id": "D_REQUIRED_MASS_PROOF",
+      "source": {
+        "kind": "SYNTHETIC",
+        "scenario_id": "D_REQUIRED_MASS_PROOF",
+        "scenario_revision": "SYN-1",
+        "reference": "Hand-authored support vector; no physical observation or solver execution.",
+        "job_ref": null,
+        "run_ref": null,
+        "plan_ref": null
+      },
+      "evidence": {
+        "kind": "MANDATORY_PAYLOAD_BOUND",
+        "scope": "JOB_TARGET",
+        "goal_mode": "CAN_ALL_FIT",
+        "target_uids": [
+          "A-001",
+          "A-002"
+        ],
+        "payload_kg": "150.000",
+        "units": [
+          {
+            "uid": "A-001",
+            "gross_mass_kg": "80.000",
+            "required": true
+          },
+          {
+            "uid": "A-002",
+            "gross_mass_kg": "80.000",
+            "required": true
+          }
+        ]
+      },
+      "expected": {
+        "category": "JOB_PRECHECK_PROOF",
+        "reason_code": "MANDATORY_PAYLOAD_EXCEEDED",
+        "scope": "JOB_TARGET",
+        "affected_uids": [
+          "A-001",
+          "A-002"
+        ],
+        "proves_goal_impossible": true,
+        "unplaced_cause": "NOT_ATTRIBUTED_TO_INDIVIDUAL_UID",
+        "mandatory_mass_kg": "160.000",
+        "excess_kg": "10.000",
+        "message_vi": "Nhóm bắt buộc theo mục tiêu này nặng 160.000 kg, vượt payload 150.000 kg: không thể xếp đủ nhóm này trong container đã khai báo.",
+        "next_action_vi": "Đối chiếu nguồn khối lượng/payload; nếu đúng, người dùng chọn container hoặc thay đổi mục tiêu theo quyền."
+      }
+    },
+    {
+      "case_id": "D_CANDIDATE_OVERLAP",
+      "source": {
+        "kind": "SYNTHETIC",
+        "scenario_id": "D_CANDIDATE_OVERLAP",
+        "scenario_revision": "SYN-1",
+        "reference": "Hand-authored support vector; no physical observation or solver execution.",
+        "job_ref": null,
+        "run_ref": null,
+        "plan_ref": null
+      },
+      "evidence": {
+        "kind": "CANDIDATE_AABB_OVERLAP",
+        "scope": "CANDIDATE",
+        "check_id": "G03",
+        "candidate_fixture_id": "SYN-CANDIDATE-OVERLAP",
+        "placements": [
+          {
+            "uid": "A-001",
+            "body_origin_mm": [
+              0,
+              0,
+              0
+            ],
+            "body_size_mm": [
+              100,
+              100,
+              100
+            ]
+          },
+          {
+            "uid": "B-001",
+            "body_origin_mm": [
+              90,
+              0,
+              0
+            ],
+            "body_size_mm": [
+              100,
+              100,
+              100
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "category": "CANDIDATE_CHECK_FAILURE",
+        "reason_code": "CANDIDATE_OVERLAP",
+        "scope": "CANDIDATE",
+        "affected_uids": [
+          "A-001",
+          "B-001"
+        ],
+        "proves_goal_impossible": false,
+        "unplaced_cause": "NOT_ATTRIBUTED_TO_OTHER_UIDS",
+        "overlap_volume_mm3": 100000,
+        "message_vi": "Candidate này có A-001 chồng lấn B-001; candidate bị loại. Chưa kết luận Job không có cách xếp khác.",
+        "next_action_vi": "Mở hai kiện đang overlap và kiểm tra adapter/bố trí hoặc tìm candidate khác."
+      }
+    },
+    {
+      "case_id": "D_SEARCH_BUDGET",
+      "source": {
+        "kind": "SYNTHETIC",
+        "scenario_id": "D_SEARCH_BUDGET",
+        "scenario_revision": "SYN-1",
+        "reference": "Hand-authored support vector; no physical observation or solver execution.",
+        "job_ref": null,
+        "run_ref": null,
+        "plan_ref": null
+      },
+      "evidence": {
+        "kind": "RUN_BUDGET_EVENT",
+        "scope": "RUN",
+        "hypothetical_run_state": "TIMEOUT",
+        "budget_s": 10,
+        "search_started": true,
+        "goal_satisfied": false,
+        "missing_target_uids": [
+          "A-003"
+        ],
+        "individual_unplaced_cause_evidence": null
+      },
+      "expected": {
+        "category": "SEARCH_BUDGET",
+        "reason_code": "SEARCH_BUDGET_EXHAUSTED",
+        "scope": "RUN",
+        "affected_uids": [
+          "A-003"
+        ],
+        "proves_goal_impossible": false,
+        "unplaced_cause": "UNKNOWN",
+        "message_vi": "Lần tìm kiếm dừng ở ngân sách 10 giây và chưa xếp đủ nhóm mục tiêu; chưa xác định nguyên nhân riêng của A-003.",
+        "next_action_vi": "Xem candidate/checks hiện có; có thể chạy lại trong ngân sách khác đã được phép."
+      }
+    },
+    {
+      "case_id": "D_UNSUPPORTED_Z_RESERVE",
+      "source": {
+        "kind": "SYNTHETIC",
+        "scenario_id": "D_UNSUPPORTED_Z_RESERVE",
+        "scenario_revision": "SYN-1",
+        "reference": "Hand-authored support vector; no physical observation or solver execution.",
+        "job_ref": null,
+        "run_ref": null,
+        "plan_ref": null
+      },
+      "evidence": {
+        "kind": "UNSUPPORTED_STACK_PROFILE",
+        "scope": "CAPABILITY",
+        "support_policy": "BOX_MODEL_FULL_BASE",
+        "world_vertical_reserve_mm": [
+          10,
+          10
+        ],
+        "affected_uids": [
+          "A-001",
+          "A-002"
+        ]
+      },
+      "expected": {
+        "category": "UNSUPPORTED_CAPABILITY",
+        "reason_code": "UNSUPPORTED_PROFILE",
+        "scope": "CAPABILITY",
+        "affected_uids": [
+          "A-001",
+          "A-002"
+        ],
+        "proves_goal_impossible": false,
+        "unplaced_cause": "NOT_A_PHYSICAL_INFEASIBILITY_PROOF",
+        "message_vi": "Stack pilot chưa hỗ trợ reserve ảo theo Z của profile này; chưa có kết luận hàng không thể xếp.",
+        "next_action_vi": "Chọn profile được hỗ trợ hoặc làm rõ kích thước ngoài vật lý theo nguồn; không xóa reserve để bỏ qua kiểm tra."
+      }
+    },
+    {
+      "case_id": "D_UNKNOWN_UNPLACED",
+      "source": {
+        "kind": "SYNTHETIC",
+        "scenario_id": "D_UNKNOWN_UNPLACED",
+        "scenario_revision": "SYN-1",
+        "reference": "Hand-authored support vector; no physical observation or solver execution.",
+        "job_ref": null,
+        "run_ref": null,
+        "plan_ref": null
+      },
+      "evidence": {
+        "kind": "UNPLACED_WITHOUT_CAUSAL_EVIDENCE",
+        "scope": "UID",
+        "unplaced_uids": [
+          "C-003"
+        ],
+        "native_reason_code": "UNSPECIFIED",
+        "causal_evidence": null,
+        "noncausal_context": {
+          "container_looks_full": true
+        }
+      },
+      "expected": {
+        "category": "UNKNOWN",
+        "reason_code": "UNPLACED_CAUSE_UNKNOWN",
+        "scope": "UID",
+        "affected_uids": [
+          "C-003"
+        ],
+        "proves_goal_impossible": false,
+        "unplaced_cause": "UNKNOWN",
+        "message_vi": "C-003 chưa có vị trí trong candidate; chưa có bằng chứng xác định nguyên nhân riêng.",
+        "next_action_vi": "Xem dữ liệu và các check/run liên quan; không gán lý do thiếu chỗ chỉ từ hình ảnh hoặc danh sách unplaced."
+      }
+    }
+  ]
+}

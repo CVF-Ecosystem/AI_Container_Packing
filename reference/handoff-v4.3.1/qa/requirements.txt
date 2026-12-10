@@ -1,0 +1,2 @@
+# Only for reference JSON Schema QA; the application may choose its own runtime models.
+jsonschema==4.26.0

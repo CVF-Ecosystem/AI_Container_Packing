@@ -1,0 +1,188 @@
+{
+  "kind": "Job",
+  "schema_version": "0.2.0",
+  "hash_contract_version": "v42-canonical-json-1",
+  "job_id": "SYN-V42-DEMO",
+  "job_revision": 3,
+  "container": {
+    "container_id": "SYN-DRY-1200",
+    "kind": "DRY_TEST_FIXTURE",
+    "interior_mm": [
+      1200,
+      900,
+      1000
+    ],
+    "door_aperture_mm": {
+      "y_min_mm": 0,
+      "y_max_mm": 880,
+      "z_min_mm": 0,
+      "z_max_mm": 900
+    },
+    "payload_kg": "150.000",
+    "verified_for_real_unit": false,
+    "source": {
+      "kind": "SYNTHETIC",
+      "reference": "hand-authored test geometry, not ISO dimensions",
+      "revision": "SYN-1"
+    }
+  },
+  "cargo_types": [
+    {
+      "cargo_type_id": "TYPE-A",
+      "sku": "CARTON-DEMO",
+      "lot": "LOT-A",
+      "profile_revision": "SYN-1",
+      "dimension_mode": "MEASURED",
+      "nominal_mm": [
+        450,
+        300,
+        250
+      ],
+      "measured_outer_mm": [
+        470,
+        310,
+        260
+      ],
+      "physical_bulge_faces_mm": [
+        10,
+        10,
+        5,
+        5,
+        5,
+        5
+      ],
+      "uncertainty_reserve_faces_mm": [
+        2,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "gross_mass_kg": "10.000",
+      "allowed_rotations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "stackability": true,
+      "max_weight_above_kg": "40.000",
+      "measurement_source": {
+        "kind": "SYNTHETIC",
+        "reference": "v4.2 authored fixture; no physical measurement",
+        "sample_count": 0,
+        "measured_at": null
+      }
+    },
+    {
+      "cargo_type_id": "TYPE-B",
+      "sku": "CARTON-DEMO",
+      "lot": "LOT-B",
+      "profile_revision": "SYN-1",
+      "dimension_mode": "MEASURED",
+      "nominal_mm": [
+        450,
+        300,
+        250
+      ],
+      "measured_outer_mm": [
+        460,
+        305,
+        255
+      ],
+      "physical_bulge_faces_mm": [
+        5,
+        5,
+        2,
+        3,
+        2,
+        3
+      ],
+      "uncertainty_reserve_faces_mm": [
+        1,
+        3,
+        2,
+        4,
+        0,
+        0
+      ],
+      "gross_mass_kg": "8.000",
+      "allowed_rotations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "stackability": true,
+      "max_weight_above_kg": "40.000",
+      "measurement_source": {
+        "kind": "SYNTHETIC",
+        "reference": "v4.2 authored fixture; no physical measurement",
+        "sample_count": 0,
+        "measured_at": null
+      }
+    }
+  ],
+  "cargo_units": [
+    {
+      "uid": "A-001",
+      "cargo_type_id": "TYPE-A",
+      "required": true
+    },
+    {
+      "uid": "A-002",
+      "cargo_type_id": "TYPE-A",
+      "required": true
+    },
+    {
+      "uid": "B-001",
+      "cargo_type_id": "TYPE-B",
+      "required": false
+    },
+    {
+      "uid": "B-002",
+      "cargo_type_id": "TYPE-B",
+      "required": false
+    }
+  ],
+  "goal": {
+    "mode": "BEST_FEASIBLE_PARTIAL",
+    "target_uids": [
+      "A-001",
+      "A-002",
+      "B-001",
+      "B-002"
+    ],
+    "priority_policy_id": "optional-count-then-nominal-volume-v1"
+  },
+  "policy": {
+    "policy_version": "pilot-box-model-v42-1",
+    "required_checks": [
+      "I01",
+      "I02",
+      "I03",
+      "G01",
+      "G02",
+      "G03",
+      "W01",
+      "R01",
+      "S01",
+      "S02",
+      "GOAL01"
+    ],
+    "container_clearance_faces_mm": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "inter_item_gap_world_mm": [
+      2,
+      2,
+      0
+    ],
+    "support_policy": "BOX_MODEL_FULL_BASE",
+    "load_above_policy": "FULL_UNIQUE_DESCENDANTS_PER_SUPPORT",
+    "synthetic_fixture": true
+  },
+  "job_hash": "844ef6830bd91efdc052eb9934aa08571a13f71a0c87ff8298ccabf6b19bfcd9"
+}

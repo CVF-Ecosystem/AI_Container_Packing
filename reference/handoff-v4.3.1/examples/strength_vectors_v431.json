@@ -1,0 +1,210 @@
+{
+  "kind": "StrengthReferenceVectors",
+  "support_artifact_version": "1.0.0",
+  "package_version": "v4.3.1",
+  "core_schema_version": "0.2.0",
+  "evidence_kind": "SYNTHETIC_HAND_AUTHORED",
+  "base_job": "examples/job_measured.json",
+  "base_plan": "examples/plan_measured.json",
+  "scope": "Finite, in-memory S02 status and Plan reduction regressions. Not solver output, material-strength measurement or production validator certification.",
+  "zero_load_policy": "Unknown strength remains NOT_CHECKED even at zero applied load. No zero-load NOT_APPLICABLE exception is introduced.",
+  "cases": [
+    {
+      "id": "floor_known",
+      "stacked": false,
+      "limit_a_kg": "40.000",
+      "limit_b_kg": "40.000",
+      "s02_required": true,
+      "expected_s01": "PASS",
+      "expected_s02": "PASS",
+      "expected_plan": "VALIDATED_DECLARED_CHECKS",
+      "expected_unknown_uids": [],
+      "expected_failed_uids": [],
+      "expected_a001_load_above_kg": "0.000"
+    },
+    {
+      "id": "floor_unknown_required",
+      "stacked": false,
+      "limit_a_kg": null,
+      "limit_b_kg": "40.000",
+      "s02_required": true,
+      "expected_s01": "PASS",
+      "expected_s02": "NOT_CHECKED",
+      "expected_plan": "INCOMPLETE",
+      "expected_unknown_uids": [
+        "A-001",
+        "A-002"
+      ],
+      "expected_failed_uids": [],
+      "expected_a001_load_above_kg": "0.000"
+    },
+    {
+      "id": "stack_unknown_required",
+      "stacked": true,
+      "limit_a_kg": null,
+      "limit_b_kg": "40.000",
+      "s02_required": true,
+      "expected_s01": "PASS",
+      "expected_s02": "NOT_CHECKED",
+      "expected_plan": "INCOMPLETE",
+      "expected_unknown_uids": [
+        "A-001",
+        "A-002"
+      ],
+      "expected_failed_uids": [],
+      "expected_a001_load_above_kg": "10.000"
+    },
+    {
+      "id": "floor_unknown_optional",
+      "stacked": false,
+      "limit_a_kg": null,
+      "limit_b_kg": "40.000",
+      "s02_required": false,
+      "expected_s01": "PASS",
+      "expected_s02": "NOT_CHECKED",
+      "expected_plan": "VALIDATED_DECLARED_CHECKS",
+      "expected_unknown_uids": [
+        "A-001",
+        "A-002"
+      ],
+      "expected_failed_uids": [],
+      "expected_a001_load_above_kg": "0.000"
+    },
+    {
+      "id": "stack_unknown_optional",
+      "stacked": true,
+      "limit_a_kg": null,
+      "limit_b_kg": "40.000",
+      "s02_required": false,
+      "expected_s01": "PASS",
+      "expected_s02": "NOT_CHECKED",
+      "expected_plan": "VALIDATED_DECLARED_CHECKS",
+      "expected_unknown_uids": [
+        "A-001",
+        "A-002"
+      ],
+      "expected_failed_uids": [],
+      "expected_a001_load_above_kg": "10.000"
+    },
+    {
+      "id": "stack_known_below_limit",
+      "stacked": true,
+      "limit_a_kg": "40.000",
+      "limit_b_kg": "40.000",
+      "s02_required": true,
+      "expected_s01": "PASS",
+      "expected_s02": "PASS",
+      "expected_plan": "VALIDATED_DECLARED_CHECKS",
+      "expected_unknown_uids": [],
+      "expected_failed_uids": [],
+      "expected_a001_load_above_kg": "10.000"
+    },
+    {
+      "id": "stack_known_exact_limit",
+      "stacked": true,
+      "limit_a_kg": "10.000",
+      "limit_b_kg": "40.000",
+      "s02_required": true,
+      "expected_s01": "PASS",
+      "expected_s02": "PASS",
+      "expected_plan": "VALIDATED_DECLARED_CHECKS",
+      "expected_unknown_uids": [],
+      "expected_failed_uids": [],
+      "expected_a001_load_above_kg": "10.000"
+    },
+    {
+      "id": "stack_known_exceeded_limit",
+      "stacked": true,
+      "limit_a_kg": "9.000",
+      "limit_b_kg": "40.000",
+      "s02_required": true,
+      "expected_s01": "PASS",
+      "expected_s02": "FAIL",
+      "expected_plan": "FAILED",
+      "expected_unknown_uids": [],
+      "expected_failed_uids": [
+        "A-001"
+      ],
+      "expected_a001_load_above_kg": "10.000"
+    },
+    {
+      "id": "stack_fail_plus_unknown",
+      "stacked": true,
+      "limit_a_kg": "9.000",
+      "limit_b_kg": null,
+      "s02_required": true,
+      "expected_s01": "PASS",
+      "expected_s02": "FAIL",
+      "expected_plan": "FAILED",
+      "expected_unknown_uids": [
+        "B-001",
+        "B-002"
+      ],
+      "expected_failed_uids": [
+        "A-001"
+      ],
+      "expected_a001_load_above_kg": "10.000"
+    },
+    {
+      "id": "floor_known_zero_limit",
+      "stacked": false,
+      "limit_a_kg": "0.000",
+      "limit_b_kg": "40.000",
+      "s02_required": true,
+      "expected_s01": "PASS",
+      "expected_s02": "PASS",
+      "expected_plan": "VALIDATED_DECLARED_CHECKS",
+      "expected_unknown_uids": [],
+      "expected_failed_uids": [],
+      "expected_a001_load_above_kg": "0.000"
+    },
+    {
+      "id": "stack_known_zero_limit",
+      "stacked": true,
+      "limit_a_kg": "0.000",
+      "limit_b_kg": "40.000",
+      "s02_required": true,
+      "expected_s01": "PASS",
+      "expected_s02": "FAIL",
+      "expected_plan": "FAILED",
+      "expected_unknown_uids": [],
+      "expected_failed_uids": [
+        "A-001"
+      ],
+      "expected_a001_load_above_kg": "10.000"
+    },
+    {
+      "id": "no_stack_independent_optional_unknown",
+      "stacked": true,
+      "limit_a_kg": null,
+      "limit_b_kg": "40.000",
+      "s02_required": false,
+      "stackability_a": false,
+      "expected_s01": "FAIL",
+      "expected_s02": "NOT_CHECKED",
+      "expected_plan": "FAILED",
+      "expected_unknown_uids": [
+        "A-001",
+        "A-002"
+      ],
+      "expected_failed_uids": [],
+      "expected_a001_load_above_kg": "10.000"
+    },
+    {
+      "id": "known_bottom_unknown_unloaded_top",
+      "stacked": true,
+      "limit_a_kg": "40.000",
+      "limit_b_kg": "40.000",
+      "s02_required": true,
+      "split_upper_unknown_type": true,
+      "expected_s01": "PASS",
+      "expected_s02": "NOT_CHECKED",
+      "expected_plan": "INCOMPLETE",
+      "expected_unknown_uids": [
+        "A-002"
+      ],
+      "expected_failed_uids": [],
+      "expected_a001_load_above_kg": "10.000"
+    }
+  ]
+}

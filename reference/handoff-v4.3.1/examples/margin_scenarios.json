@@ -1,0 +1,524 @@
+{
+  "kind": "MarginExamples",
+  "artifact_version": "v4.3-1",
+  "core_schema_version_unchanged": "0.2.0",
+  "evidence_kind": "SYNTHETIC_ROW_ARITHMETIC",
+  "scope_note": "Standalone 1D row arithmetic, not Job/Run/Plan artifacts, solver results or observed field measurements. Residual is after every declared reserve/gap/wall allowance exactly once.",
+  "cases": [
+    {
+      "case_id": "ROW_NOMINAL_R60",
+      "source": {
+        "kind": "SYNTHETIC",
+        "scenario_id": "ROW_NOMINAL_R60",
+        "scenario_revision": "SYN-1",
+        "reference": "Hand-authored support vector; no physical observation or solver execution.",
+        "job_ref": null,
+        "run_ref": null,
+        "plan_ref": null
+      },
+      "dimension_mode": "NOMINAL",
+      "scope": {
+        "kind": "DECLARED_ROW_BUDGET",
+        "axis": "Y",
+        "orientations_fixed": true,
+        "one_serial_row_assumed": true,
+        "positions_provided": false
+      },
+      "row": {
+        "span_mm": 2400,
+        "wall_clearance_mm": [
+          10,
+          10
+        ],
+        "gap_between_envelopes_mm": 0,
+        "profile_ref": "ROW-SYN-PROFILE-1",
+        "items": [
+          {
+            "item_id": "ROW-001",
+            "nominal_axis_mm": 570,
+            "measured_outer_axis_mm": 580,
+            "physical_bulge_axis_faces_mm": [
+              5,
+              5
+            ],
+            "uncertainty_reserve_axis_faces_mm": [
+              5,
+              5
+            ]
+          },
+          {
+            "item_id": "ROW-002",
+            "nominal_axis_mm": 570,
+            "measured_outer_axis_mm": 580,
+            "physical_bulge_axis_faces_mm": [
+              5,
+              5
+            ],
+            "uncertainty_reserve_axis_faces_mm": [
+              5,
+              5
+            ]
+          },
+          {
+            "item_id": "ROW-003",
+            "nominal_axis_mm": 570,
+            "measured_outer_axis_mm": 580,
+            "physical_bulge_axis_faces_mm": [
+              5,
+              5
+            ],
+            "uncertainty_reserve_axis_faces_mm": [
+              5,
+              5
+            ]
+          },
+          {
+            "item_id": "ROW-004",
+            "nominal_axis_mm": 570,
+            "measured_outer_axis_mm": 580,
+            "physical_bulge_axis_faces_mm": [
+              5,
+              5
+            ],
+            "uncertainty_reserve_axis_faces_mm": [
+              5,
+              5
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "display_status": "ROW_BUDGET_ONLY",
+        "usable_span_mm": 2380,
+        "body_total_mm": 2280,
+        "reserve_total_mm": 40,
+        "minimum_gap_total_mm": 0,
+        "required_span_mm": 2320,
+        "residual_margin_mm": 60,
+        "physical_empty_inside_usable_mm": 100,
+        "physical_empty_full_span_mm": 120,
+        "row_necessary_condition": "SATISFIED",
+        "actual_plan_residual_mm": null,
+        "residual_location": "UNKNOWN_WITHOUT_POSITIONS",
+        "global_feasibility_claim": false
+      }
+    },
+    {
+      "case_id": "ROW_MEASURED_R20",
+      "source": {
+        "kind": "SYNTHETIC",
+        "scenario_id": "ROW_MEASURED_R20",
+        "scenario_revision": "SYN-1",
+        "reference": "Hand-authored support vector; no physical observation or solver execution.",
+        "job_ref": null,
+        "run_ref": null,
+        "plan_ref": null
+      },
+      "dimension_mode": "MEASURED",
+      "scope": {
+        "kind": "DECLARED_ROW_BUDGET",
+        "axis": "Y",
+        "orientations_fixed": true,
+        "one_serial_row_assumed": true,
+        "positions_provided": false
+      },
+      "row": {
+        "span_mm": 2400,
+        "wall_clearance_mm": [
+          10,
+          10
+        ],
+        "gap_between_envelopes_mm": 0,
+        "profile_ref": "ROW-SYN-PROFILE-1",
+        "items": [
+          {
+            "item_id": "ROW-001",
+            "nominal_axis_mm": 570,
+            "measured_outer_axis_mm": 580,
+            "physical_bulge_axis_faces_mm": [
+              5,
+              5
+            ],
+            "uncertainty_reserve_axis_faces_mm": [
+              5,
+              5
+            ]
+          },
+          {
+            "item_id": "ROW-002",
+            "nominal_axis_mm": 570,
+            "measured_outer_axis_mm": 580,
+            "physical_bulge_axis_faces_mm": [
+              5,
+              5
+            ],
+            "uncertainty_reserve_axis_faces_mm": [
+              5,
+              5
+            ]
+          },
+          {
+            "item_id": "ROW-003",
+            "nominal_axis_mm": 570,
+            "measured_outer_axis_mm": 580,
+            "physical_bulge_axis_faces_mm": [
+              5,
+              5
+            ],
+            "uncertainty_reserve_axis_faces_mm": [
+              5,
+              5
+            ]
+          },
+          {
+            "item_id": "ROW-004",
+            "nominal_axis_mm": 570,
+            "measured_outer_axis_mm": 580,
+            "physical_bulge_axis_faces_mm": [
+              5,
+              5
+            ],
+            "uncertainty_reserve_axis_faces_mm": [
+              5,
+              5
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "display_status": "ROW_BUDGET_ONLY",
+        "usable_span_mm": 2380,
+        "body_total_mm": 2320,
+        "reserve_total_mm": 40,
+        "minimum_gap_total_mm": 0,
+        "required_span_mm": 2360,
+        "residual_margin_mm": 20,
+        "physical_empty_inside_usable_mm": 60,
+        "physical_empty_full_span_mm": 80,
+        "row_necessary_condition": "SATISFIED",
+        "actual_plan_residual_mm": null,
+        "residual_location": "UNKNOWN_WITHOUT_POSITIONS",
+        "global_feasibility_claim": false
+      }
+    },
+    {
+      "case_id": "ROW_CONSERVATIVE_R20",
+      "source": {
+        "kind": "SYNTHETIC",
+        "scenario_id": "ROW_CONSERVATIVE_R20",
+        "scenario_revision": "SYN-1",
+        "reference": "Hand-authored support vector; no physical observation or solver execution.",
+        "job_ref": null,
+        "run_ref": null,
+        "plan_ref": null
+      },
+      "dimension_mode": "CONSERVATIVE",
+      "scope": {
+        "kind": "DECLARED_ROW_BUDGET",
+        "axis": "Y",
+        "orientations_fixed": true,
+        "one_serial_row_assumed": true,
+        "positions_provided": false
+      },
+      "row": {
+        "span_mm": 2400,
+        "wall_clearance_mm": [
+          10,
+          10
+        ],
+        "gap_between_envelopes_mm": 0,
+        "profile_ref": "ROW-SYN-PROFILE-1",
+        "items": [
+          {
+            "item_id": "ROW-001",
+            "nominal_axis_mm": 570,
+            "measured_outer_axis_mm": 580,
+            "physical_bulge_axis_faces_mm": [
+              5,
+              5
+            ],
+            "uncertainty_reserve_axis_faces_mm": [
+              5,
+              5
+            ]
+          },
+          {
+            "item_id": "ROW-002",
+            "nominal_axis_mm": 570,
+            "measured_outer_axis_mm": 580,
+            "physical_bulge_axis_faces_mm": [
+              5,
+              5
+            ],
+            "uncertainty_reserve_axis_faces_mm": [
+              5,
+              5
+            ]
+          },
+          {
+            "item_id": "ROW-003",
+            "nominal_axis_mm": 570,
+            "measured_outer_axis_mm": 580,
+            "physical_bulge_axis_faces_mm": [
+              5,
+              5
+            ],
+            "uncertainty_reserve_axis_faces_mm": [
+              5,
+              5
+            ]
+          },
+          {
+            "item_id": "ROW-004",
+            "nominal_axis_mm": 570,
+            "measured_outer_axis_mm": 580,
+            "physical_bulge_axis_faces_mm": [
+              5,
+              5
+            ],
+            "uncertainty_reserve_axis_faces_mm": [
+              5,
+              5
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "display_status": "ROW_BUDGET_ONLY",
+        "usable_span_mm": 2380,
+        "body_total_mm": 2320,
+        "reserve_total_mm": 40,
+        "minimum_gap_total_mm": 0,
+        "required_span_mm": 2360,
+        "residual_margin_mm": 20,
+        "physical_empty_inside_usable_mm": 60,
+        "physical_empty_full_span_mm": 80,
+        "row_necessary_condition": "SATISFIED",
+        "actual_plan_residual_mm": null,
+        "residual_location": "UNKNOWN_WITHOUT_POSITIONS",
+        "global_feasibility_claim": false
+      }
+    },
+    {
+      "case_id": "ROW_MEASURED_GAP2_R14",
+      "source": {
+        "kind": "SYNTHETIC",
+        "scenario_id": "ROW_MEASURED_GAP2_R14",
+        "scenario_revision": "SYN-1",
+        "reference": "Hand-authored support vector; no physical observation or solver execution.",
+        "job_ref": null,
+        "run_ref": null,
+        "plan_ref": null
+      },
+      "dimension_mode": "MEASURED",
+      "scope": {
+        "kind": "DECLARED_ROW_BUDGET",
+        "axis": "Y",
+        "orientations_fixed": true,
+        "one_serial_row_assumed": true,
+        "positions_provided": false
+      },
+      "row": {
+        "span_mm": 2400,
+        "wall_clearance_mm": [
+          10,
+          10
+        ],
+        "gap_between_envelopes_mm": 2,
+        "profile_ref": "ROW-SYN-PROFILE-1",
+        "items": [
+          {
+            "item_id": "ROW-001",
+            "nominal_axis_mm": 570,
+            "measured_outer_axis_mm": 580,
+            "physical_bulge_axis_faces_mm": [
+              5,
+              5
+            ],
+            "uncertainty_reserve_axis_faces_mm": [
+              5,
+              5
+            ]
+          },
+          {
+            "item_id": "ROW-002",
+            "nominal_axis_mm": 570,
+            "measured_outer_axis_mm": 580,
+            "physical_bulge_axis_faces_mm": [
+              5,
+              5
+            ],
+            "uncertainty_reserve_axis_faces_mm": [
+              5,
+              5
+            ]
+          },
+          {
+            "item_id": "ROW-003",
+            "nominal_axis_mm": 570,
+            "measured_outer_axis_mm": 580,
+            "physical_bulge_axis_faces_mm": [
+              5,
+              5
+            ],
+            "uncertainty_reserve_axis_faces_mm": [
+              5,
+              5
+            ]
+          },
+          {
+            "item_id": "ROW-004",
+            "nominal_axis_mm": 570,
+            "measured_outer_axis_mm": 580,
+            "physical_bulge_axis_faces_mm": [
+              5,
+              5
+            ],
+            "uncertainty_reserve_axis_faces_mm": [
+              5,
+              5
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "display_status": "ROW_BUDGET_ONLY",
+        "usable_span_mm": 2380,
+        "body_total_mm": 2320,
+        "reserve_total_mm": 40,
+        "minimum_gap_total_mm": 6,
+        "required_span_mm": 2366,
+        "residual_margin_mm": 14,
+        "physical_empty_inside_usable_mm": 60,
+        "physical_empty_full_span_mm": 80,
+        "row_necessary_condition": "SATISFIED",
+        "actual_plan_residual_mm": null,
+        "residual_location": "UNKNOWN_WITHOUT_POSITIONS",
+        "global_feasibility_claim": false
+      }
+    },
+    {
+      "case_id": "ROW_MEASURED_GAP10_DEFICIT10",
+      "source": {
+        "kind": "SYNTHETIC",
+        "scenario_id": "ROW_MEASURED_GAP10_DEFICIT10",
+        "scenario_revision": "SYN-1",
+        "reference": "Hand-authored support vector; no physical observation or solver execution.",
+        "job_ref": null,
+        "run_ref": null,
+        "plan_ref": null
+      },
+      "dimension_mode": "MEASURED",
+      "scope": {
+        "kind": "DECLARED_ROW_BUDGET",
+        "axis": "Y",
+        "orientations_fixed": true,
+        "one_serial_row_assumed": true,
+        "positions_provided": false
+      },
+      "row": {
+        "span_mm": 2400,
+        "wall_clearance_mm": [
+          10,
+          10
+        ],
+        "gap_between_envelopes_mm": 10,
+        "profile_ref": "ROW-SYN-PROFILE-1",
+        "items": [
+          {
+            "item_id": "ROW-001",
+            "nominal_axis_mm": 570,
+            "measured_outer_axis_mm": 580,
+            "physical_bulge_axis_faces_mm": [
+              5,
+              5
+            ],
+            "uncertainty_reserve_axis_faces_mm": [
+              5,
+              5
+            ]
+          },
+          {
+            "item_id": "ROW-002",
+            "nominal_axis_mm": 570,
+            "measured_outer_axis_mm": 580,
+            "physical_bulge_axis_faces_mm": [
+              5,
+              5
+            ],
+            "uncertainty_reserve_axis_faces_mm": [
+              5,
+              5
+            ]
+          },
+          {
+            "item_id": "ROW-003",
+            "nominal_axis_mm": 570,
+            "measured_outer_axis_mm": 580,
+            "physical_bulge_axis_faces_mm": [
+              5,
+              5
+            ],
+            "uncertainty_reserve_axis_faces_mm": [
+              5,
+              5
+            ]
+          },
+          {
+            "item_id": "ROW-004",
+            "nominal_axis_mm": 570,
+            "measured_outer_axis_mm": 580,
+            "physical_bulge_axis_faces_mm": [
+              5,
+              5
+            ],
+            "uncertainty_reserve_axis_faces_mm": [
+              5,
+              5
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "display_status": "ROW_BUDGET_ONLY",
+        "usable_span_mm": 2380,
+        "body_total_mm": 2320,
+        "reserve_total_mm": 40,
+        "minimum_gap_total_mm": 30,
+        "required_span_mm": 2390,
+        "residual_margin_mm": -10,
+        "physical_empty_inside_usable_mm": 60,
+        "physical_empty_full_span_mm": 80,
+        "row_necessary_condition": "VIOLATED",
+        "actual_plan_residual_mm": null,
+        "residual_location": "UNKNOWN_WITHOUT_POSITIONS",
+        "global_feasibility_claim": false
+      }
+    },
+    {
+      "case_id": "ARBITRARY_PLAN_NO_ROW",
+      "source": {
+        "kind": "SYNTHETIC",
+        "scenario_id": "ARBITRARY_PLAN_NO_ROW",
+        "scenario_revision": "SYN-1",
+        "reference": "Hand-authored support vector; no physical observation or solver execution.",
+        "job_ref": null,
+        "run_ref": null,
+        "plan_ref": null
+      },
+      "dimension_mode": "MEASURED",
+      "scope": {
+        "kind": "ARBITRARY_PLAN",
+        "row_identified": false
+      },
+      "row": null,
+      "expected": {
+        "display_status": "N_A_ROW_NOT_IDENTIFIED",
+        "residual_margin_mm": null,
+        "actual_plan_residual_mm": null,
+        "residual_location": "NOT_APPLICABLE",
+        "global_feasibility_claim": false
+      }
+    }
+  ]
+}

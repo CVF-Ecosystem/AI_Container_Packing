@@ -1,0 +1,29 @@
+MẪU TIN NHẮN BÀN GIAO ĐỂ NGƯỜI DÙNG GỬI CHO LOCAL — v4.3.1
+
+Nội dung này được dùng cùng yêu cầu trực tiếp và quyền hiện có của phiên local. Chỉ đọc file trong ZIP không tự cấp quyền BUILD hoặc thay Work Order nếu workspace thực sự yêu cầu. Không xin lại các quyền người dùng đã cấp; chỉ làm rõ bước/phạm vi còn thiếu thật sự.
+
+Tôi giao gói AI_Container_Packing_Local_Handoff_v4_3_1_2026-11-19 để bạn tiếp tục ở môi trường local theo phạm vi được phép.
+
+Đọc README.md, 00_CURRENT_MVP_BASELINE.md và 03_LOCAL_AGENT_HANDOFF.md trước. Đây là bản hiện hành, đã tích hợp các finding/sáu đề xuất trước đó và patch phản biện 19-11-2026. Archive chỉ giữ lịch sử: không đọc/quét recursive mặc định, chỉ mở phần cần cho một câu hỏi truy xuất. Core schema vẫn 0.2.0/hash v42-canonical-json-1; không đổi core fixtures cũ chỉ vì tên gói v4.3.1.
+
+Ưu tiên M1: dùng input nhỏ, có thể synthetic, làm luồng Job -> chuẩn hóa -> solver thật -> kiểm tra độc lập -> carton chuyển động trong 3D -> export và mở lại. Pin artifact/version thực dùng, kiểm Windows/offline trên máy đích khi có. Dùng schemas và test vectors của gói làm tham chiếu; chạy chúng qua chính parser/import/adapter/viewer/export bạn xây. Package QA không thay bằng chứng runtime.
+
+Trong M1, chạy solver thật với examples/job_stacked_positive.json; plan_stacked_positive.json là layout tham chiếu viết tay biết thỏa mô hình, không phải kết quả native và không buộc solver khớp tọa độ. Kiểm output cuối sau repair bằng GOAL01/S01/S02 và required checks, ghi thời gian/budget. Chỉ ghi candidate counters/trước-sau repair khi API/log expose; không đoán từ output cuối. Đây là phép thử cần làm trong M1, không phải gate trước khi được bắt đầu. M1 chỉ cần JSON + CSV hoặc XLSX; đủ cả ba ở nghiệm thu MVP.
+
+Giữ ba mode Nominal/Measured/Conservative. Mức dư (ví dụ 20 mm) là phần còn lại SAU body/phồng, reserve, gap và wall clearance theo cấu hình; không trừ tolerance lần nữa và không cộng phồng lại vào số đo Measured. Ba mode là ba cách mô hình hóa kích thước, không phải ba thuật toán. Hai mục tiêu CAN_ALL_FIT/BEST_FEASIBLE_PARTIAL và bảo vệ hàng bắt buộc giữ nguyên. Chỉ hiển thị margin của hàng/cụm khi đủ điều kiện; không suy ra dư toàn cont hay vô nghiệm toàn bài toán từ một hàng.
+
+Sau M1, tiếp tục M2 theo quyền đang có: nhập số đo/profile theo 06; giải thích kết quả có căn cứ và tóm tắt dễ hiểu theo 07; hiển thị phần dư sau tolerance; tạo sheet review trong XLSX cùng Plan/UID. Không đoán nguyên nhân riêng từ unplaced; phân biệt input thiếu, candidate lỗi, đã chứng minh vượt ràng buộc, hết budget, unsupported và unknown.
+
+Khi xây nhập/xuất/ghi dữ liệu, dùng 08_IMPORT_EXPORT_AND_UPDATE_SAFETY.md và A20/A21: XLSX text rõ, CSV theo consumer/profile đã thử, canonical raw giữ nguyên; import có giới hạn và lỗi không làm đổi Job active. Cập nhật kiểm expected id/revision/hash cùng commit nguyên tử; không cần AI hoặc database để chống lost update. Chốt workload đại diện và máy đích trước nghiệm thu MVP; không áp một gate chung 500/1000 kiện, 2 giây hoặc FPS tùy ý.
+
+M3: khi có dữ liệu thực, dùng một ca hiệu chỉnh và ít nhất một ca chưa dùng để chỉnh làm kiểm chứng. Chốt profile/policy/tiêu chí trước ca kiểm chứng. Ghi dự báo/thực tế, sửa thủ công và thời gian cả tác vụ. Mẫu trống trong templates là tài liệu bổ trợ, không phải Job; app tự điền ID/hash. Chưa có ca thực không chặn phát triển synthetic và không được báo đã chứng minh hiệu quả thực địa.
+
+Bảo vệ các quy tắc đã audit: body/reserve không tạo mặt đỡ ảo; GOAL01 tính từ output cuối sau repair; UID/lot/kg/rotation đúng; input revision/hash và snapshot không lẫn; viewer/export cùng nguồn; Play/Step chuyển động thật và path status trung thực. AI vẫn tùy chọn, không key/Internet vẫn phải chạy luồng cơ bản.
+
+S02 unknown là NOT_CHECKED cả khi chưa có load above; required unknown làm Plan INCOMPLETE nếu không có required FAIL. Giá trị giới hạn 0.000 đã biết không phải unknown. UI phải phân biệt plan viết tay với solver thật chạy trên input synthetic, TIMEOUT có incumbent đã kiểm của chính run đó, candidate thiếu required và plan archived; không tạo thành công giả từ nhãn đẹp.
+
+Bạn tự quyết các chi tiết triển khai thường lệ trong phạm vi được phép. Các mốc M1–M3 không phải approval gate mới. Không xin lại quyền đã có, không bắt người dùng chọn từng field/thư viện. Nếu một bước thật sự cần quyền chưa có theo workspace/CVF hiện hành, nêu đúng bước/căn cứ/phạm vi, tiếp tục phần được phép. Không sửa CVF gốc để thuận tiện cho task.
+
+Chỉ thử một fallback solver khi có blocker cụ thể. Không mở lại nghiên cứu hàng loạt repo; không thêm mode thứ tư, engine thử độ nhạy bắt buộc, physics, multi-container hoặc framework AI để đáp ứng bản này.
+
+Trả một LOCAL_VERIFICATION_REPORT.md theo mẫu gói: môi trường, artifact/version/hash, case PASS/FAIL/NOT_RUN/NOT_APPLICABLE, input/output/log, ảnh hoặc clip scene và file xuất cùng nguồn; positive stacked runtime, S02/A10 evidence, workload và A20/A21 khi đã triển khai; bổ sung bằng chứng M2/M3 khi đã làm. Nêu delta nhỏ cần thiết và quyết định PROCEED_WITH_MVP / REVISE_LIMITED_SCOPE / TRY_ONE_FALLBACK / USE_EXISTING_TOOL_OR_DEFER. Chưa chạy điều gì ghi NOT_RUN, API không quan sát được ghi rõ, không báo PASS giả. Dừng mở rộng test khi đã đủ evidence cho quyết định đang làm.

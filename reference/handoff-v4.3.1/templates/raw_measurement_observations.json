@@ -1,0 +1,27 @@
+{
+  "support_record_version": "1.0.0",
+  "artifact_kind": "RAW_MEASUREMENT_OBSERVATIONS",
+  "record_status": "EMPTY_TEMPLATE",
+  "record_id": null,
+  "record_revision": null,
+  "evidence_kind": null,
+  "sku": null,
+  "lot": null,
+  "packing_spec_reference": null,
+  "measurement_context": {
+    "cargo_filled_state": null,
+    "closure_state": null,
+    "stacking_or_load_state": null,
+    "sample_selection_method": null,
+    "axis_reference": null,
+    "instrument_and_resolution": null,
+    "outer_dimension_method": null,
+    "compression_or_handling_during_measurement": null,
+    "normalization_rule": null,
+    "operator": null,
+    "source_reference": null
+  },
+  "observations": [],
+  "unresolved_data_issues": [],
+  "notes": null
+}

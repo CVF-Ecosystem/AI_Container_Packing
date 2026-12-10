@@ -1,0 +1,296 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ai-container-packing:runrecord:0.2.0:reference-v4.3-1",
+  "title": "RunRecord — core 0.2.0 reference schema",
+  "description": "Application reference contract, not an upstream solver format. Structural validation only; see README.md for mandatory semantic validation and evidence limits.",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "kg": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.[0-9]{3}$"
+    },
+    "positive_kg": {
+      "allOf": [
+        {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)\\.[0-9]{3}$"
+        },
+        {
+          "not": {
+            "const": "0.000"
+          }
+        }
+      ]
+    },
+    "positive_mm3": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "nonnegative_mm3": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "faces_mm6": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "minItems": 6,
+      "maxItems": 6
+    },
+    "rotation": {
+      "enum": [
+        "XYZ",
+        "YXZ",
+        "ZYX",
+        "YZX",
+        "XZY",
+        "ZXY"
+      ]
+    },
+    "date_time": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$"
+    },
+    "source_kind": {
+      "enum": [
+        "SYNTHETIC",
+        "MEASURED",
+        "DECLARED",
+        "DOCUMENTED"
+      ]
+    },
+    "job_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "job_id": {
+          "$ref": "#/$defs/id"
+        },
+        "job_revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "job_hash": {
+          "$ref": "#/$defs/sha256"
+        }
+      },
+      "required": [
+        "job_id",
+        "job_revision",
+        "job_hash"
+      ]
+    },
+    "solver": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/id"
+        },
+        "version": {
+          "$ref": "#/$defs/id"
+        },
+        "artifact_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "source_commit": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "api_profile_id": {
+          "$ref": "#/$defs/id"
+        }
+      },
+      "required": [
+        "name",
+        "version"
+      ]
+    },
+    "options": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "time_budget_s": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "seed": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "time_budget_s",
+        "seed"
+      ]
+    }
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "kind": {
+      "const": "RunRecord"
+    },
+    "schema_version": {
+      "const": "0.2.0"
+    },
+    "run_id": {
+      "$ref": "#/$defs/id"
+    },
+    "job_ref": {
+      "$ref": "#/$defs/job_ref"
+    },
+    "run_state": {
+      "enum": [
+        "DRAFT",
+        "RUNNING",
+        "COMPLETED",
+        "TIMEOUT",
+        "CANCELED",
+        "ERROR"
+      ]
+    },
+    "solver": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/solver"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "options": {
+      "$ref": "#/$defs/options"
+    },
+    "evidence_kind": {
+      "enum": [
+        "SYNTHETIC_HAND_AUTHORED",
+        "RUNTIME_EXECUTION"
+      ]
+    },
+    "note": {
+      "type": "string"
+    },
+    "started_at": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/date_time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "ended_at": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/date_time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "error_code": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/id"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "error_detail": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "kind",
+    "schema_version",
+    "run_id",
+    "job_ref",
+    "run_state",
+    "solver",
+    "options",
+    "evidence_kind"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "evidence_kind": {
+            "const": "SYNTHETIC_HAND_AUTHORED"
+          }
+        },
+        "required": [
+          "evidence_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "run_state": {
+            "const": "DRAFT"
+          },
+          "solver": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "evidence_kind": {
+            "const": "RUNTIME_EXECUTION"
+          }
+        },
+        "required": [
+          "evidence_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "solver": {
+            "$ref": "#/$defs/solver"
+          }
+        }
+      }
+    }
+  ]
+}

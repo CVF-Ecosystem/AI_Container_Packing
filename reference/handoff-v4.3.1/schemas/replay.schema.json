@@ -1,0 +1,445 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ai-container-packing:replaymanifest:0.2.0:reference-v4.3-1",
+  "title": "ReplayManifest — core 0.2.0 reference schema",
+  "description": "Application reference contract, not an upstream solver format. Structural validation only; see README.md for mandatory semantic validation and evidence limits.",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "kg": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.[0-9]{3}$"
+    },
+    "positive_kg": {
+      "allOf": [
+        {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)\\.[0-9]{3}$"
+        },
+        {
+          "not": {
+            "const": "0.000"
+          }
+        }
+      ]
+    },
+    "positive_mm3": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "nonnegative_mm3": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "faces_mm6": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "minItems": 6,
+      "maxItems": 6
+    },
+    "rotation": {
+      "enum": [
+        "XYZ",
+        "YXZ",
+        "ZYX",
+        "YZX",
+        "XZY",
+        "ZXY"
+      ]
+    },
+    "date_time": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$"
+    },
+    "source_kind": {
+      "enum": [
+        "SYNTHETIC",
+        "MEASURED",
+        "DECLARED",
+        "DOCUMENTED"
+      ]
+    },
+    "job_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "job_id": {
+          "$ref": "#/$defs/id"
+        },
+        "job_revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "job_hash": {
+          "$ref": "#/$defs/sha256"
+        }
+      },
+      "required": [
+        "job_id",
+        "job_revision",
+        "job_hash"
+      ]
+    },
+    "replay_source": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "job_id": {
+          "$ref": "#/$defs/id"
+        },
+        "job_revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "job_hash": {
+          "$ref": "#/$defs/sha256"
+        },
+        "run_id": {
+          "$ref": "#/$defs/id"
+        },
+        "plan_hash": {
+          "$ref": "#/$defs/sha256"
+        }
+      },
+      "required": [
+        "job_id",
+        "job_revision",
+        "job_hash",
+        "run_id",
+        "plan_hash"
+      ]
+    },
+    "motion_corner_mm": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "integer",
+          "minimum": 0
+        },
+        {
+          "type": "integer",
+          "minimum": 0
+        }
+      ],
+      "items": false,
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "segment": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "from_mm": {
+          "$ref": "#/$defs/motion_corner_mm"
+        },
+        "to_mm": {
+          "$ref": "#/$defs/motion_corner_mm"
+        },
+        "duration_ms": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "from_mm",
+        "to_mm",
+        "duration_ms"
+      ]
+    },
+    "step": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "step": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "uid": {
+          "$ref": "#/$defs/id"
+        },
+        "from_mm": {
+          "$ref": "#/$defs/motion_corner_mm"
+        },
+        "to_mm": {
+          "$ref": "#/$defs/nonnegative_mm3"
+        },
+        "orientation": {
+          "$ref": "#/$defs/rotation"
+        },
+        "motion_kind": {
+          "const": "AXIS_ALIGNED_TRANSLATIONS"
+        },
+        "path_status": {
+          "enum": [
+            "NOT_CHECKED",
+            "PASS",
+            "FAILED",
+            "ERROR"
+          ]
+        },
+        "duration_ms": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "segments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/segment"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "step",
+        "uid",
+        "from_mm",
+        "to_mm",
+        "orientation",
+        "motion_kind",
+        "path_status",
+        "duration_ms",
+        "segments"
+      ]
+    },
+    "path_failure": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "uid": {
+          "$ref": "#/$defs/id"
+        },
+        "segment_index": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "code": {
+          "$ref": "#/$defs/id"
+        },
+        "detail": {
+          "$ref": "#/$defs/id"
+        }
+      },
+      "required": [
+        "uid",
+        "segment_index",
+        "code",
+        "detail"
+      ]
+    },
+    "path_check": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "NOT_CHECKED",
+            "PASS",
+            "FAILED",
+            "ERROR"
+          ]
+        },
+        "method": {
+          "$ref": "#/$defs/id"
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "model_id": {
+          "$ref": "#/$defs/id"
+        },
+        "geometry_basis": {
+          "enum": [
+            "BODY",
+            "COLLISION_ENVELOPE"
+          ]
+        },
+        "checker_version": {
+          "$ref": "#/$defs/id"
+        },
+        "checked_at": {
+          "$ref": "#/$defs/date_time"
+        },
+        "failures": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/path_failure"
+          },
+          "minItems": 1
+        },
+        "error_code": {
+          "$ref": "#/$defs/id"
+        }
+      },
+      "required": [
+        "status",
+        "method",
+        "limitations"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "NOT_CHECKED"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "method": {
+                "const": "none"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "PASS",
+                  "FAILED"
+                ]
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "required": [
+              "model_id",
+              "geometry_basis",
+              "checker_version"
+            ],
+            "properties": {
+              "method": {
+                "not": {
+                  "const": "none"
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "FAILED"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "required": [
+              "failures"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "ERROR"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "required": [
+              "error_code"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "kind": {
+      "const": "ReplayManifest"
+    },
+    "schema_version": {
+      "const": "0.2.0"
+    },
+    "source": {
+      "$ref": "#/$defs/replay_source"
+    },
+    "sequence_id": {
+      "$ref": "#/$defs/id"
+    },
+    "sequence_kind": {
+      "const": "PRESENTATION_ORDER"
+    },
+    "sequence_policy_version": {
+      "$ref": "#/$defs/id"
+    },
+    "scene_transform_id": {
+      "const": "door_front_y_up_v1"
+    },
+    "evidence_kind": {
+      "enum": [
+        "SYNTHETIC_HAND_AUTHORED",
+        "DERIVED_FROM_SOLVER_PLAN"
+      ]
+    },
+    "path_check": {
+      "$ref": "#/$defs/path_check"
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/step"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "kind",
+    "schema_version",
+    "source",
+    "sequence_id",
+    "sequence_kind",
+    "sequence_policy_version",
+    "scene_transform_id",
+    "evidence_kind",
+    "path_check",
+    "steps"
+  ]
+}

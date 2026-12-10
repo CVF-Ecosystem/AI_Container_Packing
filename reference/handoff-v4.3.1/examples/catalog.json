@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.2.0",
+  "evidence_kind": "SYNTHETIC_HAND_AUTHORED",
+  "cases": [
+    {
+      "case_id": "measured_all_fit",
+      "job": "job_measured.json",
+      "run": "run_measured.json",
+      "plan": "plan_measured.json",
+      "expected_goal_pass": true
+    },
+    {
+      "case_id": "conservative_compare",
+      "job": "job_conservative.json",
+      "run": "run_conservative.json",
+      "plan": "plan_conservative.json",
+      "expected_goal_pass": true
+    },
+    {
+      "case_id": "required_missing",
+      "job": "job_measured.json",
+      "run": "run_measured.json",
+      "plan": "plan_required_missing.json",
+      "expected_goal_pass": false
+    },
+    {
+      "case_id": "partial_optional_missing",
+      "job": "job_partial.json",
+      "run": "run_partial.json",
+      "plan": "plan_partial.json",
+      "expected_goal_pass": true
+    }
+  ]
+}

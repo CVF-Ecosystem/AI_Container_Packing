@@ -1,0 +1,6 @@
+reference/handoff-v4.3.1/** -text
+.cvf/*.json -text
+docs/reviews/** -text
+docs/work_orders/** -text
+docs/specs/** -text
+docs/roadmaps/** -text

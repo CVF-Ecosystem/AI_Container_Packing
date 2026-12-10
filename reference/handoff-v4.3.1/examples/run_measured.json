@@ -1,0 +1,18 @@
+{
+  "kind": "RunRecord",
+  "schema_version": "0.2.0",
+  "run_id": "RUN-SYN-MEASURED",
+  "job_ref": {
+    "job_id": "SYN-V42-DEMO",
+    "job_revision": 1,
+    "job_hash": "d082e0e27528c5d6c54e229c40f28230727bb4a7ba67ebfbf24a3c641bb3fca4"
+  },
+  "run_state": "DRAFT",
+  "solver": null,
+  "options": {
+    "time_budget_s": 10,
+    "seed": null
+  },
+  "evidence_kind": "SYNTHETIC_HAND_AUTHORED",
+  "note": "Identifier for authored fixture only; solver was not executed."
+}

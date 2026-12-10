@@ -1,0 +1,18 @@
+{
+  "kind": "RunRecord",
+  "schema_version": "0.2.0",
+  "run_id": "RUN-SYN-V431-STACKED-POSITIVE",
+  "job_ref": {
+    "job_id": "SYN-V431-STACKED-POSITIVE",
+    "job_revision": 1,
+    "job_hash": "79fd17878c091afa0af59f551d70d6ed88b21badadc7e012586ff699a8de1b4c"
+  },
+  "run_state": "DRAFT",
+  "solver": null,
+  "options": {
+    "time_budget_s": 10,
+    "seed": null
+  },
+  "evidence_kind": "SYNTHETIC_HAND_AUTHORED",
+  "note": "Attribution for a hand-authored stacked reference only. No native solver was executed; the option budget was not consumed."
+}

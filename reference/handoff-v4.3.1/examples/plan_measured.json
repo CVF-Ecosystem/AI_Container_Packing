@@ -1,0 +1,186 @@
+{
+  "kind": "Plan",
+  "schema_version": "0.2.0",
+  "source": {
+    "job_id": "SYN-V42-DEMO",
+    "job_revision": 1,
+    "job_hash": "d082e0e27528c5d6c54e229c40f28230727bb4a7ba67ebfbf24a3c641bb3fca4",
+    "run_id": "RUN-SYN-MEASURED"
+  },
+  "validation_policy_version": "pilot-box-model-v42-1",
+  "placements": [
+    {
+      "uid": "A-001",
+      "body_origin_mm": [
+        2,
+        2,
+        0
+      ],
+      "body_size_mm": [
+        470,
+        310,
+        260
+      ],
+      "orientation": "XYZ"
+    },
+    {
+      "uid": "A-002",
+      "body_origin_mm": [
+        602,
+        2,
+        0
+      ],
+      "body_size_mm": [
+        470,
+        310,
+        260
+      ],
+      "orientation": "XYZ"
+    },
+    {
+      "uid": "B-001",
+      "body_origin_mm": [
+        2,
+        353,
+        0
+      ],
+      "body_size_mm": [
+        305,
+        460,
+        255
+      ],
+      "orientation": "YXZ"
+    },
+    {
+      "uid": "B-002",
+      "body_origin_mm": [
+        602,
+        353,
+        0
+      ],
+      "body_size_mm": [
+        305,
+        460,
+        255
+      ],
+      "orientation": "YXZ"
+    }
+  ],
+  "unplaced": [],
+  "checks": [
+    {
+      "id": "G01",
+      "status": "PASS",
+      "required": true,
+      "method": "handoff-example-reference-check",
+      "evidence": "Recomputed from hand-authored Job and body placements; no solver/field evidence."
+    },
+    {
+      "id": "G02",
+      "status": "PASS",
+      "required": true,
+      "method": "handoff-example-reference-check",
+      "evidence": "Recomputed from hand-authored Job and body placements; no solver/field evidence."
+    },
+    {
+      "id": "G03",
+      "status": "PASS",
+      "required": true,
+      "method": "handoff-example-reference-check",
+      "evidence": "Recomputed from hand-authored Job and body placements; no solver/field evidence."
+    },
+    {
+      "id": "GOAL01",
+      "status": "PASS",
+      "required": true,
+      "method": "handoff-example-reference-check",
+      "evidence": "Recomputed from hand-authored Job and body placements; no solver/field evidence."
+    },
+    {
+      "id": "I01",
+      "status": "PASS",
+      "required": true,
+      "method": "handoff-example-reference-check",
+      "evidence": "Recomputed from hand-authored Job and body placements; no solver/field evidence."
+    },
+    {
+      "id": "I02",
+      "status": "PASS",
+      "required": true,
+      "method": "handoff-example-reference-check",
+      "evidence": "Recomputed from hand-authored Job and body placements; no solver/field evidence."
+    },
+    {
+      "id": "I03",
+      "status": "PASS",
+      "required": true,
+      "method": "handoff-example-reference-check",
+      "evidence": "Recomputed from hand-authored Job and body placements; no solver/field evidence."
+    },
+    {
+      "id": "R01",
+      "status": "PASS",
+      "required": true,
+      "method": "handoff-example-reference-check",
+      "evidence": "Recomputed from hand-authored Job and body placements; no solver/field evidence."
+    },
+    {
+      "id": "S01",
+      "status": "PASS",
+      "required": true,
+      "method": "handoff-example-reference-check",
+      "evidence": "Recomputed from hand-authored Job and body placements; no solver/field evidence."
+    },
+    {
+      "id": "S02",
+      "status": "PASS",
+      "required": true,
+      "method": "handoff-example-reference-check",
+      "evidence": "Recomputed from hand-authored Job and body placements; no solver/field evidence."
+    },
+    {
+      "id": "W01",
+      "status": "PASS",
+      "required": true,
+      "method": "handoff-example-reference-check",
+      "evidence": "Recomputed from hand-authored Job and body placements; no solver/field evidence."
+    },
+    {
+      "id": "E01",
+      "status": "NOT_CHECKED",
+      "required": false,
+      "method": "none",
+      "evidence": "Outside this hand-authored example QA."
+    },
+    {
+      "id": "D02",
+      "status": "NOT_CHECKED",
+      "required": false,
+      "method": "none",
+      "evidence": "Outside this hand-authored example QA."
+    },
+    {
+      "id": "FLOOR01",
+      "status": "NOT_CHECKED",
+      "required": false,
+      "method": "none",
+      "evidence": "Outside this hand-authored example QA."
+    },
+    {
+      "id": "T01",
+      "status": "NOT_CHECKED",
+      "required": false,
+      "method": "none",
+      "evidence": "Outside this hand-authored example QA."
+    }
+  ],
+  "goal_result": "ALL_TARGET_UNITS_PLACED",
+  "plan_validation": "VALIDATED_DECLARED_CHECKS",
+  "evidence_kind": "SYNTHETIC_HAND_AUTHORED",
+  "disclosure": [
+    "SYNTHETIC_FIXTURE_NOT_SOLVER_OUTPUT",
+    "OPERATIONAL_SAFETY_NOT_CERTIFIED",
+    "UNVERIFIED_LOADING_PATH"
+  ],
+  "plan_hash": "6495781fa6cdf731de825ac7fc38df44418deab581ed5429d6691150cee0cf04"
+}

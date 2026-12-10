@@ -1,0 +1,337 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ai-container-packing:plan:0.2.0:reference-v4.3-1",
+  "title": "Plan — core 0.2.0 reference schema",
+  "description": "Application reference contract, not an upstream solver format. Structural validation only; see README.md for mandatory semantic validation and evidence limits.",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "kg": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.[0-9]{3}$"
+    },
+    "positive_kg": {
+      "allOf": [
+        {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)\\.[0-9]{3}$"
+        },
+        {
+          "not": {
+            "const": "0.000"
+          }
+        }
+      ]
+    },
+    "positive_mm3": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "nonnegative_mm3": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "faces_mm6": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "minItems": 6,
+      "maxItems": 6
+    },
+    "rotation": {
+      "enum": [
+        "XYZ",
+        "YXZ",
+        "ZYX",
+        "YZX",
+        "XZY",
+        "ZXY"
+      ]
+    },
+    "date_time": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$"
+    },
+    "source_kind": {
+      "enum": [
+        "SYNTHETIC",
+        "MEASURED",
+        "DECLARED",
+        "DOCUMENTED"
+      ]
+    },
+    "job_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "job_id": {
+          "$ref": "#/$defs/id"
+        },
+        "job_revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "job_hash": {
+          "$ref": "#/$defs/sha256"
+        }
+      },
+      "required": [
+        "job_id",
+        "job_revision",
+        "job_hash"
+      ]
+    },
+    "plan_source": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "job_id": {
+          "$ref": "#/$defs/id"
+        },
+        "job_revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "job_hash": {
+          "$ref": "#/$defs/sha256"
+        },
+        "run_id": {
+          "$ref": "#/$defs/id"
+        }
+      },
+      "required": [
+        "job_id",
+        "job_revision",
+        "job_hash",
+        "run_id"
+      ]
+    },
+    "placement": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "uid": {
+          "$ref": "#/$defs/id"
+        },
+        "body_origin_mm": {
+          "$ref": "#/$defs/nonnegative_mm3"
+        },
+        "body_size_mm": {
+          "$ref": "#/$defs/positive_mm3"
+        },
+        "orientation": {
+          "$ref": "#/$defs/rotation"
+        }
+      },
+      "required": [
+        "uid",
+        "body_origin_mm",
+        "body_size_mm",
+        "orientation"
+      ]
+    },
+    "unplaced": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "uid": {
+          "$ref": "#/$defs/id"
+        },
+        "reason_code": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9_]*$"
+        },
+        "detail": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "uid",
+        "reason_code"
+      ]
+    },
+    "check": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "enum": [
+            "I01",
+            "I02",
+            "I03",
+            "G01",
+            "G02",
+            "G03",
+            "W01",
+            "R01",
+            "GOAL01",
+            "S01",
+            "S02",
+            "E01",
+            "D01",
+            "D02",
+            "FLOOR01",
+            "T01",
+            "RF01"
+          ]
+        },
+        "status": {
+          "enum": [
+            "PASS",
+            "FAIL",
+            "NOT_CHECKED",
+            "NOT_APPLICABLE",
+            "ERROR"
+          ]
+        },
+        "required": {
+          "type": "boolean"
+        },
+        "method": {
+          "$ref": "#/$defs/id"
+        },
+        "evidence": {
+          "$ref": "#/$defs/id"
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "required",
+        "method",
+        "evidence"
+      ]
+    }
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "kind": {
+      "const": "Plan"
+    },
+    "schema_version": {
+      "const": "0.2.0"
+    },
+    "source": {
+      "$ref": "#/$defs/plan_source"
+    },
+    "validation_policy_version": {
+      "$ref": "#/$defs/id"
+    },
+    "placements": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/placement"
+      },
+      "minItems": 0
+    },
+    "unplaced": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/unplaced"
+      },
+      "minItems": 0
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/check"
+      },
+      "minItems": 1
+    },
+    "goal_result": {
+      "enum": [
+        "ALL_TARGET_UNITS_PLACED",
+        "REQUIRED_PLACED_PARTIAL",
+        "TARGET_UNITS_MISSING",
+        "REQUIRED_UNITS_MISSING",
+        "TARGET_UNITS_NOT_FOUND_IN_BUDGET",
+        "TARGET_UNITS_PROVEN_INFEASIBLE"
+      ]
+    },
+    "plan_validation": {
+      "enum": [
+        "VALIDATED_DECLARED_CHECKS",
+        "FAILED",
+        "INCOMPLETE",
+        "STALE"
+      ]
+    },
+    "evidence_kind": {
+      "enum": [
+        "SYNTHETIC_HAND_AUTHORED",
+        "SOLVER_OUTPUT"
+      ]
+    },
+    "disclosure": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/id"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "contains": {
+        "const": "OPERATIONAL_SAFETY_NOT_CERTIFIED"
+      }
+    },
+    "plan_hash": {
+      "$ref": "#/$defs/sha256"
+    }
+  },
+  "required": [
+    "kind",
+    "schema_version",
+    "source",
+    "validation_policy_version",
+    "placements",
+    "unplaced",
+    "checks",
+    "goal_result",
+    "plan_validation",
+    "evidence_kind",
+    "disclosure",
+    "plan_hash"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "evidence_kind": {
+            "const": "SYNTHETIC_HAND_AUTHORED"
+          }
+        },
+        "required": [
+          "evidence_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "disclosure": {
+            "contains": {
+              "const": "SYNTHETIC_FIXTURE_NOT_SOLVER_OUTPUT"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

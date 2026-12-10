@@ -1,0 +1,566 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ai-container-packing:job:0.2.0:reference-v4.3-1",
+  "title": "Job — core 0.2.0 reference schema",
+  "description": "Application reference contract, not an upstream solver format. Structural validation only; see README.md for mandatory semantic validation and evidence limits.",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "kg": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.[0-9]{3}$"
+    },
+    "positive_kg": {
+      "allOf": [
+        {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)\\.[0-9]{3}$"
+        },
+        {
+          "not": {
+            "const": "0.000"
+          }
+        }
+      ]
+    },
+    "positive_mm3": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "nonnegative_mm3": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "faces_mm6": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "minItems": 6,
+      "maxItems": 6
+    },
+    "rotation": {
+      "enum": [
+        "XYZ",
+        "YXZ",
+        "ZYX",
+        "YZX",
+        "XZY",
+        "ZXY"
+      ]
+    },
+    "date_time": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$"
+    },
+    "source_kind": {
+      "enum": [
+        "SYNTHETIC",
+        "MEASURED",
+        "DECLARED",
+        "DOCUMENTED"
+      ]
+    },
+    "job_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "job_id": {
+          "$ref": "#/$defs/id"
+        },
+        "job_revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "job_hash": {
+          "$ref": "#/$defs/sha256"
+        }
+      },
+      "required": [
+        "job_id",
+        "job_revision",
+        "job_hash"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "$ref": "#/$defs/source_kind"
+        },
+        "reference": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "$ref": "#/$defs/id"
+        }
+      },
+      "required": [
+        "kind",
+        "reference",
+        "revision"
+      ]
+    },
+    "measurement_source": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "$ref": "#/$defs/source_kind"
+        },
+        "reference": {
+          "$ref": "#/$defs/id"
+        },
+        "sample_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "measured_at": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/date_time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "kind",
+        "reference",
+        "sample_count",
+        "measured_at"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "MEASURED"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "sample_count": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "measured_at": {
+                "$ref": "#/$defs/date_time"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "door_aperture": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "y_min_mm": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "y_max_mm": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "z_min_mm": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "z_max_mm": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "y_min_mm",
+        "y_max_mm",
+        "z_min_mm",
+        "z_max_mm"
+      ]
+    },
+    "container": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "container_id": {
+          "$ref": "#/$defs/id"
+        },
+        "kind": {
+          "enum": [
+            "DRY",
+            "DRY_TEST_FIXTURE"
+          ]
+        },
+        "interior_mm": {
+          "$ref": "#/$defs/positive_mm3"
+        },
+        "door_aperture_mm": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/door_aperture"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "payload_kg": {
+          "$ref": "#/$defs/positive_kg"
+        },
+        "verified_for_real_unit": {
+          "type": "boolean"
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        }
+      },
+      "required": [
+        "container_id",
+        "kind",
+        "interior_mm",
+        "payload_kg",
+        "verified_for_real_unit",
+        "source"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "source": {
+                "properties": {
+                  "kind": {
+                    "const": "SYNTHETIC"
+                  }
+                },
+                "required": [
+                  "kind"
+                ]
+              }
+            },
+            "required": [
+              "source"
+            ]
+          },
+          "then": {
+            "properties": {
+              "verified_for_real_unit": {
+                "const": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    "cargo_type": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "cargo_type_id": {
+          "$ref": "#/$defs/id"
+        },
+        "sku": {
+          "$ref": "#/$defs/id"
+        },
+        "lot": {
+          "$ref": "#/$defs/id"
+        },
+        "profile_revision": {
+          "$ref": "#/$defs/id"
+        },
+        "dimension_mode": {
+          "enum": [
+            "NOMINAL",
+            "MEASURED",
+            "CONSERVATIVE"
+          ]
+        },
+        "nominal_mm": {
+          "$ref": "#/$defs/positive_mm3"
+        },
+        "measured_outer_mm": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/positive_mm3"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "physical_bulge_faces_mm": {
+          "$ref": "#/$defs/faces_mm6"
+        },
+        "uncertainty_reserve_faces_mm": {
+          "$ref": "#/$defs/faces_mm6"
+        },
+        "gross_mass_kg": {
+          "$ref": "#/$defs/positive_kg"
+        },
+        "allowed_rotations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/rotation"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "stackability": {
+          "type": "boolean"
+        },
+        "max_weight_above_kg": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/kg"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "measurement_source": {
+          "$ref": "#/$defs/measurement_source"
+        },
+        "body_size_local_mm": {
+          "$ref": "#/$defs/positive_mm3"
+        }
+      },
+      "required": [
+        "cargo_type_id",
+        "sku",
+        "lot",
+        "profile_revision",
+        "dimension_mode",
+        "nominal_mm",
+        "physical_bulge_faces_mm",
+        "uncertainty_reserve_faces_mm",
+        "gross_mass_kg",
+        "allowed_rotations",
+        "stackability",
+        "max_weight_above_kg",
+        "measurement_source"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "dimension_mode": {
+                "const": "MEASURED"
+              }
+            },
+            "required": [
+              "dimension_mode"
+            ]
+          },
+          "then": {
+            "required": [
+              "measured_outer_mm"
+            ],
+            "properties": {
+              "measured_outer_mm": {
+                "$ref": "#/$defs/positive_mm3"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "cargo_unit": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "uid": {
+          "$ref": "#/$defs/id"
+        },
+        "cargo_type_id": {
+          "$ref": "#/$defs/id"
+        },
+        "required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "uid",
+        "cargo_type_id",
+        "required"
+      ]
+    },
+    "goal": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "CAN_ALL_FIT",
+            "BEST_FEASIBLE_PARTIAL"
+          ]
+        },
+        "target_uids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "priority_policy_id": {
+          "const": "optional-count-then-nominal-volume-v1"
+        }
+      },
+      "required": [
+        "mode",
+        "target_uids",
+        "priority_policy_id"
+      ]
+    },
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "policy_version": {
+          "$ref": "#/$defs/id"
+        },
+        "required_checks": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "I01",
+              "I02",
+              "I03",
+              "G01",
+              "G02",
+              "G03",
+              "W01",
+              "R01",
+              "GOAL01",
+              "S01",
+              "S02",
+              "E01",
+              "D01",
+              "D02",
+              "FLOOR01",
+              "T01",
+              "RF01"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "container_clearance_faces_mm": {
+          "$ref": "#/$defs/faces_mm6"
+        },
+        "inter_item_gap_world_mm": {
+          "$ref": "#/$defs/nonnegative_mm3"
+        },
+        "support_policy": {
+          "const": "BOX_MODEL_FULL_BASE"
+        },
+        "load_above_policy": {
+          "const": "FULL_UNIQUE_DESCENDANTS_PER_SUPPORT"
+        },
+        "synthetic_fixture": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "policy_version",
+        "required_checks",
+        "container_clearance_faces_mm",
+        "inter_item_gap_world_mm",
+        "support_policy",
+        "load_above_policy"
+      ]
+    }
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "kind": {
+      "const": "Job"
+    },
+    "schema_version": {
+      "const": "0.2.0"
+    },
+    "hash_contract_version": {
+      "const": "v42-canonical-json-1"
+    },
+    "job_id": {
+      "$ref": "#/$defs/id"
+    },
+    "job_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "job_hash": {
+      "$ref": "#/$defs/sha256"
+    },
+    "container": {
+      "$ref": "#/$defs/container"
+    },
+    "cargo_types": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/cargo_type"
+      },
+      "minItems": 1
+    },
+    "cargo_units": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/cargo_unit"
+      },
+      "minItems": 1
+    },
+    "goal": {
+      "$ref": "#/$defs/goal"
+    },
+    "policy": {
+      "$ref": "#/$defs/policy"
+    },
+    "created_at": {
+      "$ref": "#/$defs/date_time"
+    },
+    "updated_at": {
+      "$ref": "#/$defs/date_time"
+    }
+  },
+  "required": [
+    "kind",
+    "schema_version",
+    "hash_contract_version",
+    "job_id",
+    "job_revision",
+    "job_hash",
+    "container",
+    "cargo_types",
+    "cargo_units",
+    "goal",
+    "policy"
+  ]
+}

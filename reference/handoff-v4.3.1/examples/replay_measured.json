@@ -1,0 +1,158 @@
+{
+  "kind": "ReplayManifest",
+  "schema_version": "0.2.0",
+  "source": {
+    "job_id": "SYN-V42-DEMO",
+    "job_revision": 1,
+    "job_hash": "d082e0e27528c5d6c54e229c40f28230727bb4a7ba67ebfbf24a3c641bb3fca4",
+    "run_id": "RUN-SYN-MEASURED",
+    "plan_hash": "6495781fa6cdf731de825ac7fc38df44418deab581ed5429d6691150cee0cf04"
+  },
+  "sequence_id": "SEQ-SYN-MEASURED-01",
+  "sequence_kind": "PRESENTATION_ORDER",
+  "sequence_policy_version": "authored-rear-before-front-v1",
+  "scene_transform_id": "door_front_y_up_v1",
+  "evidence_kind": "SYNTHETIC_HAND_AUTHORED",
+  "path_check": {
+    "status": "NOT_CHECKED",
+    "method": "none",
+    "limitations": [
+      "UNVERIFIED_LOADING_PATH",
+      "OPERATIONAL_SAFETY_NOT_CERTIFIED"
+    ]
+  },
+  "steps": [
+    {
+      "step": 1,
+      "uid": "A-002",
+      "from_mm": [
+        -1000,
+        2,
+        0
+      ],
+      "to_mm": [
+        602,
+        2,
+        0
+      ],
+      "orientation": "XYZ",
+      "motion_kind": "AXIS_ALIGNED_TRANSLATIONS",
+      "path_status": "NOT_CHECKED",
+      "duration_ms": 1200,
+      "segments": [
+        {
+          "from_mm": [
+            -1000,
+            2,
+            0
+          ],
+          "to_mm": [
+            602,
+            2,
+            0
+          ],
+          "duration_ms": 1200
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "uid": "B-002",
+      "from_mm": [
+        -1000,
+        353,
+        0
+      ],
+      "to_mm": [
+        602,
+        353,
+        0
+      ],
+      "orientation": "YXZ",
+      "motion_kind": "AXIS_ALIGNED_TRANSLATIONS",
+      "path_status": "NOT_CHECKED",
+      "duration_ms": 1200,
+      "segments": [
+        {
+          "from_mm": [
+            -1000,
+            353,
+            0
+          ],
+          "to_mm": [
+            602,
+            353,
+            0
+          ],
+          "duration_ms": 1200
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "uid": "A-001",
+      "from_mm": [
+        -1000,
+        2,
+        0
+      ],
+      "to_mm": [
+        2,
+        2,
+        0
+      ],
+      "orientation": "XYZ",
+      "motion_kind": "AXIS_ALIGNED_TRANSLATIONS",
+      "path_status": "NOT_CHECKED",
+      "duration_ms": 1200,
+      "segments": [
+        {
+          "from_mm": [
+            -1000,
+            2,
+            0
+          ],
+          "to_mm": [
+            2,
+            2,
+            0
+          ],
+          "duration_ms": 1200
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "uid": "B-001",
+      "from_mm": [
+        -1000,
+        353,
+        0
+      ],
+      "to_mm": [
+        2,
+        353,
+        0
+      ],
+      "orientation": "YXZ",
+      "motion_kind": "AXIS_ALIGNED_TRANSLATIONS",
+      "path_status": "NOT_CHECKED",
+      "duration_ms": 1200,
+      "segments": [
+        {
+          "from_mm": [
+            -1000,
+            353,
+            0
+          ],
+          "to_mm": [
+            2,
+            353,
+            0
+          ],
+          "duration_ms": 1200
+        }
+      ]
+    }
+  ]
+}
