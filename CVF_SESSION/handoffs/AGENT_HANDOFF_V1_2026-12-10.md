@@ -8,7 +8,7 @@ Status: ACTIVE
 - Current mode: REVIEW
 - Active phase: REVIEW
 - Active role: ORCHESTRATOR
-- Next allowed move: Review the tested ISO preset integration and its saved evidence.
+- Next allowed move: Use the verified editable manifest workflow as the baseline for the remaining MVP work.
 - Parked operator checkpoint: none
 
 ## Seven-Step Control Chain
@@ -126,3 +126,29 @@ ISO preset work order prepared at `docs/work_orders/iso-presets.md`; independent
 All four ISO presets passed the local desktop and phone-sized Edge workflow, including 5/5 cartons, one bin, validation, exports and reopening. See `docs/reviews/iso-presets/results.json`. Product review and field acceptance are distinct.
 
 Sol independently accepted C01–C06 for the four ISO presets in `docs/reviews/iso-presets/independent-review.md`. Further work concerns the cargo inventory and the remaining MVP scope.
+
+
+## CVF Agent Declaration — editable cargo manifest preparation
+
+2026-12-10. AI_Container_Packing_MVP; pinned Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`; risk ceiling R2; live evidence YES for governance behavior claims. This is the active handoff, no parked operator checkpoint. The orchestrator assigns Terra SPEC_AUTHOR and WORK_ORDER_AUTHOR for the operator-authorized bounded editable manifest; Sol is independent REVIEWER. ISO preset finite review is accepted; prior closure and full M1 remain open. No product implementation until the new action is independently reviewed and admitted.
+
+### Editable manifest independent reviewer declaration
+
+2026-12-10. Sol, independent REVIEWER for AI_Container_Packing_MVP. Pinned Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`. Risk ceiling R2. Live evidence required YES for governance-behavior claims. This is the active handoff and no operator checkpoint is parked. The orchestrator remains continuity owner. The next review move is to assess the exact editable manifest action, its declared policy and criteria, and the pinned pre-dispatch evidence before BUILD.
+
+Editable cargo action prepared at `docs/work_orders/editable-cargo.md`; independent review and activation remain pending.
+
+
+## Editable cargo — BUILD
+
+2026-12-10. The independent action review and all seven pre-dispatch controls passed in `docs/reviews/activation/cargo-manifest/independent-review.md`. The orchestrator assigns Terra SESSION_SYNC_STEWARD and finite end-to-end verification worker; implementation is separately assigned and independent review remains pending. The new action does not close prior milestones or establish field acceptance.
+
+
+## Editable cargo implementation evidence — BUILD
+
+The bounded editable manifest now has desktop and phone Edge evidence, including three cartons in two lots, invalid inputs, same-machine reopen and the native 100-unit zero-allowance case. [Results](../../docs/reviews/editable-cargo/results.json) · [Causal observations and retained failures](../../docs/reviews/editable-cargo/causal-observations.md) · [UI script](../../docs/reviews/editable-cargo/check_flow.py). Unknown maximum load is not turned into a successful strength check. The 0 kg value is a declared operational limit, not a physical strength measurement. Independent result review and any repair-convergence enrollment remain open; mode stays BUILD.
+
+
+## Editable cargo independent technical review — REVIEW
+
+Sol accepted M01–M06 for the bounded implementation: [signed review](../../docs/reviews/editable-cargo/independent-review.md). Original failed attempts, diagnostic comparison and later E2E results remain in [causal observations](../../docs/reviews/editable-cargo/causal-observations.md). The milestone authority registry preserves the initial failure, first repair and verified full-flow recovery under M06. Full M1 and real equipment/field safety remain open.

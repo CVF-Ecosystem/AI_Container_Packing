@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "cvf.repairAttempt@1.0.0",
+  "milestoneId": "M1_EDITABLE_CARGO",
+  "criterionIds": [
+    "M06"
+  ],
+  "trancheId": "mixed-cartons-repair",
+  "activity": "REPAIR",
+  "result": "UNMET",
+  "proofState": "STATIC_FIX_VERIFIED",
+  "elapsedMinutes": "UNKNOWN",
+  "evidence": [
+    {
+      "path": "docs/reviews/editable-cargo/causal-observations.md",
+      "sha256": "d40046fccc3ce2ec5c8283b51879fd42d994335500d65799b98cf22bd29043d9"
+    }
+  ]
+}

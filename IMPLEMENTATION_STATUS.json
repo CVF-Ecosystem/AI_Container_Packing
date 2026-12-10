@@ -1,19 +1,21 @@
 {
   "schemaVersion": "1.0",
   "projectName": "AI_Container_Packing_MVP",
-  "overallStatus": "ISO_PRESETS_REVIEWED",
+  "overallStatus": "EDITABLE_CARGO_TECHNICALLY_REVIEWED",
   "currentPhase": "REVIEW",
   "completedCapabilities": [
     "Reviewed local Job-to-plan workflow for the fixed synthetic five-carton case and its low-payload derivative, with same-machine export and reopen.",
-    "Independently reviewed one-container packing for four ISO presets with declared payload and the supported five cartons."
+    "Independently reviewed one-container packing for four ISO presets with declared payload and the supported five cartons.",
+    "Independent technical review accepted the bounded editable manifest of 1–100 units using XYZ in one ISO preset with explicit payload."
   ],
   "activeWorkOrders": [
     "docs/work_orders/m1-local-integration.md",
-    "docs/work_orders/iso-presets.md"
+    "docs/work_orders/iso-presets.md",
+    "docs/work_orders/editable-cargo.md"
   ],
   "knownLimitations": [
     "The integration review accepts I01–I06 only for the finite synthetic cases; work-order closure and full M1 remain open.",
-    "The inventory is the five-carton sample, with either four ISO minimum-geometry presets or the prior synthetic container.",
+    "Editable manifest technical review accepted bounded cases; the milestone authority registry records the verified repair history. Only XYZ upright, four presets and one bin are supported.",
     "Reopening an exported JSON requires the corresponding locally retained run snapshot on the same machine.",
     "Presentation order does not verify loading paths, real carton strength or transport safety; timeout with incumbent, representative workload and field acceptance are not verified."
   ],
@@ -36,7 +38,16 @@
     "docs/reviews/m1-integration/independent-review.md",
     "docs/reviews/iso-presets/check_flow.py",
     "docs/reviews/iso-presets/results.json",
-    "docs/reviews/iso-presets/independent-review.md"
+    "docs/reviews/iso-presets/independent-review.md",
+    "docs/reviews/editable-cargo/check_flow.py",
+    "docs/reviews/editable-cargo/results.json",
+    "docs/reviews/editable-cargo/causal-observations.md",
+    "docs/reviews/editable-cargo/initial-e2e-observation.txt",
+    "docs/reviews/editable-cargo/desktop-before.png",
+    "docs/reviews/editable-cargo/desktop-after.png",
+    "docs/reviews/editable-cargo/phone-before.png",
+    "docs/reviews/editable-cargo/phone-after.png",
+    "docs/reviews/editable-cargo/independent-review.md"
   ],
   "updatedAt": "2026-12-10"
 }

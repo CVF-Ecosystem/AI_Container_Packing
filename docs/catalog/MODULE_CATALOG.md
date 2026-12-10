@@ -15,5 +15,5 @@ Status: GOVERNED
 
 | id | status | path | evidence | description |
 |---|---|---|---|---|
-| m1-local-packing | PARTIAL | `app/container_app.py` | docs/reviews/iso-presets/results.json | Runs the five-carton sample in one of four ISO minimum-geometry containers with a declared payload, or in the original synthetic fixture. |
-| m1-replay | PARTIAL | `preview/viewer.html` | docs/reviews/iso-presets/results.json | Presents a validated synthetic run and exports JSON/CSV; reopening requires its local snapshot and loading path is unverified. |
+| m1-local-packing | PARTIAL | `app/container_app.py` | docs/reviews/editable-cargo/independent-review.md | Locally solves a bounded 1–100 unit editable manifest or sample in one ISO preset; only XYZ and declared payload are supported. |
+| m1-replay | PARTIAL | `preview/viewer.html` | docs/reviews/editable-cargo/independent-review.md | Presents checked placements, exports JSON/CSV, and reopens same-installation snapshots; loading path is unverified. |

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "cvf.repairAttempt@1.0.0",
+  "milestoneId": "M1_EDITABLE_CARGO",
+  "criterionIds": [
+    "M06"
+  ],
+  "trancheId": "zero-allowance-repair",
+  "activity": "REPAIR",
+  "result": "MET",
+  "proofState": "FULL_FLOW_VERIFIED",
+  "elapsedMinutes": "UNKNOWN",
+  "evidence": [
+    {
+      "path": "docs/reviews/editable-cargo/results.json",
+      "sha256": "38dfe33bbf9ae23f591b14a7c6b44988b108d04e54cb4cd21eaa08100773f06a"
+    },
+    {
+      "path": "docs/reviews/editable-cargo/manifest-export.json",
+      "sha256": "fe239bda57af17fa6cb754f728c449da1ccd50009014757326de776581a819eb"
+    },
+    {
+      "path": "docs/reviews/editable-cargo/100-cartons.json",
+      "sha256": "aa50b1b43e15422a2fe97caa4739c61fa7d08796d624d8ee90e50e2ec73d3d09"
+    }
+  ]
+}

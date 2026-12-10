@@ -62,3 +62,9 @@ Provider-local files may assist execution but are not project source authority.
 All four ISO presets passed the local desktop and phone-sized Edge workflow, including 5/5 cartons, one bin, validation, exports and reopening. See `docs/reviews/iso-presets/results.json`. Product review and field acceptance are distinct.
 
 Sol independently accepted C01–C06 for the four ISO presets in `docs/reviews/iso-presets/independent-review.md`. Further work concerns the cargo inventory and the remaining MVP scope.
+
+## Editable cargo preparation
+
+[Action](docs/work_orders/editable-cargo.md) · [Criteria](docs/specs/editable-cargo-criteria.md). The exact action has been independently admitted for BUILD; previously reviewed integrations and open closure history are preserved.
+
+Editable manifest evidence: [Edge results](docs/reviews/editable-cargo/results.json) · [causal observations](docs/reviews/editable-cargo/causal-observations.md). Independent technical review accepted M01–M06; repair history and final full-flow evidence are enrolled in the milestone authority registry. Full MVP acceptance remains open. [Signed review](docs/reviews/editable-cargo/independent-review.md).

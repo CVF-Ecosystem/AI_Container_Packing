@@ -6,13 +6,15 @@
 <title>Đóng hàng vào container</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#edf2ec;color:#163e32;font:16px/1.5 "Segoe UI",sans-serif}main{max-width:1180px;margin:auto;padding:24px}header{background:#153f32;color:white;padding:18px max(24px,calc((100vw - 1132px)/2));font-weight:650}h1{font-size:clamp(26px,4vw,42px);margin:16px 0 4px}p{margin:4px 0 18px;color:#4d6558}.panel{background:white;border:1px solid #c6d7ca;border-radius:12px;padding:20px;margin:16px 0}.row{display:flex;align-items:end;flex-wrap:wrap;gap:12px}label{display:grid;gap:5px;font-weight:600}button,select,#payload,.upload{border:1px solid #95ab9c;background:white;color:#183d30;border-radius:6px;padding:10px 14px;font:inherit}button,select,.upload{cursor:pointer}button:focus-visible,select:focus-visible,#payload:focus-visible,.upload:focus-within{outline:3px solid #c78929}button.primary{background:#176448;color:white;font-weight:bold}.upload{display:inline-flex;font-weight:500}.upload input{position:absolute;width:1px;height:1px;opacity:0}button:disabled{opacity:.55}#payload{width:170px;max-width:100%}#presetInfo{margin:13px 0 0;font-size:14px}#presetInfo span{display:block}#status{font-weight:650;margin-top:12px;white-space:pre-line}iframe{display:block;width:100%;height:1020px;border:0;background:white}[hidden]{display:none!important}@media(max-width:650px){main,.panel{padding:12px}.row>*{max-width:100%}iframe{height:1580px}}
+.cargo{margin-top:16px;padding-top:16px;border-top:1px solid #d9e4db}.cargo-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.cargo h2{margin:0;font-size:19px}.cargo-note{margin:8px 0 12px;font-size:14px}.cargo-row{min-width:0;margin:0 0 10px;padding:10px 12px 12px;border:1px solid #d9e4db;border-radius:8px}.cargo-row legend{padding:0 4px;font-weight:650}.cargo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end;gap:10px}.cargo-grid label{font-size:14px}.cargo-grid input{min-width:0;width:100%;padding:8px;border:1px solid #95ab9c;border-radius:6px;color:#183d30;font:inherit}.cargo-grid input:focus-visible{outline:3px solid #c78929}.cargo-grid [aria-invalid=true],#payload[aria-invalid=true]{border-color:#aa3b25}.removeCargoRow{justify-self:start;font-size:14px;padding:7px 10px}.cargo-actions{margin-top:10px}
+@media(max-width:650px){.cargo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cargo-row{padding:8px}.cargo{margin-top:12px}}
 </style>
 </head>
 <body>
 <header>Container Lab</header>
 <main>
   <h1>Đóng hàng vào một container</h1>
-  <p>Chọn container khô để xếp 5 carton mẫu có tổng khối lượng 54 kg.</p>
+  <p>Chọn container khô, nhập tải cho phép và danh sách carton cần xếp.</p>
   <section class="panel">
     <div class="row">
       <label>Loại container
@@ -33,9 +35,42 @@
       <label class="upload">Mở phương án đã lưu<input id="planFile" type="file" accept=".json"></label>
     </div>
     <p id="presetInfo" hidden><span id="presetGeometry"></span><span>ISO 668:2020, Bảng 3 · Kích thước tối thiểu, chưa đo trên container thực tế. Tên lựa chọn chỉ biểu thị cỡ container.</span></p>
+    <section class="cargo" id="cargoSection" hidden>
+      <div class="cargo-heading">
+        <h2>Danh sách carton</h2>
+        <label>Nguồn dữ liệu
+          <select id="cargoMode">
+            <option value="sample">Hàng mẫu · 5 kiện, 54 kg</option>
+            <option value="custom">Tự nhập hàng</option>
+          </select>
+        </label>
+      </div>
+      <div id="cargoEditor" hidden>
+        <p class="cargo-note" id="cargoMeasureHelp">Nhập kích thước phủ bì từng kiện. Chiều cao giữ thẳng đứng.</p>
+        <p class="cargo-note" id="cargoLoadHelp">Nhập 0 nếu cấm đặt kiện khác lên trên. Bỏ trống khi chưa biết tải chịu được. Phương án sẽ thiếu dữ liệu để xác nhận.</p>
+        <div id="cargoRows"></div>
+        <div class="cargo-actions"><button id="addCargoRow" type="button">Thêm dòng hàng</button></div>
+      </div>
+    </section>
     <div id="status" role="status">Chưa tính phương án. Dữ liệu thử nghiệm.</div>
   </section>
   <iframe id="viewer" title="Phương án trong container" hidden></iframe>
+  <template id="cargoRowTemplate">
+    <fieldset class="cargo-row">
+      <legend></legend>
+      <div class="cargo-grid">
+        <label>SKU<input data-field="sku" type="text" autocomplete="off"></label>
+        <label>Lô<input data-field="lot" type="text" autocomplete="off"></label>
+        <label>Số kiện<input data-field="quantity" type="text" inputmode="numeric" maxlength="3" autocomplete="off"></label>
+        <button type="button" class="removeCargoRow">Xóa dòng</button>
+        <label>Dài (mm)<input data-field="length_mm" type="text" inputmode="numeric" maxlength="6" aria-describedby="cargoMeasureHelp"></label>
+        <label>Rộng (mm)<input data-field="width_mm" type="text" inputmode="numeric" maxlength="6" aria-describedby="cargoMeasureHelp"></label>
+        <label>Cao (mm)<input data-field="height_mm" type="text" inputmode="numeric" maxlength="6" aria-describedby="cargoMeasureHelp"></label>
+        <label>Khối lượng mỗi kiện (kg)<input data-field="mass_kg" type="text" inputmode="decimal" maxlength="10"></label>
+        <label>Tải đặt lên mỗi kiện (kg)<input data-field="max_above_kg" type="text" inputmode="decimal" maxlength="10" aria-describedby="cargoLoadHelp"></label>
+      </div>
+    </fieldset>
+  </template>
 </main>
 <script>
 const byId = id => document.getElementById(id);
@@ -44,6 +79,8 @@ const frame = byId('viewer');
 const select = byId('case');
 const payload = byId('payload');
 const solve = byId('solve');
+const cargoMode = byId('cargoMode');
+const cargoRows = byId('cargoRows');
 const presetKeys = ['20DC', '40DC', '40HC', '45HC'];
 const formatMm = values => values.map(value => value.toLocaleString('vi-VN')).join(' × ');
 
@@ -68,6 +105,8 @@ function syncInputs() {
   payload.required = Boolean(preset);
   payload.removeAttribute('aria-invalid');
   byId('presetInfo').hidden = !preset;
+  byId('cargoSection').hidden = !preset;
+  byId('cargoEditor').hidden = cargoMode.value !== 'custom';
   if (preset) {
     byId('presetGeometry').textContent =
       'Lòng ' + formatMm(preset.interior_mm) + ' mm (dài × rộng × cao) · Cửa ' +
@@ -117,8 +156,8 @@ async function post(path, data, raw = false) {
   return result;
 }
 
-async function read(file) {
-  if (file.size > 200000) throw Error('Tệp JSON vượt giới hạn 200 KB.');
+async function read(file, maxBytes = 200000) {
+  if (file.size > maxBytes) throw Error('Tệp JSON vượt giới hạn ' + (maxBytes / 1000) + ' KB.');
   const text = await file.text();
   return {text, data: JSON.parse(text)};
 }
@@ -128,19 +167,128 @@ function dropUploaded() {
   select.querySelector('[value="upload"]')?.remove();
 }
 
-function canonicalPayload(value) {
+function canonicalKg(value, allowZero = false) {
   const match = /^([0-9]{1,6})(?:[.,]([0-9]{1,3}))?$/.exec(value.trim());
-  if (!match || !/[1-9]/.test(match[1] + (match[2] || ''))) return null;
+  if (!match || (!allowZero && !/[1-9]/.test(match[1] + (match[2] || '')))) return null;
   const kilograms = match[1].replace(/^0+(?=\d)/, '');
   return kilograms + '.' + (match[2] || '').padEnd(3, '0');
 }
+
+function refreshCargoRows() {
+  const rows = Array.from(cargoRows.children);
+  rows.forEach((row, index) => {
+    row.querySelector('legend').textContent = 'Dòng ' + (index + 1);
+    const remove = row.querySelector('.removeCargoRow');
+    remove.disabled = rows.length === 1;
+    remove.setAttribute('aria-label', 'Xóa dòng ' + (index + 1));
+  });
+  byId('addCargoRow').disabled = rows.length >= 100;
+}
+
+function appendCargoRow(data = {}) {
+  const row = byId('cargoRowTemplate').content.firstElementChild.cloneNode(true);
+  for (const input of row.querySelectorAll('input')) input.value = data[input.dataset.field] ?? '';
+  row.querySelector('.removeCargoRow').onclick = () => {
+    dropUploaded();
+    row.remove();
+    refreshCargoRows();
+    clearResult('Đã đổi danh sách hàng. Cần tính phương án mới.');
+  };
+  cargoRows.append(row);
+  refreshCargoRows();
+  return row;
+}
+
+function restoreCargo(rows) {
+  cargoRows.replaceChildren();
+  cargoMode.value = Array.isArray(rows) ? 'custom' : 'sample';
+  if (Array.isArray(rows)) for (const row of rows) appendCargoRow(row);
+}
+
+function importedCargoRows(job) {
+  if (!Array.isArray(job.cargo_types) || !Array.isArray(job.cargo_units) ||
+      !job.cargo_types.every(type => type.dimension_mode === 'MEASURED' && Array.isArray(type.measured_outer_mm))) {
+    return null;
+  }
+  return job.cargo_types.map(type => {
+    const [length_mm, width_mm, height_mm] = type.measured_outer_mm;
+    return {
+      sku: type.sku, lot: type.lot,
+      quantity: job.cargo_units.filter(unit => unit.cargo_type_id === type.cargo_type_id).length,
+      length_mm, width_mm, height_mm,
+      mass_kg: type.gross_mass_kg, max_above_kg: type.max_weight_above_kg
+    };
+  });
+}
+
+function cargoRequest() {
+  const cargo = [];
+  let count = 0;
+  for (const [index, row] of Array.from(cargoRows.children).entries()) {
+    const input = key => row.querySelector('input[data-field="' + key + '"]');
+    const fail = (key, text) => {
+      const field = input(key);
+      field.setAttribute('aria-invalid', 'true');
+      field.focus();
+      throw Error('Dòng ' + (index + 1) + ' · ' + text);
+    };
+    const label = (key, name) => {
+      const value = input(key).value.trim();
+      if (!value || Array.from(value).length > 80 || /\p{C}/u.test(value)) {
+        fail(key, name + ' cần có từ 1 đến 80 ký tự hiển thị.');
+      }
+      return value;
+    };
+    const integer = (key, limit, name) => {
+      const value = input(key).value.trim();
+      if (!/^\d+$/.test(value) || Number(value) < 1 || Number(value) > limit) {
+        fail(key, name + ' phải là số nguyên từ 1 đến ' + limit + '.');
+      }
+      return Number(value);
+    };
+    const sku = label('sku', 'SKU');
+    const lot = label('lot', 'Lô');
+    const quantity = integer('quantity', 100, 'Số kiện');
+    count += quantity;
+    if (count > 100) fail('quantity', 'Tổng số kiện tối đa là 100.');
+    const mass_kg = canonicalKg(input('mass_kg').value);
+    if (mass_kg === null) fail('mass_kg', 'Khối lượng phải lớn hơn 0 kg, tối đa ba chữ số thập phân.');
+    const maxAbove = input('max_above_kg').value.trim();
+    const max_above_kg = maxAbove ? canonicalKg(maxAbove, true) : null;
+    if (maxAbove && max_above_kg === null) fail('max_above_kg', 'Tải đặt lên kiện cần là số kg không âm, tối đa ba chữ số thập phân.');
+    const length_mm = integer('length_mm', 100000, 'Chiều dài');
+    const width_mm = integer('width_mm', 100000, 'Chiều rộng');
+    const height_mm = integer('height_mm', 100000, 'Chiều cao');
+    cargo.push({sku, lot, quantity, length_mm, width_mm, height_mm, mass_kg, max_above_kg});
+  }
+  return cargo;
+}
+
+cargoMode.onchange = () => {
+  dropUploaded();
+  if (cargoMode.value === 'custom' && !cargoRows.children.length) appendCargoRow();
+  clearResult('Đã đổi nguồn hàng. Cần tính phương án mới.');
+};
+cargoRows.oninput = event => {
+  dropUploaded();
+  event.target.removeAttribute('aria-invalid');
+  clearResult('Đã sửa danh sách hàng. Cần tính phương án mới.');
+};
+byId('addCargoRow').onclick = () => {
+  dropUploaded();
+  appendCargoRow().querySelector('input').focus();
+  clearResult('Đã thêm dòng hàng. Cần tính phương án mới.');
+};
 
 select.onchange = () => {
   if (select.value !== 'upload') dropUploaded();
   payload.value = '';
   clearResult('Đã đổi container. Cần tính phương án mới.');
 };
-payload.oninput = () => clearResult('Đã đổi tải hàng cho phép. Cần tính phương án mới.');
+payload.oninput = () => {
+  dropUploaded();
+  clearResult('Đã đổi tải hàng cho phép. Cần tính phương án mới.');
+};
 
 byId('jobFile').onchange = async event => {
   const input = event.target;
@@ -151,13 +299,22 @@ byId('jobFile').onchange = async event => {
   const id = generation;
   try {
     const {text, data} = await read(file);
+    await presetsReady;
     if (id !== generation) return;
     if (data?.kind !== 'Job') throw Error('Cần chọn JSON loại Job.');
     dropUploaded();
     uploaded = text;
-    select.add(new Option(file.name, 'upload'));
-    select.value = 'upload';
-    payload.value = '';
+    const container = data.container;
+    if (presets[container?.container_id]) {
+      select.value = container.container_id;
+      payload.value = container.payload_kg ?? '';
+      restoreCargo(importedCargoRows(data));
+    } else {
+      select.add(new Option(file.name, 'upload'));
+      select.value = 'upload';
+      payload.value = '';
+      restoreCargo(null);
+    }
     statusBox.textContent = 'Đã chọn Job. Bấm Tính phương án.';
   } catch (err) {
     if (id === generation) statusBox.textContent = err.message;
@@ -170,7 +327,7 @@ byId('jobFile').onchange = async event => {
 solve.onclick = async () => {
   const mode = select.value;
   const preset = presets[mode] ? mode : null;
-  const declaredPayload = preset ? canonicalPayload(payload.value) : null;
+  const declaredPayload = preset ? canonicalKg(payload.value) : null;
   if (preset && declaredPayload === null) {
     statusBox.textContent = 'Nhập tải hàng cho phép lớn hơn 0 kg, với tối đa ba chữ số thập phân.';
     payload.setAttribute('aria-invalid', 'true');
@@ -182,10 +339,11 @@ solve.onclick = async () => {
   solve.disabled = true;
   try {
     let request;
-    if (preset) {
-      request = {preset, payload: declaredPayload};
-    } else if (uploaded) {
+    if (uploaded) {
       request = {jobText: uploaded};
+    } else if (preset) {
+      request = {preset, payload: declaredPayload};
+      if (cargoMode.value === 'custom') request.cargo = cargoRequest();
     } else {
       const response = await fetch('/job');
       if (!response.ok) throw Error('Không tải được Job mẫu.');
@@ -195,9 +353,13 @@ solve.onclick = async () => {
     const result = await post('/solve', request);
     if (id !== generation) return;
     if (result.ok) {
-      show(result.view, 'Đã xếp ' + result.units + '/5 kiện vào một container · 54 kg · 0 kiện còn ngoài.');
+      const target = result.target_units ?? 5;
+      const mass = Number(result.mass_kg ?? '54').toLocaleString('vi-VN', {maximumFractionDigits: 3});
+      show(result.view, 'Đã xếp ' + result.units + '/' + target +
+        ' kiện vào một container · ' + mass + ' kg · ' + (target - result.units) + ' kiện còn ngoài.' +
+        (result.run_state === 'TIMEOUT' ? ' Đã hết thời gian tìm kiếm, phương án trên đã được kiểm tra.' : ''));
     } else {
-      statusBox.textContent = result.reason + (result.outside.length ? '\nKiện chưa được xếp: ' + result.outside.join(', ') : '');
+      statusBox.textContent = result.reason + (result.outside?.length ? '\nKiện chưa được xếp: ' + result.outside.join(', ') : '');
     }
   } catch (err) {
     if (id === generation) statusBox.textContent = err.message;
@@ -214,7 +376,7 @@ byId('planFile').onchange = async event => {
   const id = generation;
   solve.disabled = true;
   try {
-    const {text, data} = await read(file);
+    const {text, data} = await read(file, 2000000);
     if (id !== generation) return;
     const result = await post('/reopen', text, true);
     await presetsReady;
@@ -224,6 +386,7 @@ byId('planFile').onchange = async event => {
     const preset = presets[container.container_id] ? container.container_id : null;
     select.value = preset || 'base';
     payload.value = preset ? container.payload_kg : '';
+    restoreCargo(data.cargo_rows);
     show(result.view, 'Đã mở lại phương án đã lưu · ' +
       (preset ? preset + ' · Tải cho phép ' + container.payload_kg + ' kg.' : 'Container thử nghiệm.'));
   } catch (err) {

@@ -2,23 +2,23 @@
   "schemaVersion": "1.0",
   "projectName": "AI_Container_Packing_MVP",
   "updatedAt": "2026-12-10",
-  "claimBoundary": "Source-backed finite synthetic integration; not arbitrary Job support, field acceptance or proof of safe loading.",
+  "claimBoundary": "Source-backed bounded one-container workflows; no field acceptance, guaranteed optimization or proof of safe loading.",
   "modules": [
     {
       "id": "m1-local-packing",
       "name": "M1 local packing workflow",
       "path": "app/container_app.py",
       "status": "PARTIAL",
-      "description": "Runs the five-carton sample in one of four ISO minimum-geometry containers with a declared payload, or in the original synthetic fixture.",
-      "evidence": "docs/reviews/iso-presets/results.json"
+      "description": "Locally solves a bounded 1–100 unit editable manifest or sample in one ISO preset; only XYZ and declared payload are supported.",
+      "evidence": "docs/reviews/editable-cargo/independent-review.md"
     },
     {
       "id": "m1-replay",
       "name": "M1 carton replay and export",
       "path": "preview/viewer.html",
       "status": "PARTIAL",
-      "description": "Presents a validated synthetic run and exports JSON/CSV; reopening requires its local snapshot and loading path is unverified.",
-      "evidence": "docs/reviews/iso-presets/results.json",
+      "description": "Presents checked placements, exports JSON/CSV, and reopens same-installation snapshots; loading path is unverified.",
+      "evidence": "docs/reviews/editable-cargo/independent-review.md",
       "dependencies": [
         "m1-local-packing"
       ]

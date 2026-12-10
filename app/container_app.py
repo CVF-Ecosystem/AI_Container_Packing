@@ -1,4 +1,4 @@
-"""Local one-container packing interface for the M1 five-carton case."""
+"""Local solver and snapshot interface for one dry container and upright cartons."""
 import argparse
 import copy
 import hashlib
@@ -6,11 +6,14 @@ import json
 import re
 import subprocess
 import sys
+import time
 import uuid
 import webbrowser
 from decimal import Decimal
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+
+import cargo_manifest
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -44,7 +47,7 @@ def validate_payload(payload):
         raise ValueError("Tải cho phép phải là số kg dương với ba chữ số thập phân.")
 
 
-def preset_job(code, payload):
+def preset_job(code, payload, cargo=None):
     if not isinstance(code, str) or code not in PRESETS:
         raise ValueError("Loại container chưa được hỗ trợ.")
     validate_payload(payload)
@@ -64,16 +67,26 @@ def preset_job(code, payload):
                    "reference": f"{ISO_SOURCE}, {preset['designation']}. Minimum interior and opening. "
                                 "Door modeled centered at floor level. Payload declared by operator."},
     }
+    if cargo is not None:
+        cargo_manifest.set_inventory(job, cargo)
     job["job_hash"] = checks.digest(job, "Job")
     return job
+
+
+def no_plan(job, reason, status, **details):
+    return {"ok": False, "status": status, "job_id": job["job_id"], "job_revision": job["job_revision"],
+            "job_hash": job["job_hash"], "reason": reason, "outside": job["goal"]["target_uids"], **details}
 
 
 def run_job(job):
     payload = job["container"]["payload_kg"]
     validate_payload(payload)
     code = job["container"]["container_id"]
+    rows = None
     if code in PRESETS:
-        original = preset_job(code, payload)
+        if job["job_id"].startswith("CARGO-"):
+            rows = cargo_manifest.rows_from_job(job)
+        original = preset_job(code, payload, rows)
     else:
         original = copy.deepcopy(FIXTURE)
         if canonical(job) != canonical(FIXTURE):
@@ -86,27 +99,77 @@ def run_job(job):
         raise ValueError("Dữ liệu Job hoặc mã kiểm tra không khớp cấu hình đã chọn.")
     types = {t["cargo_type_id"]: t for t in job["cargo_types"]}
     mass = sum(Decimal(types[u["cargo_type_id"]]["gross_mass_kg"]) for u in job["cargo_units"])
+    unknown = [r for r in (rows or []) if r["max_above_kg"] is None]
+    prechecks = [{"id": "S02", "status": "NOT_CHECKED"}] if unknown else []
     if mass > Decimal(payload):
-        return {"ok": False, "job_id": job["job_id"], "job_revision": job["job_revision"], "job_hash": job["job_hash"], "reason": f"Tổng {mass:g} kg vượt tải cho phép {payload} kg. Chưa thể đóng đủ đơn hàng vào một container.", "outside": [u["uid"] for u in job["cargo_units"]]}
+        return no_plan(job, f"Tổng {mass:g} kg vượt tải cho phép {payload} kg. Chưa thể đóng đủ đơn hàng vào một container.",
+                       "PAYLOAD_EXCEEDED", checks=prechecks + [{"id": "W01", "status": "FAIL"}])
+    if rows:
+        bounds = job["container"]["interior_mm"]
+        oversized = [t for t in types.values() if any(x > y for x,y in zip(t["measured_outer_mm"], bounds))]
+        if oversized:
+            labels = ", ".join(t["sku"] + " / " + t["lot"] for t in oversized)
+            return no_plan(job, f"Kiện vượt kích thước lọt lòng ở hướng XYZ: {labels}.",
+                           "ITEM_OUT_OF_BOUNDS", checks=prechecks + [{"id": "G02", "status": "FAIL"}])
+    if unknown:
+        labels = ", ".join(r["sku"] + " / " + r["lot"] for r in unknown)
+        return no_plan(job, "Chưa đủ dữ liệu về tải được đặt lên kiện: " + labels
+                       + ". Nhập 0 nếu cấm đặt hàng lên trên, hoặc nhập tải cho phép.",
+                       "INCOMPLETE", checks=prechecks)
     identity = native.artifact(RUNTIME / "wheelhouse" / native.WHEEL)
-    raw = {"artifact": identity}
-    options = native.solver_input(job, "BinPacking" if code in PRESETS else "Knapsack")
+    if rows:
+        options = cargo_manifest.solver_input(job, native.NATIVE_LIMIT_S)
+    else:
+        options = native.solver_input(job, "BinPacking" if code in PRESETS else "Knapsack")
     if code in PRESETS:
-        options.pop("job_file_sha256")
+        if not rows:
+            options.pop("job_file_sha256")
+            options["inventory_template_sha256"] = native.JOB_SHA
         options["canonical_job_sha256"] = hashlib.sha256(canonical(job)).hexdigest()
-        options["inventory_template_sha256"] = native.JOB_SHA
-    native.run_native(options, identity, raw)
-    # For BinPacking the library reports the unused knapsack bound as +infinity.
-    # Preserve its meaning in JSON without emitting a non-standard float token.
-    if raw["native_result"].get("KnapsackBound") == float("inf"):
-        raw["native_result"]["KnapsackBound"] = "+Infinity"
-    candidate = native.normalize(job, raw, "PACK-" + uuid.uuid4().hex)
+    started = time.monotonic()
+    run_id = "PACK-" + uuid.uuid4().hex
+    attempts = []
+    objectives = [options["objective"]]
+    if rows:
+        no_load_above = all(Decimal(r["max_above_kg"]) == 0 for r in rows)
+        objectives.append("OpenDimensionZ" if no_load_above else "Knapsack")
+    for objective in objectives:
+        if attempts:
+            remaining = int(native.NATIVE_LIMIT_S - (time.monotonic() - started))
+            if remaining < 1:
+                break
+            options = dict(options, objective=objective, time_limit_s=remaining)
+        raw = {"artifact": identity}
+        native.run_native(options, identity, raw)
+        # The unused knapsack bound can be infinite in native BinPacking output.
+        if raw["native_result"].get("KnapsackBound") == float("inf"):
+            raw["native_result"]["KnapsackBound"] = "+Infinity"
+        candidate = native.normalize(job, raw, run_id)
+        if rows:
+            attempts.append({"options": options, "started_at": raw["started_at"], "ended_at": raw["ended_at"],
+                             "seconds": raw["native_time_s"], "native_result": raw["native_result"],
+                             "certificate": raw["certificate_csv"], "placed": len(candidate["plan"]["placements"])})
+        if candidate["plan"]["placements"]:
+            break
+    if attempts:
+        candidate["run"]["started_at"] = attempts[0]["started_at"]
+        candidate["run"]["run_state"] = "TIMEOUT" if raw["native_time_s"] >= options["time_limit_s"] and not raw["proven_optimal"] else "COMPLETED"
     plan = candidate["plan"]
+    if rows:
+        plan["disclosure"] = ["OPERATOR_DECLARED_CARGO", "OPERATIONAL_SAFETY_NOT_CERTIFIED", "UNVERIFIED_LOADING_PATH"]
+        plan["plan_hash"] = checks.digest(plan, "Plan")
     if plan["source"]["job_hash"] != job["job_hash"] or len(plan["checks"]) != len(job["policy"]["required_checks"]):
         raise ValueError("Kết quả thiếu nguồn hoặc thiếu phép kiểm.")
     if plan["plan_validation"] != "VALIDATED_DECLARED_CHECKS" or plan["unplaced"]:
-        return {"ok": False, "reason": "Bộ giải chưa tìm được phương án đóng đủ đạt kiểm tra.", "outside": [u["uid"] for u in plan["unplaced"]]}
-    return {"ok": True, "bundle": {"format": "packing-m1", "job": job, "run": candidate["run"], "plan": plan, "s02_per_uid": candidate["s02_per_uid"], "solver_options": options, "native_certificate": raw["certificate_csv"], "native_result": raw["native_result"]}}
+        timed_out = candidate["run"]["run_state"] == "TIMEOUT"
+        reason = "Đã hết thời gian tìm kiếm." if timed_out else "Bộ giải đã dừng."
+        return no_plan(job, reason + " Chưa tìm được phương án đóng đủ đạt kiểm tra.",
+                       "TIMEOUT" if timed_out else "NO_VALIDATED_PLAN",
+                       outside=[u["uid"] for u in plan["unplaced"]], checks=plan["checks"],
+                       run=candidate["run"], rejected_plan=plan, solver_options=options, search_attempts=attempts,
+                       s02_per_uid=candidate["s02_per_uid"], native_certificate=raw["certificate_csv"],
+                       native_result=raw["native_result"])
+    return {"ok": True, "run_state": candidate["run"]["run_state"], "target_units": len(job["cargo_units"]), "mass_kg": format(mass, ".3f"), "bundle": {**({"cargo_rows": rows, "search_attempts": attempts} if rows else {}), "format": "packing-m1", "job": job, "run": candidate["run"], "plan": plan, "s02_per_uid": candidate["s02_per_uid"], "solver_options": options, "native_certificate": raw["certificate_csv"], "native_result": raw["native_result"]}}
 
 
 def unique_fields(pairs):
@@ -152,7 +215,7 @@ class Handler(BaseHTTPRequestHandler):
             self.send(PRESETS)
         elif self.path == "/job":
             self.send(FIXTURE)
-        elif re.fullmatch(r"/view/[0-9a-f]{64}", self.path):
+        elif re.fullmatch(r"/(?:view|snapshot)/[0-9a-f]{64}", self.path):
             path = STORE / (self.path.split("/")[-1] + ".json")
             if not path.is_file():
                 return self.send({"error": "Không tìm thấy lần chạy."}, status=404)
@@ -162,14 +225,13 @@ class Handler(BaseHTTPRequestHandler):
                     raise ValueError("hash mismatch")
             except (OSError, ValueError, RecursionError):
                 return self.send({"error": "Stored snapshot integrity check failed."}, status=409)
+            if self.path.startswith("/snapshot/"):
+                return self.send(canonical(bundle))
             page = VIEWER.read_text(encoding="utf-8")
             marker = '<script id="source" type="application/json">'
             start = page.index(marker) + len(marker)
             end = page.index("</script>", start)
             page = page[:start] + canonical(bundle).decode().replace("<", "\\u003c") + page[end:]
-            page = page.replace("let time=0, playing=false", "let time=placements.length, playing=false").replace("Phương án 5 carton", "5 carton trong một container")
-            page = page.replace("Giới hạn mẫu 150 kg", f'Tải cho phép {Decimal(bundle["job"]["container"]["payload_kg"]):g} kg')
-            page = page.replace("JSON.stringify(source,null,2)", "document.getElementById('source').textContent")
             self.send(page.encode(), "text/html")
         else:
             self.send({}, status=404)
@@ -179,7 +241,8 @@ class Handler(BaseHTTPRequestHandler):
             return self.send({}, status=403)
         try:
             size = int(self.headers.get("Content-Length", "0"))
-            if not 0 < size <= 200000:
+            limit = 2000000 if self.path == "/reopen" else 200000
+            if not 0 < size <= limit:
                 raise ValueError("Tệp vượt giới hạn.")
             obj = json.loads(self.rfile.read(size), object_pairs_hook=unique_fields)
             if self.path == "/reopen":
@@ -194,9 +257,11 @@ class Handler(BaseHTTPRequestHandler):
             if not isinstance(obj, dict):
                 raise ValueError("Yêu cầu tính phương án không hợp lệ.")
             if "preset" in obj:
-                if set(obj) != {"preset", "payload"}:
+                if set(obj) - {"cargo"} != {"preset", "payload"}:
                     raise ValueError("Chọn loại container và nhập tải cho phép.")
-                job = preset_job(obj["preset"], obj["payload"])
+                if "cargo" in obj and not isinstance(obj["cargo"], list):
+                    raise ValueError("Cần nhập danh sách kiện hợp lệ.")
+                job = preset_job(obj["preset"], obj["payload"], obj.get("cargo"))
             else:
                 job = json.loads(obj["jobText"], object_pairs_hook=unique_fields) if "jobText" in obj else obj["job"]
                 if not isinstance(job, dict):
@@ -227,7 +292,9 @@ class Handler(BaseHTTPRequestHandler):
                 result["view"] = "/view/" + path.stem
                 result["units"] = len(bundle["plan"]["placements"])
             self.send(result)
-        except (ValueError, TypeError, KeyError, OSError, subprocess.TimeoutExpired, RecursionError) as exc:
+        except subprocess.TimeoutExpired:
+            self.send({"error": "Quá thời gian chạy bộ giải. Chưa có phương án được kiểm tra."}, status=408)
+        except (ValueError, TypeError, KeyError, OSError, RecursionError) as exc:
             self.send({"error": str(exc)}, status=400)
 
 

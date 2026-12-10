@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "cvf.milestoneAuthority@1.0.0",
+  "schemaVersion": "cvf.milestoneAuthority@1.1.0",
   "milestones": {
     "INTAKE_VERIFY": {
       "path": "docs/specs/packing-intake-criteria.md",
@@ -20,6 +20,32 @@
     "M1_ISO_PRESETS": {
       "path": "docs/specs/iso-presets-criteria.md",
       "heading": "## ISO preset integration criteria"
+    },
+    "M1_EDITABLE_CARGO": {
+      "path": "docs/specs/editable-cargo-criteria.md",
+      "heading": "## Editable cargo acceptance criteria"
+    }
+  },
+  "repairControls": {
+    "M1_EDITABLE_CARGO": {
+      "history": [
+        {
+          "path": "docs/reviews/editable-cargo/initial-flow.json",
+          "sha256": "b3f3d471a948ff36bf51ea26ceeea15246cea8ecb2c27c0e5dbcf8b153ebaee5"
+        },
+        {
+          "path": "docs/reviews/editable-cargo/mixed-cartons-repair.json",
+          "sha256": "bf91b27025f78ddffdcd9d5e3d77f4342412557578d56f2ccfdaf3ffd6c67e17"
+        },
+        {
+          "path": "docs/reviews/editable-cargo/zero-allowance-repair.json",
+          "sha256": "95edc9f9b8504602eed12c7f628bda3ce4e953cb9b9c18f3ae135360bf494895"
+        }
+      ],
+      "affectedCriteria": [
+        "M06"
+      ],
+      "audit": null
     }
   }
 }

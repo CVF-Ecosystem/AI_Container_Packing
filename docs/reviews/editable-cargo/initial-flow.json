@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "cvf.repairAttempt@1.0.0",
+  "milestoneId": "M1_EDITABLE_CARGO",
+  "criterionIds": [
+    "M06"
+  ],
+  "trancheId": "initial-flow",
+  "activity": "IMPLEMENT",
+  "result": "UNMET",
+  "proofState": "UNPROVED",
+  "elapsedMinutes": "UNKNOWN",
+  "evidence": [
+    {
+      "path": "docs/reviews/editable-cargo/initial-e2e-observation.txt",
+      "sha256": "3a1064ebd8ee5bcbb533abcb5a2d2955c18b0e59b9a830202974f3a959900445"
+    }
+  ]
+}

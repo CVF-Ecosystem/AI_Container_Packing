@@ -1,0 +1,4 @@
+﻿"UID","Lo","X_mm","Y_mm","Z_mm","Dai_mm","Rong_mm","Cao_mm","Huong","Khoi_luong_kg","Run_ID","Plan_hash","Loai_container","Tai_cho_phep_kg","Cont_Dai_mm","Cont_Rong_mm","Cont_Cao_mm","SKU"
+"CT-001-001","LOT-A","0","0","0","500","400","300","XYZ","10.000","PACK-62f1d345ab554d2388ea191e263c8cbf","91386096761141eeb6478f9d2c80d4073a2f3e826bf2af9d5f8f73e18906b42b","20DC","1000.000","5867","2330","2350","TEST-A"
+"CT-001-002","LOT-A","502","0","0","500","400","300","XYZ","10.000","PACK-62f1d345ab554d2388ea191e263c8cbf","91386096761141eeb6478f9d2c80d4073a2f3e826bf2af9d5f8f73e18906b42b","20DC","1000.000","5867","2330","2350","TEST-A"
+"CT-002-001","LOT-B","0","804","0","400","300","200","XYZ","12.000","PACK-62f1d345ab554d2388ea191e263c8cbf","91386096761141eeb6478f9d2c80d4073a2f3e826bf2af9d5f8f73e18906b42b","20DC","1000.000","5867","2330","2350","TEST-A"

@@ -1,0 +1,42 @@
+{
+  "action": {
+    "packet": "docs/work_orders/editable-cargo.md",
+    "sha256": "ffd3afc8a368546d983915c0baec83f6a14534da28c4d58c05b9cfa8f5ff4ccd",
+    "criteria": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06"
+    ]
+  },
+  "controlId": "SUPPLEMENTAL_ASSESSMENT",
+  "purpose": "INDEPENDENCE",
+  "reviewer": "Sol, independent Local REVIEWER",
+  "authority": "Operator request for local editable cargo manifest, as scoped and recorded in the active handoff, and the pinned Core profile 1.4.0 review contract",
+  "decision": "ACCEPTED",
+  "rationale": "The named action uses project-local inputs and application, the existing sourced container presets, the already reviewed installed solver, and pinned Core tooling. It is independent of the held supplemental pack.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/activation/cargo-manifest/invocation-before.txt",
+      "sha256": "26d258570266828615d8144c4c46bd05c8ceb6887512da788382c8fc04ce1db6"
+    },
+    "stdout": {
+      "path": "docs/reviews/activation/cargo-manifest/before-stdout.json",
+      "sha256": "ec00d000bfa76ebd9669fd9f123a084e4c291fa5ecb991da78e9c55adc122f74"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/activation/cargo-manifest/before/pre-dispatch.json",
+      "sha256": "130c1e03f027f1ff07951118dc2997b24c137b40e7f1b93cc7b1c9744c7a24b7"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/activation/cargo-manifest/previous-iso-receipt.json",
+      "sha256": "3777d28f3f4844c360eb7549aeccfc1b0a8f206f4d9c6f4f417a0e159ced1d7a"
+    },
+    "criteria": {
+      "path": "docs/specs/editable-cargo-criteria.md",
+      "sha256": "31fb8484469c4c8a0de9129c3a5dd003933544828226df9db4e8c5619462485f"
+    }
+  }
+}
