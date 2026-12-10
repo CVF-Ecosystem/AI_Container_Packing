@@ -13,7 +13,7 @@
   },
   "sourcePolicy": "CORE_ONLY",
   "reviewer": "Sol, independent Local REVIEWER",
-  "authority": "Operator-authorized local intake, bounded M1 wheel / native verification, one-container integration, ISO presets, editable cargo, CSV and value-only XLSX import, the single-container utilization panel, explicit single-container partial packing, local run cancellation and timeout handling, selected-row width margin, and per-row dimension modes, independently reviewed by exact action",
+  "authority": "Operator-authorized local intake, bounded M1 wheel / native verification, one-container integration, ISO presets, editable cargo, CSV and value-only XLSX import, the single-container utilization panel, explicit single-container partial packing, local run cancellation and timeout handling, selected-row width margin, per-row dimension modes, and XLSX result export and offline Windows delivery, independently reviewed by exact action",
   "actions": [
     {
       "packet": "docs/work_orders/packing-intake.md",
@@ -154,6 +154,17 @@
         "D04",
         "D05"
       ]
+    },
+    {
+      "packet": "docs/work_orders/xlsx-offline-delivery.md",
+      "sha256": "07faef76ba4f4c07d87c11d6fa937406a621962526652ed73c3576e333340f18",
+      "criteria": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05"
+      ]
     }
   ],
   "supplemental": [
@@ -218,6 +229,10 @@
         {
           "path": "docs/reviews/activation/dimension-profile/review/SUPPLEMENTAL_ASSESSMENT.json",
           "sha256": "9384a1e9ca8ed131d4c5bd57123f21125845159993e5667189e3e1b7ae639f6d"
+        },
+        {
+          "path": "docs/reviews/activation/xlsx-offline-delivery/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "c0c27d5433229ce5718cf5fb69054c4386dad7df067b85aab5f27eb06e87f0bd"
         }
       ]
     }
@@ -240,7 +255,8 @@
         "docs/work_orders/single-container-partial.md",
         "docs/work_orders/cancel-timeout.md",
         "docs/work_orders/identified-row-margin.md",
-        "docs/work_orders/dimension-profile.md"
+        "docs/work_orders/dimension-profile.md",
+        "docs/work_orders/xlsx-offline-delivery.md"
       ],
       "criteria": [
         "A01",
@@ -256,6 +272,11 @@
         "D03",
         "D04",
         "D05",
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
         "F01",
         "F02",
         "F03",
@@ -443,17 +464,28 @@
             "D04",
             "D05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/xlsx-offline-delivery.md",
+          "sha256": "07faef76ba4f4c07d87c11d6fa937406a621962526652ed73c3576e333340f18",
+          "criteria": [
+            "E01",
+            "E02",
+            "E03",
+            "E04",
+            "E05"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "The trusted runner and launcher confirmed the pinned clean Core, exact profile identity and mandatory installed source inventory under CORE_ONLY. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/dimension-profile/independent-review.md",
-        "sha256": "adb0a1fdafaafc865f15decf1776c3dfa40e1521ca7dbdf6e2794a65f8580848"
+        "path": "docs/reviews/activation/xlsx-offline-delivery/independent-review.md",
+        "sha256": "2ace026fb818e946ebdae084a832b646c7475009fe3929cd477f7d7046c2d503"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/dimension-profile/invocation-before.txt",
-        "sha256": "835d230002961e1b998e4cd1e344256eeed2c0ef0a27911ef86cbf2d2b41167e"
+        "path": "docs/reviews/activation/xlsx-offline-delivery/invocation-before.txt",
+        "sha256": "072d78c786d55c81408942d8df3e5fc051d808a1dd0bed3415fb25613faff8b0"
       },
       "invocationEvidence": [
         {
@@ -507,6 +539,10 @@
         {
           "path": "docs/reviews/activation/dimension-profile/review/CVF-DG-INST-01.json",
           "sha256": "c3c80397a9330533dcfdfef6fc36406cac3a4e1039cdae5d384d557eb859870b"
+        },
+        {
+          "path": "docs/reviews/activation/xlsx-offline-delivery/review/CVF-DG-INST-01.json",
+          "sha256": "fc43e3cc03cdd5ac8091abe4d475bb933daa0b28cca3ee44bf354753987dc041"
         }
       ]
     },
@@ -527,7 +563,8 @@
         "docs/work_orders/single-container-partial.md",
         "docs/work_orders/cancel-timeout.md",
         "docs/work_orders/identified-row-margin.md",
-        "docs/work_orders/dimension-profile.md"
+        "docs/work_orders/dimension-profile.md",
+        "docs/work_orders/xlsx-offline-delivery.md"
       ],
       "criteria": [
         "A01",
@@ -543,6 +580,11 @@
         "D03",
         "D04",
         "D05",
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
         "F01",
         "F02",
         "F03",
@@ -730,17 +772,28 @@
             "D04",
             "D05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/xlsx-offline-delivery.md",
+          "sha256": "07faef76ba4f4c07d87c11d6fa937406a621962526652ed73c3576e333340f18",
+          "criteria": [
+            "E01",
+            "E02",
+            "E03",
+            "E04",
+            "E05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "Active phase and handoff identify the operator-authorized per-row dimension-mode scope and independent reviewer. The continuity checker passed for this exact dispatch. Earlier action invocation evidence remains individually bound.",
+      "reason": "Active phase and handoff identify the operator-authorized XLSX and offline Windows delivery scope and independent reviewer. The continuity checker passed for this exact dispatch. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/dimension-profile/independent-review.md",
-        "sha256": "adb0a1fdafaafc865f15decf1776c3dfa40e1521ca7dbdf6e2794a65f8580848"
+        "path": "docs/reviews/activation/xlsx-offline-delivery/independent-review.md",
+        "sha256": "2ace026fb818e946ebdae084a832b646c7475009fe3929cd477f7d7046c2d503"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/dimension-profile/invocation-before.txt",
-        "sha256": "835d230002961e1b998e4cd1e344256eeed2c0ef0a27911ef86cbf2d2b41167e"
+        "path": "docs/reviews/activation/xlsx-offline-delivery/invocation-before.txt",
+        "sha256": "072d78c786d55c81408942d8df3e5fc051d808a1dd0bed3415fb25613faff8b0"
       },
       "invocationEvidence": [
         {
@@ -794,6 +847,10 @@
         {
           "path": "docs/reviews/activation/dimension-profile/review/CVF-DG-CONT-01.json",
           "sha256": "33875698914246d5929b760ce555306747c71ed910cce244f320545141dfd2f7"
+        },
+        {
+          "path": "docs/reviews/activation/xlsx-offline-delivery/review/CVF-DG-CONT-01.json",
+          "sha256": "519d5ca9efc81a8874f2aa13e146d887a78a5ba27e49bfbe0d81e62479c90124"
         }
       ]
     },
@@ -814,7 +871,8 @@
         "docs/work_orders/single-container-partial.md",
         "docs/work_orders/cancel-timeout.md",
         "docs/work_orders/identified-row-margin.md",
-        "docs/work_orders/dimension-profile.md"
+        "docs/work_orders/dimension-profile.md",
+        "docs/work_orders/xlsx-offline-delivery.md"
       ],
       "criteria": [
         "A01",
@@ -830,6 +888,11 @@
         "D03",
         "D04",
         "D05",
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
         "F01",
         "F02",
         "F03",
@@ -1017,17 +1080,28 @@
             "D04",
             "D05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/xlsx-offline-delivery.md",
+          "sha256": "07faef76ba4f4c07d87c11d6fa937406a621962526652ed73c3576e333340f18",
+          "criteria": [
+            "E01",
+            "E02",
+            "E03",
+            "E04",
+            "E05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "The trusted gate assessed the current worktree range. Reviewed mutation families are the local application, native adapter, preview and dimension-mode evidence and project continuity. No unrelated dirty paths were accepted. Earlier action invocation evidence remains individually bound.",
+      "reason": "The trusted gate assessed the current worktree range. Reviewed mutation families are the local application, preview, portable output, and acceptance evidence and project continuity. No unrelated dirty paths were accepted. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/dimension-profile/independent-review.md",
-        "sha256": "adb0a1fdafaafc865f15decf1776c3dfa40e1521ca7dbdf6e2794a65f8580848"
+        "path": "docs/reviews/activation/xlsx-offline-delivery/independent-review.md",
+        "sha256": "2ace026fb818e946ebdae084a832b646c7475009fe3929cd477f7d7046c2d503"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/dimension-profile/invocation-before.txt",
-        "sha256": "835d230002961e1b998e4cd1e344256eeed2c0ef0a27911ef86cbf2d2b41167e"
+        "path": "docs/reviews/activation/xlsx-offline-delivery/invocation-before.txt",
+        "sha256": "072d78c786d55c81408942d8df3e5fc051d808a1dd0bed3415fb25613faff8b0"
       },
       "invocationEvidence": [
         {
@@ -1081,6 +1155,10 @@
         {
           "path": "docs/reviews/activation/dimension-profile/review/CVF-DG-RANGE-01.json",
           "sha256": "d681ce19fac2391fe15bd94f98ddf93212b429673e69777aeb6faf2e76794283"
+        },
+        {
+          "path": "docs/reviews/activation/xlsx-offline-delivery/review/CVF-DG-RANGE-01.json",
+          "sha256": "89e781521670ec3b6e533a2f60ffabd2ebe0ff9db8fa04f353245a1df9980e62"
         }
       ]
     },
@@ -1101,7 +1179,8 @@
         "docs/work_orders/single-container-partial.md",
         "docs/work_orders/cancel-timeout.md",
         "docs/work_orders/identified-row-margin.md",
-        "docs/work_orders/dimension-profile.md"
+        "docs/work_orders/dimension-profile.md",
+        "docs/work_orders/xlsx-offline-delivery.md"
       ],
       "criteria": [
         "A01",
@@ -1117,6 +1196,11 @@
         "D03",
         "D04",
         "D05",
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
         "F01",
         "F02",
         "F03",
@@ -1304,17 +1388,28 @@
             "D04",
             "D05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/xlsx-offline-delivery.md",
+          "sha256": "07faef76ba4f4c07d87c11d6fa937406a621962526652ed73c3576e333340f18",
+          "criteria": [
+            "E01",
+            "E02",
+            "E03",
+            "E04",
+            "E05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "The exact native dimension-mode and backward-compatibility contract, work-order status and role closeability fit the finite local implementation. Trusted applicability passed for the named packet. Earlier action invocation evidence remains individually bound.",
+      "reason": "The exact read-only snapshot export and offline packaging contract, work-order status and role closeability fit the finite local implementation. Trusted applicability passed for the named packet. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/dimension-profile/independent-review.md",
-        "sha256": "adb0a1fdafaafc865f15decf1776c3dfa40e1521ca7dbdf6e2794a65f8580848"
+        "path": "docs/reviews/activation/xlsx-offline-delivery/independent-review.md",
+        "sha256": "2ace026fb818e946ebdae084a832b646c7475009fe3929cd477f7d7046c2d503"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/dimension-profile/invocation-before.txt",
-        "sha256": "835d230002961e1b998e4cd1e344256eeed2c0ef0a27911ef86cbf2d2b41167e"
+        "path": "docs/reviews/activation/xlsx-offline-delivery/invocation-before.txt",
+        "sha256": "072d78c786d55c81408942d8df3e5fc051d808a1dd0bed3415fb25613faff8b0"
       },
       "invocationEvidence": [
         {
@@ -1368,6 +1463,10 @@
         {
           "path": "docs/reviews/activation/dimension-profile/review/CVF-DG-APPL-01.json",
           "sha256": "224492394f582a02288fe8453bf69854542573b6e0586f2026840c47d1d27583"
+        },
+        {
+          "path": "docs/reviews/activation/xlsx-offline-delivery/review/CVF-DG-APPL-01.json",
+          "sha256": "907d032bb43fc8ccc74d75606c25a25ddc1590dda4cc5788403356822e019606"
         }
       ]
     },
@@ -1385,7 +1484,8 @@
         "docs/work_orders/single-container-partial.md",
         "docs/work_orders/cancel-timeout.md",
         "docs/work_orders/identified-row-margin.md",
-        "docs/work_orders/dimension-profile.md"
+        "docs/work_orders/dimension-profile.md",
+        "docs/work_orders/xlsx-offline-delivery.md"
       ],
       "criteria": [
         "C01",
@@ -1399,6 +1499,11 @@
         "D03",
         "D04",
         "D05",
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
         "F01",
         "F02",
         "F03",
@@ -1559,17 +1664,28 @@
             "D04",
             "D05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/xlsx-offline-delivery.md",
+          "sha256": "07faef76ba4f4c07d87c11d6fa937406a621962526652ed73c3576e333340f18",
+          "criteria": [
+            "E01",
+            "E02",
+            "E03",
+            "E04",
+            "E05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "The trusted pre-dispatch runner checked INITIAL for this exact dimension-profile packet. Prior routing outcomes remain bound to their own packets. Earlier action invocation evidence remains individually bound.",
+      "reason": "The trusted pre-dispatch runner checked INITIAL for this exact xlsx-offline-delivery packet. Prior routing outcomes remain bound to their own packets. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/dimension-profile/independent-review.md",
-        "sha256": "adb0a1fdafaafc865f15decf1776c3dfa40e1521ca7dbdf6e2794a65f8580848"
+        "path": "docs/reviews/activation/xlsx-offline-delivery/independent-review.md",
+        "sha256": "2ace026fb818e946ebdae084a832b646c7475009fe3929cd477f7d7046c2d503"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/dimension-profile/invocation-before.txt",
-        "sha256": "835d230002961e1b998e4cd1e344256eeed2c0ef0a27911ef86cbf2d2b41167e"
+        "path": "docs/reviews/activation/xlsx-offline-delivery/invocation-before.txt",
+        "sha256": "072d78c786d55c81408942d8df3e5fc051d808a1dd0bed3415fb25613faff8b0"
       },
       "invocationEvidence": [
         {
@@ -1611,6 +1727,10 @@
         {
           "path": "docs/reviews/activation/dimension-profile/review/CVF-DG-ROUTE-01.json",
           "sha256": "29d2209bbf5575ae4bd855c67ad7dec368a505fa2f8e10e4f607ff7b4b577e84"
+        },
+        {
+          "path": "docs/reviews/activation/xlsx-offline-delivery/review/CVF-DG-ROUTE-01.json",
+          "sha256": "c9b4a34e0d0bc6e1a6b3ede3ed0558e4a82368ef97f42c76546556f6173d008b"
         }
       ],
       "independenceEvidence": [
@@ -1645,7 +1765,8 @@
         "docs/work_orders/single-container-partial.md",
         "docs/work_orders/cancel-timeout.md",
         "docs/work_orders/identified-row-margin.md",
-        "docs/work_orders/dimension-profile.md"
+        "docs/work_orders/dimension-profile.md",
+        "docs/work_orders/xlsx-offline-delivery.md"
       ],
       "criteria": [
         "A01",
@@ -1661,6 +1782,11 @@
         "D03",
         "D04",
         "D05",
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
         "F01",
         "F02",
         "F03",
@@ -1848,17 +1974,28 @@
             "D04",
             "D05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/xlsx-offline-delivery.md",
+          "sha256": "07faef76ba4f4c07d87c11d6fa937406a621962526652ed73c3576e333340f18",
+          "criteria": [
+            "E01",
+            "E02",
+            "E03",
+            "E04",
+            "E05"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "The pinned normalized source section hash and selected criterion IDs match the packet and current registry. The trusted pre-dispatch control passed the source-bound implementation coverage. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/dimension-profile/independent-review.md",
-        "sha256": "adb0a1fdafaafc865f15decf1776c3dfa40e1521ca7dbdf6e2794a65f8580848"
+        "path": "docs/reviews/activation/xlsx-offline-delivery/independent-review.md",
+        "sha256": "2ace026fb818e946ebdae084a832b646c7475009fe3929cd477f7d7046c2d503"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/dimension-profile/invocation-before.txt",
-        "sha256": "835d230002961e1b998e4cd1e344256eeed2c0ef0a27911ef86cbf2d2b41167e"
+        "path": "docs/reviews/activation/xlsx-offline-delivery/invocation-before.txt",
+        "sha256": "072d78c786d55c81408942d8df3e5fc051d808a1dd0bed3415fb25613faff8b0"
       },
       "invocationEvidence": [
         {
@@ -1912,6 +2049,10 @@
         {
           "path": "docs/reviews/activation/dimension-profile/review/CVF-DG-COV-01.json",
           "sha256": "6c726ad1b13d75898dcb260b68258a7574725cbb587bf8a20a26b43244bd5868"
+        },
+        {
+          "path": "docs/reviews/activation/xlsx-offline-delivery/review/CVF-DG-COV-01.json",
+          "sha256": "573baf17d5b65c8647ac3cc0fa8ff3e6513b7d18af6e4428138f1d69c1da4239"
         }
       ]
     }

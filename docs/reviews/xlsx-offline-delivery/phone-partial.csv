@@ -1,0 +1,4 @@
+﻿"UID","Lo","X_mm","Y_mm","Z_mm","Dai_mm","Rong_mm","Cao_mm","Huong","Khoi_luong_kg","Run_ID","Plan_hash","Loai_container","Tai_cho_phep_kg","Cont_Dai_mm","Cont_Rong_mm","Cont_Cao_mm","SKU","Trang_thai","Ly_do"
+"CT-001-001","LOT-A","0","0","0","500","400","300","XYZ","10.000","PACK-e67b4cb0758043fa93e2f7f8c6fa5bfd","649349db4ecc43daa415008ddc21ba1da49a87e776aa3671c940ea7162cd2f29","20DC","20.000","5867","2330","2350","CARTON","PLACED",""
+"CT-001-002","LOT-A","502","0","0","500","400","300","XYZ","10.000","PACK-e67b4cb0758043fa93e2f7f8c6fa5bfd","649349db4ecc43daa415008ddc21ba1da49a87e776aa3671c940ea7162cd2f29","20DC","20.000","5867","2330","2350","CARTON","PLACED",""
+"CT-001-003","LOT-A","","","","","","","","10.000","PACK-e67b4cb0758043fa93e2f7f8c6fa5bfd","649349db4ecc43daa415008ddc21ba1da49a87e776aa3671c940ea7162cd2f29","20DC","20.000","5867","2330","2350","CARTON","UNPLACED","UNKNOWN"

@@ -1,0 +1,50 @@
+[
+  {
+    "viewport": "desktop",
+    "case": "full",
+    "uids": 5,
+    "placed": 5,
+    "unplaced": 0,
+    "run": "PACK-949e81e9a32d4c2890c3e5d0abdd6545"
+  },
+  {
+    "viewport": "desktop",
+    "case": "partial",
+    "uids": 3,
+    "placed": 2,
+    "unplaced": 1,
+    "run": "PACK-e67b4cb0758043fa93e2f7f8c6fa5bfd"
+  },
+  {
+    "viewport": "desktop",
+    "case": "live",
+    "uids": 1,
+    "placed": 1,
+    "unplaced": 0,
+    "run": "PACK-56810c4d36a44752823bb690a514de20"
+  },
+  {
+    "viewport": "phone",
+    "case": "full",
+    "uids": 5,
+    "placed": 5,
+    "unplaced": 0,
+    "run": "PACK-949e81e9a32d4c2890c3e5d0abdd6545"
+  },
+  {
+    "viewport": "phone",
+    "case": "partial",
+    "uids": 3,
+    "placed": 2,
+    "unplaced": 1,
+    "run": "PACK-e67b4cb0758043fa93e2f7f8c6fa5bfd"
+  },
+  {
+    "viewport": "phone",
+    "case": "live",
+    "uids": 1,
+    "placed": 1,
+    "unplaced": 0,
+    "run": "PACK-ae63a610dfca4b8ebf3c212e486ed0f0"
+  }
+]

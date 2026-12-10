@@ -14,9 +14,9 @@
     "FREEZE"
   ],
   "activeHandoff": "CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md",
-  "nextAllowedMove": "Complete final checks and closure for the reviewed per-line dimension profile action; continue remaining MVP scope separately.",
+  "nextAllowedMove": "Close reviewed XLSX/offline action, then admit the bounded measurement, atomic input and cargo successor.",
   "parkedOperatorCheckpoint": null,
-  "activeRole": "ORCHESTRATOR",
+  "activeRole": "REVIEWER",
   "roleRoute": "SINGLE_AGENT_MULTI_ROLE_ALLOWED",
-  "updatedAt": "2026-12-10"
+  "updatedAt": "2026-12-11"
 }

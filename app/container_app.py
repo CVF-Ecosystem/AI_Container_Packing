@@ -18,6 +18,7 @@ import cargo_manifest
 import cargo_csv
 import cargo_xlsx
 import row_margin
+import plan_xlsx
 from solve_lifecycle import SolveConflict, SolveRegistry, WORKER_LIMIT_S, canceled_outcome
 
 
@@ -350,12 +351,16 @@ def validate_published_result(ticket, job, result):
         return
     bundle = result["bundle"]
     run, plan = bundle["run"], bundle["plan"]
+    if (run["run_state"] != result["run_state"] or canonical(bundle["job"]) != canonical(job)):
+        raise ValueError("Kết quả không khớp lần chạy và Job đang tính.")
+    validate_result_snapshot(job, run, plan, ticket.run_id)
+
+
+def validate_result_snapshot(job, run, plan, run_id):
     job_ref = {key: job[key] for key in ("job_id", "job_revision", "job_hash")}
-    if (run["run_id"] != ticket.run_id or run["job_ref"] != job_ref
-            or run["run_state"] != result["run_state"]
+    if (run["run_id"] != run_id or run["job_ref"] != job_ref
             or run["run_state"] not in ("COMPLETED", "TIMEOUT")
-            or plan["source"] != dict(job_ref, run_id=ticket.run_id)
-            or canonical(bundle["job"]) != canonical(job)):
+            or plan["source"] != dict(job_ref, run_id=run_id)):
         raise ValueError("Kết quả không khớp lần chạy và Job đang tính.")
     if (plan["evidence_kind"] != "SOLVER_OUTPUT" or plan["plan_hash"] != checks.digest(plan, "Plan")
             or plan["plan_validation"] != "VALIDATED_DECLARED_CHECKS"
@@ -430,7 +435,7 @@ class Handler(BaseHTTPRequestHandler):
             self.send(PRESETS)
         elif self.path == "/job":
             self.send(FIXTURE)
-        elif re.fullmatch(r"/(?:view|snapshot)/[0-9a-f]{64}", self.path):
+        elif re.fullmatch(r"/(?:view|snapshot|plan-xlsx)/[0-9a-f]{64}", self.path):
             path = STORE / (self.path.split("/")[-1] + ".json")
             if not path.is_file():
                 return self.send({"error": "Không tìm thấy lần chạy."}, status=404)
@@ -442,9 +447,19 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send({"error": "Stored snapshot integrity check failed."}, status=409)
             if self.path.startswith("/snapshot/"):
                 return self.send(canonical(bundle))
+            projection = row_margin.build_projection(bundle.get("job"), bundle.get("run"), bundle.get("plan"), checks.digest)
+            if self.path.startswith("/plan-xlsx/"):
+                try:
+                    job, run, plan = (bundle[key] for key in ("job", "run", "plan"))
+                    if job["job_hash"] != checks.digest(job, "Job"):
+                        raise ValueError("Job hash mismatch")
+                    validate_result_snapshot(job, run, plan, run["run_id"])
+                    workbook = plan_xlsx.export_plan(bundle, projection)
+                except (KeyError, TypeError, ValueError, ArithmeticError, AssertionError):
+                    return self.send({"error": "Không thể tạo báo cáo Excel từ phương án đã lưu này."}, status=409)
+                return self.send(workbook, plan_xlsx.MIME, filename=f"phuong-an-{path.stem[:16]}.xlsx")
             page = VIEWER.read_text(encoding="utf-8")
             margin_marker = '<script id="row-margin-data" type="application/json">'
-            projection = row_margin.build_projection(bundle.get("job"), bundle.get("run"), bundle.get("plan"), checks.digest)
             page = page.replace(margin_marker + "{}</script>",
                                 margin_marker + canonical(projection).decode().replace("<", "\\u003c") + "</script>", 1)
             marker = '<script id="source" type="application/json">'

@@ -1,0 +1,41 @@
+{
+  "action": {
+    "packet": "docs/work_orders/xlsx-offline-delivery.md",
+    "sha256": "07faef76ba4f4c07d87c11d6fa937406a621962526652ed73c3576e333340f18",
+    "criteria": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+    ]
+  },
+  "controlId": "SUPPLEMENTAL_ASSESSMENT",
+  "purpose": "INDEPENDENCE",
+  "reviewer": "Sol, independent Local REVIEWER",
+  "authority": "Operator request for the bounded XLSX result export and offline Windows delivery, as recorded in the active handoff, and the pinned Core profile 1.4.0 review contract",
+  "decision": "ACCEPTED",
+  "rationale": "The named action uses existing local application, frozen Job and Plan data, reviewed solver, standard browser facilities and pinned Core tooling. It needs no supplemental pack or network dependency.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/activation/xlsx-offline-delivery/invocation-before.txt",
+      "sha256": "072d78c786d55c81408942d8df3e5fc051d808a1dd0bed3415fb25613faff8b0"
+    },
+    "stdout": {
+      "path": "docs/reviews/activation/xlsx-offline-delivery/before-stdout.json",
+      "sha256": "695b37ff66c523b92d54f56e7335f509e609bc15e85c1583674af3e781b46550"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/activation/xlsx-offline-delivery/before/pre-dispatch.json",
+      "sha256": "941ecd8f50cad2891d2a6cca8909c287ee5c6d5710e88e320f9d50d7145f5083"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/activation/xlsx-offline-delivery/previous-dimension-profile-receipt.json",
+      "sha256": "6b00ab0132fb10de43506b7ca265832b1b43bdcbecfc4ad701f4e62f11bea8ec"
+    },
+    "criteria": {
+      "path": "docs/specs/xlsx-offline-delivery-criteria.md",
+      "sha256": "4500544942d71e3c4b3b65afb12e679a9016ec9a540ffeff674bf0a3f6f9d15a"
+    }
+  }
+}

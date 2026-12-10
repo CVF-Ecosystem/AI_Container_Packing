@@ -55,6 +55,28 @@
       "dependencies": [
         "m1-local-packing"
       ]
+    },
+    {
+      "id": "m2-plan-xlsx-export",
+      "name": "Plan review XLSX export",
+      "path": "app/plan_xlsx.py",
+      "status": "PARTIAL",
+      "description": "Exports a source-bound per-UID review workbook; observations are separate from the immutable source and field validation remains open.",
+      "evidence": "docs/reviews/xlsx-offline-delivery/independent-review.md",
+      "dependencies": [
+        "m1-local-packing"
+      ]
+    },
+    {
+      "id": "m2-windows-portable",
+      "name": "Windows portable bootstrap",
+      "path": "packaging/start_windows_portable.py",
+      "status": "PARTIAL",
+      "description": "Prepares the pinned solver offline from a bundled runtime; validation is limited to the tested Windows host.",
+      "evidence": "docs/reviews/xlsx-offline-delivery/independent-review.md",
+      "dependencies": [
+        "m1-local-packing"
+      ]
     }
   ]
 }

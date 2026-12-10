@@ -1,0 +1,97 @@
+{
+  "windows": "Windows-11-10.0.26300-SP0",
+  "architecture": "AMD64",
+  "path": "C:\\WINDOWS\\System32",
+  "zip_sha256": "80861800b7f354a7a70528a46c672ef77edad55470a63a860e8709236a41eb3b",
+  "manifest_files": 656,
+  "extract": ".cvf\\runtime\\windows-packaging\\Kiểm tra sạch 2faf96",
+  "pristine": {
+    "startup_s": 1.438,
+    "url": "http://127.0.0.1:64816/",
+    "launcher_pid": 5668,
+    "python_version": "3.13.12",
+    "executable": ".cvf\\runtime\\m1-native\\venv\\Scripts\\python.exe",
+    "base": "runtime\\python",
+    "solver": ".cvf\\runtime\\m1-native\\venv\\Lib\\site-packages\\packingsolver\\__init__.py",
+    "invalid_host_status": 403,
+    "invalid_origin_status": 403,
+    "stopped_by_ctrl_c": true,
+    "launcher_exit": 255,
+    "port_closed_after_stop": true
+  },
+  "guarded": {
+    "startup_s": 1.803,
+    "url": "http://127.0.0.1:54685/",
+    "launcher_pid": 28204,
+    "solve_s": 1.25,
+    "snapshot_sha256": "91fe1695222bcefb5467b3647613d97337c7d4254cf7065f0c455f1a59cf07d6",
+    "run_state": "COMPLETED",
+    "stopped_by_ctrl_c": true,
+    "launcher_exit": 255,
+    "port_closed_after_stop": true,
+    "socket_audit": [
+      [
+        27196,
+        "python",
+        "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\windows-packaging\\Kiểm tra sạch 2faf96\\Giới hạn mạng\\runtime\\python\\python.exe"
+      ],
+      [
+        26024,
+        "python",
+        "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\windows-packaging\\Kiểm tra sạch 2faf96\\Giới hạn mạng\\.cvf\\runtime\\m1-native\\venv\\Scripts\\python.exe"
+      ],
+      [
+        26024,
+        "socket.bind",
+        "127.0.0.1",
+        true
+      ],
+      [
+        28392,
+        "python",
+        "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\windows-packaging\\Kiểm tra sạch 2faf96\\Giới hạn mạng\\.cvf\\runtime\\m1-native\\venv\\Scripts\\python.exe"
+      ],
+      [
+        28392,
+        "socket.getaddrinfo",
+        "203.0.113.1",
+        false
+      ],
+      [
+        7560,
+        "python",
+        "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\windows-packaging\\Kiểm tra sạch 2faf96\\Giới hạn mạng\\.cvf\\runtime\\m1-native\\venv\\Scripts\\python.exe"
+      ],
+      [
+        28628,
+        "python",
+        "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\windows-packaging\\Kiểm tra sạch 2faf96\\Giới hạn mạng\\runtime\\python\\python.exe"
+      ],
+      [
+        26200,
+        "python",
+        "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\windows-packaging\\Kiểm tra sạch 2faf96\\Giới hạn mạng\\.cvf\\runtime\\m1-native\\venv\\Scripts\\python.exe"
+      ],
+      [
+        26200,
+        "socket.bind",
+        "127.0.0.1",
+        true
+      ]
+    ]
+  },
+  "restarted": {
+    "startup_s": 1.332,
+    "url": "http://127.0.0.1:54699/",
+    "launcher_pid": 13744,
+    "persisted_snapshot": true,
+    "stopped_by_ctrl_c": true,
+    "launcher_exit": 255,
+    "port_closed_after_stop": true
+  },
+  "tampered_wheel": {
+    "exit_code": 1,
+    "never_started": true
+  },
+  "scope": "Same Windows host; isolated fresh extraction, minimal PATH, Python socket audit only. No VM, NIC or firewall changes; native Winsock is outside the audit."
+}

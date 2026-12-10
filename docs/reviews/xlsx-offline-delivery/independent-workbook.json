@@ -1,0 +1,58 @@
+{
+  "desktop-full": {
+    "uids": 5,
+    "placed": 5,
+    "unplaced": 0,
+    "run": "PACK-949e81e9a32d4c2890c3e5d0abdd6545",
+    "xlsx_sha256": "c73c6efdd999cad4e85e6afd8f57f5cf0302beb0126da23ffcf07f6827aa4a91"
+  },
+  "desktop-partial": {
+    "uids": 3,
+    "placed": 2,
+    "unplaced": 1,
+    "run": "PACK-e67b4cb0758043fa93e2f7f8c6fa5bfd",
+    "xlsx_sha256": "f2ecb389e70732e50669a6b3b8a57285c88c89c10ab37c1e5b13c3594e282b01"
+  },
+  "desktop-live": {
+    "uids": 1,
+    "placed": 1,
+    "unplaced": 0,
+    "run": "PACK-56810c4d36a44752823bb690a514de20",
+    "xlsx_sha256": "ce46309f6f78c567e2351735476a04f80ecb2e0b35f9288b0ec96db921068b1d"
+  },
+  "desktop-representative": {
+    "uids": 10,
+    "placed": 10,
+    "unplaced": 0,
+    "run": "PACK-e1f58241287d40c19ab0c3db2e0c52f6",
+    "xlsx_sha256": "b6dda0b14801b7f5d91d80b9aec716f202c6cbf92cd342578fab6ef5b529e8f7"
+  },
+  "phone-full": {
+    "uids": 5,
+    "placed": 5,
+    "unplaced": 0,
+    "run": "PACK-949e81e9a32d4c2890c3e5d0abdd6545",
+    "xlsx_sha256": "189245b69f07e5f8500d637441bbcba3169983eaab9559676a949f168fa84037"
+  },
+  "phone-partial": {
+    "uids": 3,
+    "placed": 2,
+    "unplaced": 1,
+    "run": "PACK-e67b4cb0758043fa93e2f7f8c6fa5bfd",
+    "xlsx_sha256": "861276f041165ffcacec8c1830589b01fbf1e838bfae989bbeba8f497140d281"
+  },
+  "phone-live": {
+    "uids": 1,
+    "placed": 1,
+    "unplaced": 0,
+    "run": "PACK-ae63a610dfca4b8ebf3c212e486ed0f0",
+    "xlsx_sha256": "175d160680df26650d16813667cba1aa7d7166cf47d31f4586734c13ac5be726"
+  },
+  "phone-representative": {
+    "uids": 10,
+    "placed": 10,
+    "unplaced": 0,
+    "run": "PACK-d2f4097a2dbd45d5b4139feaeda94f90",
+    "xlsx_sha256": "f5934cf92c63f64a2fd273d47814a3a36210afdaa4113dcee32f895baba311b4"
+  }
+}

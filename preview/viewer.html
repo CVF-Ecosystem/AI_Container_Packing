@@ -20,7 +20,7 @@
 #rowMarginBreakdown dd{margin:0;font-variant-numeric:tabular-nums}
 #rowMarginMembers{padding-left:1.3rem}
 @media(max-width:640px){.capacity-grid{grid-template-columns:1fr}}
-</style></head><body><header class="top"><div class="brand"><span class="logo">◈</span> Container Lab</div><span class="tag" id="dataLabel"></span></header><main class="shell"><div class="crumb">Phương án xếp hàng &nbsp;/&nbsp; Tổng quan</div><div class="heading"><div><h1 id="headingTitle">Phương án xếp hàng</h1><p>Quan sát thứ tự hiển thị và kiểm tra từng kiện trong container.</p></div><div class="head-actions"><button class="btn" id="open">Mở JSON</button><input id="file" type="file" accept=".json,application/json" hidden><button class="btn" id="csv">Xuất CSV</button><button class="btn primary" id="json">Xuất JSON ↓</button></div></div><div id="notice" class="notice" role="status"></div><section class="stats"><div class="stat"><div class="label">Kiện đã xếp</div><strong id="placedTotal"></strong><small id="placedDetail"></small></div><div class="stat"><div class="label">Tổng khối lượng</div><strong id="totalMass"></strong><small id="containerPayload"></small></div><div class="stat"><div id="containerLabel" class="label">Container</div><strong id="containerDimensions" class="dimensions"></strong><small id="containerBasis"></small></div><div class="stat"><div class="label">Kiểm tra phương án</div><strong class="green" id="checkTotal"></strong><small>Trong phạm vi ca thử</small></div></section>
+</style></head><body><header class="top"><div class="brand"><span class="logo">◈</span> Container Lab</div><span class="tag" id="dataLabel"></span></header><main class="shell"><div class="crumb">Phương án xếp hàng &nbsp;/&nbsp; Tổng quan</div><div class="heading"><div><h1 id="headingTitle">Phương án xếp hàng</h1><p>Quan sát thứ tự hiển thị và kiểm tra từng kiện trong container.</p></div><div class="head-actions"><button class="btn" id="open">Mở JSON</button><input id="file" type="file" accept=".json,application/json" hidden><button class="btn" id="csv">Xuất CSV</button><button class="btn" id="planXlsx" hidden>Xuất Excel</button><button class="btn primary" id="json">Xuất JSON ↓</button></div></div><div id="notice" class="notice" role="status"></div><section class="stats"><div class="stat"><div class="label">Kiện đã xếp</div><strong id="placedTotal"></strong><small id="placedDetail"></small></div><div class="stat"><div class="label">Tổng khối lượng</div><strong id="totalMass"></strong><small id="containerPayload"></small></div><div class="stat"><div id="containerLabel" class="label">Container</div><strong id="containerDimensions" class="dimensions"></strong><small id="containerBasis"></small></div><div class="stat"><div class="label">Kiểm tra phương án</div><strong class="green" id="checkTotal"></strong><small>Trong phạm vi ca thử</small></div></section>
 <section id="outsidePanel" class="capacity" hidden aria-labelledby="outsideHeading">
   <h2 id="outsideHeading">Kiện còn ngoài container</h2>
   <ul id="outsideList"></ul>
@@ -349,6 +349,24 @@ function download(name, data, type) {
   anchor.download = name;
   anchor.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+const savedSnapshot = isSavedRun && /^\/view\/([0-9a-f]{64})$/.exec(location.pathname);
+if (savedSnapshot) {
+  const xlsx = $('planXlsx');
+  xlsx.hidden = false;
+  xlsx.onclick = async () => {
+    xlsx.disabled = true;
+    try {
+      const response = await fetch('/plan-xlsx/' + savedSnapshot[1]);
+      if (!response.ok) throw Error('Không tạo được báo cáo Excel từ phương án này.');
+      download(fileName + '-' + savedSnapshot[1].slice(0,8) + '.xlsx', await response.blob());
+    } catch (error) {
+      notify(error.message, true);
+    } finally {
+      xlsx.disabled = false;
+    }
+  };
 }
 
 $('json').onclick = async () => {

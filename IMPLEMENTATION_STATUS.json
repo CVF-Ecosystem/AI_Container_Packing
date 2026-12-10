@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "projectName": "AI_Container_Packing_MVP",
-  "overallStatus": "DIMENSION_PROFILE_REVIEWED",
+  "overallStatus": "XLSX_OFFLINE_DELIVERY_REVIEWED_FINITE",
   "currentPhase": "REVIEW",
   "completedCapabilities": [
     "Reviewed local Job-to-plan workflow for the fixed synthetic five-carton case and its low-payload derivative, with same-machine export and reopen.",
@@ -13,7 +13,8 @@
     "Independent review accepted explicit one-container partial mode for bounded editable manifests, with validated placed/unplaced accounting.",
     "Independent review accepted bounded local worker cancellation and truthful timeout handling, including a verified native timeout candidate in finite cases.",
     "Independent review accepted finite selected-row world-Y margin projection with whole-corridor ambiguity handling.",
-    "Independent review accepted per-line nominal, measured-outer and conservative physical-bulge modes for the bounded editable manifest."
+    "Independent review accepted per-line nominal, measured-outer and conservative physical-bulge modes for the bounded editable manifest.",
+    "Independent review accepted source-bound per-UID XLSX export and a local Windows x64 package on finite same-host synthetic cases."
   ],
   "activeWorkOrders": [
     "docs/work_orders/m1-local-integration.md",
@@ -25,7 +26,8 @@
     "docs/work_orders/single-container-partial.md",
     "docs/work_orders/cancel-timeout.md",
     "docs/work_orders/identified-row-margin.md",
-    "docs/work_orders/dimension-profile.md"
+    "docs/work_orders/dimension-profile.md",
+    "docs/work_orders/xlsx-offline-delivery.md"
   ],
   "knownLimitations": [
     "The integration review accepts I01–I06 only for the finite synthetic cases; work-order closure and full M1 remain open.",
@@ -38,7 +40,8 @@
     "Single-container partial packing has independent finite review; final action closure remains pending. No global optimality or multi-container claim.",
     "Cancel/timeout has independent finite review; final action closure remains pending.",
     "Identified row margin has independent finite review; final action closure remains pending. It is not a fit guarantee.",
-    "Per-line dimension profile has independent finite review; final action closure remains pending. Editable virtual reserves are not supported and remain zero."
+    "Per-line dimension profile has independent finite review; final action closure remains pending. Editable virtual reserves are not supported and remain zero.",
+    "A17 observation selection, A21 shared CAS, mixed required partial and editable XY reserve remain open; target second machine and field pilot not verified."
   ],
   "evidence": [
     "docs/reviews/activation/independent-review.md",
@@ -136,7 +139,12 @@
     "docs/reviews/dimension-profile/phone-conservative.png",
     "docs/reviews/dimension-profile/independent-review.md",
     "docs/reviews/dimension-profile/check_profiles.py",
-    "docs/reviews/dimension-profile/check_job_upload.py"
+    "docs/reviews/dimension-profile/check_job_upload.py",
+    "docs/reviews/activation/xlsx-offline-delivery/independent-review.md",
+    "docs/reviews/xlsx-offline-delivery/independent-review.md",
+    "docs/reviews/xlsx-offline-delivery/acceptance-matrix.md",
+    "docs/reviews/windows-offline/representative-results.json",
+    "docs/reviews/windows-offline/portable-results.json"
   ],
-  "updatedAt": "2026-12-10"
+  "updatedAt": "2026-12-11"
 }

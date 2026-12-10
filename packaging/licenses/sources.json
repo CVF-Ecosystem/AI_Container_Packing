@@ -1,0 +1,162 @@
+[
+  {
+    "file": "columngenerationsolver.txt",
+    "source": "https://raw.githubusercontent.com/fontanf/columngenerationsolver/c7073b643271623b52dfc8af7c91b47f2ab16b1a/LICENSE",
+    "sha256": "abf1bbdbb511f88c59937a2201dc474f058c22646b4a6a7897a10ce097d19be7"
+  },
+  {
+    "file": "expat.txt",
+    "source": "https://raw.githubusercontent.com/libexpat/libexpat/R_2_7_3/expat/COPYING",
+    "sha256": "31b15de82aa19a845156169a17a5488bf597e561b2c318d159ed583139b25e87"
+  },
+  {
+    "file": "highs-amd.txt",
+    "source": "https://raw.githubusercontent.com/ERGO-Code/HiGHS/v1.13.1/extern/amd/License.txt",
+    "sha256": "e50fdd9a587f4860ce1d503b94576bfff47bccc421f758d1bdc8706c8cd36108"
+  },
+  {
+    "file": "highs-boost.txt",
+    "source": "https://raw.githubusercontent.com/ERGO-Code/HiGHS/v1.13.1/extern/LICENCE_1_0.txt",
+    "sha256": "8d8291caf1cee26d23acf3eb67c9f9a2d58f1c681b16a4fbe8cbfb9e3c0b5a9b"
+  },
+  {
+    "file": "highs-filereaderlp.txt",
+    "source": "https://raw.githubusercontent.com/ERGO-Code/HiGHS/v1.13.1/highs/io/filereaderlp/LICENSE",
+    "sha256": "4374bb8064e5302f5ac6b82fd3e153a36670f04d0a6ee1bc55b3dc3faee923cc"
+  },
+  {
+    "file": "highs-metis.txt",
+    "source": "https://raw.githubusercontent.com/ERGO-Code/HiGHS/v1.13.1/extern/metis/LICENSE.txt",
+    "sha256": "64ab947d7b289ad76e935adff51b31e4ac160df7dfad24480dbaa452e39bbe79"
+  },
+  {
+    "file": "highs-pdqsort.txt",
+    "source": "https://raw.githubusercontent.com/ERGO-Code/HiGHS/v1.13.1/extern/pdqsort/license.txt",
+    "sha256": "323fc18e35fcf058d69d684022ef844f206cb8fefb2bac1298fa1767e0b9ae38"
+  },
+  {
+    "file": "highs-rcm.txt",
+    "source": "https://raw.githubusercontent.com/ERGO-Code/HiGHS/v1.13.1/extern/rcm/LICENSE",
+    "sha256": "0d706fbfd83795f271c730a679ce8a84c2f922aade7d9fe0af518e7e6b5de3e5"
+  },
+  {
+    "file": "highs-zstr.txt",
+    "source": "https://raw.githubusercontent.com/ERGO-Code/HiGHS/v1.13.1/extern/zstr/LICENSE",
+    "sha256": "bd61d5fb15992f4c188a0f96dd836b20d449cd080b4e949ab89f9eda3f61c59a"
+  },
+  {
+    "file": "highs.txt",
+    "source": "https://raw.githubusercontent.com/ERGO-Code/HiGHS/v1.13.1/LICENSE.txt",
+    "sha256": "795e6090936bcf2e1a0bfb339053de0c5bb6f3102035ead0ecc0ed4a7c41f1b7"
+  },
+  {
+    "file": "knapsacksolver.txt",
+    "source": "https://raw.githubusercontent.com/fontanf/knapsacksolver/af3ed6894fe7235735ce98b69fc34dcebfbf6f23/LICENSE",
+    "sha256": "36922e2ab7db4c604e59c45fc642359285bdfe9745ad808ef3cb966fc5436e65"
+  },
+  {
+    "file": "localsearchsolver.txt",
+    "source": "https://raw.githubusercontent.com/fontanf/localsearchsolver/237395a1fb7b5e1e586a1d3bcb22a38ec958616f/LICENSE",
+    "sha256": "abf1bbdbb511f88c59937a2201dc474f058c22646b4a6a7897a10ce097d19be7"
+  },
+  {
+    "file": "mathoptsolverscmake.txt",
+    "source": "https://raw.githubusercontent.com/fontanf/mathoptsolverscmake/2654c5ee7e8f136fd5d196ada1917189729e33a1/LICENSE",
+    "sha256": "40ad2dafd76525591bdedbd52bab67457c1c59c13145a15361652da3412efb53"
+  },
+  {
+    "file": "multiplechoicesubsetsumsolver.txt",
+    "source": "https://raw.githubusercontent.com/fontanf/multiplechoicesubsetsumsolver/68a23a3c66aeb935d31d0b67d2947f95b67628a8/LICENSE",
+    "sha256": "36922e2ab7db4c604e59c45fc642359285bdfe9745ad808ef3cb966fc5436e65"
+  },
+  {
+    "file": "nanobind.txt",
+    "source": "https://raw.githubusercontent.com/wjakob/nanobind/v3.1.0/LICENSE",
+    "sha256": "f305091a4e57805870b217a28ea4b1f16610eece8457d2370f822a9696b75836"
+  },
+  {
+    "file": "nlohmann-bsd.txt",
+    "source": "https://raw.githubusercontent.com/nlohmann/json/v3.11.3/LICENSES/BSD-3-Clause.txt",
+    "sha256": "5a93d5831e1297ab10fe643e1a631e83be392896da14ee2951285a79012df69d"
+  },
+  {
+    "file": "nlohmann-json.txt",
+    "source": "https://raw.githubusercontent.com/nlohmann/json/v3.11.3/LICENSE.MIT",
+    "sha256": "86b998c792894ccb911a1cb7994f7a9652894e7a094c0b5e45be2f553f45cf14"
+  },
+  {
+    "file": "openssl.txt",
+    "source": "https://raw.githubusercontent.com/openssl/openssl/openssl-3.5.5/LICENSE.txt",
+    "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+  },
+  {
+    "file": "optimizationtools.txt",
+    "source": "https://raw.githubusercontent.com/fontanf/optimizationtools/7e29ad3e2dab11a44887fbcc9382188c5d0ead12/LICENSE",
+    "sha256": "962dd687c882a318b6c543328ac72b217ceab896d21054ea2f0bc7093e53b6c8"
+  },
+  {
+    "file": "python-build-standalone.txt",
+    "source": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20260211/LICENSE",
+    "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+  },
+  {
+    "file": "python-payload-bzip2.txt",
+    "source": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20260211/LICENSE.bzip2.txt",
+    "sha256": "1f38bbc7caacafd65169276d759c0d88c991b753b643ce35d0e45ea1971dd441"
+  },
+  {
+    "file": "python-payload-expat.txt",
+    "source": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20260211/LICENSE.expat.txt",
+    "sha256": "122f2c27000472a201d337b9b31f7eb2b52d091b02857061a8880371612d9534"
+  },
+  {
+    "file": "python-payload-libffi.txt",
+    "source": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20260211/LICENSE.libffi.txt",
+    "sha256": "deaf3a42effb551a5b140fa9afefed183a27f1341c6d1bf430d106a5e6931fc0"
+  },
+  {
+    "file": "python-payload-liblzma.txt",
+    "source": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20260211/LICENSE.liblzma.txt",
+    "sha256": "9a4062de0a2c388a98cf35a35d348b62fa97c838a71c3c28ee1a2d7d0a565b02"
+  },
+  {
+    "file": "python-payload-mpdecimal.txt",
+    "source": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20260211/LICENSE.mpdecimal.txt",
+    "sha256": "669512af7219f58be03a398766d7c9da11a3b3df9d3f05cb74c5ceca25c8da3b"
+  },
+  {
+    "file": "python-payload-openssl-3.txt",
+    "source": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20260211/LICENSE.openssl-3.txt",
+    "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+  },
+  {
+    "file": "python-payload-sqlite.txt",
+    "source": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20260211/LICENSE.sqlite.txt",
+    "sha256": "38bef3d28b24f145ea293bd3b6eb4b20396982abc8303128fb493986ea5bc719"
+  },
+  {
+    "file": "python-payload-zlib.txt",
+    "source": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20260211/LICENSE.zlib.txt",
+    "sha256": "818922b2620f12801a12bf78e399644a30990e66824abd8ca8ec24d451d6f92c"
+  },
+  {
+    "file": "robin-map.txt",
+    "source": "https://raw.githubusercontent.com/Tessil/robin-map/4ec1bf19c6a96125ea22062f38c2cf5b958e448e/LICENSE",
+    "sha256": "11f2c685ba565a31aef1219f63a7a8845602c97bff70016b9e3278dfe51a2ec5"
+  },
+  {
+    "file": "shape.txt",
+    "source": "https://raw.githubusercontent.com/fontanf/shape/841836162e377c46c7d65d216ec8e6e4bbe58e5a/LICENSE",
+    "sha256": "69e3d21106bfc8a3a6cb3a78485116bbf9c7b5d41ea4f88416c98b4b987cf396"
+  },
+  {
+    "file": "subsetsumsolver.txt",
+    "source": "https://raw.githubusercontent.com/fontanf/subsetsumsolver/7c9576ac3f9ba7a34103f95943cef12b2d2945cb/LICENSE",
+    "sha256": "36922e2ab7db4c604e59c45fc642359285bdfe9745ad808ef3cb966fc5436e65"
+  },
+  {
+    "file": "treesearchsolver.txt",
+    "source": "https://raw.githubusercontent.com/fontanf/treesearchsolver/b7254420989dd804144d16b898f323f1d606dda4/LICENSE",
+    "sha256": "abf1bbdbb511f88c59937a2201dc474f058c22646b4a6a7897a10ce097d19be7"
+  }
+]

@@ -52,6 +52,10 @@
     "M2_DIMENSION_PROFILE": {
       "path": "docs/specs/dimension-profile-criteria.md",
       "heading": "## Per-line dimension profile criteria"
+    },
+    "M2_XLSX_OFFLINE_DELIVERY": {
+      "path": "docs/specs/xlsx-offline-delivery-criteria.md",
+      "heading": "## XLSX export and offline delivery acceptance criteria"
     }
   },
   "repairControls": {

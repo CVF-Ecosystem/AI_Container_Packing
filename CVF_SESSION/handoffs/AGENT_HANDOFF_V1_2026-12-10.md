@@ -7,8 +7,8 @@ Status: ACTIVE
 - Project: AI_Container_Packing_MVP
 - Current mode: REVIEW
 - Active phase: REVIEW
-- Active role: ORCHESTRATOR
-- Next allowed move: Complete final checks and closure for the reviewed per-line dimension profile action; continue remaining MVP scope separately.
+- Active role: REVIEWER
+- Next allowed move: Close reviewed XLSX/offline action, then admit the bounded measurement, atomic input and cargo successor.
 - Parked operator checkpoint: none
 
 ## Seven-Step Control Chain
@@ -321,3 +321,25 @@ Dimension profile action prepared at `docs/work_orders/dimension-profile.md`; in
 ## Dimension profile independent review — REVIEW
 
 Sol accepted D01–D05 in [signed review](../../docs/reviews/dimension-profile/independent-review.md). Evidence covers 19 direct profile/native groups, raw Job inspection, CSV/XLSX defaults and desktop/phone UI. Same-snapshot before/after and explicit conservative controls are in `docs/reviews/dimension-profile/`. Final action closure remains open; values are operator-declared, virtual reserves remain zero and no physical safety is claimed.
+
+
+## CVF Agent Declaration — XLSX review export and offline delivery preparation
+
+2026-12-11. AI_Container_Packing_MVP; pinned Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`; phase REVIEW; risk ceiling R2; live evidence YES for governance behavior claims; no parked operator checkpoint. Operator authorized sustained work toward a usable local MVP before asking them to test. On orchestrator authority Terra is SPEC_AUTHOR and WORK_ORDER_AUTHOR then finite browser verification/SESSION_SYNC_STEWARD; Sol is independent REVIEWER. Existing Core-only activation CURRENT_ASSESSED applies to previous bindings, not this action. Prior evidence and repair history must remain intact; no BUILD before new action admission. M3 field pilot is separate.
+
+### Offline MVP delivery independent reviewer declaration
+
+2026-12-11. Sol, independent REVIEWER of the proposed local export and Windows package work order for AI_Container_Packing_MVP. The project uses pinned Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`, risk ceiling R2 and live evidence required YES for governance-behavior claims. This handoff is active with no parked operator checkpoint. The orchestrator owns continuity. My next move is to review exact source, spreadsheet identity and portable-runtime boundaries, then reconcile activation and pinned pre-dispatch before BUILD. Review uses local data without provider or network calls.
+
+### CVF Agent Declaration — MVP delivery
+2026-12-11. AI_Container_Packing_MVP, project-pinned Core ../.Controlled-Vibe-Framework-CVF at 0daaeb87f48f6599177a0a0b7b35ae61cf378623, R2 ceiling, live governance evidence required YES. ORCHESTRATOR routes reviewed dimension profile to a new SPEC/WORK_ORDER for workbook export and offline Windows delivery. Terra prepares admission, acceptance coverage, browser evidence and continuity; Sol implements package; independent Sol reviews. Local implements export after admission and owns release/commit. Active handoff is this file; no parked checkpoint.
+
+XLSX review export and offline Windows delivery action prepared at `docs/work_orders/xlsx-offline-delivery.md`; independent action review and activation pending.
+
+## XLSX and offline BUILD transition — 2026-12-11
+
+The independent admission of `docs/work_orders/xlsx-offline-delivery.md` is recorded in `docs/reviews/activation/xlsx-offline-delivery/independent-review.md` (all seven pre-dispatch controls PASS). IMPLEMENTATION_WORKER implements the admitted two tracks; independent reviewer retains review responsibility. SESSION_SYNC_STEWARD maintains continuity. Actual field pilot and second-machine validation remain separate.
+
+## XLSX and offline REVIEW — 2026-12-11
+
+Independent review `docs/reviews/xlsx-offline-delivery/independent-review.md` accepts E01–E05 for the finite same-host cases and ZIP SHA-256 `80861800b7f354a7a70528a46c672ef77edad55470a63a860e8709236a41eb3b`. Earlier launcher exit-code failure and repair remain recorded. A17, A21, mixed-required partial, separate XY reserve, second-machine validation and field pilot remain open; the A01–A21 matrix records their scope. Next authorized work is the separately admitted successor, not field acceptance.

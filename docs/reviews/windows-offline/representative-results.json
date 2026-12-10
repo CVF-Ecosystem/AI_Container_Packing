@@ -1,0 +1,28 @@
+{
+  "archive_sha256": "80861800b7f354a7a70528a46c672ef77edad55470a63a860e8709236a41eb3b",
+  "extraction": "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\windows-packaging\\Thử cài đặt 5 SKU zty5azbx",
+  "records": [
+    {
+      "viewport": "desktop",
+      "run": "PACK-e1f58241287d40c19ab0c3db2e0c52f6",
+      "job_hash": "c833f2924059759d657f7971ffb379f6190aba3706871600d11f98f80e665224",
+      "plan_hash": "7f4188a73a7596dfc4b14d5c29c2db524821ac29c28c9358c278bbf1d9a0609d",
+      "sku_rows": 5,
+      "units": 10,
+      "solve_seconds": 1.266,
+      "entry_to_export_seconds": 3.687
+    },
+    {
+      "viewport": "phone",
+      "run": "PACK-d2f4097a2dbd45d5b4139feaeda94f90",
+      "job_hash": "c833f2924059759d657f7971ffb379f6190aba3706871600d11f98f80e665224",
+      "plan_hash": "acc2516ab5a24becfeeabee8cc8b053c1cd2fd82b27eacb908a2420bdaa34eaf",
+      "sku_rows": 5,
+      "units": 10,
+      "solve_seconds": 1.344,
+      "entry_to_export_seconds": 3.546
+    }
+  ],
+  "reopen_identical": true,
+  "network_scope": "Browser requests restricted to this loopback origin; OS-wide network isolation not asserted."
+}

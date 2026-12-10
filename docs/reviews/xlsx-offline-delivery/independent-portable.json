@@ -1,0 +1,28 @@
+{
+  "package_sha256": "80861800b7f354a7a70528a46c672ef77edad55470a63a860e8709236a41eb3b",
+  "entries": 657,
+  "hashed_notices": 32,
+  "extracted_path": "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\windows-packaging\\Đối chiếu gói miền Nam m578w7j4",
+  "first_start_with_extraction_seconds": 3.02,
+  "runtime_sha256": "54057b04191dfb4a49ad39885adc4deb5963e7df771c011f9f8380ae0fc8484b",
+  "native_sha256": "9e3162b29701f5db64cce26d293f3e2b9599d89f9c08f4cff8974ae056f7dc0d",
+  "clean_run": "PACK-6ed5a7caf4e34ecd862f3cd2ac5477d0",
+  "placed": 3,
+  "snapshot_sha256": "2dec45052426376c52e94afa8fe14efe853e6494e8966e85452cac62a07f0b0f",
+  "workbook_sha256": "c8886e71a939ac2005293febcac59ebf0f0824d1230b5dc0c074c2edefa84115",
+  "reopened_workbook_sha256": "84850670ad3c294aa2a9082f6829a07fe50cf87c9de88b55c8323ca7e20183a1",
+  "cancel_status": 200,
+  "cancel_run": "PACK-6bac9f6dbee1438eacdb6918683b8589",
+  "native_timeout": {
+    "state": "TIMEOUT",
+    "seconds": 16.516,
+    "run_id": "PACK-c7599e119c974a04802f74e2974b1433",
+    "units": 31,
+    "snapshot": "3063f4ca2b7a4eaa51d1690df9609c4cb4c074663e596dbd9630d870b8e07480"
+  },
+  "invalid_csv_status": 400,
+  "reopen_exact": true,
+  "network_scope": "Reviewer HTTP traffic restricted to a literal 127.0.0.1 server. The separate distribution check records restricted Python socket and browser contexts.",
+  "cancel_worker_stopped": true,
+  "cancel_view_absent": true
+}
