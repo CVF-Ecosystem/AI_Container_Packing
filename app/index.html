@@ -8,6 +8,7 @@
 *{box-sizing:border-box}body{margin:0;background:#edf2ec;color:#163e32;font:16px/1.5 "Segoe UI",sans-serif}main{max-width:1180px;margin:auto;padding:24px}header{background:#153f32;color:white;padding:18px max(24px,calc((100vw - 1132px)/2));font-weight:650}h1{font-size:clamp(26px,4vw,42px);margin:16px 0 4px}p{margin:4px 0 18px;color:#4d6558}.panel{background:white;border:1px solid #c6d7ca;border-radius:12px;padding:20px;margin:16px 0}.row{display:flex;align-items:end;flex-wrap:wrap;gap:12px}label{display:grid;gap:5px;font-weight:600}button,select,#payload,.upload{border:1px solid #95ab9c;background:white;color:#183d30;border-radius:6px;padding:10px 14px;font:inherit}button,select,.upload{cursor:pointer}button:focus-visible,select:focus-visible,#payload:focus-visible,.upload:focus-within{outline:3px solid #c78929}button.primary{background:#176448;color:white;font-weight:bold}.upload{display:inline-flex;font-weight:500}.upload input{position:absolute;width:1px;height:1px;opacity:0}button:disabled{opacity:.55}#payload{width:170px;max-width:100%}#presetInfo{margin:13px 0 0;font-size:14px}#presetInfo span{display:block}#status{font-weight:650;margin-top:12px;white-space:pre-line}iframe{display:block;width:100%;height:1020px;border:0;background:white}[hidden]{display:none!important}@media(max-width:650px){main,.panel{padding:12px}.row>*{max-width:100%}iframe{height:1580px}}
 .cargo{margin-top:16px;padding-top:16px;border-top:1px solid #d9e4db}.cargo-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.cargo h2{margin:0;font-size:19px}.cargo-note{margin:8px 0 12px;font-size:14px}.cargo-row{min-width:0;margin:0 0 10px;padding:10px 12px 12px;border:1px solid #d9e4db;border-radius:8px}.cargo-row legend{padding:0 4px;font-weight:650}.cargo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end;gap:10px}.cargo-grid label{font-size:14px}.cargo-grid input{min-width:0;width:100%;padding:8px;border:1px solid #95ab9c;border-radius:6px;color:#183d30;font:inherit}.cargo-grid input:focus-visible{outline:3px solid #c78929}.cargo-grid [aria-invalid=true],#payload[aria-invalid=true]{border-color:#aa3b25}.removeCargoRow{justify-self:start;font-size:14px;padding:7px 10px}.cargo-actions{margin-top:10px}
 @media(max-width:650px){.cargo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cargo-row{padding:8px}.cargo{margin-top:12px}}
+.csv-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}.csv-actions a{display:inline-flex;border:1px solid #95ab9c;background:white;color:#183d30;border-radius:6px;padding:10px 14px;text-decoration:none}.csv-actions a:focus-visible{outline:3px solid #c78929}.csv-actions a:hover,.csv-actions .upload:hover{background:#edf4ee}#cargoCsvStatus{margin:6px 0 0;font-size:14px;font-weight:600}#cargoCsvStatus:empty{margin:0}#cargoCsvStatus[data-error=true]{color:#993a29}
 </style>
 </head>
 <body>
@@ -35,16 +36,21 @@
       <label class="upload">Mở phương án đã lưu<input id="planFile" type="file" accept=".json"></label>
     </div>
     <p id="presetInfo" hidden><span id="presetGeometry"></span><span>ISO 668:2020, Bảng 3 · Kích thước tối thiểu, chưa đo trên container thực tế. Tên lựa chọn chỉ biểu thị cỡ container.</span></p>
-    <section class="cargo" id="cargoSection" hidden>
+    <section class="cargo" id="cargoSection">
       <div class="cargo-heading">
         <h2>Danh sách carton</h2>
-        <label>Nguồn dữ liệu
+        <label id="cargoModeField" hidden>Nguồn dữ liệu
           <select id="cargoMode">
             <option value="sample">Hàng mẫu · 5 kiện, 54 kg</option>
             <option value="custom">Tự nhập hàng</option>
           </select>
         </label>
       </div>
+      <div class="csv-actions">
+        <a id="cargoCsvTemplate" href="/cargo/template.csv" download>Tải mẫu CSV</a>
+        <label class="upload">Nhập danh sách CSV<input id="cargoCsvFile" type="file" accept=".csv,text/csv" aria-describedby="cargoCsvHelp"></label>
+      </div>
+      <p class="cargo-note" id="cargoCsvHelp">CSV UTF-8 · Kích thước tính bằng mm nguyên, khối lượng và tải đặt lên kiện tính bằng kg. Ô tải đặt lên kiện để trống nếu chưa biết.</p>
       <div id="cargoEditor" hidden>
         <p class="cargo-note" id="cargoMeasureHelp">Nhập kích thước phủ bì từng kiện. Chiều cao giữ thẳng đứng.</p>
         <p class="cargo-note" id="cargoLoadHelp">Nhập 0 nếu cấm đặt kiện khác lên trên. Bỏ trống khi chưa biết tải chịu được. Phương án sẽ thiếu dữ liệu để xác nhận.</p>
@@ -52,6 +58,7 @@
         <div class="cargo-actions"><button id="addCargoRow" type="button">Thêm dòng hàng</button></div>
       </div>
     </section>
+    <p id="cargoCsvStatus" role="status"></p>
     <div id="status" role="status">Chưa tính phương án. Dữ liệu thử nghiệm.</div>
   </section>
   <iframe id="viewer" title="Phương án trong container" hidden></iframe>
@@ -81,12 +88,14 @@ const payload = byId('payload');
 const solve = byId('solve');
 const cargoMode = byId('cargoMode');
 const cargoRows = byId('cargoRows');
+const cargoCsvStatus = byId('cargoCsvStatus');
 const presetKeys = ['20DC', '40DC', '40HC', '45HC'];
 const formatMm = values => values.map(value => value.toLocaleString('vi-VN')).join(' × ');
 
 let presets = {};
 let uploaded = null;
 let generation = 0;
+let pendingCargoCsv = null;
 let viewerObserver;
 
 frame.addEventListener('load', () => {
@@ -105,8 +114,8 @@ function syncInputs() {
   payload.required = Boolean(preset);
   payload.removeAttribute('aria-invalid');
   byId('presetInfo').hidden = !preset;
-  byId('cargoSection').hidden = !preset;
-  byId('cargoEditor').hidden = cargoMode.value !== 'custom';
+  byId('cargoModeField').hidden = !preset;
+  byId('cargoEditor').hidden = !preset || cargoMode.value !== 'custom';
   if (preset) {
     byId('presetGeometry').textContent =
       'Lòng ' + formatMm(preset.interior_mm) + ' mm (dài × rộng × cao) · Cửa ' +
@@ -132,6 +141,11 @@ const presetsReady = (async () => {
 })();
 
 function clearResult(text) {
+  if (pendingCargoCsv) {
+    pendingCargoCsv.abort();
+    pendingCargoCsv = null;
+    setCargoCsvStatus('Đã bỏ qua lượt nhập CSV vì dữ liệu đang dùng đã thay đổi.');
+  }
   generation++;
   frame.hidden = true;
   frame.removeAttribute('src');
@@ -185,7 +199,7 @@ function refreshCargoRows() {
   byId('addCargoRow').disabled = rows.length >= 100;
 }
 
-function appendCargoRow(data = {}) {
+function makeCargoRow(data) {
   const row = byId('cargoRowTemplate').content.firstElementChild.cloneNode(true);
   for (const input of row.querySelectorAll('input')) input.value = data[input.dataset.field] ?? '';
   row.querySelector('.removeCargoRow').onclick = () => {
@@ -194,16 +208,78 @@ function appendCargoRow(data = {}) {
     refreshCargoRows();
     clearResult('Đã đổi danh sách hàng. Cần tính phương án mới.');
   };
+  return row;
+}
+
+function appendCargoRow(data = {}) {
+  const row = makeCargoRow(data);
   cargoRows.append(row);
   refreshCargoRows();
   return row;
 }
 
 function restoreCargo(rows) {
-  cargoRows.replaceChildren();
-  cargoMode.value = Array.isArray(rows) ? 'custom' : 'sample';
-  if (Array.isArray(rows)) for (const row of rows) appendCargoRow(row);
+  const isCustom = Array.isArray(rows);
+  const rowElements = isCustom ? rows.map(makeCargoRow) : [];
+  cargoRows.replaceChildren(...rowElements);
+  cargoMode.value = isCustom ? 'custom' : 'sample';
+  refreshCargoRows();
 }
+
+function setCargoCsvStatus(text, error = false) {
+  cargoCsvStatus.textContent = text;
+  cargoCsvStatus.dataset.error = String(error);
+}
+
+byId('cargoCsvFile').onchange = async event => {
+  const input = event.target;
+  const file = input.files[0];
+  input.value = '';
+  if (!file) return;
+  pendingCargoCsv?.abort();
+  pendingCargoCsv = null;
+  const interrupted = solve.disabled && Boolean(select.value);
+  const id = ++generation;
+  await presetsReady;
+  if (id !== generation) return;
+  syncInputs();
+  if (interrupted && frame.hidden) statusBox.textContent = 'Đã bỏ qua kết quả đang chờ để nhập tệp CSV.';
+  if (!presets[select.value]) {
+    setCargoCsvStatus('Chọn loại container 20DC, 40DC, 40HC hoặc 45HC để nhập danh sách CSV.', true);
+    return;
+  }
+  if (!file.size || file.size > 200000) {
+    setCargoCsvStatus('Chọn tệp CSV có dữ liệu và không vượt quá 200 KB. Danh sách hiện tại được giữ nguyên.', true);
+    return;
+  }
+  const request = new AbortController();
+  pendingCargoCsv = request;
+  setCargoCsvStatus('Đang kiểm tra tệp CSV…');
+  try {
+    const response = await fetch('/cargo/import-csv', {
+      method: 'POST',
+      headers: {'Content-Type': 'text/csv'},
+      body: file,
+      signal: request.signal
+    });
+    const result = await response.json();
+    if (pendingCargoCsv !== request || id !== generation) return;
+    if (!response.ok) throw Error(result.error || 'Không đọc được tệp CSV.');
+    if (!Array.isArray(result.rows) || !result.rows.length) throw Error('Tệp CSV không có dòng hàng hợp lệ.');
+    restoreCargo(result.rows);
+    pendingCargoCsv = null;
+    dropUploaded();
+    clearResult('Đã đổi danh sách hàng. Cần tính phương án mới.');
+    const units = result.rows.reduce((total, row) => total + row.quantity, 0);
+    setCargoCsvStatus('Đã nhập ' + result.rows.length + ' dòng · ' + units + ' kiện.');
+  } catch (error) {
+    if (pendingCargoCsv === request && id === generation) {
+      setCargoCsvStatus(error.message + ' Danh sách và phương án hiện tại được giữ nguyên.', true);
+    }
+  } finally {
+    if (pendingCargoCsv === request) pendingCargoCsv = null;
+  }
+};
 
 function importedCargoRows(job) {
   if (!Array.isArray(job.cargo_types) || !Array.isArray(job.cargo_units) ||

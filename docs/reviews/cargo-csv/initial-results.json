@@ -1,0 +1,20 @@
+[
+  {
+    "viewport": "desktop",
+    "run_id": "PACK-6a8db17ededf41f0b1fd95018bc443ce",
+    "job_hash": "c40995170cd31e9935b7662e558ad9ffb2cb4179047006ab12518d21e9afcdaf",
+    "plan_hash": "3478160966d153ac4b780d7d41495bc486b9ac4b6aa50cf81e04f9d74098c30e",
+    "json_sha256": "599c23e4b189907b1528992b1e96f181567239d3a5e318cfc97c94c63d27370d",
+    "invalid_cases": 14,
+    "passed": true
+  },
+  {
+    "viewport": "phone",
+    "run_id": "PACK-90cc834311d6495d869ff59da3a83eb7",
+    "job_hash": "c40995170cd31e9935b7662e558ad9ffb2cb4179047006ab12518d21e9afcdaf",
+    "plan_hash": "849635e57d159addbf2cc6dda192a985ac912e52d0c42472bfe293962b13bdb5",
+    "json_sha256": "96e3b708eed60c20824158ef8fbb533b82c6604f57b9e96c5200f08edd082586",
+    "invalid_cases": 14,
+    "passed": true
+  }
+]

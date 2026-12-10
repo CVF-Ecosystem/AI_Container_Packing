@@ -1,23 +1,26 @@
 {
   "schemaVersion": "1.0",
   "projectName": "AI_Container_Packing_MVP",
-  "overallStatus": "EDITABLE_CARGO_TECHNICALLY_REVIEWED",
+  "overallStatus": "CARGO_CSV_REVIEWED",
   "currentPhase": "REVIEW",
   "completedCapabilities": [
     "Reviewed local Job-to-plan workflow for the fixed synthetic five-carton case and its low-payload derivative, with same-machine export and reopen.",
     "Independently reviewed one-container packing for four ISO presets with declared payload and the supported five cartons.",
-    "Independent technical review accepted the bounded editable manifest of 1–100 units using XYZ in one ISO preset with explicit payload."
+    "Independent technical review accepted the bounded editable manifest of 1–100 units using XYZ in one ISO preset with explicit payload.",
+    "Independent review accepted local UTF-8 cargo CSV template and atomic import for the bounded editable one-container workflow."
   ],
   "activeWorkOrders": [
     "docs/work_orders/m1-local-integration.md",
     "docs/work_orders/iso-presets.md",
-    "docs/work_orders/editable-cargo.md"
+    "docs/work_orders/editable-cargo.md",
+    "docs/work_orders/cargo-csv.md"
   ],
   "knownLimitations": [
     "The integration review accepts I01–I06 only for the finite synthetic cases; work-order closure and full M1 remain open.",
     "Editable manifest technical review accepted bounded cases; the milestone authority registry records the verified repair history. Only XYZ upright, four presets and one bin are supported.",
     "Reopening an exported JSON requires the corresponding locally retained run snapshot on the same machine.",
-    "Presentation order does not verify loading paths, real carton strength or transport safety; timeout with incumbent, representative workload and field acceptance are not verified."
+    "Presentation order does not verify loading paths, real carton strength or transport safety; timeout with incumbent, representative workload and field acceptance are not verified.",
+    "Cargo import supports the documented UTF-8 CSV schema only; XLSX and general CSV mapping are not implemented."
   ],
   "evidence": [
     "docs/reviews/activation/independent-review.md",
@@ -47,7 +50,14 @@
     "docs/reviews/editable-cargo/desktop-after.png",
     "docs/reviews/editable-cargo/phone-before.png",
     "docs/reviews/editable-cargo/phone-after.png",
-    "docs/reviews/editable-cargo/independent-review.md"
+    "docs/reviews/editable-cargo/independent-review.md",
+    "docs/reviews/cargo-csv/independent-review.md",
+    "docs/reviews/cargo-csv/results.json",
+    "docs/reviews/cargo-csv/check_flow.py",
+    "docs/reviews/cargo-csv/desktop-before.png",
+    "docs/reviews/cargo-csv/desktop-after.png",
+    "docs/reviews/cargo-csv/phone-before.png",
+    "docs/reviews/cargo-csv/phone-after.png"
   ],
   "updatedAt": "2026-12-10"
 }

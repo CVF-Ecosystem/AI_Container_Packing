@@ -8,7 +8,7 @@ Status: ACTIVE
 - Current mode: REVIEW
 - Active phase: REVIEW
 - Active role: ORCHESTRATOR
-- Next allowed move: Use the verified editable manifest workflow as the baseline for the remaining MVP work.
+- Next allowed move: Complete final checks and closure for the reviewed cargo CSV action; continue remaining MVP scope separately.
 - Parked operator checkpoint: none
 
 ## Seven-Step Control Chain
@@ -152,3 +152,24 @@ The bounded editable manifest now has desktop and phone Edge evidence, including
 ## Editable cargo independent technical review — REVIEW
 
 Sol accepted M01–M06 for the bounded implementation: [signed review](../../docs/reviews/editable-cargo/independent-review.md). Original failed attempts, diagnostic comparison and later E2E results remain in [causal observations](../../docs/reviews/editable-cargo/causal-observations.md). The milestone authority registry preserves the initial failure, first repair and verified full-flow recovery under M06. Full M1 and real equipment/field safety remain open.
+
+
+## CVF Agent Declaration — cargo CSV preparation
+
+2026-12-10. AI_Container_Packing_MVP; pinned Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`; risk ceiling R2; live evidence YES for governance behavior claims. Active handoff is this file; no parked operator checkpoint. On orchestrator authority Terra acts as SPEC_AUTHOR, WORK_ORDER_AUTHOR and later finite interface verification worker for the requested UTF-8 cargo CSV import and template action; Sol is the independent reviewer. Prior editable-cargo evidence, failed-attempt history and repairControls remain preserved. No implementation before action-specific review and activation.
+
+Cargo CSV action is prepared at `docs/work_orders/cargo-csv.md`; independent review and activation remain pending.
+
+### Cargo CSV independent reviewer declaration
+
+2026-12-10. Sol, independent REVIEWER in WORK_ORDER for AI_Container_Packing_MVP. Pinned Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`. Risk ceiling R2. Live evidence required YES for governance-behavior claims. This is the active handoff with no parked operator checkpoint. The orchestrator remains continuity owner. Next review move is to assess the exact CSV import and template packet, its source criteria and pre-dispatch evidence, then reconcile action-specific activation before BUILD.
+
+
+## Cargo CSV — BUILD
+
+2026-12-10. The exact action was independently admitted with all seven pre-dispatch controls passing: `docs/reviews/activation/cargo-csv/independent-review.md`. The orchestrator assigns Terra SESSION_SYNC_STEWARD and browser E2E verification worker; implementation is separately assigned and independent result review remains pending. Earlier failure history and repairControls are retained.
+
+
+## Cargo CSV independent technical review — REVIEW
+
+Sol accepted F01–F06 for finite UTF-8 CSV template/import in [signed review](../../docs/reviews/cargo-csv/independent-review.md). The evidence covers comma/semicolon, quoting, malformed files, transactional form state, blank strength, fresh solve, same-installation reopen and desktop/phone Edge. The old editable-manifest screenshots provide the pre-CSV baseline; the CSV before/after images show the new workflow before and after import/solve. This action remains in REVIEW pending final closure checks. XLSX, general mappings and field acceptance remain open.

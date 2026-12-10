@@ -24,6 +24,10 @@
     "M1_EDITABLE_CARGO": {
       "path": "docs/specs/editable-cargo-criteria.md",
       "heading": "## Editable cargo acceptance criteria"
+    },
+    "M2_CARGO_CSV": {
+      "path": "docs/specs/cargo-csv-criteria.md",
+      "heading": "## Cargo CSV acceptance criteria"
     }
   },
   "repairControls": {

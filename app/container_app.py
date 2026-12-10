@@ -14,6 +14,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 import cargo_manifest
+import cargo_csv
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -190,12 +191,14 @@ def snapshot(bundle):
 
 
 class Handler(BaseHTTPRequestHandler):
-    def send(self, data, mime="application/json", status=200):
+    def send(self, data, mime="application/json", status=200, filename=None):
         if not isinstance(data, bytes):
             data = json.dumps(data, ensure_ascii=False).encode()
         self.send_response(status)
         self.send_header("Content-Type", mime + "; charset=utf-8")
         self.send_header("Cache-Control", "no-store")
+        if filename:
+            self.send_header("Content-Disposition", f'attachment; filename="{filename}"')
         self.send_header("Content-Length", str(len(data)))
         self.end_headers()
         self.wfile.write(data)
@@ -211,6 +214,8 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path == "/":
             self.send(Path(__file__).with_name("index.html").read_bytes(), "text/html")
+        elif self.path == "/cargo/template.csv":
+            self.send(cargo_csv.TEMPLATE, "text/csv", filename="mau-danh-sach-kien.csv")
         elif self.path == "/presets":
             self.send(PRESETS)
         elif self.path == "/job":
@@ -244,7 +249,10 @@ class Handler(BaseHTTPRequestHandler):
             limit = 2000000 if self.path == "/reopen" else 200000
             if not 0 < size <= limit:
                 raise ValueError("Tệp vượt giới hạn.")
-            obj = json.loads(self.rfile.read(size), object_pairs_hook=unique_fields)
+            data = self.rfile.read(size)
+            if self.path == "/cargo/import-csv":
+                return self.send({"rows": cargo_csv.read_manifest(data)})
+            obj = json.loads(data, object_pairs_hook=unique_fields)
             if self.path == "/reopen":
                 if not isinstance(obj, dict):
                     raise ValueError("Tệp phương án không hợp lệ.")

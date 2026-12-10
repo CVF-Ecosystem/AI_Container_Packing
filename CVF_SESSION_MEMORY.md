@@ -68,3 +68,9 @@ Sol independently accepted C01–C06 for the four ISO presets in `docs/reviews/i
 [Action](docs/work_orders/editable-cargo.md) · [Criteria](docs/specs/editable-cargo-criteria.md). The exact action has been independently admitted for BUILD; previously reviewed integrations and open closure history are preserved.
 
 Editable manifest evidence: [Edge results](docs/reviews/editable-cargo/results.json) · [causal observations](docs/reviews/editable-cargo/causal-observations.md). Independent technical review accepted M01–M06; repair history and final full-flow evidence are enrolled in the milestone authority registry. Full MVP acceptance remains open. [Signed review](docs/reviews/editable-cargo/independent-review.md).
+
+## Cargo CSV preparation
+
+[Action](docs/work_orders/cargo-csv.md) · [Criteria](docs/specs/cargo-csv-criteria.md). Action-specific review and activation passed; BUILD is active, with prior evidence and repair history preserved.
+
+Cargo CSV: [independent review](docs/reviews/cargo-csv/independent-review.md) accepted F01–F06; REVIEW remains active for final checks and closure. XLSX and broader MVP remain open.

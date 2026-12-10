@@ -22,6 +22,17 @@
       "dependencies": [
         "m1-local-packing"
       ]
+    },
+    {
+      "id": "m2-cargo-csv",
+      "name": "Cargo CSV template and import",
+      "path": "app/cargo_csv.py",
+      "status": "PARTIAL",
+      "description": "Imports bounded UTF-8 cargo CSV with atomic validation and a local template; XLSX and arbitrary mapping are not supported.",
+      "evidence": "docs/reviews/cargo-csv/independent-review.md",
+      "dependencies": [
+        "m1-local-packing"
+      ]
     }
   ]
 }

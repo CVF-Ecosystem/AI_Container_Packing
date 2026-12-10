@@ -1,0 +1,17 @@
+{
+  "checks": [
+    {
+      "id": "S02",
+      "status": "NOT_CHECKED"
+    }
+  ],
+  "job_hash": "51278d3832e8cbf46809685b6cbb30af388e52d8a0263ea022ae9667d8f4842c",
+  "job_id": "CARGO-20DC-1000.000-9d26d3b9682e7e639f9f00b8557c54ad6ce383d070f3a990da92af3e636a86eb",
+  "job_revision": 1,
+  "ok": false,
+  "outside": [
+    "CT-001-001"
+  ],
+  "reason": "Chưa đủ dữ liệu về tải được đặt lên kiện: HÀNG / Lô C. Nhập 0 nếu cấm đặt hàng lên trên, hoặc nhập tải cho phép.",
+  "status": "INCOMPLETE"
+}

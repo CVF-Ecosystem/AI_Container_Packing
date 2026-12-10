@@ -1,0 +1,42 @@
+{
+  "action": {
+    "packet": "docs/work_orders/cargo-csv.md",
+    "sha256": "015dedf7991afc4f04421fa091f571fce6b69761b8af9bd392d1d4e88acd8e0f",
+    "criteria": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "F06"
+    ]
+  },
+  "controlId": "CVF-DG-INST-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Sol, independent Local REVIEWER",
+  "authority": "Operator request for local cargo CSV import and template, as scoped and recorded in the active handoff, and the pinned Core profile 1.4.0 review contract",
+  "decision": "ACCEPTED",
+  "rationale": "The trusted pinned Core compared the installed profile, runner and bundle with the project lock.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/activation/cargo-csv/invocation-before.txt",
+      "sha256": "90a78a5a62d51b99f2aa9c3d9559f03ba47487b50a5bae61311c1a8b2c2f70f0"
+    },
+    "stdout": {
+      "path": "docs/reviews/activation/cargo-csv/before-stdout.json",
+      "sha256": "d858fdf3af4f9b2ac0af3c613c76a22eff2d306b128536e7eb04856b391d5948"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/activation/cargo-csv/before/pre-dispatch.json",
+      "sha256": "b5c82f3b57d4f1c7c703810d8462791316e3929098450c919c63cbeab88faa9f"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/activation/cargo-csv/previous-editable-receipt.json",
+      "sha256": "b38284b327f8eda77b42881998fc0e869062d2b62926efcdfc48ae8d9346fc9f"
+    },
+    "criteria": {
+      "path": "docs/specs/cargo-csv-criteria.md",
+      "sha256": "2522375f6a214c3d71b7a33c2529906c4ca267bd395460db6edd18670e215ad4"
+    }
+  }
+}
