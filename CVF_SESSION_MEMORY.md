@@ -88,3 +88,11 @@ Cargo XLSX: [independent review](docs/reviews/cargo-xlsx/independent-review.md) 
 Utilization E2E: [results](docs/reviews/container-utilization/results.json), same legacy snapshot before/after on desktop and phone. Independent review accepted U01–U05; REVIEW remains active for final checks and closure.
 
 [Utilization independent review](docs/reviews/container-utilization/independent-review.md): exact selected snapshot metrics and finite rounding/source checks accepted; no extra-fit guarantee.
+
+## Single-container partial preparation
+
+[Action](docs/work_orders/single-container-partial.md) · [Criteria](docs/specs/single-container-partial-criteria.md). Action-specific admission passed; BUILD is active, and previous evidence and repair history remain intact.
+
+Single-container partial E2E: [results](docs/reviews/single-container-partial/results.json), same 3-carton/20 kg input before and after on desktop/phone. Independent review accepted P01–P05; REVIEW remains active pending final checks.
+
+[Partial independent review](docs/reviews/single-container-partial/independent-review.md): bounded one-container partial candidate with all-optional input; no global optimality or field safety claim.

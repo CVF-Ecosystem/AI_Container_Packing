@@ -13,7 +13,7 @@
   },
   "sourcePolicy": "CORE_ONLY",
   "reviewer": "Sol, independent Local REVIEWER",
-  "authority": "Operator-authorized local intake, bounded M1 wheel / native verification, one-container integration, ISO presets, editable cargo, CSV and value-only XLSX import, and the single-container utilization panel, independently reviewed by exact action",
+  "authority": "Operator-authorized local intake, bounded M1 wheel / native verification, one-container integration, ISO presets, editable cargo, CSV and value-only XLSX import, the single-container utilization panel, and explicit single-container partial packing, independently reviewed by exact action",
   "actions": [
     {
       "packet": "docs/work_orders/packing-intake.md",
@@ -110,6 +110,17 @@
         "U04",
         "U05"
       ]
+    },
+    {
+      "packet": "docs/work_orders/single-container-partial.md",
+      "sha256": "24aa2ec57534d94cae53d3387bc0dac3f0b084e59718d13256418272f886df41",
+      "criteria": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05"
+      ]
     }
   ],
   "supplemental": [
@@ -158,6 +169,10 @@
         {
           "path": "docs/reviews/activation/container-utilization/review/SUPPLEMENTAL_ASSESSMENT.json",
           "sha256": "a865c9fe7470a595384a7d691f4c6215d6d6b2d2226a7c19ad8db2346450ea23"
+        },
+        {
+          "path": "docs/reviews/activation/single-container-partial/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "3ccffa14267e41982cc3dc1143ef2fd90b7e8198ca73883ceb62fbc4bc5b9c72"
         }
       ]
     }
@@ -176,7 +191,8 @@
         "docs/work_orders/editable-cargo.md",
         "docs/work_orders/cargo-csv.md",
         "docs/work_orders/cargo-xlsx.md",
-        "docs/work_orders/container-utilization.md"
+        "docs/work_orders/container-utilization.md",
+        "docs/work_orders/single-container-partial.md"
       ],
       "criteria": [
         "A01",
@@ -208,6 +224,8 @@
         "P01",
         "P02",
         "P03",
+        "P04",
+        "P05",
         "U01",
         "U02",
         "U03",
@@ -318,17 +336,28 @@
             "U04",
             "U05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/single-container-partial.md",
+          "sha256": "24aa2ec57534d94cae53d3387bc0dac3f0b084e59718d13256418272f886df41",
+          "criteria": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "The trusted runner and launcher confirmed the pinned clean Core, exact profile identity and mandatory installed source inventory under CORE_ONLY. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/container-utilization/independent-review.md",
-        "sha256": "40fc190919df2276d074968086e87b8a366e62e4c73ea27b6a41991a8ca09c46"
+        "path": "docs/reviews/activation/single-container-partial/independent-review.md",
+        "sha256": "765f4e2bcda731f22944dd8ed82eaba8373c89b493d34ada17b92d1913f1c942"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/container-utilization/invocation-before.txt",
-        "sha256": "42db471e3655f2687ecb6c5a64d8030ad0e362fe379b573f10554bf8058cb981"
+        "path": "docs/reviews/activation/single-container-partial/invocation-before.txt",
+        "sha256": "5e1fc1cec148c0a108f6b85e2d160b66ed48e5dfe327ca88f58d3c0270ea89e1"
       },
       "invocationEvidence": [
         {
@@ -366,6 +395,10 @@
         {
           "path": "docs/reviews/activation/container-utilization/review/CVF-DG-INST-01.json",
           "sha256": "60efa5ce9d422d9eef986547a7acc73a62cf3a4dd30a80ecc521813b3a57f1d8"
+        },
+        {
+          "path": "docs/reviews/activation/single-container-partial/review/CVF-DG-INST-01.json",
+          "sha256": "256092ec865ead9a1aa89a1dbcde375d40f04c0d80920322b3d303d2e7a8e449"
         }
       ]
     },
@@ -382,7 +415,8 @@
         "docs/work_orders/editable-cargo.md",
         "docs/work_orders/cargo-csv.md",
         "docs/work_orders/cargo-xlsx.md",
-        "docs/work_orders/container-utilization.md"
+        "docs/work_orders/container-utilization.md",
+        "docs/work_orders/single-container-partial.md"
       ],
       "criteria": [
         "A01",
@@ -414,6 +448,8 @@
         "P01",
         "P02",
         "P03",
+        "P04",
+        "P05",
         "U01",
         "U02",
         "U03",
@@ -524,17 +560,28 @@
             "U04",
             "U05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/single-container-partial.md",
+          "sha256": "24aa2ec57534d94cae53d3387bc0dac3f0b084e59718d13256418272f886df41",
+          "criteria": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "Active phase and handoff identify the operator-authorized utilization scope and independent reviewer. The continuity checker passed for this exact dispatch. Earlier action invocation evidence remains individually bound.",
+      "reason": "Active phase and handoff identify the operator-authorized partial-packing scope and independent reviewer. The continuity checker passed for this exact dispatch. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/container-utilization/independent-review.md",
-        "sha256": "40fc190919df2276d074968086e87b8a366e62e4c73ea27b6a41991a8ca09c46"
+        "path": "docs/reviews/activation/single-container-partial/independent-review.md",
+        "sha256": "765f4e2bcda731f22944dd8ed82eaba8373c89b493d34ada17b92d1913f1c942"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/container-utilization/invocation-before.txt",
-        "sha256": "42db471e3655f2687ecb6c5a64d8030ad0e362fe379b573f10554bf8058cb981"
+        "path": "docs/reviews/activation/single-container-partial/invocation-before.txt",
+        "sha256": "5e1fc1cec148c0a108f6b85e2d160b66ed48e5dfe327ca88f58d3c0270ea89e1"
       },
       "invocationEvidence": [
         {
@@ -572,6 +619,10 @@
         {
           "path": "docs/reviews/activation/container-utilization/review/CVF-DG-CONT-01.json",
           "sha256": "7ffa1ce586aed8cad1bf99dd4459403fbf7757d9d5d653addbf7c0b7c9f03ee6"
+        },
+        {
+          "path": "docs/reviews/activation/single-container-partial/review/CVF-DG-CONT-01.json",
+          "sha256": "4eea132ee8a716c0dc8075eb544682859aa7298d84344df8a60fefae17520f6f"
         }
       ]
     },
@@ -588,7 +639,8 @@
         "docs/work_orders/editable-cargo.md",
         "docs/work_orders/cargo-csv.md",
         "docs/work_orders/cargo-xlsx.md",
-        "docs/work_orders/container-utilization.md"
+        "docs/work_orders/container-utilization.md",
+        "docs/work_orders/single-container-partial.md"
       ],
       "criteria": [
         "A01",
@@ -620,6 +672,8 @@
         "P01",
         "P02",
         "P03",
+        "P04",
+        "P05",
         "U01",
         "U02",
         "U03",
@@ -730,17 +784,28 @@
             "U04",
             "U05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/single-container-partial.md",
+          "sha256": "24aa2ec57534d94cae53d3387bc0dac3f0b084e59718d13256418272f886df41",
+          "criteria": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "The trusted gate assessed the current worktree range. Reviewed mutation families are the local app, preview, utilization evidence and project continuity. No unrelated dirty paths were accepted. Earlier action invocation evidence remains individually bound.",
+      "reason": "The trusted gate assessed the current worktree range. Reviewed mutation families are the local app, preview, pinned native adapter, partial-packing evidence and project continuity. No unrelated dirty paths were accepted. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/container-utilization/independent-review.md",
-        "sha256": "40fc190919df2276d074968086e87b8a366e62e4c73ea27b6a41991a8ca09c46"
+        "path": "docs/reviews/activation/single-container-partial/independent-review.md",
+        "sha256": "765f4e2bcda731f22944dd8ed82eaba8373c89b493d34ada17b92d1913f1c942"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/container-utilization/invocation-before.txt",
-        "sha256": "42db471e3655f2687ecb6c5a64d8030ad0e362fe379b573f10554bf8058cb981"
+        "path": "docs/reviews/activation/single-container-partial/invocation-before.txt",
+        "sha256": "5e1fc1cec148c0a108f6b85e2d160b66ed48e5dfe327ca88f58d3c0270ea89e1"
       },
       "invocationEvidence": [
         {
@@ -778,6 +843,10 @@
         {
           "path": "docs/reviews/activation/container-utilization/review/CVF-DG-RANGE-01.json",
           "sha256": "487a9ede1bba1bacde5fbd6e9ba4c1e2bc811ad8b4d49178671045c844711df0"
+        },
+        {
+          "path": "docs/reviews/activation/single-container-partial/review/CVF-DG-RANGE-01.json",
+          "sha256": "d945e65ffc603fcf496827e81d3ca48efaa789f691e32cf4c46d7c6bc9b93c80"
         }
       ]
     },
@@ -794,7 +863,8 @@
         "docs/work_orders/editable-cargo.md",
         "docs/work_orders/cargo-csv.md",
         "docs/work_orders/cargo-xlsx.md",
-        "docs/work_orders/container-utilization.md"
+        "docs/work_orders/container-utilization.md",
+        "docs/work_orders/single-container-partial.md"
       ],
       "criteria": [
         "A01",
@@ -826,6 +896,8 @@
         "P01",
         "P02",
         "P03",
+        "P04",
+        "P05",
         "U01",
         "U02",
         "U03",
@@ -936,17 +1008,28 @@
             "U04",
             "U05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/single-container-partial.md",
+          "sha256": "24aa2ec57534d94cae53d3387bc0dac3f0b084e59718d13256418272f886df41",
+          "criteria": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "The exact single-container projection contract, work-order status and role closeability fit the finite local implementation. Trusted applicability passed for the named packet. Earlier action invocation evidence remains individually bound.",
+      "reason": "The exact one-container search and validation contract, work-order status and role closeability fit the finite local implementation. Trusted applicability passed for the named packet. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/container-utilization/independent-review.md",
-        "sha256": "40fc190919df2276d074968086e87b8a366e62e4c73ea27b6a41991a8ca09c46"
+        "path": "docs/reviews/activation/single-container-partial/independent-review.md",
+        "sha256": "765f4e2bcda731f22944dd8ed82eaba8373c89b493d34ada17b92d1913f1c942"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/container-utilization/invocation-before.txt",
-        "sha256": "42db471e3655f2687ecb6c5a64d8030ad0e362fe379b573f10554bf8058cb981"
+        "path": "docs/reviews/activation/single-container-partial/invocation-before.txt",
+        "sha256": "5e1fc1cec148c0a108f6b85e2d160b66ed48e5dfe327ca88f58d3c0270ea89e1"
       },
       "invocationEvidence": [
         {
@@ -984,6 +1067,10 @@
         {
           "path": "docs/reviews/activation/container-utilization/review/CVF-DG-APPL-01.json",
           "sha256": "2df2a5bf716a7249c5a3c0b0b27a20a6d14101ebb9cc8975aa7e76c4b14ff32e"
+        },
+        {
+          "path": "docs/reviews/activation/single-container-partial/review/CVF-DG-APPL-01.json",
+          "sha256": "8c993f834950757c73a2638d1b5dcbfa1d1837089571acdd0af3882345fe468e"
         }
       ]
     },
@@ -997,7 +1084,8 @@
         "docs/work_orders/editable-cargo.md",
         "docs/work_orders/cargo-csv.md",
         "docs/work_orders/cargo-xlsx.md",
-        "docs/work_orders/container-utilization.md"
+        "docs/work_orders/container-utilization.md",
+        "docs/work_orders/single-container-partial.md"
       ],
       "criteria": [
         "C01",
@@ -1024,6 +1112,11 @@
         "M04",
         "M05",
         "M06",
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
         "U01",
         "U02",
         "U03",
@@ -1107,17 +1200,28 @@
             "U04",
             "U05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/single-container-partial.md",
+          "sha256": "24aa2ec57534d94cae53d3387bc0dac3f0b084e59718d13256418272f886df41",
+          "criteria": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "The trusted pre-dispatch runner checked INITIAL for this exact utilization packet. Prior routing outcomes remain bound to their own packets. Earlier action invocation evidence remains individually bound.",
+      "reason": "The trusted pre-dispatch runner checked INITIAL for this exact partial-packing packet. Prior routing outcomes remain bound to their own packets. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/container-utilization/independent-review.md",
-        "sha256": "40fc190919df2276d074968086e87b8a366e62e4c73ea27b6a41991a8ca09c46"
+        "path": "docs/reviews/activation/single-container-partial/independent-review.md",
+        "sha256": "765f4e2bcda731f22944dd8ed82eaba8373c89b493d34ada17b92d1913f1c942"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/container-utilization/invocation-before.txt",
-        "sha256": "42db471e3655f2687ecb6c5a64d8030ad0e362fe379b573f10554bf8058cb981"
+        "path": "docs/reviews/activation/single-container-partial/invocation-before.txt",
+        "sha256": "5e1fc1cec148c0a108f6b85e2d160b66ed48e5dfe327ca88f58d3c0270ea89e1"
       },
       "invocationEvidence": [
         {
@@ -1143,6 +1247,10 @@
         {
           "path": "docs/reviews/activation/container-utilization/review/CVF-DG-ROUTE-01.json",
           "sha256": "8bf1425e600fdb1c7c2ab9225e5ba0f28c26b28dad4dc2cf1bcd0b8dd845090f"
+        },
+        {
+          "path": "docs/reviews/activation/single-container-partial/review/CVF-DG-ROUTE-01.json",
+          "sha256": "38c5cdc4dca7ee49891f7ec7b64a95ce76dc27ecabc8147a48cccc780c33e670"
         }
       ],
       "independenceEvidence": [
@@ -1173,7 +1281,8 @@
         "docs/work_orders/editable-cargo.md",
         "docs/work_orders/cargo-csv.md",
         "docs/work_orders/cargo-xlsx.md",
-        "docs/work_orders/container-utilization.md"
+        "docs/work_orders/container-utilization.md",
+        "docs/work_orders/single-container-partial.md"
       ],
       "criteria": [
         "A01",
@@ -1205,6 +1314,8 @@
         "P01",
         "P02",
         "P03",
+        "P04",
+        "P05",
         "U01",
         "U02",
         "U03",
@@ -1315,17 +1426,28 @@
             "U04",
             "U05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/single-container-partial.md",
+          "sha256": "24aa2ec57534d94cae53d3387bc0dac3f0b084e59718d13256418272f886df41",
+          "criteria": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "The pinned normalized source section hash and selected criterion IDs match the packet and current registry. The trusted pre-dispatch control passed the source-bound implementation coverage. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/container-utilization/independent-review.md",
-        "sha256": "40fc190919df2276d074968086e87b8a366e62e4c73ea27b6a41991a8ca09c46"
+        "path": "docs/reviews/activation/single-container-partial/independent-review.md",
+        "sha256": "765f4e2bcda731f22944dd8ed82eaba8373c89b493d34ada17b92d1913f1c942"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/container-utilization/invocation-before.txt",
-        "sha256": "42db471e3655f2687ecb6c5a64d8030ad0e362fe379b573f10554bf8058cb981"
+        "path": "docs/reviews/activation/single-container-partial/invocation-before.txt",
+        "sha256": "5e1fc1cec148c0a108f6b85e2d160b66ed48e5dfe327ca88f58d3c0270ea89e1"
       },
       "invocationEvidence": [
         {
@@ -1363,6 +1485,10 @@
         {
           "path": "docs/reviews/activation/container-utilization/review/CVF-DG-COV-01.json",
           "sha256": "9982c8b0e595f106485f4ea4fc24543d0c2524ac4ba6d436883b95e331b1c907"
+        },
+        {
+          "path": "docs/reviews/activation/single-container-partial/review/CVF-DG-COV-01.json",
+          "sha256": "a5dd0cbf8ef36d423ed59a8cc0c7237b6bdd59f86d330e40178ba5581bdfd6c9"
         }
       ]
     }

@@ -8,7 +8,7 @@ Status: ACTIVE
 - Current mode: REVIEW
 - Active phase: REVIEW
 - Active role: ORCHESTRATOR
-- Next allowed move: Complete final checks and closure for the reviewed utilization display; continue remaining MVP scope separately.
+- Next allowed move: Complete final checks and closure for the reviewed single-container partial action; continue remaining MVP scope separately.
 - Parked operator checkpoint: none
 
 ## Seven-Step Control Chain
@@ -220,3 +220,32 @@ The desktop and simulated-phone E2E passed using the same reviewed XLSX snapshot
 ## Container utilization independent review — REVIEW
 
 Sol accepted U01–U05 for finite selected-snapshot calculations in [signed review](../../docs/reviews/container-utilization/independent-review.md). Evidence includes a partial fixture, source/rounding/invalid cases and the same legacy snapshot before/after on desktop and simulated phone. The work order remains in REVIEW pending final closure checks. Modeled geometric unused volume does not guarantee further fit or field safety.
+
+
+## CVF Agent Declaration — single-container partial preparation
+
+2026-12-11. AI_Container_Packing_MVP; pinned Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`; risk ceiling R2; live evidence YES for governance behavior claims. Active handoff this file, no parked operator checkpoint. The orchestrator assigns Terra SPEC_AUTHOR, WORK_ORDER_AUTHOR and finite browser verification worker. Independent REVIEWER is Sol. CORE_ONLY activation comparison CURRENT_ASSESSED for existing bindings; new action requires its own review and pre-dispatch admission. Prior evidence, repair history and closure state remain intact.
+
+### Partial packing independent reviewer declaration
+
+2026-12-11. Sol, independent REVIEWER for AI_Container_Packing_MVP, currently assessing the new WORK_ORDER before dispatch. Pinned Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`, R2 risk ceiling and live evidence required YES for governance-behavior claims. This handoff is active with no parked operator checkpoint. The orchestrator owns continuity. The next move is to review exact authority, criteria and native validation boundaries, reconcile action-specific activation, and verify pre-dispatch before BUILD. Review uses local evidence and no provider or external network calls.
+
+Single-container partial action prepared at `docs/work_orders/single-container-partial.md`; independent review and activation pending.
+
+### CVF Agent Declaration — partial packing orchestration
+2026-12-11. AI_Container_Packing_MVP, Core ../.Controlled-Vibe-Framework-CVF at 0daaeb87f48f6599177a0a0b7b35ae61cf378623, R2 ceiling, live governance evidence required YES. ORCHESTRATOR in active handoff CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md, no parked checkpoint. Following REVIEW of utilization, route new editable single-container partial packing for SPEC/WORK_ORDER assessment. Terra authors scope and tests, Sol reviews independently. After admitted BUILD, Local owns UI and Sol implementation worker owns backend. Local is responsible for commit after review.
+
+
+## Single-container partial — BUILD
+
+2026-12-11. Exact action was independently admitted and all seven pre-dispatch controls passed: `docs/reviews/activation/single-container-partial/independent-review.md`. Orchestrator assigns Terra SESSION_SYNC_STEWARD and finite browser verification worker; implementation is separately assigned. Desktop and phone pre-change baseline use identical 3 × 10 kg / 20 kg payload input. Independent result review remains pending.
+
+
+## Single-container partial E2E — BUILD
+
+Desktop and phone E2E passed the same 3-carton/20 kg case, validated 2/3 partial with one named unplaced UID, zero fit, missing strength, mixed oversized item, all-fit/partial same Job identity with revision change, two-cube full-target case, partial JSON/CSV roundtrip and unchanged legacy full CSV. [Results](../../docs/reviews/single-container-partial/results.json) · [before desktop](../../docs/reviews/single-container-partial/desktop-before.png) / [after desktop](../../docs/reviews/single-container-partial/desktop-after.png) · [before phone](../../docs/reviews/single-container-partial/phone-before.png) / [after phone](../../docs/reviews/single-container-partial/phone-after.png). Initial test-harness FrameLocator error was corrected before a successful run. Independent review remains open; full MVP and physical safety remain unclaimed.
+
+
+## Single-container partial independent review — REVIEW
+
+Sol accepted P01–P05 in [signed review](../../docs/reviews/single-container-partial/independent-review.md), including native objective ranking, candidate validation, timeout, unplaced CSV and same-installation replay. Evidence includes desktop/phone before/after of identical three-carton input. This action remains REVIEW pending final checks and closure; full MVP, mathematical optimum and operational safety remain unclaimed.

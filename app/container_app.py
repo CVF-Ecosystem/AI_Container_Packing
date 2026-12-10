@@ -11,6 +11,7 @@ import uuid
 import webbrowser
 from decimal import Decimal
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from math import prod
 from pathlib import Path
 
 import cargo_manifest
@@ -49,10 +50,14 @@ def validate_payload(payload):
         raise ValueError("Tải cho phép phải là số kg dương với ba chữ số thập phân.")
 
 
-def preset_job(code, payload, cargo=None):
+def preset_job(code, payload, cargo=None, goal_mode="CAN_ALL_FIT"):
     if not isinstance(code, str) or code not in PRESETS:
         raise ValueError("Loại container chưa được hỗ trợ.")
     validate_payload(payload)
+    if goal_mode not in ("CAN_ALL_FIT", "BEST_FEASIBLE_PARTIAL"):
+        raise ValueError("Mục tiêu xếp hàng chưa được hỗ trợ.")
+    if goal_mode == "BEST_FEASIBLE_PARTIAL" and cargo is None:
+        raise ValueError("Chế độ xếp một phần cần danh sách kiện tự nhập.")
     preset = PRESETS[code]
     length, width, height = preset["interior_mm"]
     door_width, door_height = preset["door_mm"]
@@ -70,7 +75,7 @@ def preset_job(code, payload, cargo=None):
                                 "Door modeled centered at floor level. Payload declared by operator."},
     }
     if cargo is not None:
-        cargo_manifest.set_inventory(job, cargo)
+        cargo_manifest.set_inventory(job, cargo, goal_mode)
     job["job_hash"] = checks.digest(job, "Job")
     return job
 
@@ -80,15 +85,117 @@ def no_plan(job, reason, status, **details):
             "job_hash": job["job_hash"], "reason": reason, "outside": job["goal"]["target_uids"], **details}
 
 
+def select_partial(job, raw, run_id):
+    """Compare only the distinct native certificates actually made available."""
+    types = {cargo["cargo_type_id"]: cargo for cargo in job["cargo_types"]}
+    volumes = {unit["uid"]: prod(types[unit["cargo_type_id"]]["nominal_mm"]) for unit in job["cargo_units"]}
+    best_score = (-1, 0)
+    best = None
+    seen = set()
+    observations = []
+    native_best = {"certificate_csv": raw["certificate_csv"], "summary": raw["native_result"]["Solution"]}
+    for entry in [native_best, *raw["solution_pool"]]:
+        certificate = entry["certificate_csv"]
+        if certificate in seen:
+            continue
+        seen.add(certificate)
+        observation = {"certificate": certificate, "native_summary": entry["summary"]}
+        observations.append(observation)
+        try:
+            candidate = native.normalize(job, dict(raw, certificate_csv=certificate), run_id)
+        except (AssertionError, ValueError, KeyError, TypeError) as exc:
+            observation["normalization_error"] = str(exc)
+            continue
+        plan = candidate["plan"]
+        count = len(plan["placements"])
+        volume = sum(volumes[row["uid"]] for row in plan["placements"])
+        observation.update(placed=count, nominal_volume_mm3=volume, validation=plan["plan_validation"],
+                           checks=plan["checks"])
+        if count and plan["plan_validation"] == "VALIDATED_DECLARED_CHECKS" and (count, volume) > best_score:
+            best_score = count, volume
+            best = candidate, {**entry, "score": (count, volume)}
+    return best, observations
+
+
+def search_partial(job, options, identity, run_id):
+    start = time.monotonic()
+    attempts = []
+    selected = None
+    timed_out = False
+    items = options["items"]
+    eligible_count = sum(item["copies"] for item in items)
+    eligible_mass = sum(Decimal(item["weight_kg"]) * item["copies"] for item in items)
+    try_no_stack_alternate = (eligible_mass <= Decimal(options["bin_payload_kg"])
+                              and all(Decimal(item["maximum_weight_above_kg"]) == 0 for item in items))
+    for objective in ("Knapsack", "OpenDimensionZ") if try_no_stack_alternate else ("Knapsack",):
+        attempt_options = options
+        if attempts:
+            if selected and selected["score"][0] == eligible_count:
+                break
+            remaining = int(options["time_limit_s"] - (time.monotonic() - start))
+            if remaining < 1:
+                break
+            # This alternate tries to place all offered units in the fixed bin.
+            # The independent checker still enforces the Job's fixed Z bound.
+            attempt_options = dict(options, objective=objective, time_limit_s=remaining, items=[
+                {k: v for k, v in item.items() if k != "profit"} | {"copies_min": None} for item in items
+            ])
+            attempt_options.pop("priority")
+        raw = {"artifact": identity}
+        native.run_native(attempt_options, identity, raw)
+        if raw["native_result"].get("KnapsackBound") == float("inf"):
+            raw["native_result"]["KnapsackBound"] = "+Infinity"
+        timed_out |= raw["native_time_s"] >= attempt_options["time_limit_s"] and not raw["proven_optimal"]
+        best, observed = select_partial(job, raw, run_id)
+        attempts.append({"options": attempt_options, "started_at": raw["started_at"], "ended_at": raw["ended_at"],
+                         "seconds": raw["native_time_s"], "native_result": raw["native_result"],
+                         "observed_candidates": observed})
+        if best:
+            candidate, entry = best
+            if selected is None or entry["score"] > selected["score"]:
+                selected = {"candidate": candidate, "score": entry["score"], "attempt": len(attempts),
+                            "options": attempt_options, "certificate_csv": entry["certificate_csv"],
+                            "native_result": dict(raw["native_result"], Solution=entry["summary"])}
+    return selected, attempts, "TIMEOUT" if timed_out else "COMPLETED"
+
+
+def partial_response(job, rows, options, identity, run_id, omission_reasons):
+    selected, attempts, run_state = search_partial(job, options, identity, run_id)
+    if selected is None:
+        reason = "Đã hết thời gian tìm kiếm." if run_state == "TIMEOUT" else "Bộ giải đã dừng."
+        return no_plan(job, reason + " Chưa tìm được phương án xếp một phần đã qua kiểm tra.",
+                       "TIMEOUT" if run_state == "TIMEOUT" else "NO_VALIDATED_PLAN",
+                       run_id=run_id, run_state=run_state, search_attempts=attempts, outside_reasons=omission_reasons)
+    candidate = selected["candidate"]
+    candidate["run"].update(started_at=attempts[0]["started_at"], ended_at=attempts[-1]["ended_at"],
+                            run_state=run_state)
+    plan = candidate["plan"]
+    if (plan["source"]["job_hash"] != job["job_hash"]
+            or len(plan["checks"]) != len(job["policy"]["required_checks"])):
+        raise ValueError("Kết quả thiếu nguồn hoặc thiếu phép kiểm.")
+    for unit in plan["unplaced"]:
+        unit["reason_code"] = omission_reasons.get(unit["uid"], unit["reason_code"])
+    plan["disclosure"] = ["OPERATOR_DECLARED_CARGO", "OPERATIONAL_SAFETY_NOT_CERTIFIED", "UNVERIFIED_LOADING_PATH"]
+    plan["plan_hash"] = checks.digest(plan, "Plan")
+    return {"ok": True, "run_state": run_state, "target_units": len(job["cargo_units"]),
+            "mass_kg": candidate["placed_gross_mass_kg"],
+            "bundle": {"format": "packing-m1", "job": job, "run": candidate["run"], "plan": plan,
+                       "cargo_rows": rows, "s02_per_uid": candidate["s02_per_uid"], "search_attempts": attempts,
+                       "selected_search_attempt": selected["attempt"], "solver_options": selected["options"],
+                       "native_certificate": selected["certificate_csv"], "native_result": selected["native_result"]}}
+
+
 def run_job(job):
     payload = job["container"]["payload_kg"]
     validate_payload(payload)
     code = job["container"]["container_id"]
     rows = None
+    goal_mode = job["goal"]["mode"]
+    partial = goal_mode == "BEST_FEASIBLE_PARTIAL"
     if code in PRESETS:
         if job["job_id"].startswith("CARGO-"):
             rows = cargo_manifest.rows_from_job(job)
-        original = preset_job(code, payload, rows)
+        original = preset_job(code, payload, rows, goal_mode)
     else:
         original = copy.deepcopy(FIXTURE)
         if canonical(job) != canonical(FIXTURE):
@@ -103,10 +210,10 @@ def run_job(job):
     mass = sum(Decimal(types[u["cargo_type_id"]]["gross_mass_kg"]) for u in job["cargo_units"])
     unknown = [r for r in (rows or []) if r["max_above_kg"] is None]
     prechecks = [{"id": "S02", "status": "NOT_CHECKED"}] if unknown else []
-    if mass > Decimal(payload):
+    if not partial and mass > Decimal(payload):
         return no_plan(job, f"Tổng {mass:g} kg vượt tải cho phép {payload} kg. Chưa thể đóng đủ đơn hàng vào một container.",
                        "PAYLOAD_EXCEEDED", checks=prechecks + [{"id": "W01", "status": "FAIL"}])
-    if rows:
+    if rows and not partial:
         bounds = job["container"]["interior_mm"]
         oversized = [t for t in types.values() if any(x > y for x,y in zip(t["measured_outer_mm"], bounds))]
         if oversized:
@@ -118,9 +225,15 @@ def run_job(job):
         return no_plan(job, "Chưa đủ dữ liệu về tải được đặt lên kiện: " + labels
                        + ". Nhập 0 nếu cấm đặt hàng lên trên, hoặc nhập tải cho phép.",
                        "INCOMPLETE", checks=prechecks)
+    excluded = cargo_manifest.partial_exclusions(job) if partial else {}
+    omission_reasons = {u["uid"]: excluded[u["cargo_type_id"]] for u in job["cargo_units"]
+                        if u["cargo_type_id"] in excluded}
+    if partial and len(omission_reasons) == len(job["cargo_units"]):
+        return no_plan(job, "Không có kiện nào nằm trong giới hạn kích thước và tải cho phép của container.",
+                       "NO_VALIDATED_PLAN", outside_reasons=omission_reasons)
     identity = native.artifact(RUNTIME / "wheelhouse" / native.WHEEL)
     if rows:
-        options = cargo_manifest.solver_input(job, native.NATIVE_LIMIT_S)
+        options = cargo_manifest.solver_input(job, native.NATIVE_LIMIT_S, excluded)
     else:
         options = native.solver_input(job, "BinPacking" if code in PRESETS else "Knapsack")
     if code in PRESETS:
@@ -130,6 +243,8 @@ def run_job(job):
         options["canonical_job_sha256"] = hashlib.sha256(canonical(job)).hexdigest()
     started = time.monotonic()
     run_id = "PACK-" + uuid.uuid4().hex
+    if partial:
+        return partial_response(job, rows, options, identity, run_id, omission_reasons)
     attempts = []
     objectives = [options["objective"]]
     if rows:
@@ -171,7 +286,7 @@ def run_job(job):
                        run=candidate["run"], rejected_plan=plan, solver_options=options, search_attempts=attempts,
                        s02_per_uid=candidate["s02_per_uid"], native_certificate=raw["certificate_csv"],
                        native_result=raw["native_result"])
-    return {"ok": True, "run_state": candidate["run"]["run_state"], "target_units": len(job["cargo_units"]), "mass_kg": format(mass, ".3f"), "bundle": {**({"cargo_rows": rows, "search_attempts": attempts} if rows else {}), "format": "packing-m1", "job": job, "run": candidate["run"], "plan": plan, "s02_per_uid": candidate["s02_per_uid"], "solver_options": options, "native_certificate": raw["certificate_csv"], "native_result": raw["native_result"]}}
+    return {"ok": True, "run_state": candidate["run"]["run_state"], "target_units": len(job["cargo_units"]), "mass_kg": candidate["placed_gross_mass_kg"], "bundle": {**({"cargo_rows": rows, "search_attempts": attempts} if rows else {}), "format": "packing-m1", "job": job, "run": candidate["run"], "plan": plan, "s02_per_uid": candidate["s02_per_uid"], "solver_options": options, "native_certificate": raw["certificate_csv"], "native_result": raw["native_result"]}}
 
 
 def unique_fields(pairs):
@@ -272,11 +387,11 @@ class Handler(BaseHTTPRequestHandler):
             if not isinstance(obj, dict):
                 raise ValueError("Yêu cầu tính phương án không hợp lệ.")
             if "preset" in obj:
-                if set(obj) - {"cargo"} != {"preset", "payload"}:
+                if set(obj) - {"cargo", "goal_mode"} != {"preset", "payload"}:
                     raise ValueError("Chọn loại container và nhập tải cho phép.")
                 if "cargo" in obj and not isinstance(obj["cargo"], list):
                     raise ValueError("Cần nhập danh sách kiện hợp lệ.")
-                job = preset_job(obj["preset"], obj["payload"], obj.get("cargo"))
+                job = preset_job(obj["preset"], obj["payload"], obj.get("cargo"), obj.get("goal_mode", "CAN_ALL_FIT"))
             else:
                 job = json.loads(obj["jobText"], object_pairs_hook=unique_fields) if "jobText" in obj else obj["job"]
                 if not isinstance(job, dict):

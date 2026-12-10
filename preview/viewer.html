@@ -8,8 +8,15 @@
 .capacity-item strong{font-variant-numeric:tabular-nums;color:var(--accent);margin-left:6px}
 .capacity-item small{display:block;color:var(--muted)}
 .capacity-note{margin:10px 0 0;font-size:12px;color:var(--muted)}
+#outsideHeading{font-size:16px;margin:0 0 8px}
+#outsideList{max-height:15rem;overflow:auto;padding-left:1.5rem;margin:0;overflow-wrap:anywhere}
+#outsideList li+li{margin-top:6px}
 @media(max-width:640px){.capacity-grid{grid-template-columns:1fr}}
 </style></head><body><header class="top"><div class="brand"><span class="logo">◈</span> Container Lab</div><span class="tag" id="dataLabel"></span></header><main class="shell"><div class="crumb">Phương án xếp hàng &nbsp;/&nbsp; Tổng quan</div><div class="heading"><div><h1 id="headingTitle">Phương án xếp hàng</h1><p>Quan sát thứ tự hiển thị và kiểm tra từng kiện trong container.</p></div><div class="head-actions"><button class="btn" id="open">Mở JSON</button><input id="file" type="file" accept=".json,application/json" hidden><button class="btn" id="csv">Xuất CSV</button><button class="btn primary" id="json">Xuất JSON ↓</button></div></div><div id="notice" class="notice" role="status"></div><section class="stats"><div class="stat"><div class="label">Kiện đã xếp</div><strong id="placedTotal"></strong><small id="placedDetail"></small></div><div class="stat"><div class="label">Tổng khối lượng</div><strong id="totalMass"></strong><small id="containerPayload"></small></div><div class="stat"><div id="containerLabel" class="label">Container</div><strong id="containerDimensions" class="dimensions"></strong><small id="containerBasis"></small></div><div class="stat"><div class="label">Kiểm tra phương án</div><strong class="green" id="checkTotal"></strong><small>Trong phạm vi ca thử</small></div></section>
+<section id="outsidePanel" class="capacity" hidden aria-labelledby="outsideHeading">
+  <h2 id="outsideHeading">Kiện còn ngoài container</h2>
+  <ul id="outsideList"></ul>
+</section>
 <section class="capacity" aria-label="Mức sử dụng container">
   <div class="capacity-grid">
     <div class="capacity-item"><h2>Tải trọng sử dụng <strong id="payloadPercent"></strong></h2>
@@ -114,6 +121,7 @@ if (!renderCapacity(job, run, plan)) {
 const placements=plan.placements.slice().sort((a,b)=>a.body_origin_mm[2]-b.body_origin_mm[2]||a.uid.localeCompare(b.uid));const byUnit=Object.fromEntries(job.cargo_units.map(u=>[u.uid,u])),byType=Object.fromEntries(job.cargo_types.map(t=>[t.cargo_type_id,t]));const typeFor=p=>byType[byUnit[p.uid].cargo_type_id];
 const isSavedRun = source.format === 'packing-m1';
 const hasCustomCargo = Array.isArray(source.cargo_rows);
+const partialGoal = job.goal.mode === 'BEST_FEASIBLE_PARTIAL';
 let time=isSavedRun ? placements.length : 0, playing=false, speed=1, selected=placements[0]?.uid, last=0, hits=[];const scene=document.getElementById('scene'),ctx=scene.getContext('2d'),$=id=>document.getElementById(id);$('run-id').textContent=run.run_id;
 const count = placements.length, target = job.goal.target_uids.length;
 const container = job.container;
@@ -123,6 +131,11 @@ const displayNumber = value => numberFormat.format(value);
 const grossMass = placements.reduce((total, placement) => total + Math.round(Number(typeFor(placement).gross_mass_kg) * 1000), 0);
 const required = plan.checks.filter(check => check.required);
 $('headingTitle').textContent = count + ' carton trong một container';
+if (partialGoal) {
+  document.querySelector('.heading p').textContent = run.run_state === 'TIMEOUT'
+    ? 'Cho phép xếp một phần · Đã hết thời gian tìm kiếm. Đây là phương án đã qua kiểm tra của lần chạy này.'
+    : 'Cho phép xếp một phần · Phương án tìm được trong thời gian tìm kiếm của lần chạy này.';
+}
 $('dataLabel').textContent = hasCustomCargo ? 'Thông số do người dùng khai' : 'Dữ liệu mẫu';
 $('sourceLabel').textContent = hasCustomCargo ? 'Dữ liệu người dùng nhập' : 'Dữ liệu tổng hợp';
 const palettes = [
@@ -134,6 +147,21 @@ const typeColors = new Map(job.cargo_types.map((type, index) => [type.cargo_type
 const colorFor = placement => typeColors.get(typeFor(placement).cargo_type_id);
 $('placedTotal').textContent = count + ' / ' + target;
 $('placedDetail').textContent = count === target ? 'Đủ kiện mục tiêu' : (target - count) + ' kiện mục tiêu chưa xếp';
+if (partialGoal && plan.unplaced.length) {
+  const reasons = {
+    ITEM_OUT_OF_BOUNDS: 'Kích thước kiện vượt lòng container ở hướng đã khai.',
+    ITEM_OVER_PAYLOAD: 'Riêng kiện này đã vượt tải cho phép của container.'
+  };
+  $('outsidePanel').hidden = false;
+  $('outsideHeading').textContent = 'Kiện còn ngoài container (' + plan.unplaced.length + ')';
+  for (const item of plan.unplaced) {
+    const type = typeFor(item);
+    const row = document.createElement('li');
+    row.textContent = item.uid + ' · ' + type.sku + ' · Lô ' + type.lot + ' · ' +
+      (reasons[item.reason_code] || 'Lần tìm kiếm này chưa xác định được lý do riêng cho kiện.');
+    $('outsideList').append(row);
+  }
+}
 $('totalMass').textContent = displayNumber(grossMass / 1000) + ' kg';
 $('containerPayload').textContent = 'Tải cho phép ' + displayNumber(container.payload_kg) + ' kg';
 $('containerLabel').textContent = preset ? 'Container ' + preset : 'Container mẫu';
@@ -270,14 +298,20 @@ $('csv').onclick = () => {
   const headers = ['UID','Lo','X_mm','Y_mm','Z_mm','Dai_mm','Rong_mm','Cao_mm','Huong','Khoi_luong_kg','Run_ID','Plan_hash'];
   if (preset) headers.push('Loai_container','Tai_cho_phep_kg','Cont_Dai_mm','Cont_Rong_mm','Cont_Cao_mm');
   if (hasCustomCargo) headers.push('SKU');
-  const rows = plan.placements.map(placement => {
-    const type = typeFor(placement);
-    const row = [placement.uid, type.lot, ...placement.body_origin_mm, ...placement.body_size_mm, placement.orientation,
+  const includeOutside = partialGoal && plan.unplaced.length > 0;
+  if (includeOutside) headers.push('Trang_thai','Ly_do');
+  function exportRow(item, placed) {
+    const type = typeFor(item);
+    const position = placed ? [...item.body_origin_mm, ...item.body_size_mm, item.orientation] : Array(7).fill('');
+    const row = [item.uid, type.lot, ...position,
       type.gross_mass_kg, run.run_id, plan.plan_hash];
     if (preset) row.push(preset, container.payload_kg, ...container.interior_mm);
     if (hasCustomCargo) row.push(type.sku);
+    if (includeOutside) row.push(placed ? 'PLACED' : 'UNPLACED', placed ? '' : item.reason_code);
     return row;
-  });
+  }
+  const rows = plan.placements.map(item => exportRow(item, true));
+  if (includeOutside) rows.push(...plan.unplaced.map(item => exportRow(item, false)));
   download(fileName + '.csv', '\ufeff' + [headers, ...rows].map(row => row.map(csv).join(',')).join('\r\n') + '\r\n',
     'text/csv;charset=utf-8');
 };

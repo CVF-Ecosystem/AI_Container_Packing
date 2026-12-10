@@ -135,6 +135,8 @@ def run_native(options, identity, record):
     item_ids = []
     for item in options["items"]:
         kwargs = {"copies_min": item["copies_min"]} if item["copies_min"] is not None else {}
+        if "profit" in item:
+            kwargs["profit"] = float(item["profit"])
         item_ids.append(builder.add_item_type(
             *item["size_mm"], copies=item["copies"],
             rotations=[psb.Rotation.XYZ], weight=float(item["weight_kg"]),
@@ -159,6 +161,9 @@ def run_native(options, identity, record):
             "rotations": [token for token in ("XYZ", "YXZ", "ZYX", "YZX", "XZY", "ZXY")
                           if native.can_rotate(getattr(psb.Rotation, token))],
         })
+        if "profit" in item:
+            require(native.profit == item["profit"], "Built native item differs from requested priority score")
+            record["built_items"][-1]["profit"] = native.profit
         require(record["built_items"][-1]["size_mm"] == item["size_mm"]
                 and native.copies == item["copies"]
                 and (item["copies_min"] is None or native.copies_min == item["copies_min"])
@@ -170,6 +175,8 @@ def run_native(options, identity, record):
     parameters.time_limit = options["time_limit_s"]
     parameters.verbosity_level = 0
     parameters.messages_to_stdout = False
+    if "solution_pool_size" in options:
+        parameters.maximum_size_of_the_solution_pool = options["solution_pool_size"]
     record["native_called"] = True
     record["started_at"] = timestamp()
     start = time.perf_counter()
@@ -188,6 +195,12 @@ def run_native(options, identity, record):
     certificate = io.StringIO()
     solution.write(certificate)
     record["certificate_csv"] = certificate.getvalue()
+    if "solution_pool_size" in options:
+        record["solution_pool"] = []
+        for item in result.solutions[:options["solution_pool_size"]]:
+            saved = io.StringIO()
+            item.write(saved)
+            record["solution_pool"].append({"certificate_csv": saved.getvalue(), "summary": item.to_json()})
 
 
 def native_process(wheel, objective):
@@ -256,7 +269,11 @@ def normalize(job, raw, run_id):
     }
     checks = checker.computed_check_report(job, plan)
     plan["plan_validation"] = checker.reduce_plan_validation(job, checks)
-    plan["goal_result"] = "ALL_TARGET_UNITS_PLACED" if checks["GOAL01"]["status"] == "PASS" else "TARGET_UNITS_MISSING"
+    goal_passes = checks["GOAL01"]["status"] == "PASS"
+    if job["goal"]["mode"] == "BEST_FEASIBLE_PARTIAL":
+        plan["goal_result"] = "REQUIRED_PLACED_PARTIAL" if goal_passes else "REQUIRED_UNITS_MISSING"
+    else:
+        plan["goal_result"] = "ALL_TARGET_UNITS_PLACED" if goal_passes else "TARGET_UNITS_MISSING"
     plan["checks"] = [{key: value for key, value in row.items() if key != "per_uid"} for row in checks.values()]
     next(row for row in plan["checks"] if row["id"] == "S02")["evidence"] = (
         "See s02_per_uid in this probe artifact, from frozen Job and normalized BODY contact graph."

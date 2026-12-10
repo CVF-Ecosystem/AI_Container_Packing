@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "projectName": "AI_Container_Packing_MVP",
-  "overallStatus": "CONTAINER_UTILIZATION_REVIEWED",
+  "overallStatus": "SINGLE_CONTAINER_PARTIAL_REVIEWED",
   "currentPhase": "REVIEW",
   "completedCapabilities": [
     "Reviewed local Job-to-plan workflow for the fixed synthetic five-carton case and its low-payload derivative, with same-machine export and reopen.",
@@ -9,7 +9,8 @@
     "Independent technical review accepted the bounded editable manifest of 1–100 units using XYZ in one ISO preset with explicit payload.",
     "Independent review accepted local UTF-8 cargo CSV template and atomic import for the bounded editable one-container workflow.",
     "Independent review accepted a bounded value-only XLSX cargo template and atomic import, with CSV parity on finite cases.",
-    "Independent review accepted selected-snapshot BODY volume and declared payload utilization display for finite cases."
+    "Independent review accepted selected-snapshot BODY volume and declared payload utilization display for finite cases.",
+    "Independent review accepted explicit one-container partial mode for bounded editable manifests, with validated placed/unplaced accounting."
   ],
   "activeWorkOrders": [
     "docs/work_orders/m1-local-integration.md",
@@ -17,7 +18,8 @@
     "docs/work_orders/editable-cargo.md",
     "docs/work_orders/cargo-csv.md",
     "docs/work_orders/cargo-xlsx.md",
-    "docs/work_orders/container-utilization.md"
+    "docs/work_orders/container-utilization.md",
+    "docs/work_orders/single-container-partial.md"
   ],
   "knownLimitations": [
     "The integration review accepts I01–I06 only for the finite synthetic cases; work-order closure and full M1 remain open.",
@@ -26,7 +28,8 @@
     "Presentation order does not verify loading paths, real carton strength or transport safety; timeout with incumbent, representative workload and field acceptance are not verified.",
     "Cargo import supports the documented UTF-8 CSV schema and a bounded value-only XLSX format; broad arbitrary spreadsheet compatibility is not claimed.",
     "XLSX finite integration has independent technical review; final action closure remains pending.",
-    "Utilization display has independent finite review; final action closure remains pending. Geometric unused volume does not guarantee additional fit."
+    "Utilization display has independent finite review; final action closure remains pending. Geometric unused volume does not guarantee additional fit.",
+    "Single-container partial packing has independent finite review; final action closure remains pending. No global optimality or multi-container claim."
   ],
   "evidence": [
     "docs/reviews/activation/independent-review.md",
@@ -81,7 +84,16 @@
     "docs/reviews/container-utilization/final-results.json",
     "docs/reviews/container-utilization/check_projection.py",
     "docs/reviews/container-utilization/desktop-final-after.png",
-    "docs/reviews/container-utilization/phone-final-after.png"
+    "docs/reviews/container-utilization/phone-final-after.png",
+    "docs/reviews/single-container-partial/check_flow.py",
+    "docs/reviews/single-container-partial/results.json",
+    "docs/reviews/single-container-partial/desktop-before.png",
+    "docs/reviews/single-container-partial/desktop-after.png",
+    "docs/reviews/single-container-partial/phone-before.png",
+    "docs/reviews/single-container-partial/phone-after.png",
+    "docs/reviews/single-container-partial/independent-review.md",
+    "docs/reviews/single-container-partial/desktop-partial.csv",
+    "docs/reviews/single-container-partial/phone-partial.csv"
   ],
   "updatedAt": "2026-12-10"
 }

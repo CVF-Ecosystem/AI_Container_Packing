@@ -36,6 +36,10 @@
     "M2_CONTAINER_UTILIZATION": {
       "path": "docs/specs/container-utilization-criteria.md",
       "heading": "## Container utilization acceptance criteria"
+    },
+    "M2_SINGLE_CONTAINER_PARTIAL": {
+      "path": "docs/specs/single-container-partial-criteria.md",
+      "heading": "## Single-container partial acceptance criteria"
     }
   },
   "repairControls": {

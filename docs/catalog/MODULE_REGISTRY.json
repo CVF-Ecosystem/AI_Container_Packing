@@ -9,16 +9,16 @@
       "name": "M1 local packing workflow",
       "path": "app/container_app.py",
       "status": "PARTIAL",
-      "description": "Locally solves a bounded 1–100 unit editable manifest or sample in one ISO preset; only XYZ and declared payload are supported.",
-      "evidence": "docs/reviews/editable-cargo/independent-review.md"
+      "description": "Locally solves bounded 1–100 unit editable manifests in one ISO preset, with all-fit default or explicit all-optional partial mode; no global optimality claim.",
+      "evidence": "docs/reviews/single-container-partial/independent-review.md"
     },
     {
       "id": "m1-replay",
       "name": "M1 carton replay and export",
       "path": "preview/viewer.html",
       "status": "PARTIAL",
-      "description": "Presents placements and selected-snapshot volume/payload usage, exports JSON/CSV, and reopens same-installation snapshots; geometric remainder is not a fit guarantee.",
-      "evidence": "docs/reviews/container-utilization/independent-review.md",
+      "description": "Presents selected-snapshot placement, unplaced units and utilization; exports and reopens same-installation snapshots without asserting route safety.",
+      "evidence": "docs/reviews/single-container-partial/independent-review.md",
       "dependencies": [
         "m1-local-packing"
       ]

@@ -1,0 +1,41 @@
+{
+  "action": {
+    "packet": "docs/work_orders/single-container-partial.md",
+    "sha256": "24aa2ec57534d94cae53d3387bc0dac3f0b084e59718d13256418272f886df41",
+    "criteria": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05"
+    ]
+  },
+  "controlId": "CVF-DG-COV-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Sol, independent Local REVIEWER",
+  "authority": "Operator request for the bounded local explicit single-container partial packing, as recorded in the active handoff, and the pinned Core profile 1.4.0 review contract",
+  "decision": "ACCEPTED",
+  "rationale": "The pinned normalized source section hash and selected criterion IDs match the packet and current registry. The trusted pre-dispatch control passed the source-bound implementation coverage.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/activation/single-container-partial/invocation-before.txt",
+      "sha256": "5e1fc1cec148c0a108f6b85e2d160b66ed48e5dfe327ca88f58d3c0270ea89e1"
+    },
+    "stdout": {
+      "path": "docs/reviews/activation/single-container-partial/before-stdout.json",
+      "sha256": "a8fafee739556d1ef555d699e586a8b38945d9f437ef6805e634a67ec2ef4b31"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/activation/single-container-partial/before/pre-dispatch.json",
+      "sha256": "eedc998ebccc85487f1103214228439bfa2a4b45e738d1e8837f401cbefa5ba9"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/activation/single-container-partial/previous-container-utilization-receipt.json",
+      "sha256": "5ae1eecf1dd0a62bc7f513fdfd1d8af824a59c7f9a9f72dca1c2eb781f4c17ae"
+    },
+    "criteria": {
+      "path": "docs/specs/single-container-partial-criteria.md",
+      "sha256": "6d00b612e959f28599970f9ae6dffd7f38304156400d46701dad6750053e2c43"
+    }
+  }
+}

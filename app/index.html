@@ -45,7 +45,14 @@
             <option value="custom">Tự nhập hàng</option>
           </select>
         </label>
+        <label id="goalField" hidden>Mục tiêu xếp hàng
+          <select id="goalMode" aria-describedby="goalHelp">
+            <option value="CAN_ALL_FIT">Xếp đủ cả lô</option>
+            <option value="BEST_FEASIBLE_PARTIAL">Cho phép xếp một phần</option>
+          </select>
+        </label>
       </div>
+      <p id="goalHelp" hidden>Mọi kiện đều có thể để lại. Ưu tiên xếp nhiều kiện, sau đó ưu tiên tổng thể tích hàng lớn hơn trong các phương án tìm được.</p>
       <div class="csv-actions">
         <a id="cargoCsvTemplate" href="/cargo/template.csv" download>Tải mẫu CSV</a>
         <label class="upload">Nhập danh sách CSV<input id="cargoCsvFile" type="file" accept=".csv,text/csv" aria-describedby="cargoCsvHelp"></label>
@@ -90,6 +97,7 @@ const select = byId('case');
 const payload = byId('payload');
 const solve = byId('solve');
 const cargoMode = byId('cargoMode');
+const goalMode = byId('goalMode');
 const cargoRows = byId('cargoRows');
 const cargoImportStatus = byId('cargoCsvStatus');
 const presetKeys = ['20DC', '40DC', '40HC', '45HC'];
@@ -119,6 +127,8 @@ function syncInputs() {
   byId('presetInfo').hidden = !preset;
   byId('cargoModeField').hidden = !preset;
   byId('cargoEditor').hidden = !preset || cargoMode.value !== 'custom';
+  byId('goalField').hidden = byId('cargoEditor').hidden;
+  byId('goalHelp').hidden = byId('goalField').hidden || goalMode.value !== 'BEST_FEASIBLE_PARTIAL';
   if (preset) {
     byId('presetGeometry').textContent =
       'Lòng ' + formatMm(preset.interior_mm) + ' mm (dài × rộng × cao) · Cửa ' +
@@ -222,11 +232,12 @@ function appendCargoRow(data = {}) {
   return row;
 }
 
-function restoreCargo(rows) {
+function restoreCargo(rows, goal = 'CAN_ALL_FIT') {
   const isCustom = Array.isArray(rows);
   const rowElements = isCustom ? rows.map(makeCargoRow) : [];
   cargoRows.replaceChildren(...rowElements);
   cargoMode.value = isCustom ? 'custom' : 'sample';
+  goalMode.value = isCustom && goal === 'BEST_FEASIBLE_PARTIAL' ? goal : 'CAN_ALL_FIT';
   refreshCargoRows();
 }
 
@@ -274,7 +285,7 @@ async function importCargo(event, format, {label, contentType, maxBytes, limit})
     if (pendingCargoImport !== request || id !== generation) return;
     if (!response.ok) throw Error(result.error || 'Không đọc được tệp ' + label + '.');
     if (!Array.isArray(result.rows) || !result.rows.length) throw Error('Tệp ' + label + ' không có dòng hàng hợp lệ.');
-    restoreCargo(result.rows);
+    restoreCargo(result.rows, goalMode.value);
     pendingCargoImport = null;
     dropUploaded();
     clearResult('Đã đổi danh sách hàng. Cần tính phương án mới.');
@@ -357,6 +368,7 @@ function cargoRequest() {
 }
 
 cargoMode.onchange = () => {
+  goalMode.value = 'CAN_ALL_FIT';
   dropUploaded();
   if (cargoMode.value === 'custom' && !cargoRows.children.length) appendCargoRow();
   clearResult('Đã đổi nguồn hàng. Cần tính phương án mới.');
@@ -372,7 +384,12 @@ byId('addCargoRow').onclick = () => {
   clearResult('Đã thêm dòng hàng. Cần tính phương án mới.');
 };
 
+goalMode.onchange = () => {
+  dropUploaded();
+  clearResult('Đã đổi mục tiêu xếp hàng. Cần tính phương án mới.');
+};
 select.onchange = () => {
+  goalMode.value = 'CAN_ALL_FIT';
   if (select.value !== 'upload') dropUploaded();
   payload.value = '';
   clearResult('Đã đổi container. Cần tính phương án mới.');
@@ -400,7 +417,7 @@ byId('jobFile').onchange = async event => {
     if (presets[container?.container_id]) {
       select.value = container.container_id;
       payload.value = container.payload_kg ?? '';
-      restoreCargo(importedCargoRows(data));
+      restoreCargo(importedCargoRows(data), data.goal?.mode);
     } else {
       select.add(new Option(file.name, 'upload'));
       select.value = 'upload';
@@ -435,7 +452,10 @@ solve.onclick = async () => {
       request = {jobText: uploaded};
     } else if (preset) {
       request = {preset, payload: declaredPayload};
-      if (cargoMode.value === 'custom') request.cargo = cargoRequest();
+      if (cargoMode.value === 'custom') {
+        request.cargo = cargoRequest();
+        if (goalMode.value === 'BEST_FEASIBLE_PARTIAL') request.goal_mode = goalMode.value;
+      }
     } else {
       const response = await fetch('/job');
       if (!response.ok) throw Error('Không tải được Job mẫu.');
@@ -451,7 +471,13 @@ solve.onclick = async () => {
         ' kiện vào một container · ' + mass + ' kg · ' + (target - result.units) + ' kiện còn ngoài.' +
         (result.run_state === 'TIMEOUT' ? ' Đã hết thời gian tìm kiếm, phương án trên đã được kiểm tra.' : ''));
     } else {
-      statusBox.textContent = result.reason + (result.outside?.length ? '\nKiện chưa được xếp: ' + result.outside.join(', ') : '');
+      const outside = (result.outside || []).map(uid => {
+        const reason = result.outside_reasons?.[uid];
+        if (reason === 'ITEM_OUT_OF_BOUNDS') return uid + ' (vượt kích thước lọt lòng)';
+        if (reason === 'ITEM_OVER_PAYLOAD') return uid + ' (vượt tải cho phép)';
+        return uid;
+      });
+      statusBox.textContent = result.reason + (outside.length ? '\nKiện chưa được xếp: ' + outside.join(', ') : '');
     }
   } catch (err) {
     if (id === generation) statusBox.textContent = err.message;
@@ -478,7 +504,7 @@ byId('planFile').onchange = async event => {
     const preset = presets[container.container_id] ? container.container_id : null;
     select.value = preset || 'base';
     payload.value = preset ? container.payload_kg : '';
-    restoreCargo(data.cargo_rows);
+    restoreCargo(data.cargo_rows, data.job.goal?.mode);
     show(result.view, 'Đã mở lại phương án đã lưu · ' +
       (preset ? preset + ' · Tải cho phép ' + container.payload_kg + ' kg.' : 'Container thử nghiệm.'));
   } catch (err) {

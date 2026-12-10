@@ -3,6 +3,7 @@ from collections import Counter
 from decimal import Decimal
 import hashlib
 import json
+from math import prod
 import re
 
 
@@ -54,7 +55,7 @@ def normalize_rows(rows):
     return normalized
 
 
-def set_inventory(job, rows):
+def set_inventory(job, rows, goal_mode="CAN_ALL_FIT"):
     """Replace every fixture cargo field; the caller calculates the final Job hash."""
     rows = normalize_rows(rows)
     types, units = [], []
@@ -73,11 +74,13 @@ def set_inventory(job, rows):
                                    "reference": "Outer dimensions, mass and loading allowance entered by operator."},
         })
         for number in range(1, row["quantity"] + 1):
-            units.append({"uid": f"{ident}-{number:03d}", "cargo_type_id": ident, "required": True})
+            units.append({"uid": f"{ident}-{number:03d}", "cargo_type_id": ident,
+                          "required": goal_mode == "CAN_ALL_FIT"})
     fingerprint = hashlib.sha256(json.dumps(rows, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
     job["job_id"] = f"CARGO-{job['container']['container_id']}-{job['container']['payload_kg']}-{fingerprint}"
-    job["job_revision"] = 1
+    job["job_revision"] = 2 if goal_mode == "BEST_FEASIBLE_PARTIAL" else 1
     job["cargo_types"], job["cargo_units"] = types, units
+    job["goal"]["mode"] = goal_mode
     job["goal"]["target_uids"] = [unit["uid"] for unit in units]
     job["policy"]["synthetic_fixture"] = False
 
@@ -93,17 +96,48 @@ def rows_from_job(job):
     return rows
 
 
-def solver_input(job, time_limit):
+def partial_exclusions(job):
+    """Exclude only cartons whose own dimensions or weight already exceed the bin."""
+    container = job["container"]
+    bounds = container["interior_mm"]
+    payload = Decimal(container["payload_kg"])
+    reasons = {}
+    for cargo in job["cargo_types"]:
+        if any(size > bound for size, bound in zip(cargo["measured_outer_mm"], bounds, strict=True)):
+            reasons[cargo["cargo_type_id"]] = "ITEM_OUT_OF_BOUNDS"
+        elif Decimal(cargo["gross_mass_kg"]) > payload:
+            reasons[cargo["cargo_type_id"]] = "ITEM_OVER_PAYLOAD"
+    return reasons
+
+
+def solver_input(job, time_limit, excluded_types=()):
     gap = job["policy"]["inter_item_gap_world_mm"]
+    partial = job["goal"]["mode"] == "BEST_FEASIBLE_PARTIAL"
+    # In this profile nominal dimensions equal BODY. A validated candidate's
+    # total BODY volume cannot exceed the fixed bin volume.
+    count_multiplier = 2 * prod(job["container"]["interior_mm"]) + 1
     # The editable profile has zero wall clearance and includes each inter-item gap once.
     items = []
     for cargo in job["cargo_types"]:
         ident = cargo["cargo_type_id"]
+        if ident in excluded_types:
+            continue
         uids = [u["uid"] for u in job["cargo_units"] if u["cargo_type_id"] == ident]
         items.append({"cargo_type_id": ident, "lot": cargo["lot"], "uids": uids,
                       "size_mm": [a+b for a,b in zip(cargo["measured_outer_mm"], gap)],
                       "weight_kg": cargo["gross_mass_kg"], "maximum_weight_above_kg": cargo["max_weight_above_kg"],
-                      "rotation": "XYZ", "copies": len(uids), "copies_min": None})
-    return {"objective": "BinPacking", "bin_size_mm": [a+b for a,b in zip(job["container"]["interior_mm"], gap)],
-            "bin_copies": 1, "bin_payload_kg": job["container"]["payload_kg"], "items": items,
-            "static_stability": True, "time_limit_s": time_limit}
+                      "rotation": "XYZ", "copies": len(uids), "copies_min": 0 if partial else None})
+        if partial:
+            items[-1]["profit"] = count_multiplier + prod(cargo["nominal_mm"])
+    options = {"objective": "Knapsack" if partial else "BinPacking",
+               "bin_size_mm": [a+b for a,b in zip(job["container"]["interior_mm"], gap)],
+               "bin_copies": 1, "bin_payload_kg": job["container"]["payload_kg"], "items": items,
+               "static_stability": True, "time_limit_s": time_limit}
+    if partial:
+        max_score = sum(item["copies"] * item["profit"] for item in items)
+        if max_score > 2**53:
+            raise ValueError("Điểm ưu tiên vượt giới hạn số nguyên chính xác của bộ giải.")
+        options["solution_pool_size"] = 8
+        options["priority"] = {"policy_id": job["goal"]["priority_policy_id"],
+                               "count_multiplier": count_multiplier, "max_offered_score": max_score}
+    return options

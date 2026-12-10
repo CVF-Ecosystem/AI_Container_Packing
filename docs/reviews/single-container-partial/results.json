@@ -1,0 +1,28 @@
+[
+  {
+    "viewport": "desktop",
+    "run_id": "PACK-e67b4cb0758043fa93e2f7f8c6fa5bfd",
+    "placed": [
+      "CT-001-001",
+      "CT-001-002"
+    ],
+    "unplaced": [
+      "CT-001-003"
+    ],
+    "json_sha256": "647d1263b7eaf9a3fd90ebcc7fad5eddccde14d97d7a03100651655f7f0b8224",
+    "passed": true
+  },
+  {
+    "viewport": "phone",
+    "run_id": "PACK-fd5beca158904a3598f290d34ddd4789",
+    "placed": [
+      "CT-001-001",
+      "CT-001-002"
+    ],
+    "unplaced": [
+      "CT-001-003"
+    ],
+    "json_sha256": "78608a3b6ed3dcaa4965b8841f5af02068a33222f2aebed5804141cf06364397",
+    "passed": true
+  }
+]
