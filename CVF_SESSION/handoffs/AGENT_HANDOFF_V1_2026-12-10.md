@@ -8,7 +8,7 @@ Status: ACTIVE
 - Current mode: REVIEW
 - Active phase: REVIEW
 - Active role: ORCHESTRATOR
-- Next allowed move: Complete review and closure checks for the bounded integration; plan remaining M1 scope separately.
+- Next allowed move: Review the tested ISO preset integration and its saved evidence.
 - Parked operator checkpoint: none
 
 ## Seven-Step Control Chain
@@ -104,3 +104,25 @@ The independent review of actual implementation and evidence remains open. These
 ## M1 integration independent review — REVIEW
 
 Independent reviewer Sol accepted I01–I06 for the finite local integration in [the signed review](../../docs/reviews/m1-integration/independent-review.md). Evidence covers separate fresh runs, the 50 kg rejection, desktop and simulated phone interface, JSON/CSV consistency and reopening against the same installation's retained snapshot. The session remains in REVIEW pending closure checks; the work order remains active and no freeze or commit is claimed. Full M1 and product/field acceptance remain open. Unsupported arbitrary Jobs, loading-path verification, real carton behavior, portable deployment and real-world pilot remain outside the accepted scope.
+
+
+## CVF Agent Declaration — ISO preset preparation
+
+2026-12-10. Project AI_Container_Packing_MVP; pinned Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`; risk ceiling R2; live evidence YES for governance behavior claims. Active handoff is this file, no parked operator checkpoint. On orchestrator authority Terra acts as WORK_ORDER_AUTHOR and SPEC_AUTHOR for a finite offline ISO preset action; Sol is independent REVIEWER. The previous synthetic integration was independently reviewed; full M1 and its closure remain open. Scope is four standard geometry presets, five existing synthetic cartons, explicit user-supplied per-Job payload, one container and compatible historical snapshots. No build until action-specific review and activation.
+
+### ISO preset independent reviewer declaration
+
+2026-12-10. Sol, independent REVIEWER for AI_Container_Packing_MVP. Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`. Risk ceiling R2. Live evidence required YES for governance-behavior claims. The project continuity remains in REVIEW for the previous integration and the orchestrator is its owner. This is the active handoff with no parked operator checkpoint. My next action is to review the exact new ISO preset packet, verify its source criteria, and reconcile its action-specific activation before any dependent BUILD.
+
+ISO preset work order prepared at `docs/work_orders/iso-presets.md`; independent source review and activation remain pending. The prior integration review and its open closure remain historical and unchanged.
+
+
+## ISO preset integration — BUILD
+
+2026-12-10. Independent review accepted the exact action and all seven pre-dispatch controls passed: `docs/reviews/activation/m1-iso-presets/independent-review.md`. Orchestrator assigns Terra as SESSION_SYNC_STEWARD and ISO end-to-end verification worker for this bounded action. The implementation worker is coordinated by the orchestrator; the independent reviewer remains Sol. Test and implementation evidence, separate result review and the full M1 are still open.
+
+## ISO integration return
+
+All four ISO presets passed the local desktop and phone-sized Edge workflow, including 5/5 cartons, one bin, validation, exports and reopening. See `docs/reviews/iso-presets/results.json`. Product review and field acceptance are distinct.
+
+Sol independently accepted C01–C06 for the four ISO presets in `docs/reviews/iso-presets/independent-review.md`. Further work concerns the cargo inventory and the remaining MVP scope.

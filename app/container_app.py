@@ -25,29 +25,81 @@ VIEWER = ROOT / "preview/viewer.html"
 FIXTURE = native.job_input()
 
 
-def run_job(job):
-    # The bounded M1 encoder supports the verified inventory and a changed payload.
-    original = copy.deepcopy(FIXTURE)
-    payload = job["container"]["payload_kg"]
-    if not isinstance(payload, str) or not re.fullmatch(r"[0-9]{1,6}\.[0-9]{3}", payload) or Decimal(payload) <= 0:
+# General-purpose dry containers, minimum dimensions per ISO 668:2020 Table 3.
+ISO_SOURCE = "ISO 668:2020, Table 3"
+PRESETS = {
+    code: {"designation": designation, "interior_mm": [length, 2330, height],
+           "door_mm": [2286, door_height], "source": ISO_SOURCE}
+    for code, designation, length, height, door_height in (
+        ("20DC", "1CC", 5867, 2350, 2261),
+        ("40DC", "1AA", 11998, 2350, 2261),
+        ("40HC", "1AAA", 11998, 2655, 2566),
+        ("45HC", "1EEE", 13542, 2655, 2566),
+    )
+}
+
+
+def validate_payload(payload):
+    if not isinstance(payload, str) or not re.fullmatch(r"(?:0|[1-9][0-9]{0,5})\.[0-9]{3}", payload) or Decimal(payload) <= 0:
         raise ValueError("Tải cho phép phải là số kg dương với ba chữ số thập phân.")
-    original["container"]["payload_kg"] = payload
-    if canonical(job) != canonical(FIXTURE) and (Decimal(payload) >= Decimal("54") or job["job_revision"] != FIXTURE["job_revision"] + 1):
-        raise ValueError("Chỉ hỗ trợ Job 5 kiện đã kiểm và bản thử giảm tải dưới 54 kg.")
-    if type(job["job_revision"]) is not int or job["job_revision"] < 1:
-        raise ValueError("Phiên bản Job không hợp lệ.")
-    original["job_revision"] = job["job_revision"]
-    original["job_hash"] = checks.digest(original, "Job")
+
+
+def preset_job(code, payload):
+    if not isinstance(code, str) or code not in PRESETS:
+        raise ValueError("Loại container chưa được hỗ trợ.")
+    validate_payload(payload)
+    preset = PRESETS[code]
+    length, width, height = preset["interior_mm"]
+    door_width, door_height = preset["door_mm"]
+    margin = (width - door_width) // 2
+    job = copy.deepcopy(FIXTURE)
+    job["job_id"] = f"ISO-{code}-DEMO-{payload}"
+    job["job_revision"] = FIXTURE["job_revision"] + 1
+    job["container"] = {
+        "kind": "DRY", "container_id": code, "interior_mm": [length, width, height],
+        "door_aperture_mm": {"y_min_mm": margin, "y_max_mm": margin + door_width,
+                             "z_min_mm": 0, "z_max_mm": door_height},
+        "payload_kg": payload, "verified_for_real_unit": False,
+        "source": {"kind": "DOCUMENTED", "revision": "ISO-668-2020",
+                   "reference": f"{ISO_SOURCE}, {preset['designation']}. Minimum interior and opening. "
+                                "Door modeled centered at floor level. Payload declared by operator."},
+    }
+    job["job_hash"] = checks.digest(job, "Job")
+    return job
+
+
+def run_job(job):
+    payload = job["container"]["payload_kg"]
+    validate_payload(payload)
+    code = job["container"]["container_id"]
+    if code in PRESETS:
+        original = preset_job(code, payload)
+    else:
+        original = copy.deepcopy(FIXTURE)
+        if canonical(job) != canonical(FIXTURE):
+            if Decimal(payload) >= 54:
+                raise ValueError("Chỉ hỗ trợ Job mẫu hoặc loại container ISO đã chọn.")
+            original["container"]["payload_kg"] = payload
+            original["job_revision"] += 1
+            original["job_hash"] = checks.digest(original, "Job")
     if canonical(original) != canonical(job):
-        raise ValueError("M1 hỗ trợ Job mẫu 5 kiện và thay đổi tải cho phép. Dữ liệu hoặc hash không khớp.")
+        raise ValueError("Dữ liệu Job hoặc mã kiểm tra không khớp cấu hình đã chọn.")
     types = {t["cargo_type_id"]: t for t in job["cargo_types"]}
     mass = sum(Decimal(types[u["cargo_type_id"]]["gross_mass_kg"]) for u in job["cargo_units"])
     if mass > Decimal(payload):
         return {"ok": False, "job_id": job["job_id"], "job_revision": job["job_revision"], "job_hash": job["job_hash"], "reason": f"Tổng {mass:g} kg vượt tải cho phép {payload} kg. Chưa thể đóng đủ đơn hàng vào một container.", "outside": [u["uid"] for u in job["cargo_units"]]}
     identity = native.artifact(RUNTIME / "wheelhouse" / native.WHEEL)
     raw = {"artifact": identity}
-    options = native.solver_input(job, "Knapsack")
+    options = native.solver_input(job, "BinPacking" if code in PRESETS else "Knapsack")
+    if code in PRESETS:
+        options.pop("job_file_sha256")
+        options["canonical_job_sha256"] = hashlib.sha256(canonical(job)).hexdigest()
+        options["inventory_template_sha256"] = native.JOB_SHA
     native.run_native(options, identity, raw)
+    # For BinPacking the library reports the unused knapsack bound as +infinity.
+    # Preserve its meaning in JSON without emitting a non-standard float token.
+    if raw["native_result"].get("KnapsackBound") == float("inf"):
+        raw["native_result"]["KnapsackBound"] = "+Infinity"
     candidate = native.normalize(job, raw, "PACK-" + uuid.uuid4().hex)
     plan = candidate["plan"]
     if plan["source"]["job_hash"] != job["job_hash"] or len(plan["checks"]) != len(job["policy"]["required_checks"]):
@@ -96,6 +148,8 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path == "/":
             self.send(Path(__file__).with_name("index.html").read_bytes(), "text/html")
+        elif self.path == "/presets":
+            self.send(PRESETS)
         elif self.path == "/job":
             self.send(FIXTURE)
         elif re.fullmatch(r"/view/[0-9a-f]{64}", self.path):
@@ -137,16 +191,23 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send({"view": "/view/" + path.stem})
             if self.path != "/solve":
                 return self.send({}, status=404)
-            job = json.loads(obj["jobText"], object_pairs_hook=unique_fields) if "jobText" in obj else obj["job"]
-            if not isinstance(job, dict):
-                raise ValueError("Chọn tệp Job hợp lệ.")
-            override = obj.get("payload")
-            if override is not None:
-                if canonical(job) != canonical(FIXTURE):
-                    raise ValueError("Chỉ sửa tải trực tiếp trên Job mẫu.")
-                job["container"]["payload_kg"] = override
-                job["job_revision"] += 1
-                job["job_hash"] = checks.digest(job, "Job")
+            if not isinstance(obj, dict):
+                raise ValueError("Yêu cầu tính phương án không hợp lệ.")
+            if "preset" in obj:
+                if set(obj) != {"preset", "payload"}:
+                    raise ValueError("Chọn loại container và nhập tải cho phép.")
+                job = preset_job(obj["preset"], obj["payload"])
+            else:
+                job = json.loads(obj["jobText"], object_pairs_hook=unique_fields) if "jobText" in obj else obj["job"]
+                if not isinstance(job, dict):
+                    raise ValueError("Chọn tệp Job hợp lệ.")
+                override = obj.get("payload")
+                if override is not None:
+                    if canonical(job) != canonical(FIXTURE):
+                        raise ValueError("Chỉ sửa tải trực tiếp trên Job mẫu.")
+                    job["container"]["payload_kg"] = override
+                    job["job_revision"] += 1
+                    job["job_hash"] = checks.digest(job, "Job")
             child = subprocess.run([sys.executable, "-B", __file__, "--worker"], input=canonical(job), capture_output=True, timeout=22)
             if child.returncode:
                 raise ValueError("Lỗi bộ giải hoặc môi trường cục bộ.")

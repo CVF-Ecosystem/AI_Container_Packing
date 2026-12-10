@@ -9,8 +9,8 @@
       "name": "M1 local packing workflow",
       "path": "app/container_app.py",
       "status": "PARTIAL",
-      "description": "Runs and checks the supported synthetic Job and its low-payload derivative locally; arbitrary Jobs remain unsupported.",
-      "evidence": "docs/reviews/m1-integration/independent-review.md"
+      "description": "Runs the five-carton sample in one of four ISO minimum-geometry containers with a declared payload, or in the original synthetic fixture.",
+      "evidence": "docs/reviews/iso-presets/results.json"
     },
     {
       "id": "m1-replay",
@@ -18,7 +18,7 @@
       "path": "preview/viewer.html",
       "status": "PARTIAL",
       "description": "Presents a validated synthetic run and exports JSON/CSV; reopening requires its local snapshot and loading path is unverified.",
-      "evidence": "docs/reviews/m1-integration/independent-review.md",
+      "evidence": "docs/reviews/iso-presets/results.json",
       "dependencies": [
         "m1-local-packing"
       ]

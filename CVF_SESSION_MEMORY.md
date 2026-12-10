@@ -52,3 +52,13 @@ Provider-local files may assist execution but are not project source authority.
 ## Packing project entry
 
 [Project roadmap](docs/roadmaps/KE_HOACH_MVP.md) · [Integration action](docs/work_orders/m1-local-integration.md) · [Interface test results](docs/reviews/m1-integration/results.json). Independent review accepted I01–I06 for the finite integration. REVIEW remains active pending closure checks; full M1 remains open. The workflow is limited to the two synthetic cases; exported JSON reopens against a retained local run snapshot on the same machine. [Signed review](docs/reviews/m1-integration/independent-review.md).
+
+## ISO preset preparation
+
+[Action](docs/work_orders/iso-presets.md) · [Criteria and geometry source](docs/specs/iso-presets-criteria.md). The exact action has been independently reviewed and admitted for BUILD; verification is recorded below. Previous reviewed synthetic integration and its open closure remain unchanged.
+
+## ISO integration return
+
+All four ISO presets passed the local desktop and phone-sized Edge workflow, including 5/5 cartons, one bin, validation, exports and reopening. See `docs/reviews/iso-presets/results.json`. Product review and field acceptance are distinct.
+
+Sol independently accepted C01–C06 for the four ISO presets in `docs/reviews/iso-presets/independent-review.md`. Further work concerns the cargo inventory and the remaining MVP scope.

@@ -16,6 +16,10 @@
     "M1_LOCAL_INTEGRATION": {
       "path": "docs/specs/m1-integration-criteria.md",
       "heading": "## M1 integration criteria"
+    },
+    "M1_ISO_PRESETS": {
+      "path": "docs/specs/iso-presets-criteria.md",
+      "heading": "## ISO preset integration criteria"
     }
   }
 }

@@ -1,0 +1,6 @@
+﻿"UID","Lo","X_mm","Y_mm","Z_mm","Dai_mm","Rong_mm","Cao_mm","Huong","Khoi_luong_kg","Run_ID","Plan_hash","Loai_container","Tai_cho_phep_kg","Cont_Dai_mm","Cont_Rong_mm","Cont_Cao_mm"
+"STACK-A-001","LOT-STACK-A","5","5","0","580","430","300","XYZ","10.000","PACK-2c97c774978148668c778cf8e0f213cb","9274dbfdb5dd267f5163ccd5c7bd62d3b8eeea2d84e84f13cd1921f0abab6f8d","40DC","1000.000","11998","2330","2350"
+"STACK-A-002","LOT-STACK-A","5","5","300","580","430","300","XYZ","10.000","PACK-2c97c774978148668c778cf8e0f213cb","9274dbfdb5dd267f5163ccd5c7bd62d3b8eeea2d84e84f13cd1921f0abab6f8d","40DC","1000.000","11998","2330","2350"
+"STACK-A-003","LOT-STACK-A","5","5","600","580","430","300","XYZ","10.000","PACK-2c97c774978148668c778cf8e0f213cb","9274dbfdb5dd267f5163ccd5c7bd62d3b8eeea2d84e84f13cd1921f0abab6f8d","40DC","1000.000","11998","2330","2350"
+"STACK-B-001","LOT-STACK-B","5","5","900","580","430","300","XYZ","12.000","PACK-2c97c774978148668c778cf8e0f213cb","9274dbfdb5dd267f5163ccd5c7bd62d3b8eeea2d84e84f13cd1921f0abab6f8d","40DC","1000.000","11998","2330","2350"
+"STACK-B-002","LOT-STACK-B","597","5","0","580","430","300","XYZ","12.000","PACK-2c97c774978148668c778cf8e0f213cb","9274dbfdb5dd267f5163ccd5c7bd62d3b8eeea2d84e84f13cd1921f0abab6f8d","40DC","1000.000","11998","2330","2350"

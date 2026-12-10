@@ -13,7 +13,7 @@
   },
   "sourcePolicy": "CORE_ONLY",
   "reviewer": "Sol, independent Local REVIEWER",
-  "authority": "Operator-authorized local intake, bounded M1 wheel / native verification and one-container integration, independently reviewed by exact action",
+  "authority": "Operator-authorized local intake, bounded M1 wheel / native verification, one-container integration and ISO presets, independently reviewed by exact action",
   "actions": [
     {
       "packet": "docs/work_orders/packing-intake.md",
@@ -51,6 +51,18 @@
         "I05",
         "I06"
       ]
+    },
+    {
+      "packet": "docs/work_orders/iso-presets.md",
+      "sha256": "35f2f43a238c1e39bbe399a60c54cef0426c56d5b1165a79e93410008e1c246a",
+      "criteria": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06"
+      ]
     }
   ],
   "supplemental": [
@@ -79,6 +91,10 @@
         {
           "path": "docs/reviews/activation/m1-integration/review/SUPPLEMENTAL_ASSESSMENT.json",
           "sha256": "c67fbd7aa93985bebf26120af248bf023eb97b50621bf0e8d1d1a8413054514f"
+        },
+        {
+          "path": "docs/reviews/activation/m1-iso-presets/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "b4c668fb0e847389b2b76532e4e03073a03ec393e6ff4e0ef2080d649a456fba"
         }
       ]
     }
@@ -92,11 +108,18 @@
         "docs/work_orders/packing-intake.md",
         "docs/work_orders/m1-wheel-acquisition.md",
         "docs/work_orders/m1-native-probe.md",
-        "docs/work_orders/m1-local-integration.md"
+        "docs/work_orders/m1-local-integration.md",
+        "docs/work_orders/iso-presets.md"
       ],
       "criteria": [
         "A01",
         "A02",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
         "I01",
         "I02",
         "I03",
@@ -146,17 +169,29 @@
             "I05",
             "I06"
           ]
+        },
+        {
+          "packet": "docs/work_orders/iso-presets.md",
+          "sha256": "35f2f43a238c1e39bbe399a60c54cef0426c56d5b1165a79e93410008e1c246a",
+          "criteria": [
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05",
+            "C06"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "The trusted pinned Core compared the installed profile, runner and bundle with the project lock. Previous action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/m1-integration/independent-review.md",
-        "sha256": "3b6828d6f454db5e9af44a65356b85296b9ca2afa800321d4ae0d393485e4067"
+        "path": "docs/reviews/activation/m1-iso-presets/independent-review.md",
+        "sha256": "cf50f6456df7366d7f8a2928acb624808124c53fc8df7b5c98998c983853a9d1"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/m1-integration/invocation-before.txt",
-        "sha256": "b870957404b6735b3030c701fae5a5019ed4433f0ac11fe6acc257eda0c466f2"
+        "path": "docs/reviews/activation/m1-iso-presets/invocation-before.txt",
+        "sha256": "1323186ac14c21e874567ed2639ce8da4064f5b2fa9f88e67c4276e0bf965a16"
       },
       "invocationEvidence": [
         {
@@ -174,6 +209,10 @@
         {
           "path": "docs/reviews/activation/m1-integration/review/CVF-DG-INST-01.json",
           "sha256": "99547b91aa4e5a6f7fc8fb262f3e23974def2d135b55a3d685ee6741fb92fa62"
+        },
+        {
+          "path": "docs/reviews/activation/m1-iso-presets/review/CVF-DG-INST-01.json",
+          "sha256": "cca4a14b8a1c49673684b9ec23683f49b5957d276292e94338560ffa0375c189"
         }
       ]
     },
@@ -185,11 +224,18 @@
         "docs/work_orders/packing-intake.md",
         "docs/work_orders/m1-wheel-acquisition.md",
         "docs/work_orders/m1-native-probe.md",
-        "docs/work_orders/m1-local-integration.md"
+        "docs/work_orders/m1-local-integration.md",
+        "docs/work_orders/iso-presets.md"
       ],
       "criteria": [
         "A01",
         "A02",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
         "I01",
         "I02",
         "I03",
@@ -239,17 +285,29 @@
             "I05",
             "I06"
           ]
+        },
+        {
+          "packet": "docs/work_orders/iso-presets.md",
+          "sha256": "35f2f43a238c1e39bbe399a60c54cef0426c56d5b1165a79e93410008e1c246a",
+          "criteria": [
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05",
+            "C06"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "The trusted pinned Core assessed consistency of the workspace continuity surfaces. The active handoff records the operator's one-container integration request and the independent author/reviewer roles. Previous action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/m1-integration/independent-review.md",
-        "sha256": "3b6828d6f454db5e9af44a65356b85296b9ca2afa800321d4ae0d393485e4067"
+        "path": "docs/reviews/activation/m1-iso-presets/independent-review.md",
+        "sha256": "cf50f6456df7366d7f8a2928acb624808124c53fc8df7b5c98998c983853a9d1"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/m1-integration/invocation-before.txt",
-        "sha256": "b870957404b6735b3030c701fae5a5019ed4433f0ac11fe6acc257eda0c466f2"
+        "path": "docs/reviews/activation/m1-iso-presets/invocation-before.txt",
+        "sha256": "1323186ac14c21e874567ed2639ce8da4064f5b2fa9f88e67c4276e0bf965a16"
       },
       "invocationEvidence": [
         {
@@ -267,6 +325,10 @@
         {
           "path": "docs/reviews/activation/m1-integration/review/CVF-DG-CONT-01.json",
           "sha256": "74198a5106f45e5f187211cb243fa3a885bb7fb43957aff95d40982980c65606"
+        },
+        {
+          "path": "docs/reviews/activation/m1-iso-presets/review/CVF-DG-CONT-01.json",
+          "sha256": "3397628df12fbe1358d0abf1eba4740932f16ab44355e1882662ce2ba455e73e"
         }
       ]
     },
@@ -278,11 +340,18 @@
         "docs/work_orders/packing-intake.md",
         "docs/work_orders/m1-wheel-acquisition.md",
         "docs/work_orders/m1-native-probe.md",
-        "docs/work_orders/m1-local-integration.md"
+        "docs/work_orders/m1-local-integration.md",
+        "docs/work_orders/iso-presets.md"
       ],
       "criteria": [
         "A01",
         "A02",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
         "I01",
         "I02",
         "I03",
@@ -332,17 +401,29 @@
             "I05",
             "I06"
           ]
+        },
+        {
+          "packet": "docs/work_orders/iso-presets.md",
+          "sha256": "35f2f43a238c1e39bbe399a60c54cef0426c56d5b1165a79e93410008e1c246a",
+          "criteria": [
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05",
+            "C06"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "The trusted pre-dispatch runner resolved the local worktree, explicitly included the bound integration packet and reported no candidate range findings. Previous action invocation evidence remains individually bound.",
+      "reason": "The trusted pre-dispatch runner resolved the local worktree, explicitly included the bound ISO preset packet and reported no candidate range findings. Previous action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/m1-integration/independent-review.md",
-        "sha256": "3b6828d6f454db5e9af44a65356b85296b9ca2afa800321d4ae0d393485e4067"
+        "path": "docs/reviews/activation/m1-iso-presets/independent-review.md",
+        "sha256": "cf50f6456df7366d7f8a2928acb624808124c53fc8df7b5c98998c983853a9d1"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/m1-integration/invocation-before.txt",
-        "sha256": "b870957404b6735b3030c701fae5a5019ed4433f0ac11fe6acc257eda0c466f2"
+        "path": "docs/reviews/activation/m1-iso-presets/invocation-before.txt",
+        "sha256": "1323186ac14c21e874567ed2639ce8da4064f5b2fa9f88e67c4276e0bf965a16"
       },
       "invocationEvidence": [
         {
@@ -360,6 +441,10 @@
         {
           "path": "docs/reviews/activation/m1-integration/review/CVF-DG-RANGE-01.json",
           "sha256": "c230f489d7876472ee0696c0c7358f650fc5f552e8fff29192c2b2eb2ee030b8"
+        },
+        {
+          "path": "docs/reviews/activation/m1-iso-presets/review/CVF-DG-RANGE-01.json",
+          "sha256": "ca9dbe0257cd65944dadf96b51d6d86dc82010123d22815027197c66f7e785ad"
         }
       ]
     },
@@ -371,11 +456,18 @@
         "docs/work_orders/packing-intake.md",
         "docs/work_orders/m1-wheel-acquisition.md",
         "docs/work_orders/m1-native-probe.md",
-        "docs/work_orders/m1-local-integration.md"
+        "docs/work_orders/m1-local-integration.md",
+        "docs/work_orders/iso-presets.md"
       ],
       "criteria": [
         "A01",
         "A02",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
         "I01",
         "I02",
         "I03",
@@ -425,17 +517,29 @@
             "I05",
             "I06"
           ]
+        },
+        {
+          "packet": "docs/work_orders/iso-presets.md",
+          "sha256": "35f2f43a238c1e39bbe399a60c54cef0426c56d5b1165a79e93410008e1c246a",
+          "criteria": [
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05",
+            "C06"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "The trusted runner explicitly checked the named READY packet for status grammar and closeability. Previous action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/m1-integration/independent-review.md",
-        "sha256": "3b6828d6f454db5e9af44a65356b85296b9ca2afa800321d4ae0d393485e4067"
+        "path": "docs/reviews/activation/m1-iso-presets/independent-review.md",
+        "sha256": "cf50f6456df7366d7f8a2928acb624808124c53fc8df7b5c98998c983853a9d1"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/m1-integration/invocation-before.txt",
-        "sha256": "b870957404b6735b3030c701fae5a5019ed4433f0ac11fe6acc257eda0c466f2"
+        "path": "docs/reviews/activation/m1-iso-presets/invocation-before.txt",
+        "sha256": "1323186ac14c21e874567ed2639ce8da4064f5b2fa9f88e67c4276e0bf965a16"
       },
       "invocationEvidence": [
         {
@@ -453,6 +557,10 @@
         {
           "path": "docs/reviews/activation/m1-integration/review/CVF-DG-APPL-01.json",
           "sha256": "b729055e6d56e4c6e3628ff621dffdbda81447636252d8a601000d99c5adbbe8"
+        },
+        {
+          "path": "docs/reviews/activation/m1-iso-presets/review/CVF-DG-APPL-01.json",
+          "sha256": "da1a0b053566d139991229dd1153dd90f5a0c8fc24c68fec615f66ab7d2497bf"
         }
       ]
     },
@@ -461,9 +569,16 @@
       "owner": "Project orchestrator",
       "authority": "Recorded operator scope and independent packet-specific review under the pinned Core",
       "actions": [
-        "docs/work_orders/m1-local-integration.md"
+        "docs/work_orders/m1-local-integration.md",
+        "docs/work_orders/iso-presets.md"
       ],
       "criteria": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
         "I01",
         "I02",
         "I03",
@@ -483,22 +598,38 @@
             "I05",
             "I06"
           ]
+        },
+        {
+          "packet": "docs/work_orders/iso-presets.md",
+          "sha256": "35f2f43a238c1e39bbe399a60c54cef0426c56d5b1165a79e93410008e1c246a",
+          "criteria": [
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05",
+            "C06"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "The trusted runner observed the new packet's INITIAL dispatch. Prior intake and M1 VERIFY actions had independently reviewed routing inapplicability. Previous action invocation evidence remains individually bound.",
+      "reason": "The trusted pre-dispatch runner checked the INITIAL dispatch in the exact ISO preset packet. Previous routing and independence records remain bound to their own actions. Previous action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/m1-integration/independent-review.md",
-        "sha256": "3b6828d6f454db5e9af44a65356b85296b9ca2afa800321d4ae0d393485e4067"
+        "path": "docs/reviews/activation/m1-iso-presets/independent-review.md",
+        "sha256": "cf50f6456df7366d7f8a2928acb624808124c53fc8df7b5c98998c983853a9d1"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/m1-integration/invocation-before.txt",
-        "sha256": "b870957404b6735b3030c701fae5a5019ed4433f0ac11fe6acc257eda0c466f2"
+        "path": "docs/reviews/activation/m1-iso-presets/invocation-before.txt",
+        "sha256": "1323186ac14c21e874567ed2639ce8da4064f5b2fa9f88e67c4276e0bf965a16"
       },
       "invocationEvidence": [
         {
           "path": "docs/reviews/activation/m1-integration/review/CVF-DG-ROUTE-01.json",
           "sha256": "21f960ae99ac9f8c998e657dd9f5986c582982800add1410b260f4ac6d46df0c"
+        },
+        {
+          "path": "docs/reviews/activation/m1-iso-presets/review/CVF-DG-ROUTE-01.json",
+          "sha256": "e523fd7f3892e6cc849676aec0a3a5bcb2b1482d4386c5a0801d921600f9c8f4"
         }
       ],
       "independenceEvidence": [
@@ -524,11 +655,18 @@
         "docs/work_orders/packing-intake.md",
         "docs/work_orders/m1-wheel-acquisition.md",
         "docs/work_orders/m1-native-probe.md",
-        "docs/work_orders/m1-local-integration.md"
+        "docs/work_orders/m1-local-integration.md",
+        "docs/work_orders/iso-presets.md"
       ],
       "criteria": [
         "A01",
         "A02",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
         "I01",
         "I02",
         "I03",
@@ -578,17 +716,29 @@
             "I05",
             "I06"
           ]
+        },
+        {
+          "packet": "docs/work_orders/iso-presets.md",
+          "sha256": "35f2f43a238c1e39bbe399a60c54cef0426c56d5b1165a79e93410008e1c246a",
+          "criteria": [
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05",
+            "C06"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "The locally recomputed normalized authority section SHA-256 matches the packet and registry. The trusted pre-dispatch control passed source-bound implementation coverage for the named packet. Previous action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/m1-integration/independent-review.md",
-        "sha256": "3b6828d6f454db5e9af44a65356b85296b9ca2afa800321d4ae0d393485e4067"
+        "path": "docs/reviews/activation/m1-iso-presets/independent-review.md",
+        "sha256": "cf50f6456df7366d7f8a2928acb624808124c53fc8df7b5c98998c983853a9d1"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/m1-integration/invocation-before.txt",
-        "sha256": "b870957404b6735b3030c701fae5a5019ed4433f0ac11fe6acc257eda0c466f2"
+        "path": "docs/reviews/activation/m1-iso-presets/invocation-before.txt",
+        "sha256": "1323186ac14c21e874567ed2639ce8da4064f5b2fa9f88e67c4276e0bf965a16"
       },
       "invocationEvidence": [
         {
@@ -606,6 +756,10 @@
         {
           "path": "docs/reviews/activation/m1-integration/review/CVF-DG-COV-01.json",
           "sha256": "371ce9d3d274953604d36ebe633608bcd88a9420afbba52d1e87e8dcffe59323"
+        },
+        {
+          "path": "docs/reviews/activation/m1-iso-presets/review/CVF-DG-COV-01.json",
+          "sha256": "d607ae9f96012300810f62389aad959f80aa7e4d40271d7979fc0ca91b1edc7d"
         }
       ]
     }

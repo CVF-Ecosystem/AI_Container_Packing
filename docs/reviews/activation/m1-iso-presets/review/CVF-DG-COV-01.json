@@ -1,0 +1,42 @@
+{
+  "action": {
+    "packet": "docs/work_orders/iso-presets.md",
+    "sha256": "35f2f43a238c1e39bbe399a60c54cef0426c56d5b1165a79e93410008e1c246a",
+    "criteria": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06"
+    ]
+  },
+  "controlId": "CVF-DG-COV-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Sol, independent Local REVIEWER",
+  "authority": "Operator request for local ISO container presets, as scoped and recorded in the active handoff, and the pinned Core profile 1.4.0 review contract",
+  "decision": "ACCEPTED",
+  "rationale": "The locally recomputed normalized authority section SHA-256 matches the packet and registry. The trusted pre-dispatch control passed source-bound implementation coverage for the named packet.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/activation/m1-iso-presets/invocation-before.txt",
+      "sha256": "1323186ac14c21e874567ed2639ce8da4064f5b2fa9f88e67c4276e0bf965a16"
+    },
+    "stdout": {
+      "path": "docs/reviews/activation/m1-iso-presets/before-stdout.json",
+      "sha256": "a5a408507e24420b4709173310b77e2b47d2e62f41f8ec895df32fcdbf1b6d89"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/activation/m1-iso-presets/before/pre-dispatch.json",
+      "sha256": "b3069899d815e1ea00d2c26274312d9ab8026a1d58f6b77d6feceefe2f0bf4c1"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/activation/m1-iso-presets/previous-integration-receipt.json",
+      "sha256": "14b36a28993f1cb838ed3f94cce9b00728ba855b494a2fa36c9354cb631e81fb"
+    },
+    "criteria": {
+      "path": "docs/specs/iso-presets-criteria.md",
+      "sha256": "6f8e29c3fa481fe59c0ebdfa048bce86686be33ff03b7dbaca79e74c402f8313"
+    }
+  }
+}
