@@ -8,7 +8,7 @@ Status: ACTIVE
 - Current mode: INTAKE
 - Active phase: INTAKE
 - Active role: ORCHESTRATOR
-- Next allowed move: Use intake verification in M1 design and prepare a separately scoped solver/validator work order before dependent BUILD.
+- Next allowed move: Use the verified five-carton native candidate to design the M1 replay, export and reopen integration in a separately scoped action.
 - Parked operator checkpoint: none
 
 ## Seven-Step Control Chain
@@ -59,8 +59,20 @@ The project-local launcher returned CURRENT_ASSESSED and the trusted runner retu
 This handoff records initial project state only. It does not claim that any
 feature, test, release, deployment, or provider integration is complete.
 
+### M1 independent reviewer declaration
+
+2026-12-10. Sol review role for AI_Container_Packing_MVP within INTAKE. Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`. Risk ceiling R2. Live evidence required YES for governance-behavior claims. Active handoff is this file, with no parked operator checkpoint. I will assess the operator-authorized wheel acquisition and the separate offline native probe against their final packets, record exact action-bound review evidence, reconcile the activation receipt and check pre-dispatch. The continuity owner remains ORCHESTRATOR. This reviewer role does not acquire, install or execute the solver.
+
 ## CVF Agent Declaration — M1 preparation
 
 AI_Container_Packing_MVP, INTAKE, ORCHESTRATOR, R2 ceiling, live evidence YES for governance claims. Core ../.Controlled-Vibe-Framework-CVF at 0daaeb87f48f6599177a0a0b7b35ae61cf378623. Active handoff is this file. Next move is M1 design and bounded solver/validator packet preparation; parked checkpoint none. Terra is assigned WORK_ORDER_AUTHOR, Sol is independent REVIEWER. The orchestrator acts as SPEC_AUTHOR for the design and local fixture verification.
 
 M1 design and [probe packet](../../docs/work_orders/m1-native-probe.md) prepared. [Reference stack](../../docs/reviews/m1-reference-stack.json) passed nine groups on a hand-authored Plan. [Probe preflight](../../docs/reviews/m1-probe-preflight.json) reports ACT_ACTION_MISSING for the new packet. The existing intake receipt remains bound to V01/V02. Windows CPython 3.13 x64 supports the candidate wheel tag; native dependency missing from inspected environments and caches. Await the operator choice on public wheel acquisition before finalizing the corresponding assessment and independent review. No solver result or product acceptance recorded.
+
+## CVF Agent Declaration — authorized M1 acquisition and verification
+
+2026-12-10. AI_Container_Packing_MVP; ORCHESTRATOR; INTAKE; R2 ceiling; live evidence YES for governance claims. Core ../.Controlled-Vibe-Framework-CVF @ 0daaeb87f48f6599177a0a0b7b35ae61cf378623. This handoff remains active. Next move: prepare, independently review and admit the bounded acquisition and native verification; no parked operator checkpoint. Operator answered “tiếp, đồng ý” to public PyPI wheel download, hash verification, project-local install and offline native execution on the synthetic five-carton Job. Terra is WORK_ORDER_AUTHOR for acquisition and probe scope, Sol High is independent REVIEWER, Sol Medium is verification worker after admission, and the orchestrator handles acquisition after admission. No provider credentials or uploads.
+
+## M1 native result
+
+Official wheel acquired in the project-local runtime. Native Knapsack produced five placements, 54 kg, with two cartons supported above the floor. All eleven required checks passed in the bounded probe. See [report](../../docs/reviews/m1-native-probe.md) and [normalized candidate](../../evidence/m1-native-probe/normalized-candidate.json). The overall M1 remains open for replay, export and reopen from the same run.

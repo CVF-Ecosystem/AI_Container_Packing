@@ -1,0 +1,34 @@
+{
+  "action": {
+    "packet": "docs/work_orders/m1-wheel-acquisition.md",
+    "sha256": "81d2bf058c06128dd0e5c0027ec7e0da04c4e03a864dcb3ae40eeab6e2acea8f",
+    "criteria": [
+      "A01",
+      "A02"
+    ]
+  },
+  "controlId": "CVF-DG-COV-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Sol, independent Local REVIEWER",
+  "authority": "Operator approval of the identified public wheel acquisition, hash check, project-local installation and five-carton offline execution as recorded in the active M1 handoff",
+  "decision": "ACCEPTED",
+  "rationale": "The registry and locally recomputed authority section digest match this packet's criteria. The trusted runner covered the two explicit source-bound VERIFY packets with pending technical results. User consent covers one public official PackingSolver 0.1.1373 wheel. The packet limits network to pinned-version metadata on pypi.org and the selected files.pythonhosted.org artifact, checks the metadata SHA-256, and limits installation to an isolated CPython 3.13 virtual environment with no index or dependency resolution. The output is local acquisition evidence.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/activation/m1/invocation-before.txt",
+      "sha256": "e5595950b2ad55f0943d6d9c25a84f6dd3b419309fa7893a8ba027e3aa819f23"
+    },
+    "stdout": {
+      "path": "docs/reviews/activation/m1/before-stdout.json",
+      "sha256": "6a0cf1b6707d247450168c7911037a7796a3a6e9aced256673f966228986ea83"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/activation/m1/before/pre-dispatch.json",
+      "sha256": "3de7792dd489f09b289430216749d0f505cf6ebded76870152317c4566a6883a"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/activation/m1/previous-intake-receipt.json",
+      "sha256": "f4e8dd500b22b072145e1e1dac7126a4bfa763fc3ce9b0589f3591dba8874d59"
+    }
+  }
+}

@@ -14,7 +14,7 @@
     "FREEZE"
   ],
   "activeHandoff": "CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md",
-  "nextAllowedMove": "Use intake verification in M1 design and prepare a separately scoped solver/validator work order before dependent BUILD.",
+  "nextAllowedMove": "Use the verified five-carton native candidate to design the M1 replay, export and reopen integration in a separately scoped action.",
   "parkedOperatorCheckpoint": null,
   "activeRole": "ORCHESTRATOR",
   "roleRoute": "SINGLE_AGENT_MULTI_ROLE_ALLOWED",

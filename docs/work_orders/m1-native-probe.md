@@ -2,7 +2,7 @@
 
 Status: READY
 
-This is a proposed bounded VERIFY action. READY is a machine-readable packet state, not an independent approval or an activation receipt. Execution requires the current project authority, verified activation, pre-dispatch controls and independent review. It does not authorize product BUILD, a GUI, publication, live data, APIs, network or package installation. If the native dependency is not already locally available and attributable, record NOT_RUN and propose a separate acquisition action with source, version, hash, destination, network and installation effects for admission; do not fetch or install here.
+This is a proposed bounded VERIFY action. READY is a machine-readable packet state, not an independent approval or an activation receipt. Execution requires the current project authority, verified activation, pre-dispatch controls and independent review. It does not authorize product BUILD, a GUI, publication, live data, APIs, network or package installation. The operator separately authorized the wheel acquisition in `docs/work_orders/m1-wheel-acquisition.md`; this probe requires its independently reviewed successful result and its own action-bound admission. If the dependency is missing or unattributable, record NOT_RUN and stop; do not fetch or install in this action.
 
 ## Finite probe and deliverables
 
@@ -67,7 +67,7 @@ foreseeableFileSplitDisposition: NOT_REQUIRED_UNDER_SIZE_BUDGET
     "output": "docs/reviews/m1-native-probe.md",
     "budgetMinutes": 90,
     "stop": "Stop on missing or unidentifiable native artifact, missing Windows/Python compatibility, unadmitted install/network, unsafe input, 90 minutes elapsed, or three native attempts; preserve failure and NOT_RUN evidence",
-    "next": "Independent review of observed results; separately admit dependency acquisition or a successor action if needed",
+    "next": "Independent review of observed results; review the separate acquisition result or admit a successor action if needed",
     "question": "On this Windows machine, can the attributable official native solver search the fixed five-carton Job and produce a final candidate that independent checks can substantiate?",
     "sourceBoundary": "Read the pinned project-local handoff Job, contracts and reference checker, the Windows local Python environment and attributable local solver files; write only the isolated probe and evidence paths declared by this packet. No network, installation, service, secret, publication or changes to the reference package."
   },

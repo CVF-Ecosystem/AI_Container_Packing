@@ -8,6 +8,10 @@
     "M1_NATIVE_PROBE": {
       "path": "docs/specs/m1-native-probe-criteria.md",
       "heading": "## Native solver probe criteria"
+    },
+    "M1_DEPENDENCY": {
+      "path": "docs/specs/m1-dependency-acquisition-criteria.md",
+      "heading": "## Dependency acquisition criteria"
     }
   }
 }

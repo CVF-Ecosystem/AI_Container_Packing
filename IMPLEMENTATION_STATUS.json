@@ -6,12 +6,15 @@
   "completedCapabilities": [],
   "activeWorkOrders": [],
   "knownLimitations": [
-    "Local governance enrollment and intake verification only. No M1 product feature, solver integration, viewer, field pilot or hosted service has been validated."
+    "Native solver was exercised on one synthetic five-carton Job. Runtime GUI, replay/export/reopen, representative workload and field acceptance remain unverified."
   ],
   "evidence": [
     "docs/reviews/activation/independent-review.md",
     "docs/reviews/activation/after/pre-dispatch.json",
-    "docs/reviews/packing-intake-verification.md"
+    "docs/reviews/packing-intake-verification.md",
+    "docs/reviews/m1-wheel-acquisition.md",
+    "docs/reviews/m1-native-probe.md",
+    "evidence/m1-native-probe/normalized-candidate.json"
   ],
   "updatedAt": "2026-12-10"
 }

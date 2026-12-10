@@ -1,0 +1,20 @@
+{
+  "run_id": "M1-NATIVE-STACK-20261210T150400744392Z",
+  "command": [
+    "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\m1-native\\venv\\Scripts\\python.exe",
+    "-B",
+    "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\probes\\m1_native_probe.py",
+    "--wheel",
+    "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\m1-native\\wheelhouse\\packingsolver-0.1.1373-cp312-abi3-win_amd64.whl",
+    "--objective",
+    "Knapsack",
+    "--native-child"
+  ],
+  "native_called": true,
+  "outer_wall_s": 0.6241064000005281,
+  "returncode": 0,
+  "candidate_passed": true,
+  "error": null,
+  "native_output_sha256": "f7b3b380e305de8a37b656e60f56937d81b756926c79ba5e86fabc1b6a358aae",
+  "normalized_candidate_sha256": "e82a8c39dab1a4a08eb49c662b914928908c2c1cf41ce36e8fe49b745c1e2b45"
+}

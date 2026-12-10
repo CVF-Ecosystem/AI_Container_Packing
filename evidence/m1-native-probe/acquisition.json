@@ -1,0 +1,79 @@
+{
+  "timeUtc": "2026-12-10T15:01:33.127491+00:00",
+  "metadata": "https://pypi.org/pypi/packingsolver/0.1.1373/json",
+  "projectUrls": {
+    "Homepage": "https://github.com/fontanf/packingsolver"
+  },
+  "file": "packingsolver-0.1.1373-cp312-abi3-win_amd64.whl",
+  "size": 4576479,
+  "url": "https://files.pythonhosted.org/packages/2e/3f/f3b6fe24397ec317fe8982c637f079832cf1193f05fdd1f0ed9da31df5b6/packingsolver-0.1.1373-cp312-abi3-win_amd64.whl",
+  "sha256": "986f4676ec5274039c6e18ffeff6311ebf2c5e426f6d46b82dcf7c45c686c9f3",
+  "pypiSha256": "986f4676ec5274039c6e18ffeff6311ebf2c5e426f6d46b82dcf7c45c686c9f3",
+  "python": "3.13.12 (main, Feb 12 2026, 00:38:53) [MSC v.1944 64 bit (AMD64)]",
+  "runtime": ".cvf\\runtime\\m1-native\\venv\\Scripts\\python.exe",
+  "wheel": ".cvf\\runtime\\m1-native\\wheelhouse\\packingsolver-0.1.1373-cp312-abi3-win_amd64.whl",
+  "requirements": [
+    "plotly; extra == \"visualization\"",
+    "numpy; extra == \"visualization\""
+  ],
+  "metadataDocumentSha256": "48ba80f407c8914b3b152e449351f64d9fdf19eb0fb3ff613f53b397f7dac781",
+  "pip": "pip 25.3 from D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\m1-native\\venv\\Lib\\site-packages\\pip (python 3.13)",
+  "installedDistribution": "0.1.1373",
+  "commands": [
+    {
+      "args": [
+        "C:\\Users\\DELL\\AppData\\Roaming\\uv\\python\\cpython-3.13.12-windows-x86_64-none\\python.exe",
+        "-m",
+        "venv",
+        "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\m1-native\\venv"
+      ],
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\m1-native\\venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "--isolated",
+        "--disable-pip-version-check",
+        "install",
+        "--no-cache-dir",
+        "--no-index",
+        "--no-deps",
+        "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\m1-native\\wheelhouse\\packingsolver-0.1.1373-cp312-abi3-win_amd64.whl"
+      ],
+      "exitCode": 0,
+      "stdout": "Processing d:\\ung dung ai\\tool ai 2026\\cvf-workspace\\ai_container_packing_mvp\\.cvf\\runtime\\m1-native\\wheelhouse\\packingsolver-0.1.1373-cp312-abi3-win_amd64.whl\nInstalling collected packages: packingsolver\nSuccessfully installed packingsolver-0.1.1373\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\m1-native\\venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "--version"
+      ],
+      "exitCode": 0,
+      "stdout": "pip 25.3 from D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\m1-native\\venv\\Lib\\site-packages\\pip (python 3.13)\n\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\m1-native\\venv\\Scripts\\python.exe",
+        "-B",
+        "-c",
+        "import importlib.metadata as m; print(m.version('packingsolver'))"
+      ],
+      "exitCode": 0,
+      "stdout": "0.1.1373\n",
+      "stderr": ""
+    }
+  ],
+  "nativeFiles": {
+    ".cvf\\runtime\\m1-native\\venv\\Lib\\site-packages\\packingsolver\\_packingsolver.pyd": "9e3162b29701f5db64cce26d293f3e2b9599d89f9c08f4cff8974ae056f7dc0d"
+  },
+  "outcome": "INSTALLED",
+  "elapsedSeconds": 14.981
+}

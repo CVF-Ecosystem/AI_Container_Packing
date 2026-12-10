@@ -1,0 +1,265 @@
+{
+  "schemaVersion": "cvf.workspaceActivation@1.0.0",
+  "identity": {
+    "projectRootSha256": "82d7c2975e56d9a273d1bda0185356f4e780ba410e19cb96586c16e7b9386505",
+    "manifestSha256": "5876fc97d67e775ab25d774dbde65950ae216928e6e3fa721bf53f912875affa",
+    "policySha256": "032630008af138563cddf787f70722a3c057a1aa4cc974aea570ee82bf40b05c",
+    "lockSha256": "c916d099cf5edcef6e4a153e8fbce10f37ad7c5ac246093d8c8bd5f742c7046c",
+    "coreCommit": "0daaeb87f48f6599177a0a0b7b35ae61cf378623",
+    "profileId": "cvf.downstreamGateProfile@1.4.0",
+    "profileSha256": "cef123ab02f3c4610e14c8b610ef9f2c00d8312d28ff8b72bd3968cb70d09998",
+    "deliveryFingerprint": "75076f8f12fe6840c8aa104c6b61a2a849510dbee00639b2bd182659ef9f5146",
+    "sourceRoute": "PINNED_CORE"
+  },
+  "sourcePolicy": "CORE_ONLY",
+  "reviewer": "Sol, independent Local REVIEWER",
+  "authority": "Operator's local CVF enrollment request as bounded in the active INTAKE handoff, with the pinned Core profile 1.4.0 review contract",
+  "actions": [
+    {
+      "packet": "docs/work_orders/packing-intake.md",
+      "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+      "criteria": [
+        "V01",
+        "V02"
+      ]
+    }
+  ],
+  "supplemental": [
+    {
+      "id": "SUPPLEMENTAL_ASSESSMENT",
+      "mode": "NOT_INSPECTED",
+      "sourceSha256": null,
+      "owner": "Project orchestrator",
+      "actions": [
+        "Future action depending on supplemental pack controls"
+      ],
+      "disposition": "HELD",
+      "independenceEvidence": [
+        {
+          "path": "docs/reviews/activation/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "4fb6dc24d037a70ca1eacac3c22f29d5ba0aa68eb83221a346aeaa87c6adf4a2"
+        }
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "id": "CVF-DG-INST-01",
+      "owner": "Project orchestrator",
+      "authority": "Operator's local CVF enrollment request as bounded in the active INTAKE handoff, with the pinned Core profile 1.4.0 review contract",
+      "actions": [
+        "docs/work_orders/packing-intake.md"
+      ],
+      "criteria": [
+        "V01",
+        "V02"
+      ],
+      "actionBindings": [
+        {
+          "packet": "docs/work_orders/packing-intake.md",
+          "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+          "criteria": [
+            "V01",
+            "V02"
+          ]
+        }
+      ],
+      "disposition": "APPLIED",
+      "reason": "The trusted Core pre-dispatch runner reported PASS. The machine receipt binds the installed profile, runner and bundle digests to the reviewed lock. The local Core HEAD, cleanliness and configured origin were checked separately.",
+      "evidence": {
+        "path": "docs/reviews/activation/review/CVF-DG-INST-01.json",
+        "sha256": "07a5273870ed6b3f8921dae70e9a9f3520794cf0630a263aed51ff684407b507"
+      },
+      "configuredInvocation": {
+        "path": "docs/reviews/activation/invocation.txt",
+        "sha256": "fd2feff29d8905b68608de4d0b982224073b49460a3380c95d1cdc21e05db0a3"
+      },
+      "invocationEvidence": [
+        {
+          "path": "docs/reviews/activation/review/CVF-DG-INST-01.json",
+          "sha256": "07a5273870ed6b3f8921dae70e9a9f3520794cf0630a263aed51ff684407b507"
+        }
+      ]
+    },
+    {
+      "id": "CVF-DG-CONT-01",
+      "owner": "Project orchestrator",
+      "authority": "Operator's local CVF enrollment request as bounded in the active INTAKE handoff, with the pinned Core profile 1.4.0 review contract",
+      "actions": [
+        "docs/work_orders/packing-intake.md"
+      ],
+      "criteria": [
+        "V01",
+        "V02"
+      ],
+      "actionBindings": [
+        {
+          "packet": "docs/work_orders/packing-intake.md",
+          "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+          "criteria": [
+            "V01",
+            "V02"
+          ]
+        }
+      ],
+      "disposition": "APPLIED",
+      "reason": "The trusted Core pre-dispatch runner reported PASS. Independent reads confirmed that the session state, memory, active handoff and implementation status agree on INTAKE. The reviewer's declaration preserves the current orchestrator role.",
+      "evidence": {
+        "path": "docs/reviews/activation/review/CVF-DG-CONT-01.json",
+        "sha256": "4fb2ed43e23f65ac85ae2768d89ea26a40a6285980ce456d3378aae2fe9e9e9b"
+      },
+      "configuredInvocation": {
+        "path": "docs/reviews/activation/invocation.txt",
+        "sha256": "fd2feff29d8905b68608de4d0b982224073b49460a3380c95d1cdc21e05db0a3"
+      },
+      "invocationEvidence": [
+        {
+          "path": "docs/reviews/activation/review/CVF-DG-CONT-01.json",
+          "sha256": "4fb2ed43e23f65ac85ae2768d89ea26a40a6285980ce456d3378aae2fe9e9e9b"
+        }
+      ]
+    },
+    {
+      "id": "CVF-DG-RANGE-01",
+      "owner": "Project orchestrator",
+      "authority": "Operator's local CVF enrollment request as bounded in the active INTAKE handoff, with the pinned Core profile 1.4.0 review contract",
+      "actions": [
+        "docs/work_orders/packing-intake.md"
+      ],
+      "criteria": [
+        "V01",
+        "V02"
+      ],
+      "actionBindings": [
+        {
+          "packet": "docs/work_orders/packing-intake.md",
+          "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+          "criteria": [
+            "V01",
+            "V02"
+          ]
+        }
+      ],
+      "disposition": "APPLIED",
+      "reason": "The trusted Core pre-dispatch runner resolved WORKTREE_SCOPE at the recorded local HEAD with no range finding. The exact project-relative packet was explicitly selected. The review replay at that HEAD yielded the same control result after adding local review records.",
+      "evidence": {
+        "path": "docs/reviews/activation/review/CVF-DG-RANGE-01.json",
+        "sha256": "bc433975b42d213b6203879764feade3940d75c5bea91f93d110619c654a1045"
+      },
+      "configuredInvocation": {
+        "path": "docs/reviews/activation/invocation.txt",
+        "sha256": "fd2feff29d8905b68608de4d0b982224073b49460a3380c95d1cdc21e05db0a3"
+      },
+      "invocationEvidence": [
+        {
+          "path": "docs/reviews/activation/review/CVF-DG-RANGE-01.json",
+          "sha256": "bc433975b42d213b6203879764feade3940d75c5bea91f93d110619c654a1045"
+        }
+      ]
+    },
+    {
+      "id": "CVF-DG-APPL-01",
+      "owner": "Project orchestrator",
+      "authority": "Operator's local CVF enrollment request as bounded in the active INTAKE handoff, with the pinned Core profile 1.4.0 review contract",
+      "actions": [
+        "docs/work_orders/packing-intake.md"
+      ],
+      "criteria": [
+        "V01",
+        "V02"
+      ],
+      "actionBindings": [
+        {
+          "packet": "docs/work_orders/packing-intake.md",
+          "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+          "criteria": [
+            "V01",
+            "V02"
+          ]
+        }
+      ],
+      "disposition": "APPLIED",
+      "reason": "The trusted Core pre-dispatch runner checked the named READY packet and reported PASS for the status grammar and closeability contract. The packet defines only bounded intake verification, with product work and terminal acceptance outside its scope.",
+      "evidence": {
+        "path": "docs/reviews/activation/review/CVF-DG-APPL-01.json",
+        "sha256": "eb3835265394b0cf98a6f5cfc2f8b814c979f8ed919593b63b521e01790122a0"
+      },
+      "configuredInvocation": {
+        "path": "docs/reviews/activation/invocation.txt",
+        "sha256": "fd2feff29d8905b68608de4d0b982224073b49460a3380c95d1cdc21e05db0a3"
+      },
+      "invocationEvidence": [
+        {
+          "path": "docs/reviews/activation/review/CVF-DG-APPL-01.json",
+          "sha256": "eb3835265394b0cf98a6f5cfc2f8b814c979f8ed919593b63b521e01790122a0"
+        }
+      ]
+    },
+    {
+      "id": "CVF-DG-ROUTE-01",
+      "owner": "Project orchestrator",
+      "authority": "Operator's local CVF enrollment request as bounded in the active INTAKE handoff, with the pinned Core profile 1.4.0 review contract",
+      "actions": [
+        "docs/work_orders/packing-intake.md"
+      ],
+      "criteria": [
+        "V01",
+        "V02"
+      ],
+      "actionBindings": [
+        {
+          "packet": "docs/work_orders/packing-intake.md",
+          "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+          "criteria": [
+            "V01",
+            "V02"
+          ]
+        }
+      ],
+      "disposition": "NOT_APPLICABLE_WITH_EVIDENCE",
+      "reason": "no dispatch packet declares dispatchKind in scope",
+      "evidence": {
+        "path": "docs/reviews/activation/independent-review.md",
+        "sha256": "063068b457efa30d28a5b5119632776ea6b3c1bf4f02ceaf31733f3a7b8c96ca"
+      }
+    },
+    {
+      "id": "CVF-DG-COV-01",
+      "owner": "Project orchestrator",
+      "authority": "Operator's local CVF enrollment request as bounded in the active INTAKE handoff, with the pinned Core profile 1.4.0 review contract",
+      "actions": [
+        "docs/work_orders/packing-intake.md"
+      ],
+      "criteria": [
+        "V01",
+        "V02"
+      ],
+      "actionBindings": [
+        {
+          "packet": "docs/work_orders/packing-intake.md",
+          "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+          "criteria": [
+            "V01",
+            "V02"
+          ]
+        }
+      ],
+      "disposition": "APPLIED",
+      "reason": "The trusted Core pre-dispatch runner reported PASS for the named packet. The authority registry binds INTAKE_VERIFY to the exact specification section, the normalized section hash matches, and the packet selects both V01 and V02. Verification and product conclusions are PENDING.",
+      "evidence": {
+        "path": "docs/reviews/activation/review/CVF-DG-COV-01.json",
+        "sha256": "3f71bfceede48ec941ce405f9897302c415a0248c36a03017ac3e4d4bbd9c1d0"
+      },
+      "configuredInvocation": {
+        "path": "docs/reviews/activation/invocation.txt",
+        "sha256": "fd2feff29d8905b68608de4d0b982224073b49460a3380c95d1cdc21e05db0a3"
+      },
+      "invocationEvidence": [
+        {
+          "path": "docs/reviews/activation/review/CVF-DG-COV-01.json",
+          "sha256": "3f71bfceede48ec941ce405f9897302c415a0248c36a03017ac3e4d4bbd9c1d0"
+        }
+      ]
+    }
+  ]
+}

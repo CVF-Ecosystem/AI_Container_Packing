@@ -1,0 +1,287 @@
+{
+  "attempts": [
+    {
+      "run_id": "M1-NATIVE-STACK-20261210T150400744392Z",
+      "run": {
+        "kind": "RunRecord",
+        "schema_version": "0.2.0",
+        "run_id": "M1-NATIVE-STACK-20261210T150400744392Z",
+        "job_ref": {
+          "job_id": "SYN-V431-STACKED-POSITIVE",
+          "job_revision": 1,
+          "job_hash": "79fd17878c091afa0af59f551d70d6ed88b21badadc7e012586ff699a8de1b4c"
+        },
+        "run_state": "COMPLETED",
+        "evidence_kind": "RUNTIME_EXECUTION",
+        "solver": {
+          "name": "packingsolver-box",
+          "version": "0.1.1373",
+          "artifact_sha256": "986f4676ec5274039c6e18ffeff6311ebf2c5e426f6d46b82dcf7c45c686c9f3",
+          "source_commit": "a0669529ef8f07bd46c69084b484a36e9a7642e0"
+        },
+        "options": {
+          "time_budget_s": 15,
+          "seed": null
+        },
+        "started_at": "2026-12-10T15:04:01.330Z",
+        "ended_at": "2026-12-10T15:04:01.350Z"
+      },
+      "plan": {
+        "kind": "Plan",
+        "schema_version": "0.2.0",
+        "source": {
+          "job_id": "SYN-V431-STACKED-POSITIVE",
+          "job_revision": 1,
+          "job_hash": "79fd17878c091afa0af59f551d70d6ed88b21badadc7e012586ff699a8de1b4c",
+          "run_id": "M1-NATIVE-STACK-20261210T150400744392Z"
+        },
+        "validation_policy_version": "pilot-box-model-v42-1",
+        "placements": [
+          {
+            "uid": "STACK-A-001",
+            "body_origin_mm": [
+              5,
+              5,
+              0
+            ],
+            "body_size_mm": [
+              580,
+              430,
+              300
+            ],
+            "orientation": "XYZ"
+          },
+          {
+            "uid": "STACK-A-002",
+            "body_origin_mm": [
+              5,
+              5,
+              300
+            ],
+            "body_size_mm": [
+              580,
+              430,
+              300
+            ],
+            "orientation": "XYZ"
+          },
+          {
+            "uid": "STACK-A-003",
+            "body_origin_mm": [
+              5,
+              447,
+              0
+            ],
+            "body_size_mm": [
+              580,
+              430,
+              300
+            ],
+            "orientation": "XYZ"
+          },
+          {
+            "uid": "STACK-B-001",
+            "body_origin_mm": [
+              5,
+              447,
+              300
+            ],
+            "body_size_mm": [
+              580,
+              430,
+              300
+            ],
+            "orientation": "XYZ"
+          },
+          {
+            "uid": "STACK-B-002",
+            "body_origin_mm": [
+              597,
+              5,
+              0
+            ],
+            "body_size_mm": [
+              580,
+              430,
+              300
+            ],
+            "orientation": "XYZ"
+          }
+        ],
+        "unplaced": [],
+        "evidence_kind": "SOLVER_OUTPUT",
+        "disclosure": [
+          "SYNTHETIC_JOB",
+          "OPERATIONAL_SAFETY_NOT_CERTIFIED",
+          "UNVERIFIED_LOADING_PATH"
+        ],
+        "plan_validation": "VALIDATED_DECLARED_CHECKS",
+        "goal_result": "ALL_TARGET_UNITS_PLACED",
+        "checks": [
+          {
+            "id": "I01",
+            "status": "PASS",
+            "required": true,
+            "method": "finite-reference-fixture-check",
+            "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+          },
+          {
+            "id": "I02",
+            "status": "PASS",
+            "required": true,
+            "method": "finite-reference-fixture-check",
+            "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+          },
+          {
+            "id": "I03",
+            "status": "PASS",
+            "required": true,
+            "method": "finite-reference-fixture-check",
+            "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+          },
+          {
+            "id": "R01",
+            "status": "PASS",
+            "required": true,
+            "method": "finite-reference-fixture-check",
+            "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+          },
+          {
+            "id": "G01",
+            "status": "PASS",
+            "required": true,
+            "method": "finite-reference-fixture-check",
+            "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+          },
+          {
+            "id": "G02",
+            "status": "PASS",
+            "required": true,
+            "method": "finite-reference-fixture-check",
+            "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+          },
+          {
+            "id": "G03",
+            "status": "PASS",
+            "required": true,
+            "method": "finite-reference-fixture-check",
+            "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+          },
+          {
+            "id": "W01",
+            "status": "PASS",
+            "required": true,
+            "method": "finite-reference-fixture-check",
+            "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+          },
+          {
+            "id": "GOAL01",
+            "status": "PASS",
+            "required": true,
+            "method": "finite-reference-fixture-check",
+            "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+          },
+          {
+            "id": "S01",
+            "status": "PASS",
+            "required": true,
+            "method": "finite-reference-fixture-check",
+            "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+          },
+          {
+            "id": "S02",
+            "status": "PASS",
+            "required": true,
+            "method": "FULL_UNIQUE_DESCENDANTS_PER_SUPPORT",
+            "evidence": "See s02_per_uid in this probe artifact, from frozen Job and normalized BODY contact graph."
+          }
+        ],
+        "plan_hash": "eb52017efbf3368f472a219d52d87bca3250825877e20e5f8d38655231a960f5"
+      },
+      "s02_per_uid": [
+        {
+          "uid": "STACK-A-001",
+          "max_weight_above_kg": "40.000",
+          "descendant_uids": [
+            "STACK-A-002"
+          ],
+          "load_above_kg": "10.000",
+          "status": "PASS",
+          "reason_code": "LOAD_WITHIN_DECLARED_LIMIT"
+        },
+        {
+          "uid": "STACK-A-002",
+          "max_weight_above_kg": "40.000",
+          "descendant_uids": [],
+          "load_above_kg": "0.000",
+          "status": "PASS",
+          "reason_code": "LOAD_WITHIN_DECLARED_LIMIT"
+        },
+        {
+          "uid": "STACK-A-003",
+          "max_weight_above_kg": "40.000",
+          "descendant_uids": [
+            "STACK-B-001"
+          ],
+          "load_above_kg": "12.000",
+          "status": "PASS",
+          "reason_code": "LOAD_WITHIN_DECLARED_LIMIT"
+        },
+        {
+          "uid": "STACK-B-001",
+          "max_weight_above_kg": "30.000",
+          "descendant_uids": [],
+          "load_above_kg": "0.000",
+          "status": "PASS",
+          "reason_code": "LOAD_WITHIN_DECLARED_LIMIT"
+        },
+        {
+          "uid": "STACK-B-002",
+          "max_weight_above_kg": "30.000",
+          "descendant_uids": [],
+          "load_above_kg": "0.000",
+          "status": "PASS",
+          "reason_code": "LOAD_WITHIN_DECLARED_LIMIT"
+        }
+      ],
+      "placed_inventory": [
+        {
+          "uid": "STACK-A-001",
+          "cargo_type_id": "TYPE-STACK-A",
+          "lot": "LOT-STACK-A",
+          "gross_mass_kg": "10.000"
+        },
+        {
+          "uid": "STACK-A-002",
+          "cargo_type_id": "TYPE-STACK-A",
+          "lot": "LOT-STACK-A",
+          "gross_mass_kg": "10.000"
+        },
+        {
+          "uid": "STACK-A-003",
+          "cargo_type_id": "TYPE-STACK-A",
+          "lot": "LOT-STACK-A",
+          "gross_mass_kg": "10.000"
+        },
+        {
+          "uid": "STACK-B-001",
+          "cargo_type_id": "TYPE-STACK-B",
+          "lot": "LOT-STACK-B",
+          "gross_mass_kg": "12.000"
+        },
+        {
+          "uid": "STACK-B-002",
+          "cargo_type_id": "TYPE-STACK-B",
+          "lot": "LOT-STACK-B",
+          "gross_mass_kg": "12.000"
+        }
+      ],
+      "placed_gross_mass_kg": "54.000",
+      "stacked_uids": [
+        "STACK-A-002",
+        "STACK-B-001"
+      ],
+      "probe_candidate_passed": true
+    }
+  ]
+}

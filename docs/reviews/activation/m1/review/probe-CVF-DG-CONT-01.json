@@ -1,0 +1,35 @@
+{
+  "action": {
+    "packet": "docs/work_orders/m1-native-probe.md",
+    "sha256": "38836cddaa9cec42cbe79e171f332838f928062184245f8f9a146154f4d7bdde",
+    "criteria": [
+      "P01",
+      "P02",
+      "P03"
+    ]
+  },
+  "controlId": "CVF-DG-CONT-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Sol, independent Local REVIEWER",
+  "authority": "Operator approval of the identified public wheel acquisition, hash check, project-local installation and five-carton offline execution as recorded in the active M1 handoff",
+  "decision": "ACCEPTED",
+  "rationale": "The trusted runner and current continuity records agree on INTAKE. The handoff records the operator authorization, Work Order Author, independent reviewer, acquisition worker and verification worker without a product BUILD transition. The packet has a separately reviewed successful acquisition as a prerequisite. Its finite offline scope uses only the pinned synthetic five-carton Job, up to three attempts with a 15-second native limit and an outer deadline, and a local independent candidate check. The pinned hand-authored Plan remains reference evidence.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/activation/m1/invocation-before.txt",
+      "sha256": "e5595950b2ad55f0943d6d9c25a84f6dd3b419309fa7893a8ba027e3aa819f23"
+    },
+    "stdout": {
+      "path": "docs/reviews/activation/m1/before-stdout.json",
+      "sha256": "6a0cf1b6707d247450168c7911037a7796a3a6e9aced256673f966228986ea83"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/activation/m1/before/pre-dispatch.json",
+      "sha256": "3de7792dd489f09b289430216749d0f505cf6ebded76870152317c4566a6883a"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/activation/m1/previous-intake-receipt.json",
+      "sha256": "f4e8dd500b22b072145e1e1dac7126a4bfa763fc3ce9b0589f3591dba8874d59"
+    }
+  }
+}
