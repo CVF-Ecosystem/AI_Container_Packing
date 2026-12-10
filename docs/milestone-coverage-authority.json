@@ -4,6 +4,10 @@
     "INTAKE_VERIFY": {
       "path": "docs/specs/packing-intake-criteria.md",
       "heading": "## Intake verification criteria"
+    },
+    "M1_NATIVE_PROBE": {
+      "path": "docs/specs/m1-native-probe-criteria.md",
+      "heading": "## Native solver probe criteria"
     }
   }
 }

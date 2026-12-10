@@ -58,3 +58,9 @@ The project-local launcher returned CURRENT_ASSESSED and the trusted runner retu
 
 This handoff records initial project state only. It does not claim that any
 feature, test, release, deployment, or provider integration is complete.
+
+## CVF Agent Declaration — M1 preparation
+
+AI_Container_Packing_MVP, INTAKE, ORCHESTRATOR, R2 ceiling, live evidence YES for governance claims. Core ../.Controlled-Vibe-Framework-CVF at 0daaeb87f48f6599177a0a0b7b35ae61cf378623. Active handoff is this file. Next move is M1 design and bounded solver/validator packet preparation; parked checkpoint none. Terra is assigned WORK_ORDER_AUTHOR, Sol is independent REVIEWER. The orchestrator acts as SPEC_AUTHOR for the design and local fixture verification.
+
+M1 design and [probe packet](../../docs/work_orders/m1-native-probe.md) prepared. [Reference stack](../../docs/reviews/m1-reference-stack.json) passed nine groups on a hand-authored Plan. [Probe preflight](../../docs/reviews/m1-probe-preflight.json) reports ACT_ACTION_MISSING for the new packet. The existing intake receipt remains bound to V01/V02. Windows CPython 3.13 x64 supports the candidate wheel tag; native dependency missing from inspected environments and caches. Await the operator choice on public wheel acquisition before finalizing the corresponding assessment and independent review. No solver result or product acceptance recorded.

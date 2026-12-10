@@ -1,0 +1,34 @@
+{
+  "result": "PASS",
+  "groups_passed": 9,
+  "groups": [
+    "Three new records pass the existing JSON Schemas",
+    "Refs, canonical hashes and all required checks agree with the reference evaluator",
+    "Synthetic attribution and unperformed native/path/field checks remain explicit",
+    "Body versus reserve, envelope gaps, two lots and 54 kg payload are checked",
+    "Required BODY floor area exceeds the full floor under every allowed orientation",
+    "One exact BODY stack has full-base support and known nonzero load within limit",
+    "In-memory counterexample: a 1 mm lift fails BODY support despite fitting geometry",
+    "In-memory counterexample: a known 11.999 kg limit fails the actual 12 kg load",
+    "In-memory counterexample: dropping the required top UID fails goal despite a valid floor layout"
+  ],
+  "schema_dependency": "jsonschema==4.23.0",
+  "required_floor_area_mm2": 1247000,
+  "container_floor_area_mm2": 1080000,
+  "required_checks": {
+    "I01": "PASS",
+    "I02": "PASS",
+    "I03": "PASS",
+    "R01": "PASS",
+    "G01": "PASS",
+    "G02": "PASS",
+    "G03": "PASS",
+    "W01": "PASS",
+    "GOAL01": "PASS",
+    "S01": "PASS",
+    "S02": "PASS"
+  },
+  "source": "SYNTHETIC_HAND_AUTHORED",
+  "solver_executed": false,
+  "scope": "Finite reference fixture only; not production validation, native search, Windows, UI motion or field safety."
+}
