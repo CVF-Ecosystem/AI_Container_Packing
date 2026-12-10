@@ -12,6 +12,10 @@
     "M1_DEPENDENCY": {
       "path": "docs/specs/m1-dependency-acquisition-criteria.md",
       "heading": "## Dependency acquisition criteria"
+    },
+    "M1_LOCAL_INTEGRATION": {
+      "path": "docs/specs/m1-integration-criteria.md",
+      "heading": "## M1 integration criteria"
     }
   }
 }

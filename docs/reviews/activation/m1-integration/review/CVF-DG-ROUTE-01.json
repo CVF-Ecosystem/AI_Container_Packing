@@ -1,0 +1,42 @@
+{
+  "action": {
+    "packet": "docs/work_orders/m1-local-integration.md",
+    "sha256": "85cc7c31f9a0fd83bcfbd51e26eb764c2c589c1c3a589ac16f75bf13d905ec02",
+    "criteria": [
+      "I01",
+      "I02",
+      "I03",
+      "I04",
+      "I05",
+      "I06"
+    ]
+  },
+  "controlId": "CVF-DG-ROUTE-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Sol, independent Local REVIEWER",
+  "authority": "Operator request to continue to the local one-Dry-container result, as scoped and recorded in the active handoff, and the pinned Core profile 1.4.0 review contract",
+  "decision": "ACCEPTED",
+  "rationale": "The trusted runner observed the new packet's INITIAL dispatch. Prior intake and M1 VERIFY actions had independently reviewed routing inapplicability.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/activation/m1-integration/invocation-before.txt",
+      "sha256": "b870957404b6735b3030c701fae5a5019ed4433f0ac11fe6acc257eda0c466f2"
+    },
+    "stdout": {
+      "path": "docs/reviews/activation/m1-integration/before-stdout.json",
+      "sha256": "8623e7bbe48c675d1469198d91a0e1e7a17e7cd3abb68380525714becb465be7"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/activation/m1-integration/before/pre-dispatch.json",
+      "sha256": "7a7c4e220a34e97e0d2416a670a9a4d47c1cd95daf2abe97dbd908fd753c55bf"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/activation/m1-integration/previous-m1-receipt.json",
+      "sha256": "e44ede13bf56392a322de6b7f4c1ba804643450ff0175a8172a60d59a4a7e998"
+    },
+    "criteria": {
+      "path": "docs/specs/m1-integration-criteria.md",
+      "sha256": "6962a97282dbbfad87beb823153398446df1d86c605ac522609bb375487598a5"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "claimBoundary": "This packet is a bounded internal ASSF runtime-package readout. It does not activate a package, grant authority, run tools, call providers, implement CLI/MCP adapter behavior, mutate ASSF registry or generated index sources, commit, push, public-sync, or bypass work-order scope.",
+  "skillUsageReceipts": [
+    {
+      "receiptId": "sha256:b0ecac223c83c47b769b07971bdf1d7376a92391e1e6590a48c6743fa7187a84",
+      "authorityBoundary": "receipt proves an explicit eligible package body read only; it does not grant authority, activate the package, call providers, or bypass governed work-order scope",
+      "bodyHash": "sha256:4d46086b43623962eddccaca4eb1b7b5e30d779477ba9f36514d85ba950cb786",
+      "generatedBy": "governance/compat/run_assf_runtime_package_loader.py",
+      "packageBodyDisposition": "LOADED",
+      "packageRootPath": "docs/reference/agent_system_skills/packages/cvf-engineering-frontend-ui/SKILL.md",
+      "receiptType": "CVF_ASSF_SKILL_USAGE_RECEIPT",
+      "schemaVersion": "0.1.0",
+      "skillId": "cvf-engineering-frontend-ui",
+      "sourceIndexPath": "docs/reference/agent_system_skills/generated/skill-index.json"
+    }
+  ]
+}

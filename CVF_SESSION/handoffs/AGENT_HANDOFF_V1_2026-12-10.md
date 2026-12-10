@@ -5,10 +5,10 @@ Status: ACTIVE
 ## Current State
 
 - Project: AI_Container_Packing_MVP
-- Current mode: INTAKE
-- Active phase: INTAKE
+- Current mode: REVIEW
+- Active phase: REVIEW
 - Active role: ORCHESTRATOR
-- Next allowed move: Use the verified five-carton native candidate to design the M1 replay, export and reopen integration in a separately scoped action.
+- Next allowed move: Complete review and closure checks for the bounded integration; plan remaining M1 scope separately.
 - Parked operator checkpoint: none
 
 ## Seven-Step Control Chain
@@ -76,3 +76,31 @@ M1 design and [probe packet](../../docs/work_orders/m1-native-probe.md) prepared
 ## M1 native result
 
 Official wheel acquired in the project-local runtime. Native Knapsack produced five placements, 54 kg, with two cartons supported above the floor. All eleven required checks passed in the bounded probe. See [report](../../docs/reviews/m1-native-probe.md) and [normalized candidate](../../evidence/m1-native-probe/normalized-candidate.json). The overall M1 remains open for replay, export and reopen from the same run.
+
+## CVF Agent Declaration — first local viewer preview
+
+AI_Container_Packing_MVP, INTAKE, ORCHESTRATOR, risk ceiling R2, live evidence YES for governance claims. Core ../.Controlled-Vibe-Framework-CVF at 0daaeb87f48f6599177a0a0b7b35ae61cf378623. Active handoff is this file. Next allowed move is bounded replay design from the verified native Plan; parked checkpoint none. For this R1 first preview Terra builds a standalone local file and the orchestrator verifies its visible controls. Source, exports and replay are limited to the reviewed DataMock run.
+
+## CVF Agent Declaration — M1 single-container integration
+
+AI_Container_Packing_MVP, INTAKE, ORCHESTRATOR, R2 ceiling, live evidence YES for governance claims. Pinned Core ../.Controlled-Vibe-Framework-CVF at 0daaeb87f48f6599177a0a0b7b35ae61cf378623, active handoff this file, no parked operator checkpoint. Operator requests continuing to a one-container packing result. Design binds one Job to one Dry container, remaining units stay outside. SPEC and WORK_ORDER_AUTHOR to Terra for bounded offline integration, independent REVIEWER to Sol. Implement locally only after action-bound admission. Existing fixture, native probe and first preview are baselines. Next move is to admit the local single-container integration and verify the desktop/phone flow.
+
+### M1 single-container independent reviewer declaration
+
+2026-12-10. Sol, independent REVIEWER within INTAKE for AI_Container_Packing_MVP. Pinned Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`. Risk ceiling R2. Live evidence required YES for governance-behavior claims. This is the active handoff with no parked operator checkpoint. Next move is to review and bind the exact local single-container integration packet before dependent BUILD. The ORCHESTRATOR retains continuity ownership. My review covers the packet, source criteria and local admission evidence.
+
+Implementation assignment: orchestrator transitions to IMPLEMENTATION_WORKER for admitted packet m1-local-integration (I01–I06). Input and acceptance inherited from the reviewed design, spec and work order. Independent review of actual output follows.
+
+
+## M1 integration status — BUILD
+
+2026-12-10. Terra is assigned SESSION_SYNC_STEWARD by the orchestrator for this update. The active phase and mode remain BUILD, with `docs/work_orders/m1-local-integration.md` active. The orchestrator remains continuity owner.
+
+The local interface launches a fresh native run for the fixed synthetic five-carton Job, displays its validated Plan and replay, and exports JSON/CSV. A 50 kg payload variant returns a failure rather than showing an all-fit result. Reopening requires the matching locally retained snapshot on the same machine; arbitrary Jobs are unsupported. The route display does not verify the loading path or physical safety. [Interface test script](../../docs/reviews/m1-integration/check_flow.py) · [Results](../../docs/reviews/m1-integration/results.json) · [Desktop before/after](../../docs/reviews/m1-integration/desktop-open.png) / [result](../../docs/reviews/m1-integration/desktop-loaded.png) · [Phone before/after](../../docs/reviews/m1-integration/phone-open.png) / [result](../../docs/reviews/m1-integration/phone-loaded.png). The script reports passing desktop and phone workflows, including a new session, modified-export rejection and the negative payload case.
+
+The independent review of actual implementation and evidence remains open. These observations do not close M1, establish general solver support, prove physical loading safety, or constitute field acceptance.
+
+
+## M1 integration independent review — REVIEW
+
+Independent reviewer Sol accepted I01–I06 for the finite local integration in [the signed review](../../docs/reviews/m1-integration/independent-review.md). Evidence covers separate fresh runs, the 50 kg rejection, desktop and simulated phone interface, JSON/CSV consistency and reopening against the same installation's retained snapshot. The session remains in REVIEW pending closure checks; the work order remains active and no freeze or commit is claimed. Full M1 and product/field acceptance remain open. Unsupported arbitrary Jobs, loading-path verification, real carton behavior, portable deployment and real-world pilot remain outside the accepted scope.

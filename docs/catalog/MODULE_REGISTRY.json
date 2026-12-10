@@ -1,9 +1,27 @@
-﻿{
-    "schemaVersion":  "1.0",
-    "projectName":  "AI_Container_Packing_MVP",
-    "updatedAt":  "2026-12-10",
-    "claimBoundary":  "Empty initial registry; add only source-verified modules with evidence. No status may represent plan-only intent.",
-    "modules":  [
-
-                ]
+{
+  "schemaVersion": "1.0",
+  "projectName": "AI_Container_Packing_MVP",
+  "updatedAt": "2026-12-10",
+  "claimBoundary": "Source-backed finite synthetic integration; not arbitrary Job support, field acceptance or proof of safe loading.",
+  "modules": [
+    {
+      "id": "m1-local-packing",
+      "name": "M1 local packing workflow",
+      "path": "app/container_app.py",
+      "status": "PARTIAL",
+      "description": "Runs and checks the supported synthetic Job and its low-payload derivative locally; arbitrary Jobs remain unsupported.",
+      "evidence": "docs/reviews/m1-integration/independent-review.md"
+    },
+    {
+      "id": "m1-replay",
+      "name": "M1 carton replay and export",
+      "path": "preview/viewer.html",
+      "status": "PARTIAL",
+      "description": "Presents a validated synthetic run and exports JSON/CSV; reopening requires its local snapshot and loading path is unverified.",
+      "evidence": "docs/reviews/m1-integration/independent-review.md",
+      "dependencies": [
+        "m1-local-packing"
+      ]
+    }
+  ]
 }

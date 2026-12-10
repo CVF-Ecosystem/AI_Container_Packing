@@ -1,12 +1,19 @@
 {
   "schemaVersion": "1.0",
   "projectName": "AI_Container_Packing_MVP",
-  "overallStatus": "BOOTSTRAPPED",
-  "currentPhase": "INTAKE",
-  "completedCapabilities": [],
-  "activeWorkOrders": [],
+  "overallStatus": "INTEGRATION_REVIEWED",
+  "currentPhase": "REVIEW",
+  "completedCapabilities": [
+    "Reviewed local Job-to-plan workflow for the fixed synthetic five-carton case and its low-payload derivative, with same-machine export and reopen."
+  ],
+  "activeWorkOrders": [
+    "docs/work_orders/m1-local-integration.md"
+  ],
   "knownLimitations": [
-    "Native solver was exercised on one synthetic five-carton Job. Runtime GUI, replay/export/reopen, representative workload and field acceptance remain unverified."
+    "The integration review accepts I01–I06 only for the finite synthetic cases; work-order closure and full M1 remain open.",
+    "Only the fixed synthetic five-carton Job and its low-payload derivative are supported; arbitrary jobs and real cargo are not supported.",
+    "Reopening an exported JSON requires the corresponding locally retained run snapshot on the same machine.",
+    "Presentation order does not verify loading paths, real carton strength or transport safety; timeout with incumbent, representative workload and field acceptance are not verified."
   ],
   "evidence": [
     "docs/reviews/activation/independent-review.md",
@@ -14,7 +21,17 @@
     "docs/reviews/packing-intake-verification.md",
     "docs/reviews/m1-wheel-acquisition.md",
     "docs/reviews/m1-native-probe.md",
-    "evidence/m1-native-probe/normalized-candidate.json"
+    "evidence/m1-native-probe/normalized-candidate.json",
+    "docs/reviews/activation/m1-integration/independent-review.md",
+    "docs/reviews/m1-integration/check_flow.py",
+    "docs/reviews/m1-integration/results.json",
+    "docs/reviews/m1-integration/export.json",
+    "docs/reviews/m1-integration/export.csv",
+    "docs/reviews/m1-integration/desktop-open.png",
+    "docs/reviews/m1-integration/desktop-loaded.png",
+    "docs/reviews/m1-integration/phone-open.png",
+    "docs/reviews/m1-integration/phone-loaded.png",
+    "docs/reviews/m1-integration/independent-review.md"
   ],
   "updatedAt": "2026-12-10"
 }

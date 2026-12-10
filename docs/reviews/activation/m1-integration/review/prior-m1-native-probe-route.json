@@ -1,0 +1,27 @@
+{
+  "action": {
+    "packet": "docs/work_orders/m1-native-probe.md",
+    "sha256": "38836cddaa9cec42cbe79e171f332838f928062184245f8f9a146154f4d7bdde",
+    "criteria": [
+      "P01",
+      "P02",
+      "P03"
+    ]
+  },
+  "controlId": "CVF-DG-ROUTE-01",
+  "purpose": "INDEPENDENCE",
+  "reviewer": "Sol, independent Local REVIEWER",
+  "authority": "Operator request to continue to the local one-Dry-container result, as scoped and recorded in the active handoff, and the pinned Core profile 1.4.0 review contract",
+  "decision": "ACCEPTED",
+  "rationale": "The earlier bounded VERIFY packet was assessed as routing-inapplicable prior to integrating the new INITIAL dispatch and does not depend on its INITIAL routing control.",
+  "evidence": {
+    "priorReview": {
+      "path": "docs/reviews/activation/m1/independent-review.md",
+      "sha256": "928dd28153b6bcc8b468c0841761cc99240a9495247ff46af85fe4035ec054ae"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/activation/m1-integration/previous-m1-receipt.json",
+      "sha256": "e44ede13bf56392a322de6b7f4c1ba804643450ff0175a8172a60d59a4a7e998"
+    }
+  }
+}

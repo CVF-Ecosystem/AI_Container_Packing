@@ -1,0 +1,42 @@
+[
+  {
+    "viewport": "desktop",
+    "run_id": "PACK-949e81e9a32d4c2890c3e5d0abdd6545",
+    "negative": {
+      "job_hash": "a2caa5c0d2bd6b1d6061a34b5f266d239a5327182b210e1faf25c47e5282129b",
+      "job_id": "SYN-V431-STACKED-POSITIVE",
+      "job_revision": 2,
+      "ok": false,
+      "outside": [
+        "STACK-A-001",
+        "STACK-A-002",
+        "STACK-A-003",
+        "STACK-B-001",
+        "STACK-B-002"
+      ],
+      "reason": "Tổng 54.000 kg vượt tải cho phép 50.000 kg. Chưa thể đóng đủ đơn hàng vào một container."
+    },
+    "json_sha256": "f5cf62f72a764b02bf3bc1562c2997136aee4a7f43b21eec6c93eaf6d162fb52",
+    "passed": true
+  },
+  {
+    "viewport": "phone",
+    "run_id": "PACK-4abf84b4739041d9a44a7c01bafd909e",
+    "negative": {
+      "job_hash": "a2caa5c0d2bd6b1d6061a34b5f266d239a5327182b210e1faf25c47e5282129b",
+      "job_id": "SYN-V431-STACKED-POSITIVE",
+      "job_revision": 2,
+      "ok": false,
+      "outside": [
+        "STACK-A-001",
+        "STACK-A-002",
+        "STACK-A-003",
+        "STACK-B-001",
+        "STACK-B-002"
+      ],
+      "reason": "Tổng 54.000 kg vượt tải cho phép 50.000 kg. Chưa thể đóng đủ đơn hàng vào một container."
+    },
+    "json_sha256": "fc768d1a3a4ea26b680fe768d2002f480fa86fdb734ff81ee82b6cd3ca36a75b",
+    "passed": true
+  }
+]

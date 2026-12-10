@@ -1,4 +1,4 @@
-﻿# Project Session Memory
+# Project Session Memory
 
 Memory class: POINTER_RECORD
 
@@ -8,8 +8,8 @@ not provider-specific memory and not a chat transcript.
 ## Current Truth
 
 - Contract: cvf.downstreamContinuityContract@1.0.0
-- Current mode: INTAKE
-- Active phase: INTAKE
+- Current mode: REVIEW
+- Active phase: REVIEW
 - Active handoff: CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md
 
 Update these four lines together with `CVF_SESSION/ACTIVE_SESSION_STATE.json`,
@@ -51,4 +51,4 @@ Provider-local files may assist execution but are not project source authority.
 
 ## Packing project entry
 
-[Project roadmap](docs/roadmaps/KE_HOACH_MVP.md) · [Intake verification](docs/reviews/packing-intake-verification.md). The reviewed scope covers the sealed reference and local governance identity. M1 requires its own product action.
+[Project roadmap](docs/roadmaps/KE_HOACH_MVP.md) · [Integration action](docs/work_orders/m1-local-integration.md) · [Interface test results](docs/reviews/m1-integration/results.json). Independent review accepted I01–I06 for the finite integration. REVIEW remains active pending closure checks; full M1 remains open. The workflow is limited to the two synthetic cases; exported JSON reopens against a retained local run snapshot on the same machine. [Signed review](docs/reviews/m1-integration/independent-review.md).

@@ -1,0 +1,474 @@
+{
+  "schemaVersion": "cvf.workspaceActivation@1.0.0",
+  "identity": {
+    "projectRootSha256": "82d7c2975e56d9a273d1bda0185356f4e780ba410e19cb96586c16e7b9386505",
+    "manifestSha256": "5876fc97d67e775ab25d774dbde65950ae216928e6e3fa721bf53f912875affa",
+    "policySha256": "032630008af138563cddf787f70722a3c057a1aa4cc974aea570ee82bf40b05c",
+    "lockSha256": "c916d099cf5edcef6e4a153e8fbce10f37ad7c5ac246093d8c8bd5f742c7046c",
+    "coreCommit": "0daaeb87f48f6599177a0a0b7b35ae61cf378623",
+    "profileId": "cvf.downstreamGateProfile@1.4.0",
+    "profileSha256": "cef123ab02f3c4610e14c8b610ef9f2c00d8312d28ff8b72bd3968cb70d09998",
+    "deliveryFingerprint": "75076f8f12fe6840c8aa104c6b61a2a849510dbee00639b2bd182659ef9f5146",
+    "sourceRoute": "PINNED_CORE"
+  },
+  "sourcePolicy": "CORE_ONLY",
+  "reviewer": "Sol, independent Local REVIEWER",
+  "authority": "Operator-authorized local intake and bounded M1 wheel / native verification, recorded in the active handoff and independently reviewed by action",
+  "actions": [
+    {
+      "packet": "docs/work_orders/packing-intake.md",
+      "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+      "criteria": [
+        "V01",
+        "V02"
+      ]
+    },
+    {
+      "packet": "docs/work_orders/m1-wheel-acquisition.md",
+      "sha256": "81d2bf058c06128dd0e5c0027ec7e0da04c4e03a864dcb3ae40eeab6e2acea8f",
+      "criteria": [
+        "A01",
+        "A02"
+      ]
+    },
+    {
+      "packet": "docs/work_orders/m1-native-probe.md",
+      "sha256": "38836cddaa9cec42cbe79e171f332838f928062184245f8f9a146154f4d7bdde",
+      "criteria": [
+        "P01",
+        "P02",
+        "P03"
+      ]
+    }
+  ],
+  "supplemental": [
+    {
+      "id": "SUPPLEMENTAL_ASSESSMENT",
+      "mode": "NOT_INSPECTED",
+      "sourceSha256": null,
+      "owner": "Project orchestrator",
+      "actions": [
+        "Future action depending on supplemental pack controls"
+      ],
+      "disposition": "HELD",
+      "independenceEvidence": [
+        {
+          "path": "docs/reviews/activation/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "4fb6dc24d037a70ca1eacac3c22f29d5ba0aa68eb83221a346aeaa87c6adf4a2"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/acquisition-SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "47803e0f94f51119b2f279e9f5fd05228b8a1e537252d6e587eda957d262ccf9"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/probe-SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "7cfe275befc1213a2731702881744a4b0c66ba8e79cf62082babcf7b047422a2"
+        }
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "id": "CVF-DG-INST-01",
+      "owner": "Project orchestrator",
+      "authority": "Recorded operator scope and independent packet-specific review for local intake and authorized M1 verification",
+      "actions": [
+        "docs/work_orders/packing-intake.md",
+        "docs/work_orders/m1-wheel-acquisition.md",
+        "docs/work_orders/m1-native-probe.md"
+      ],
+      "criteria": [
+        "A01",
+        "A02",
+        "P01",
+        "P02",
+        "P03",
+        "V01",
+        "V02"
+      ],
+      "actionBindings": [
+        {
+          "packet": "docs/work_orders/packing-intake.md",
+          "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+          "criteria": [
+            "V01",
+            "V02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-wheel-acquisition.md",
+          "sha256": "81d2bf058c06128dd0e5c0027ec7e0da04c4e03a864dcb3ae40eeab6e2acea8f",
+          "criteria": [
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-native-probe.md",
+          "sha256": "38836cddaa9cec42cbe79e171f332838f928062184245f8f9a146154f4d7bdde",
+          "criteria": [
+            "P01",
+            "P02",
+            "P03"
+          ]
+        }
+      ],
+      "disposition": "APPLIED",
+      "reason": "The trusted pinned Core runner mechanically verified the installed profile, runner and bundle with the matching local lock. Prior intake and M1 invocation records are individually bound.",
+      "evidence": {
+        "path": "docs/reviews/activation/m1/independent-review.md",
+        "sha256": "928dd28153b6bcc8b468c0841761cc99240a9495247ff46af85fe4035ec054ae"
+      },
+      "configuredInvocation": {
+        "path": "docs/reviews/activation/m1/invocation-before.txt",
+        "sha256": "e5595950b2ad55f0943d6d9c25a84f6dd3b419309fa7893a8ba027e3aa819f23"
+      },
+      "invocationEvidence": [
+        {
+          "path": "docs/reviews/activation/review/CVF-DG-INST-01.json",
+          "sha256": "07a5273870ed6b3f8921dae70e9a9f3520794cf0630a263aed51ff684407b507"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/acquisition-CVF-DG-INST-01.json",
+          "sha256": "31a004d2d224647d8789fb348f358d8470ac5c3e53fc9c40208a7e4454198660"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/probe-CVF-DG-INST-01.json",
+          "sha256": "2b34f46aede5a782ecc5ae1482e2e0381b85fb3304aba8cc60ce3078741072fb"
+        }
+      ]
+    },
+    {
+      "id": "CVF-DG-CONT-01",
+      "owner": "Project orchestrator",
+      "authority": "Recorded operator scope and independent packet-specific review for local intake and authorized M1 verification",
+      "actions": [
+        "docs/work_orders/packing-intake.md",
+        "docs/work_orders/m1-wheel-acquisition.md",
+        "docs/work_orders/m1-native-probe.md"
+      ],
+      "criteria": [
+        "A01",
+        "A02",
+        "P01",
+        "P02",
+        "P03",
+        "V01",
+        "V02"
+      ],
+      "actionBindings": [
+        {
+          "packet": "docs/work_orders/packing-intake.md",
+          "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+          "criteria": [
+            "V01",
+            "V02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-wheel-acquisition.md",
+          "sha256": "81d2bf058c06128dd0e5c0027ec7e0da04c4e03a864dcb3ae40eeab6e2acea8f",
+          "criteria": [
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-native-probe.md",
+          "sha256": "38836cddaa9cec42cbe79e171f332838f928062184245f8f9a146154f4d7bdde",
+          "criteria": [
+            "P01",
+            "P02",
+            "P03"
+          ]
+        }
+      ],
+      "disposition": "APPLIED",
+      "reason": "The trusted runner and current continuity records agree on INTAKE. The handoff records the operator authorization, Work Order Author, independent reviewer, acquisition worker and verification worker without a product BUILD transition. Prior intake and M1 invocation records are individually bound.",
+      "evidence": {
+        "path": "docs/reviews/activation/m1/independent-review.md",
+        "sha256": "928dd28153b6bcc8b468c0841761cc99240a9495247ff46af85fe4035ec054ae"
+      },
+      "configuredInvocation": {
+        "path": "docs/reviews/activation/m1/invocation-before.txt",
+        "sha256": "e5595950b2ad55f0943d6d9c25a84f6dd3b419309fa7893a8ba027e3aa819f23"
+      },
+      "invocationEvidence": [
+        {
+          "path": "docs/reviews/activation/review/CVF-DG-CONT-01.json",
+          "sha256": "4fb2ed43e23f65ac85ae2768d89ea26a40a6285980ce456d3378aae2fe9e9e9b"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/acquisition-CVF-DG-CONT-01.json",
+          "sha256": "53dd869c15246ddca943d151b3f1c48c6b83e0ef7c23d1840f97b886613cb920"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/probe-CVF-DG-CONT-01.json",
+          "sha256": "a3d58a83d3cd7894e3aa57befd86900f3d894e1f8706c34ca61891a243f92aa0"
+        }
+      ]
+    },
+    {
+      "id": "CVF-DG-RANGE-01",
+      "owner": "Project orchestrator",
+      "authority": "Recorded operator scope and independent packet-specific review for local intake and authorized M1 verification",
+      "actions": [
+        "docs/work_orders/packing-intake.md",
+        "docs/work_orders/m1-wheel-acquisition.md",
+        "docs/work_orders/m1-native-probe.md"
+      ],
+      "criteria": [
+        "A01",
+        "A02",
+        "P01",
+        "P02",
+        "P03",
+        "V01",
+        "V02"
+      ],
+      "actionBindings": [
+        {
+          "packet": "docs/work_orders/packing-intake.md",
+          "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+          "criteria": [
+            "V01",
+            "V02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-wheel-acquisition.md",
+          "sha256": "81d2bf058c06128dd0e5c0027ec7e0da04c4e03a864dcb3ae40eeab6e2acea8f",
+          "criteria": [
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-native-probe.md",
+          "sha256": "38836cddaa9cec42cbe79e171f332838f928062184245f8f9a146154f4d7bdde",
+          "criteria": [
+            "P01",
+            "P02",
+            "P03"
+          ]
+        }
+      ],
+      "disposition": "APPLIED",
+      "reason": "The trusted pre-dispatch invocation resolved a local worktree and explicitly included this exact project-relative packet. Prior intake and M1 invocation records are individually bound.",
+      "evidence": {
+        "path": "docs/reviews/activation/m1/independent-review.md",
+        "sha256": "928dd28153b6bcc8b468c0841761cc99240a9495247ff46af85fe4035ec054ae"
+      },
+      "configuredInvocation": {
+        "path": "docs/reviews/activation/m1/invocation-before.txt",
+        "sha256": "e5595950b2ad55f0943d6d9c25a84f6dd3b419309fa7893a8ba027e3aa819f23"
+      },
+      "invocationEvidence": [
+        {
+          "path": "docs/reviews/activation/review/CVF-DG-RANGE-01.json",
+          "sha256": "bc433975b42d213b6203879764feade3940d75c5bea91f93d110619c654a1045"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/acquisition-CVF-DG-RANGE-01.json",
+          "sha256": "467870510966b17cd108f7d1d12009fb27f487e169cffb981577457c36fa6f9f"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/probe-CVF-DG-RANGE-01.json",
+          "sha256": "f02786dac1e955edb4b0de4def6a8f1711f6e5f2fd734f0092d596cf54d0972c"
+        }
+      ]
+    },
+    {
+      "id": "CVF-DG-APPL-01",
+      "owner": "Project orchestrator",
+      "authority": "Recorded operator scope and independent packet-specific review for local intake and authorized M1 verification",
+      "actions": [
+        "docs/work_orders/packing-intake.md",
+        "docs/work_orders/m1-wheel-acquisition.md",
+        "docs/work_orders/m1-native-probe.md"
+      ],
+      "criteria": [
+        "A01",
+        "A02",
+        "P01",
+        "P02",
+        "P03",
+        "V01",
+        "V02"
+      ],
+      "actionBindings": [
+        {
+          "packet": "docs/work_orders/packing-intake.md",
+          "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+          "criteria": [
+            "V01",
+            "V02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-wheel-acquisition.md",
+          "sha256": "81d2bf058c06128dd0e5c0027ec7e0da04c4e03a864dcb3ae40eeab6e2acea8f",
+          "criteria": [
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-native-probe.md",
+          "sha256": "38836cddaa9cec42cbe79e171f332838f928062184245f8f9a146154f4d7bdde",
+          "criteria": [
+            "P01",
+            "P02",
+            "P03"
+          ]
+        }
+      ],
+      "disposition": "APPLIED",
+      "reason": "The trusted runner explicitly checked both named READY packets for the current status grammar and closeability contract. That machine result applies to their declared bounded actions. Prior intake and M1 invocation records are individually bound.",
+      "evidence": {
+        "path": "docs/reviews/activation/m1/independent-review.md",
+        "sha256": "928dd28153b6bcc8b468c0841761cc99240a9495247ff46af85fe4035ec054ae"
+      },
+      "configuredInvocation": {
+        "path": "docs/reviews/activation/m1/invocation-before.txt",
+        "sha256": "e5595950b2ad55f0943d6d9c25a84f6dd3b419309fa7893a8ba027e3aa819f23"
+      },
+      "invocationEvidence": [
+        {
+          "path": "docs/reviews/activation/review/CVF-DG-APPL-01.json",
+          "sha256": "eb3835265394b0cf98a6f5cfc2f8b814c979f8ed919593b63b521e01790122a0"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/acquisition-CVF-DG-APPL-01.json",
+          "sha256": "6447e6c1eaf5deddafc4d416824952f193cfbd604b79189a684635a0b3549385"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/probe-CVF-DG-APPL-01.json",
+          "sha256": "1cc767c25273e33c28ee8db6d8dfa038715bd824fd008c890864554fa190b0dc"
+        }
+      ]
+    },
+    {
+      "id": "CVF-DG-ROUTE-01",
+      "owner": "Project orchestrator",
+      "authority": "Operator's local CVF enrollment request as bounded in the active INTAKE handoff, with the pinned Core profile 1.4.0 review contract",
+      "actions": [
+        "docs/work_orders/packing-intake.md",
+        "docs/work_orders/m1-wheel-acquisition.md",
+        "docs/work_orders/m1-native-probe.md"
+      ],
+      "criteria": [
+        "A01",
+        "A02",
+        "P01",
+        "P02",
+        "P03",
+        "V01",
+        "V02"
+      ],
+      "actionBindings": [
+        {
+          "packet": "docs/work_orders/packing-intake.md",
+          "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+          "criteria": [
+            "V01",
+            "V02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-wheel-acquisition.md",
+          "sha256": "81d2bf058c06128dd0e5c0027ec7e0da04c4e03a864dcb3ae40eeab6e2acea8f",
+          "criteria": [
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-native-probe.md",
+          "sha256": "38836cddaa9cec42cbe79e171f332838f928062184245f8f9a146154f4d7bdde",
+          "criteria": [
+            "P01",
+            "P02",
+            "P03"
+          ]
+        }
+      ],
+      "disposition": "NOT_APPLICABLE_WITH_EVIDENCE",
+      "reason": "Trusted runner reported routing not applicable for the exact intake and M1 VERIFY packets; no dispatchKind or REWORK applies.",
+      "evidence": {
+        "path": "docs/reviews/activation/m1/independent-review.md",
+        "sha256": "928dd28153b6bcc8b468c0841761cc99240a9495247ff46af85fe4035ec054ae"
+      }
+    },
+    {
+      "id": "CVF-DG-COV-01",
+      "owner": "Project orchestrator",
+      "authority": "Recorded operator scope and independent packet-specific review for local intake and authorized M1 verification",
+      "actions": [
+        "docs/work_orders/packing-intake.md",
+        "docs/work_orders/m1-wheel-acquisition.md",
+        "docs/work_orders/m1-native-probe.md"
+      ],
+      "criteria": [
+        "A01",
+        "A02",
+        "P01",
+        "P02",
+        "P03",
+        "V01",
+        "V02"
+      ],
+      "actionBindings": [
+        {
+          "packet": "docs/work_orders/packing-intake.md",
+          "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+          "criteria": [
+            "V01",
+            "V02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-wheel-acquisition.md",
+          "sha256": "81d2bf058c06128dd0e5c0027ec7e0da04c4e03a864dcb3ae40eeab6e2acea8f",
+          "criteria": [
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-native-probe.md",
+          "sha256": "38836cddaa9cec42cbe79e171f332838f928062184245f8f9a146154f4d7bdde",
+          "criteria": [
+            "P01",
+            "P02",
+            "P03"
+          ]
+        }
+      ],
+      "disposition": "APPLIED",
+      "reason": "The registry and locally recomputed authority section digest match this packet's criteria. The trusted runner covered the two explicit source-bound VERIFY packets with pending technical results. Prior intake and M1 invocation records are individually bound.",
+      "evidence": {
+        "path": "docs/reviews/activation/m1/independent-review.md",
+        "sha256": "928dd28153b6bcc8b468c0841761cc99240a9495247ff46af85fe4035ec054ae"
+      },
+      "configuredInvocation": {
+        "path": "docs/reviews/activation/m1/invocation-before.txt",
+        "sha256": "e5595950b2ad55f0943d6d9c25a84f6dd3b419309fa7893a8ba027e3aa819f23"
+      },
+      "invocationEvidence": [
+        {
+          "path": "docs/reviews/activation/review/CVF-DG-COV-01.json",
+          "sha256": "3f71bfceede48ec941ce405f9897302c415a0248c36a03017ac3e4d4bbd9c1d0"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/acquisition-CVF-DG-COV-01.json",
+          "sha256": "f9d460e14943e92cdd4036375a3be0b48dcf899803fda90eab19f33cad83e341"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/probe-CVF-DG-COV-01.json",
+          "sha256": "656097007d419267cd75df0a47e0065ffb2476f278a9b6e790f1b624e882e167"
+        }
+      ]
+    }
+  ]
+}
