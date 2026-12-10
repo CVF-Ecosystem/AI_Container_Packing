@@ -1,0 +1,1 @@
+python -B ../.Controlled-Vibe-Framework-CVF/scripts/lib/downstream_governance/cvf_downstream_gate_runner.py run --trusted --phase pre-dispatch --project-root . --packet docs/work_orders/measurement-atomic-cargo.md --receipt-dir docs/reviews/activation/measurement-atomic-cargo/before --json

@@ -6,6 +6,8 @@ import json
 from math import prod
 import re
 
+from measurement_profile import row_metadata
+
 
 DIMENSION_KEYS = ("length_mm", "width_mm", "height_mm")
 DIMENSION_MODES = ("NOMINAL", "MEASURED", "CONSERVATIVE")
@@ -60,7 +62,8 @@ def normalize_rows(rows):
     normalized = []
     total = 0
     fields = {"sku", "lot", "quantity", *DIMENSION_KEYS, "mass_kg"}
-    optional = {"max_above_kg", "dimension_mode", "physical_bulge_faces_mm"}
+    optional = {"max_above_kg", "dimension_mode", "physical_bulge_faces_mm", "required",
+                "uncertainty_reserve_faces_mm", "profile_revision", "measurement_source"}
     for index, row in enumerate(rows, start=1):
         try:
             if not isinstance(row, dict) or set(row) - optional != fields:
@@ -72,9 +75,21 @@ def normalize_rows(rows):
             if total > 100:
                 raise ValueError("Tổng số kiện vượt 100.")
             limit = row.get("max_above_kg")
-            normalized.append({"sku": sku, "lot": lot, "quantity": qty, **dimension_data(row),
-                               "mass_kg": kilograms(row["mass_kg"]),
-                               "max_above_kg": None if limit in (None, "") else kilograms(limit, True)})
+            required = row.get("required", False)
+            if type(required) is not bool:
+                raise ValueError("Chọn kiện bắt buộc hoặc tùy chọn.")
+            reserve = row.get("uncertainty_reserve_faces_mm", list(NO_BULGE))
+            if (not isinstance(reserve, list) or len(reserve) != 6 or reserve[4:] != [0, 0]
+                    or any(type(value) is not int or not 0 <= value <= MAX_DIMENSION_MM for value in reserve)):
+                raise ValueError("Dự phòng ảo X/Y cần là số nguyên 0–100000 mm mỗi mặt; hai mặt Z phải bằng 0.")
+            result = {"sku": sku, "lot": lot, "quantity": qty, **dimension_data(row),
+                      "mass_kg": kilograms(row["mass_kg"]),
+                      "max_above_kg": None if limit in (None, "") else kilograms(limit, True)}
+            if required:
+                result["required"] = True
+            if any(reserve):
+                result["uncertainty_reserve_faces_mm"] = reserve
+            normalized.append({**result, **row_metadata({**row, **result})})
         except ValueError as exc:
             raise ValueError(f"Dòng {index}: {exc}") from exc
     return normalized
@@ -84,6 +99,7 @@ def profile_from_row(row):
     mode = row.get("dimension_mode", "MEASURED")
     dims = [row[key] for key in DIMENSION_KEYS]
     bulge = row.get("physical_bulge_faces_mm", list(NO_BULGE))
+    reserve = row.get("uncertainty_reserve_faces_mm", list(NO_BULGE))
     profile = "DECLARED-1"
     source = "Outer dimensions, mass and loading allowance entered by operator."
     if mode != "MEASURED":
@@ -92,10 +108,15 @@ def profile_from_row(row):
         profile = f"DECLARED-2-{version}"
         source = ("Nominal dimensions and estimated physical bulge per face entered by operator."
                   if mode == "CONSERVATIVE" else "Nominal dimensions entered by operator.")
+    if any(reserve):
+        profile_key = [row["sku"], row["lot"], mode, dims, bulge, reserve]
+        version = hashlib.sha256(json.dumps(profile_key, ensure_ascii=False).encode()).hexdigest()
+        profile = f"DECLARED-3-{version}"
     return {"profile_revision": profile, "dimension_mode": mode, "nominal_mm": dims,
             "measured_outer_mm": dims if mode == "MEASURED" else None,
-            "physical_bulge_faces_mm": bulge, "uncertainty_reserve_faces_mm": [0]*6,
-            "measurement_source": {"kind": "DECLARED", "sample_count": 0, "measured_at": None, "reference": source}}
+            "physical_bulge_faces_mm": bulge, "uncertainty_reserve_faces_mm": reserve,
+            "measurement_source": {"kind": "DECLARED", "sample_count": 0, "measured_at": None, "reference": source},
+            **row_metadata(row)}
 
 
 def body_size_mm(cargo):
@@ -110,9 +131,23 @@ def body_size_mm(cargo):
     return nominal
 
 
+def envelope_size_mm(cargo):
+    reserve = cargo["uncertainty_reserve_faces_mm"]
+    return [length + reserve[2*i] + reserve[2*i+1] for i, length in enumerate(body_size_mm(cargo))]
+
+
+def available_size_mm(job):
+    clearance = job["policy"]["container_clearance_faces_mm"]
+    return [length - clearance[2*i] - clearance[2*i+1]
+            for i, length in enumerate(job["container"]["interior_mm"])]
+
+
 def set_inventory(job, rows, goal_mode="CAN_ALL_FIT"):
     """Replace every fixture cargo field; the caller calculates the final Job hash."""
     rows = normalize_rows(rows)
+    if goal_mode == "CAN_ALL_FIT":
+        for row in rows:
+            row.pop("required", None)
     types, units = [], []
     for index, row in enumerate(rows, start=1):
         ident = f"CT-{index:03d}"
@@ -125,7 +160,7 @@ def set_inventory(job, rows, goal_mode="CAN_ALL_FIT"):
         })
         for number in range(1, row["quantity"] + 1):
             units.append({"uid": f"{ident}-{number:03d}", "cargo_type_id": ident,
-                          "required": goal_mode == "CAN_ALL_FIT"})
+                          "required": goal_mode == "CAN_ALL_FIT" or row.get("required", False)})
     fingerprint = hashlib.sha256(json.dumps(rows, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
     job["job_id"] = f"CARGO-{job['container']['container_id']}-{job['container']['payload_kg']}-{fingerprint}"
     job["job_revision"] = 2 if goal_mode == "BEST_FEASIBLE_PARTIAL" else 1
@@ -137,6 +172,7 @@ def set_inventory(job, rows, goal_mode="CAN_ALL_FIT"):
 
 def rows_from_job(job):
     counts = Counter(u["cargo_type_id"] for u in job["cargo_units"])
+    required = {u["cargo_type_id"] for u in job["cargo_units"] if u["required"]}
     rows = []
     for cargo in job["cargo_types"]:
         mode = cargo["dimension_mode"]
@@ -148,6 +184,12 @@ def rows_from_job(job):
             row["dimension_mode"] = mode
         if mode == "CONSERVATIVE":
             row["physical_bulge_faces_mm"] = cargo["physical_bulge_faces_mm"]
+        if any(cargo["uncertainty_reserve_faces_mm"]):
+            row["uncertainty_reserve_faces_mm"] = cargo["uncertainty_reserve_faces_mm"]
+        if job["goal"]["mode"] == "BEST_FEASIBLE_PARTIAL" and cargo["cargo_type_id"] in required:
+            row["required"] = True
+        if mode == "MEASURED" and cargo["profile_revision"].startswith("OBSERVED-MAX-"):
+            row.update(profile_revision=cargo["profile_revision"], measurement_source=cargo["measurement_source"])
         rows.append(row)
     return rows
 
@@ -155,11 +197,11 @@ def rows_from_job(job):
 def partial_exclusions(job):
     """Exclude only cartons whose own dimensions or weight already exceed the bin."""
     container = job["container"]
-    bounds = container["interior_mm"]
+    bounds = available_size_mm(job)
     payload = Decimal(container["payload_kg"])
     reasons = {}
     for cargo in job["cargo_types"]:
-        if any(size > bound for size, bound in zip(body_size_mm(cargo), bounds, strict=True)):
+        if any(size > bound for size, bound in zip(envelope_size_mm(cargo), bounds, strict=True)):
             reasons[cargo["cargo_type_id"]] = "ITEM_OUT_OF_BOUNDS"
         elif Decimal(cargo["gross_mass_kg"]) > payload:
             reasons[cargo["cargo_type_id"]] = "ITEM_OVER_PAYLOAD"
@@ -172,21 +214,22 @@ def solver_input(job, time_limit, excluded_types=()):
     # Editable nominal dimensions are at most BODY in every supported mode,
     # so a validated candidate's total nominal volume cannot exceed the bin.
     count_multiplier = 2 * prod(job["container"]["interior_mm"]) + 1
-    # The editable profile has zero wall clearance and includes each inter-item gap once.
     items = []
     for cargo in job["cargo_types"]:
         ident = cargo["cargo_type_id"]
         if ident in excluded_types:
             continue
-        uids = [u["uid"] for u in job["cargo_units"] if u["cargo_type_id"] == ident]
+        units = [u for u in job["cargo_units"] if u["cargo_type_id"] == ident]
+        uids = [u["uid"] for u in units]
         items.append({"cargo_type_id": ident, "lot": cargo["lot"], "uids": uids,
-                      "size_mm": [a+b for a,b in zip(body_size_mm(cargo), gap, strict=True)],
+                      "size_mm": [a+b for a,b in zip(envelope_size_mm(cargo), gap, strict=True)],
                       "weight_kg": cargo["gross_mass_kg"], "maximum_weight_above_kg": cargo["max_weight_above_kg"],
-                      "rotation": "XYZ", "copies": len(uids), "copies_min": 0 if partial else None})
+                      "rotation": "XYZ", "copies": len(uids),
+                      "copies_min": sum(u["required"] for u in units) if partial else None})
         if partial:
             items[-1]["profit"] = count_multiplier + prod(cargo["nominal_mm"])
     options = {"objective": "Knapsack" if partial else "BinPacking",
-               "bin_size_mm": [a+b for a,b in zip(job["container"]["interior_mm"], gap)],
+               "bin_size_mm": [a+b for a,b in zip(available_size_mm(job), gap, strict=True)],
                "bin_copies": 1, "bin_payload_kg": job["container"]["payload_kg"], "items": items,
                "static_stability": True, "time_limit_s": time_limit}
     if partial:

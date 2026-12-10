@@ -167,6 +167,7 @@ def export_plan(bundle, projection):
         "X (mm)", "Y (mm)", "Z (mm)", "Hướng", "Dư ngang Y (mm)", "Phạm vi hoặc lý do N/A",
         "Kết quả quan sát", "Vị trí cần đổi / vướng thao tác / sai số (mm)", "Người ghi", "Ngày giờ", "Nguồn ảnh / ghi chép",
         "Nguồn kích thước kiện",
+        "Dự phòng X−/X+/Y−/Y+ (mm)",
     ]
     details = [["ĐỐI CHIẾU TỪNG KIỆN"], [run["run_id"]], header]
     for uid in sorted(units):
@@ -186,7 +187,8 @@ def export_plan(bundle, projection):
             *(placement["body_origin_mm"] if placement else [None]*3),
             placement["orientation"] if placement else None, margin, scope, *([None]*5),
             cargo["measurement_source"]["kind"] + " · " + cargo["measurement_source"]["reference"],
+            " / ".join(map(str, cargo["uncertainty_reserve_faces_mm"][:4])),
         ])
     return make_workbook(worksheet(summary, [38, 98, 20], header=3),
-                         worksheet(details, [19,18,18,17,14,15,25,26,25,19,17,17,17,12,12,12,12,17,48,22,43,20,20,34,68],
+                         worksheet(details, [19,18,18,17,14,15,25,26,25,19,17,17,17,12,12,12,12,17,48,22,43,20,20,34,68,32],
                                    header=3, feedback_from=20))

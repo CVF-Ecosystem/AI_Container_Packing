@@ -1,0 +1,41 @@
+{
+  "action": {
+    "packet": "docs/work_orders/measurement-atomic-cargo.md",
+    "sha256": "e266327505d0408a2892f3a1380401e0ecc6744ae492bdc4c3ae9850310eb125",
+    "criteria": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05"
+    ]
+  },
+  "controlId": "CVF-DG-COV-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Sol, independent Local REVIEWER",
+  "authority": "Operator-authorized local MVP completion, as recorded in the active handoff, and the pinned Core profile 1.4.0 review contract",
+  "decision": "ACCEPTED",
+  "rationale": "The registered M2_MEASUREMENT_ATOMIC_CARGO criteria S01-S05 bind to the normalized source. Each criterion has owned evidence and preserves prior acceptance and repair history.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/activation/measurement-atomic-cargo/invocation-before.txt",
+      "sha256": "f062b4095b4e60f2a3bcd590f5a0b206d3cf949430dbc6a64e1f09f9bf0db58d"
+    },
+    "stdout": {
+      "path": "docs/reviews/activation/measurement-atomic-cargo/before-stdout.json",
+      "sha256": "66041895a64d545736110a7733cb9b586fbe015d4d8015d4b1dcf9e581091ccc"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/activation/measurement-atomic-cargo/before/pre-dispatch.json",
+      "sha256": "53b699fc700893eec853619a60a86dc455caa7b0718c76f2e0ace89e5660de43"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/activation/measurement-atomic-cargo/previous-xlsx-offline-delivery-receipt.json",
+      "sha256": "8096d8e4c5e959bdd4be91479763372d0f9250ebcaf74961f4dbd96f305a1332"
+    },
+    "criteria": {
+      "path": "docs/specs/measurement-atomic-cargo-criteria.md",
+      "sha256": "467cc041e0cf9b72bad6943aac9f7732cfaf98e50080b8f2b77cf6e28f052747"
+    }
+  }
+}

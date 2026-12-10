@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "continuityContract": "cvf.downstreamContinuityContract@1.0.0",
   "projectName": "AI_Container_Packing_MVP",
-  "currentMode": "REVIEW",
-  "activePhase": "REVIEW",
+  "currentMode": "FREEZE",
+  "activePhase": "FREEZE",
   "phaseModel": [
     "INTAKE",
     "DESIGN",
@@ -14,9 +14,9 @@
     "FREEZE"
   ],
   "activeHandoff": "CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md",
-  "nextAllowedMove": "Close reviewed XLSX/offline action, then admit the bounded measurement, atomic input and cargo successor.",
+  "nextAllowedMove": "Provide the frozen local MVP for the operator walkthrough. Open a separate scope for M3 field pilot.",
   "parkedOperatorCheckpoint": null,
-  "activeRole": "REVIEWER",
+  "activeRole": "CLOSER",
   "roleRoute": "SINGLE_AGENT_MULTI_ROLE_ALLOWED",
   "updatedAt": "2026-12-11"
 }

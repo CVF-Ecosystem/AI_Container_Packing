@@ -19,6 +19,7 @@ import cargo_csv
 import cargo_xlsx
 import row_margin
 import plan_xlsx
+from active_job import ActiveJobs, InputConflict, MANAGED_ID, identity as job_identity
 from solve_lifecycle import SolveConflict, SolveRegistry, WORKER_LIMIT_S, canceled_outcome
 
 
@@ -86,6 +87,17 @@ def preset_job(code, payload, cargo=None, goal_mode="CAN_ALL_FIT"):
 def no_plan(job, reason, status, **details):
     return {"ok": False, "status": status, "job_id": job["job_id"], "job_revision": job["job_revision"],
             "job_hash": job["job_hash"], "reason": reason, "outside": job["goal"]["target_uids"], **details}
+
+
+def cargo_disclosure(job):
+    labels = ["OPERATOR_DECLARED_CARGO", "OPERATIONAL_SAFETY_NOT_CERTIFIED", "UNVERIFIED_LOADING_PATH"]
+    observed_sources = {cargo["measurement_source"]["kind"] for cargo in job["cargo_types"]
+                        if cargo["profile_revision"].startswith("OBSERVED-MAX-")}
+    if "SYNTHETIC" in observed_sources:
+        labels.append("SYNTHETIC_OBSERVATION_PROFILE")
+    if "MEASURED" in observed_sources:
+        labels.append("RECORDED_MEASUREMENT_PROFILE")
+    return labels
 
 
 def select_partial(job, raw, run_id):
@@ -178,7 +190,7 @@ def partial_response(job, rows, options, identity, run_id, omission_reasons):
         raise ValueError("Kết quả thiếu nguồn hoặc thiếu phép kiểm.")
     for unit in plan["unplaced"]:
         unit["reason_code"] = omission_reasons.get(unit["uid"], unit["reason_code"])
-    plan["disclosure"] = ["OPERATOR_DECLARED_CARGO", "OPERATIONAL_SAFETY_NOT_CERTIFIED", "UNVERIFIED_LOADING_PATH"]
+    plan["disclosure"] = cargo_disclosure(job)
     plan["plan_hash"] = checks.digest(plan, "Plan")
     return {"ok": True, "run_state": run_state, "target_units": len(job["cargo_units"]),
             "mass_kg": candidate["placed_gross_mass_kg"],
@@ -196,18 +208,27 @@ def compatible_job_rows(job):
     code = job["container"]["container_id"]
     rows = None
     goal_mode = job["goal"]["mode"]
+    job_id = job["job_id"]
+    if not isinstance(job_id, str):
+        raise ValueError("ID của Job không hợp lệ.")
+    managed = bool(MANAGED_ID.fullmatch(job_id))
     if code in PRESETS:
-        if job["job_id"].startswith("CARGO-"):
+        if job_id.startswith("CARGO-") or (managed and job["policy"]["synthetic_fixture"] is False):
             rows = cargo_manifest.rows_from_job(job)
         original = preset_job(code, payload, rows, goal_mode)
     else:
         original = copy.deepcopy(FIXTURE)
-        if canonical(job) != canonical(FIXTURE):
+        if payload != FIXTURE["container"]["payload_kg"]:
             if Decimal(payload) >= 54:
                 raise ValueError("Chỉ hỗ trợ Job mẫu hoặc loại container ISO đã chọn.")
             original["container"]["payload_kg"] = payload
             original["job_revision"] += 1
             original["job_hash"] = checks.digest(original, "Job")
+    if managed:
+        revision = job["job_revision"]
+        if type(revision) is not int or revision < 2:
+            raise ValueError("Revision của Job đang dùng không hợp lệ.")
+        original.update(job_id=job_id, job_revision=revision)
     if canonical(original) != canonical(job):
         raise ValueError("Dữ liệu Job hoặc mã kiểm tra không khớp cấu hình đã chọn.")
     return rows
@@ -226,9 +247,9 @@ def run_job(job, run_id=None):
         return no_plan(job, f"Tổng {mass:g} kg vượt tải cho phép {payload} kg. Chưa thể đóng đủ đơn hàng vào một container.",
                        "PAYLOAD_EXCEEDED", checks=prechecks + [{"id": "W01", "status": "FAIL"}])
     if rows and not partial:
-        bounds = job["container"]["interior_mm"]
+        bounds = cargo_manifest.available_size_mm(job)
         oversized = [t for t in types.values()
-                     if any(x > y for x, y in zip(cargo_manifest.body_size_mm(t), bounds, strict=True))]
+                     if any(x > y for x, y in zip(cargo_manifest.envelope_size_mm(t), bounds, strict=True))]
         if oversized:
             labels = ", ".join(t["sku"] + " / " + t["lot"] for t in oversized)
             return no_plan(job, f"Kiện vượt kích thước lọt lòng ở hướng XYZ: {labels}.",
@@ -241,6 +262,13 @@ def run_job(job, run_id=None):
     excluded = cargo_manifest.partial_exclusions(job) if partial else {}
     omission_reasons = {u["uid"]: excluded[u["cargo_type_id"]] for u in job["cargo_units"]
                         if u["cargo_type_id"] in excluded}
+    if partial:
+        required = [u for u in job["cargo_units"] if u["required"]]
+        impossible = [u["uid"] for u in required if u["uid"] in omission_reasons]
+        required_mass = sum(Decimal(types[u["cargo_type_id"]]["gross_mass_kg"]) for u in required)
+        if impossible or required_mass > Decimal(payload):
+            return no_plan(job, "Không thể xếp đủ kiện bắt buộc trong giới hạn kích thước và tải đã khai báo.",
+                           "REQUIRED_CARGO_INFEASIBLE", outside=impossible, outside_reasons=omission_reasons)
     if partial and len(omission_reasons) == len(job["cargo_units"]):
         return no_plan(job, "Không có kiện nào nằm trong giới hạn kích thước và tải cho phép của container.",
                        "NO_VALIDATED_PLAN", outside_reasons=omission_reasons)
@@ -286,7 +314,7 @@ def run_job(job, run_id=None):
         candidate["run"]["run_state"] = "TIMEOUT" if raw["native_time_s"] >= options["time_limit_s"] and not raw["proven_optimal"] else "COMPLETED"
     plan = candidate["plan"]
     if rows:
-        plan["disclosure"] = ["OPERATOR_DECLARED_CARGO", "OPERATIONAL_SAFETY_NOT_CERTIFIED", "UNVERIFIED_LOADING_PATH"]
+        plan["disclosure"] = cargo_disclosure(job)
         plan["plan_hash"] = checks.digest(plan, "Plan")
     if plan["source"]["job_hash"] != job["job_hash"] or len(plan["checks"]) != len(job["policy"]["required_checks"]):
         raise ValueError("Kết quả thiếu nguồn hoặc thiếu phép kiểm.")
@@ -313,6 +341,37 @@ def unique_fields(pairs):
 
 def canonical(obj):
     return json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(",", ":"), allow_nan=False).encode()
+
+
+def job_from_payload(obj):
+    if not isinstance(obj, dict):
+        raise ValueError("Yêu cầu tính phương án không hợp lệ.")
+    if "preset" in obj:
+        if set(obj) - {"cargo", "goal_mode"} != {"preset", "payload"}:
+            raise ValueError("Chọn loại container và nhập tải cho phép.")
+        if "cargo" in obj and not isinstance(obj["cargo"], list):
+            raise ValueError("Cần nhập danh sách kiện hợp lệ.")
+        return preset_job(obj["preset"], obj["payload"], obj.get("cargo"), obj.get("goal_mode", "CAN_ALL_FIT"))
+    job = json.loads(obj["jobText"], object_pairs_hook=unique_fields) if "jobText" in obj else obj["job"]
+    if not isinstance(job, dict):
+        raise ValueError("Chọn tệp Job hợp lệ.")
+    override = obj.get("payload")
+    if override is not None:
+        if canonical(job) != canonical(FIXTURE):
+            raise ValueError("Chỉ sửa tải trực tiếp trên Job mẫu.")
+        job = copy.deepcopy(job)
+        job["container"]["payload_kg"] = override
+        job["job_revision"] += 1
+        job["job_hash"] = checks.digest(job, "Job")
+    return job
+
+
+def active_jobs():
+    return ActiveJobs(STORE / "inputs", FIXTURE, canonical, compatible_job_rows)
+
+
+def active_response(job):
+    return {"job": job, "expected": job_identity(job), "rows": compatible_job_rows(job)}
 
 
 def snapshot(bundle):
@@ -435,6 +494,11 @@ class Handler(BaseHTTPRequestHandler):
             self.send(PRESETS)
         elif self.path == "/job":
             self.send(FIXTURE)
+        elif self.path == "/job/active":
+            try:
+                self.send(active_response(active_jobs().current()))
+            except (OSError, KeyError, TypeError, ValueError, RecursionError):
+                self.send({"error": "Không đọc được Job đang dùng. Hãy giữ lại thư mục dữ liệu để kiểm tra."}, status=409)
         elif re.fullmatch(r"/(?:view|snapshot|plan-xlsx)/[0-9a-f]{64}", self.path):
             path = STORE / (self.path.split("/")[-1] + ".json")
             if not path.is_file():
@@ -491,8 +555,16 @@ class Handler(BaseHTTPRequestHandler):
                     rows = compatible_job_rows(obj)
                 except (KeyError, TypeError, AttributeError) as exc:
                     raise ValueError("Tệp Job thiếu dữ liệu hoặc có cấu hình chưa được hỗ trợ.") from exc
+                active_jobs().check_import(obj)
                 return self.send({"rows": rows})
             obj = json.loads(data, object_pairs_hook=unique_fields)
+            if self.path == "/job/commit":
+                if not isinstance(obj, dict) or set(obj) != {"expected", "candidate"}:
+                    raise ValueError("Thiếu Job mới hoặc tham chiếu đến bản đang sửa.")
+                candidate = obj["candidate"]
+                job = job_from_payload(candidate)
+                imported = bool({"job", "jobText"} & candidate.keys()) and candidate.get("payload") is None
+                return self.send(active_response(active_jobs().commit(obj["expected"], job, imported=imported)))
             if self.path == "/cancel":
                 if not isinstance(obj, dict) or set(obj) != {"request_id"}:
                     raise ValueError("Chọn đúng lượt tính phương án cần dừng.")
@@ -506,27 +578,12 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send({"view": "/view/" + path.stem})
             if self.path != "/solve":
                 return self.send({}, status=404)
-            if not isinstance(obj, dict):
-                raise ValueError("Yêu cầu tính phương án không hợp lệ.")
-            if "preset" in obj:
-                if set(obj) - {"cargo", "goal_mode"} != {"preset", "payload"}:
-                    raise ValueError("Chọn loại container và nhập tải cho phép.")
-                if "cargo" in obj and not isinstance(obj["cargo"], list):
-                    raise ValueError("Cần nhập danh sách kiện hợp lệ.")
-                job = preset_job(obj["preset"], obj["payload"], obj.get("cargo"), obj.get("goal_mode", "CAN_ALL_FIT"))
-            else:
-                job = json.loads(obj["jobText"], object_pairs_hook=unique_fields) if "jobText" in obj else obj["job"]
-                if not isinstance(job, dict):
-                    raise ValueError("Chọn tệp Job hợp lệ.")
-                override = obj.get("payload")
-                if override is not None:
-                    if canonical(job) != canonical(FIXTURE):
-                        raise ValueError("Chỉ sửa tải trực tiếp trên Job mẫu.")
-                    job["container"]["payload_kg"] = override
-                    job["job_revision"] += 1
-                    job["job_hash"] = checks.digest(job, "Job")
-            job_identity = tuple(job[key] for key in ("job_id", "job_revision", "job_hash"))
-            ticket = self.solves.begin(self.headers.get("X-Solve-ID"), job_identity)
+            job = job_from_payload(obj)
+            if isinstance(job.get("job_id"), str) and MANAGED_ID.fullmatch(job["job_id"]):
+                compatible_job_rows(job)
+                active_jobs().check_import(job)
+            job_ref = tuple(job_identity(job).values())
+            ticket = self.solves.begin(self.headers.get("X-Solve-ID"), job_ref)
             try:
                 result, status = execute_solve(self.solves, ticket, job)
                 validate_published_result(ticket, job, result)
@@ -540,6 +597,8 @@ class Handler(BaseHTTPRequestHandler):
             self.send(result, status=status)
         except SolveConflict as exc:
             self.send({"error": str(exc)}, status=409)
+        except InputConflict as exc:
+            self.send({"error": str(exc), "code": exc.code}, status=409)
         except (ValueError, TypeError, KeyError, OSError, RecursionError) as exc:
             self.send({"error": str(exc)}, status=400)
 

@@ -56,6 +56,10 @@
     "M2_XLSX_OFFLINE_DELIVERY": {
       "path": "docs/specs/xlsx-offline-delivery-criteria.md",
       "heading": "## XLSX export and offline delivery acceptance criteria"
+    },
+    "M2_MEASUREMENT_ATOMIC_CARGO": {
+      "path": "docs/specs/measurement-atomic-cargo-criteria.md",
+      "heading": "## Successor acceptance criteria"
     }
   },
   "repairControls": {

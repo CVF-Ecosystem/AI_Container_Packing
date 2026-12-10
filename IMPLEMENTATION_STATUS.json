@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "projectName": "AI_Container_Packing_MVP",
-  "overallStatus": "XLSX_OFFLINE_DELIVERY_REVIEWED_FINITE",
-  "currentPhase": "REVIEW",
+  "overallStatus": "INTERNAL_MVP_READY",
+  "currentPhase": "FREEZE",
   "completedCapabilities": [
     "Reviewed local Job-to-plan workflow for the fixed synthetic five-carton case and its low-payload derivative, with same-machine export and reopen.",
     "Independently reviewed one-container packing for four ISO presets with declared payload and the supported five cartons.",
@@ -14,34 +14,16 @@
     "Independent review accepted bounded local worker cancellation and truthful timeout handling, including a verified native timeout candidate in finite cases.",
     "Independent review accepted finite selected-row world-Y margin projection with whole-corridor ambiguity handling.",
     "Independent review accepted per-line nominal, measured-outer and conservative physical-bulge modes for the bounded editable manifest.",
-    "Independent review accepted source-bound per-UID XLSX export and a local Windows x64 package on finite same-host synthetic cases."
+    "Independent review accepted source-bound per-UID XLSX export and a local Windows x64 package on finite same-host synthetic cases.",
+    "Independent finite review accepted measurement source selection, shared active Job CAS, mixed required cargo, separate XY reserve, Job save and the rebuilt Windows package."
   ],
-  "activeWorkOrders": [
-    "docs/work_orders/m1-local-integration.md",
-    "docs/work_orders/iso-presets.md",
-    "docs/work_orders/editable-cargo.md",
-    "docs/work_orders/cargo-csv.md",
-    "docs/work_orders/cargo-xlsx.md",
-    "docs/work_orders/container-utilization.md",
-    "docs/work_orders/single-container-partial.md",
-    "docs/work_orders/cancel-timeout.md",
-    "docs/work_orders/identified-row-margin.md",
-    "docs/work_orders/dimension-profile.md",
-    "docs/work_orders/xlsx-offline-delivery.md"
-  ],
+  "activeWorkOrders": [],
   "knownLimitations": [
-    "The integration review accepts I01–I06 only for the finite synthetic cases; work-order closure and full M1 remain open.",
-    "Editable manifest technical review accepted bounded cases; the milestone authority registry records the verified repair history. Only XYZ upright, four presets and one bin are supported.",
-    "Reopening an exported JSON requires the corresponding locally retained run snapshot on the same machine.",
-    "Presentation order does not verify loading paths, real carton strength or transport safety; representative workload and field acceptance are not verified.",
-    "Cargo import supports the documented UTF-8 CSV schema and a bounded value-only XLSX format; broad arbitrary spreadsheet compatibility is not claimed.",
-    "XLSX finite integration has independent technical review; final action closure remains pending.",
-    "Utilization display has independent finite review; final action closure remains pending. Geometric unused volume does not guarantee additional fit.",
-    "Single-container partial packing has independent finite review; final action closure remains pending. No global optimality or multi-container claim.",
-    "Cancel/timeout has independent finite review; final action closure remains pending.",
-    "Identified row margin has independent finite review; final action closure remains pending. It is not a fit guarantee.",
-    "Per-line dimension profile has independent finite review; final action closure remains pending. Editable virtual reserves are not supported and remain zero.",
-    "A17 observation selection, A21 shared CAS, mixed required partial and editable XY reserve remain open; target second machine and field pilot not verified."
+    "Internal readiness is developer-tested on this Windows x64 host and synthetic data; an operator walkthrough, second physical machine, OS-wide network disconnect and M3 field pilot are not yet observed.",
+    "Single dry container, XYZ upright, bounded 1–100 units and four reference presets; no certified loading path, carton strength or securing claim.",
+    "Stored result JSON reopens only with its matching local snapshot in the same installation; preserve app/local-runs.",
+    "Measured profiles preserve source selection where supplied; declared dimensions and synthetic observations are not independent real-world measurements.",
+    "X/Y virtual reserves are supported; Z reserve is unsupported in the current stacking profile. Partial results do not prove global optimality."
   ],
   "evidence": [
     "docs/reviews/activation/independent-review.md",
@@ -144,7 +126,13 @@
     "docs/reviews/xlsx-offline-delivery/independent-review.md",
     "docs/reviews/xlsx-offline-delivery/acceptance-matrix.md",
     "docs/reviews/windows-offline/representative-results.json",
-    "docs/reviews/windows-offline/portable-results.json"
+    "docs/reviews/windows-offline/portable-results.json",
+    "docs/reviews/activation/measurement-atomic-cargo/independent-review.md",
+    "docs/reviews/measurement-atomic-cargo/independent-review.md",
+    "docs/reviews/measurement-atomic-cargo/mvp-readiness.md",
+    "docs/reviews/measurement-atomic-cargo/acceptance-matrix-update.md",
+    "docs/reviews/measurement-atomic-cargo/representative/representative-results.json",
+    "docs/reviews/measurement-atomic-cargo/portable-results.json"
   ],
   "updatedAt": "2026-12-11"
 }

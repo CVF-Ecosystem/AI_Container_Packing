@@ -8,8 +8,8 @@ not provider-specific memory and not a chat transcript.
 ## Current Truth
 
 - Contract: cvf.downstreamContinuityContract@1.0.0
-- Current mode: REVIEW
-- Active phase: REVIEW
+- Current mode: FREEZE
+- Active phase: FREEZE
 - Active handoff: CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md
 
 Update these four lines together with `CVF_SESSION/ACTIVE_SESSION_STATE.json`,
@@ -118,3 +118,7 @@ Single-container partial E2E: [results](docs/reviews/single-container-partial/re
 ## XLSX review export and offline delivery preparation
 
 [Action](docs/work_orders/xlsx-offline-delivery.md) · [Criteria](docs/specs/xlsx-offline-delivery-criteria.md). Independent admission pending; prior evidence and repair history are preserved. M3 field pilot remains separate.
+
+## Internal MVP readiness — 2026-12-11
+
+The internal MVP is frozen for operator walkthrough. [Readiness evidence](docs/reviews/measurement-atomic-cargo/mvp-readiness.md) binds the independent review and exact package SHA `9e572536a037eb8cd2c8b667a8bb61d27aeb6d762d7ed3c8159507452bf40a85`. Second-host verification, OS-wide disconnect and M3 field pilot remain unobserved.

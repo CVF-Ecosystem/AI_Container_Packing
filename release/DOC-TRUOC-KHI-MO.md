@@ -6,6 +6,8 @@
 
 Ứng dụng tạo môi trường Python riêng trong thư mục đã giải nén khi chạy lần đầu. Bộ ZIP chứa sẵn Python và PackingSolver. Máy cần có trình duyệt và quyền ghi vào thư mục đã giải nén.
 
-Các kết quả đã lưu của ứng dụng nằm trong `app\local-runs`. Giữ thư mục đó để mở lại kết quả sau khi khởi động lại. Các tệp JSON, CSV, XLSX tải xuống dùng vị trí tải tệp của trình duyệt.
+Chọn **Lưu Job** để tải tệp JSON của cấu hình và danh sách carton, kể cả khi chưa tính được phương án. Phiên bản Job đang dùng và các bản Job đã đóng băng được lưu tại `app\local-runs\inputs`. Chọn **Mở Job đang lưu** để nạp lại phiên bản đang dùng sau khi khởi động lại.
+
+Các phương án đã lưu nằm trong `app\local-runs`. Tệp JSON của phương án dùng để mở lại đúng kết quả đã tính. CSV và Excel dùng để xem và đối chiếu kết quả. Các tệp tải xuống nằm tại vị trí tải tệp của trình duyệt. Ứng dụng xử lý dữ liệu trên máy và không tải Job hay phương án lên dịch vụ bên ngoài.
 
 Nếu tệp bị thiếu hoặc không qua kiểm tra mã băm, dừng ứng dụng và giải nén lại ZIP vào thư mục mới có quyền ghi. Giữ bản sao `app\local-runs` trước khi thay thư mục. Các tệp giấy phép nằm trong `licenses/` và `runtime/python/LICENSE.txt`; `PACKAGE-MANIFEST.json` ghi mã băm và nguồn của thành phần đi kèm.

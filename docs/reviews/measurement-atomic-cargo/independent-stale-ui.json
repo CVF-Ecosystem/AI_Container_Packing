@@ -1,0 +1,17 @@
+{
+  "run_id": "PACK-adba0a87cfef467fb9df9f8377dc6ef2",
+  "old_job": {
+    "job_id": "ACTIVE-35f3b8320cee483d8bc469bae471fd3c",
+    "job_revision": 2,
+    "job_hash": "7530af5323129881c6c4ec7eb7725d133d419223788f3741d11332c30cfddb12"
+  },
+  "peer_job_revision": 3,
+  "peer_job_hash": "3460a18af06525b7744764c785e345620fc0904c8ba616ccf9c2539a51aaa36c",
+  "snapshot_sha256": "6b1b1f6e2866287d957b1fdf3a4622b67c7dd6306085dd900a5cb0335dfa86e7",
+  "source_preserved": "SYNTHETIC",
+  "source_after_user_edit": "DECLARED",
+  "after_peer_commit": "ARCHIVED",
+  "reopen_source_unchanged": true,
+  "selected_uid_displays_synthetic_source": true,
+  "empty_file_picker_unchanged": true
+}

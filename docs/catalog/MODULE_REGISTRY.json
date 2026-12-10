@@ -77,6 +77,28 @@
       "dependencies": [
         "m1-local-packing"
       ]
+    },
+    {
+      "id": "m2-measurement-selection",
+      "name": "Measurement selection companion",
+      "path": "app/measurement_profile.py",
+      "status": "PARTIAL",
+      "description": "Selects source-bound observations and maps declared profile evidence; actual field measurements require separate review.",
+      "evidence": "docs/reviews/measurement-atomic-cargo/independent-review.md",
+      "dependencies": [
+        "m1-local-packing"
+      ]
+    },
+    {
+      "id": "m2-active-job-cas",
+      "name": "Atomic active Job",
+      "path": "app/active_job.py",
+      "status": "PARTIAL",
+      "description": "Serializes canonical local active Job updates using exact identity and revision conflict detection.",
+      "evidence": "docs/reviews/measurement-atomic-cargo/independent-review.md",
+      "dependencies": [
+        "m1-local-packing"
+      ]
     }
   ]
 }

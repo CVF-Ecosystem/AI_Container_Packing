@@ -17,9 +17,10 @@ PYTHON_ROOT_FILES = ('BUILD', 'LICENSE.txt', 'python.exe', 'python3.dll', 'pytho
                      'vcruntime140.dll', 'vcruntime140_1.dll')
 PYTHON_EXCLUDED = {'__pycache__', 'site-packages', 'ensurepip', 'tkinter', 'idlelib', 'test', 'tests'}
 PRODUCT_FILES = (
-    'app/cargo_csv.py', 'app/cargo_manifest.py', 'app/cargo_xlsx.py', 'app/container_app.py',
-    'app/index.html', 'app/mau-danh-sach-kien.xlsx', 'app/plan_xlsx.py', 'app/row_margin.py',
-    'app/solve_lifecycle.py', 'preview/viewer.html', 'probes/m1_native_probe.py',
+    'app/active_job.py', 'app/cargo_csv.py', 'app/cargo_manifest.py', 'app/cargo_xlsx.py',
+    'app/container_app.py', 'app/index.html', 'app/mau-danh-sach-kien.xlsx',
+    'app/measurement_profile.py', 'app/plan_xlsx.py', 'app/row_margin.py',
+    'app/select_measurements.py', 'app/solve_lifecycle.py', 'preview/viewer.html', 'probes/m1_native_probe.py',
     'reference/handoff-v4.3.1/examples/job_stacked_positive.json',
     'reference/handoff-v4.3.1/qa/check_handoff.py', 'packaging/start_windows_portable.py',
 )

@@ -13,7 +13,7 @@
   },
   "sourcePolicy": "CORE_ONLY",
   "reviewer": "Sol, independent Local REVIEWER",
-  "authority": "Operator-authorized local intake, bounded M1 wheel / native verification, one-container integration, ISO presets, editable cargo, CSV and value-only XLSX import, the single-container utilization panel, explicit single-container partial packing, local run cancellation and timeout handling, selected-row width margin, per-row dimension modes, and XLSX result export and offline Windows delivery, independently reviewed by exact action",
+  "authority": "Operator-authorized local intake, bounded M1 wheel / native verification, one-container integration, ISO presets, editable cargo, CSV and value-only XLSX import, the single-container utilization panel, explicit single-container partial packing, local run cancellation and timeout handling, selected-row width margin, per-row dimension modes, and XLSX result export and offline Windows delivery, independently reviewed by exact action; exact local measurement provenance, atomic active Job input, mixed required cargo, lateral reserve and Windows delivery successor",
   "actions": [
     {
       "packet": "docs/work_orders/packing-intake.md",
@@ -165,6 +165,17 @@
         "E04",
         "E05"
       ]
+    },
+    {
+      "packet": "docs/work_orders/measurement-atomic-cargo.md",
+      "sha256": "e266327505d0408a2892f3a1380401e0ecc6744ae492bdc4c3ae9850310eb125",
+      "criteria": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
     }
   ],
   "supplemental": [
@@ -233,6 +244,10 @@
         {
           "path": "docs/reviews/activation/xlsx-offline-delivery/review/SUPPLEMENTAL_ASSESSMENT.json",
           "sha256": "c0c27d5433229ce5718cf5fb69054c4386dad7df067b85aab5f27eb06e87f0bd"
+        },
+        {
+          "path": "docs/reviews/activation/measurement-atomic-cargo/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "c9651efd2e8244b6603854d07675de832edd12d1eba6ff9d557161899f2e3b96"
         }
       ]
     }
@@ -256,7 +271,8 @@
         "docs/work_orders/cancel-timeout.md",
         "docs/work_orders/identified-row-margin.md",
         "docs/work_orders/dimension-profile.md",
-        "docs/work_orders/xlsx-offline-delivery.md"
+        "docs/work_orders/xlsx-offline-delivery.md",
+        "docs/work_orders/measurement-atomic-cargo.md"
       ],
       "criteria": [
         "A01",
@@ -305,6 +321,11 @@
         "R03",
         "R04",
         "R05",
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
         "T01",
         "T02",
         "T03",
@@ -475,17 +496,28 @@
             "E04",
             "E05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/measurement-atomic-cargo.md",
+          "sha256": "e266327505d0408a2892f3a1380401e0ecc6744ae492bdc4c3ae9850310eb125",
+          "criteria": [
+            "S01",
+            "S02",
+            "S03",
+            "S04",
+            "S05"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "The trusted runner and launcher confirmed the pinned clean Core, exact profile identity and mandatory installed source inventory under CORE_ONLY. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/xlsx-offline-delivery/independent-review.md",
-        "sha256": "2ace026fb818e946ebdae084a832b646c7475009fe3929cd477f7d7046c2d503"
+        "path": "docs/reviews/activation/measurement-atomic-cargo/independent-review.md",
+        "sha256": "f95b5fad43a8516df1acf51e7f7f3ad2dc8aa657c369f0c9eb9d1f9eddd1f44e"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/xlsx-offline-delivery/invocation-before.txt",
-        "sha256": "072d78c786d55c81408942d8df3e5fc051d808a1dd0bed3415fb25613faff8b0"
+        "path": "docs/reviews/activation/measurement-atomic-cargo/invocation-before.txt",
+        "sha256": "f062b4095b4e60f2a3bcd590f5a0b206d3cf949430dbc6a64e1f09f9bf0db58d"
       },
       "invocationEvidence": [
         {
@@ -543,6 +575,10 @@
         {
           "path": "docs/reviews/activation/xlsx-offline-delivery/review/CVF-DG-INST-01.json",
           "sha256": "fc43e3cc03cdd5ac8091abe4d475bb933daa0b28cca3ee44bf354753987dc041"
+        },
+        {
+          "path": "docs/reviews/activation/measurement-atomic-cargo/review/CVF-DG-INST-01.json",
+          "sha256": "6abbd27c823f5cd95cae05a430913a989256814d13edcea48a1070c2a6d9177a"
         }
       ]
     },
@@ -564,7 +600,8 @@
         "docs/work_orders/cancel-timeout.md",
         "docs/work_orders/identified-row-margin.md",
         "docs/work_orders/dimension-profile.md",
-        "docs/work_orders/xlsx-offline-delivery.md"
+        "docs/work_orders/xlsx-offline-delivery.md",
+        "docs/work_orders/measurement-atomic-cargo.md"
       ],
       "criteria": [
         "A01",
@@ -613,6 +650,11 @@
         "R03",
         "R04",
         "R05",
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
         "T01",
         "T02",
         "T03",
@@ -783,17 +825,28 @@
             "E04",
             "E05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/measurement-atomic-cargo.md",
+          "sha256": "e266327505d0408a2892f3a1380401e0ecc6744ae492bdc4c3ae9850310eb125",
+          "criteria": [
+            "S01",
+            "S02",
+            "S03",
+            "S04",
+            "S05"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "Active phase and handoff identify the operator-authorized XLSX and offline Windows delivery scope and independent reviewer. The continuity checker passed for this exact dispatch. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/xlsx-offline-delivery/independent-review.md",
-        "sha256": "2ace026fb818e946ebdae084a832b646c7475009fe3929cd477f7d7046c2d503"
+        "path": "docs/reviews/activation/measurement-atomic-cargo/independent-review.md",
+        "sha256": "f95b5fad43a8516df1acf51e7f7f3ad2dc8aa657c369f0c9eb9d1f9eddd1f44e"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/xlsx-offline-delivery/invocation-before.txt",
-        "sha256": "072d78c786d55c81408942d8df3e5fc051d808a1dd0bed3415fb25613faff8b0"
+        "path": "docs/reviews/activation/measurement-atomic-cargo/invocation-before.txt",
+        "sha256": "f062b4095b4e60f2a3bcd590f5a0b206d3cf949430dbc6a64e1f09f9bf0db58d"
       },
       "invocationEvidence": [
         {
@@ -851,6 +904,10 @@
         {
           "path": "docs/reviews/activation/xlsx-offline-delivery/review/CVF-DG-CONT-01.json",
           "sha256": "519d5ca9efc81a8874f2aa13e146d887a78a5ba27e49bfbe0d81e62479c90124"
+        },
+        {
+          "path": "docs/reviews/activation/measurement-atomic-cargo/review/CVF-DG-CONT-01.json",
+          "sha256": "d8137690ca2679252579b307a5a50ca3f5f6a95f284673b62ea29312faf9840b"
         }
       ]
     },
@@ -872,7 +929,8 @@
         "docs/work_orders/cancel-timeout.md",
         "docs/work_orders/identified-row-margin.md",
         "docs/work_orders/dimension-profile.md",
-        "docs/work_orders/xlsx-offline-delivery.md"
+        "docs/work_orders/xlsx-offline-delivery.md",
+        "docs/work_orders/measurement-atomic-cargo.md"
       ],
       "criteria": [
         "A01",
@@ -921,6 +979,11 @@
         "R03",
         "R04",
         "R05",
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
         "T01",
         "T02",
         "T03",
@@ -1091,17 +1154,28 @@
             "E04",
             "E05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/measurement-atomic-cargo.md",
+          "sha256": "e266327505d0408a2892f3a1380401e0ecc6744ae492bdc4c3ae9850310eb125",
+          "criteria": [
+            "S01",
+            "S02",
+            "S03",
+            "S04",
+            "S05"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "The trusted gate assessed the current worktree range. Reviewed mutation families are the local application, preview, portable output, and acceptance evidence and project continuity. No unrelated dirty paths were accepted. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/xlsx-offline-delivery/independent-review.md",
-        "sha256": "2ace026fb818e946ebdae084a832b646c7475009fe3929cd477f7d7046c2d503"
+        "path": "docs/reviews/activation/measurement-atomic-cargo/independent-review.md",
+        "sha256": "f95b5fad43a8516df1acf51e7f7f3ad2dc8aa657c369f0c9eb9d1f9eddd1f44e"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/xlsx-offline-delivery/invocation-before.txt",
-        "sha256": "072d78c786d55c81408942d8df3e5fc051d808a1dd0bed3415fb25613faff8b0"
+        "path": "docs/reviews/activation/measurement-atomic-cargo/invocation-before.txt",
+        "sha256": "f062b4095b4e60f2a3bcd590f5a0b206d3cf949430dbc6a64e1f09f9bf0db58d"
       },
       "invocationEvidence": [
         {
@@ -1159,6 +1233,10 @@
         {
           "path": "docs/reviews/activation/xlsx-offline-delivery/review/CVF-DG-RANGE-01.json",
           "sha256": "89e781521670ec3b6e533a2f60ffabd2ebe0ff9db8fa04f353245a1df9980e62"
+        },
+        {
+          "path": "docs/reviews/activation/measurement-atomic-cargo/review/CVF-DG-RANGE-01.json",
+          "sha256": "0af62d1986ba26075cdd850d25edea485bf758f69205aa4674a69e89992aaf6d"
         }
       ]
     },
@@ -1180,7 +1258,8 @@
         "docs/work_orders/cancel-timeout.md",
         "docs/work_orders/identified-row-margin.md",
         "docs/work_orders/dimension-profile.md",
-        "docs/work_orders/xlsx-offline-delivery.md"
+        "docs/work_orders/xlsx-offline-delivery.md",
+        "docs/work_orders/measurement-atomic-cargo.md"
       ],
       "criteria": [
         "A01",
@@ -1229,6 +1308,11 @@
         "R03",
         "R04",
         "R05",
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
         "T01",
         "T02",
         "T03",
@@ -1399,17 +1483,28 @@
             "E04",
             "E05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/measurement-atomic-cargo.md",
+          "sha256": "e266327505d0408a2892f3a1380401e0ecc6744ae492bdc4c3ae9850310eb125",
+          "criteria": [
+            "S01",
+            "S02",
+            "S03",
+            "S04",
+            "S05"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "The exact read-only snapshot export and offline packaging contract, work-order status and role closeability fit the finite local implementation. Trusted applicability passed for the named packet. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/xlsx-offline-delivery/independent-review.md",
-        "sha256": "2ace026fb818e946ebdae084a832b646c7475009fe3929cd477f7d7046c2d503"
+        "path": "docs/reviews/activation/measurement-atomic-cargo/independent-review.md",
+        "sha256": "f95b5fad43a8516df1acf51e7f7f3ad2dc8aa657c369f0c9eb9d1f9eddd1f44e"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/xlsx-offline-delivery/invocation-before.txt",
-        "sha256": "072d78c786d55c81408942d8df3e5fc051d808a1dd0bed3415fb25613faff8b0"
+        "path": "docs/reviews/activation/measurement-atomic-cargo/invocation-before.txt",
+        "sha256": "f062b4095b4e60f2a3bcd590f5a0b206d3cf949430dbc6a64e1f09f9bf0db58d"
       },
       "invocationEvidence": [
         {
@@ -1467,6 +1562,10 @@
         {
           "path": "docs/reviews/activation/xlsx-offline-delivery/review/CVF-DG-APPL-01.json",
           "sha256": "907d032bb43fc8ccc74d75606c25a25ddc1590dda4cc5788403356822e019606"
+        },
+        {
+          "path": "docs/reviews/activation/measurement-atomic-cargo/review/CVF-DG-APPL-01.json",
+          "sha256": "0dbc6e0444b8249a0f418be2b3d4a4764557ebde5928eb5b6a42c8d1225bf4de"
         }
       ]
     },
@@ -1485,7 +1584,8 @@
         "docs/work_orders/cancel-timeout.md",
         "docs/work_orders/identified-row-margin.md",
         "docs/work_orders/dimension-profile.md",
-        "docs/work_orders/xlsx-offline-delivery.md"
+        "docs/work_orders/xlsx-offline-delivery.md",
+        "docs/work_orders/measurement-atomic-cargo.md"
       ],
       "criteria": [
         "C01",
@@ -1532,6 +1632,11 @@
         "R03",
         "R04",
         "R05",
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
         "T01",
         "T02",
         "T03",
@@ -1675,17 +1780,28 @@
             "E04",
             "E05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/measurement-atomic-cargo.md",
+          "sha256": "e266327505d0408a2892f3a1380401e0ecc6744ae492bdc4c3ae9850310eb125",
+          "criteria": [
+            "S01",
+            "S02",
+            "S03",
+            "S04",
+            "S05"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "The trusted pre-dispatch runner checked INITIAL for this exact xlsx-offline-delivery packet. Prior routing outcomes remain bound to their own packets. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/xlsx-offline-delivery/independent-review.md",
-        "sha256": "2ace026fb818e946ebdae084a832b646c7475009fe3929cd477f7d7046c2d503"
+        "path": "docs/reviews/activation/measurement-atomic-cargo/independent-review.md",
+        "sha256": "f95b5fad43a8516df1acf51e7f7f3ad2dc8aa657c369f0c9eb9d1f9eddd1f44e"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/xlsx-offline-delivery/invocation-before.txt",
-        "sha256": "072d78c786d55c81408942d8df3e5fc051d808a1dd0bed3415fb25613faff8b0"
+        "path": "docs/reviews/activation/measurement-atomic-cargo/invocation-before.txt",
+        "sha256": "f062b4095b4e60f2a3bcd590f5a0b206d3cf949430dbc6a64e1f09f9bf0db58d"
       },
       "invocationEvidence": [
         {
@@ -1731,6 +1847,10 @@
         {
           "path": "docs/reviews/activation/xlsx-offline-delivery/review/CVF-DG-ROUTE-01.json",
           "sha256": "c9b4a34e0d0bc6e1a6b3ede3ed0558e4a82368ef97f42c76546556f6173d008b"
+        },
+        {
+          "path": "docs/reviews/activation/measurement-atomic-cargo/review/CVF-DG-ROUTE-01.json",
+          "sha256": "026ba07d4c63b8da7904ff0b1996ee59f34f9eeb8321021bf17172346089e1de"
         }
       ],
       "independenceEvidence": [
@@ -1766,7 +1886,8 @@
         "docs/work_orders/cancel-timeout.md",
         "docs/work_orders/identified-row-margin.md",
         "docs/work_orders/dimension-profile.md",
-        "docs/work_orders/xlsx-offline-delivery.md"
+        "docs/work_orders/xlsx-offline-delivery.md",
+        "docs/work_orders/measurement-atomic-cargo.md"
       ],
       "criteria": [
         "A01",
@@ -1815,6 +1936,11 @@
         "R03",
         "R04",
         "R05",
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
         "T01",
         "T02",
         "T03",
@@ -1985,17 +2111,28 @@
             "E04",
             "E05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/measurement-atomic-cargo.md",
+          "sha256": "e266327505d0408a2892f3a1380401e0ecc6744ae492bdc4c3ae9850310eb125",
+          "criteria": [
+            "S01",
+            "S02",
+            "S03",
+            "S04",
+            "S05"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "The pinned normalized source section hash and selected criterion IDs match the packet and current registry. The trusted pre-dispatch control passed the source-bound implementation coverage. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/xlsx-offline-delivery/independent-review.md",
-        "sha256": "2ace026fb818e946ebdae084a832b646c7475009fe3929cd477f7d7046c2d503"
+        "path": "docs/reviews/activation/measurement-atomic-cargo/independent-review.md",
+        "sha256": "f95b5fad43a8516df1acf51e7f7f3ad2dc8aa657c369f0c9eb9d1f9eddd1f44e"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/xlsx-offline-delivery/invocation-before.txt",
-        "sha256": "072d78c786d55c81408942d8df3e5fc051d808a1dd0bed3415fb25613faff8b0"
+        "path": "docs/reviews/activation/measurement-atomic-cargo/invocation-before.txt",
+        "sha256": "f062b4095b4e60f2a3bcd590f5a0b206d3cf949430dbc6a64e1f09f9bf0db58d"
       },
       "invocationEvidence": [
         {
@@ -2053,6 +2190,10 @@
         {
           "path": "docs/reviews/activation/xlsx-offline-delivery/review/CVF-DG-COV-01.json",
           "sha256": "573baf17d5b65c8647ac3cc0fa8ff3e6513b7d18af6e4428138f1d69c1da4239"
+        },
+        {
+          "path": "docs/reviews/activation/measurement-atomic-cargo/review/CVF-DG-COV-01.json",
+          "sha256": "d637fa6bf44167c917526e323bb25f58131ad1d0ccecdf50b243bd481a74af92"
         }
       ]
     }

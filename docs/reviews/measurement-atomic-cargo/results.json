@@ -1,0 +1,35 @@
+{
+  "source": "exact ZIP",
+  "archive_sha256": "9e572536a037eb8cd2c8b667a8bb61d27aeb6d762d7ed3c8159507452bf40a85",
+  "historical_fixture_injected_for_same_workflow": true,
+  "records": [
+    {
+      "viewport": "desktop",
+      "required": [
+        "CT-001-001"
+      ],
+      "placed": [
+        "CT-001-001",
+        "CT-002-001"
+      ],
+      "unplaced": 1,
+      "new_revision": 3,
+      "stale_conflict": true,
+      "after_explicit_reload": true
+    },
+    {
+      "viewport": "phone",
+      "required": [
+        "CT-001-001"
+      ],
+      "placed": [
+        "CT-001-001",
+        "CT-002-001"
+      ],
+      "unplaced": 1,
+      "new_revision": 5,
+      "stale_conflict": true,
+      "after_explicit_reload": true
+    }
+  ]
+}

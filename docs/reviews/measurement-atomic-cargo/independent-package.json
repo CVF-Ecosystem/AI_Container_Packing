@@ -1,0 +1,141 @@
+{
+  "package_sha256": "9e572536a037eb8cd2c8b667a8bb61d27aeb6d762d7ed3c8159507452bf40a85",
+  "members": 660,
+  "extract": "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\windows-packaging\\Kiểm gói đo đạc la9lsai5\\Cài đặt mới",
+  "startup": {
+    "startup_s": 1.344,
+    "url": "http://127.0.0.1:61100/",
+    "launcher_pid": 25036,
+    "stopped_by_ctrl_c": true,
+    "launcher_exit": 255,
+    "port_closed_after_stop": true
+  },
+  "peer": {
+    "startup_s": 1.141,
+    "url": "http://127.0.0.1:61103/",
+    "launcher_pid": 8076,
+    "stopped_by_ctrl_c": true,
+    "launcher_exit": 255,
+    "port_closed_after_stop": true
+  },
+  "restarted": {
+    "startup_s": 1.156,
+    "url": "http://127.0.0.1:62142/",
+    "launcher_pid": 21784,
+    "job_persisted": true,
+    "prior_plan_exact_bytes": true,
+    "stopped_by_ctrl_c": true,
+    "launcher_exit": 255,
+    "port_closed_after_stop": true
+  },
+  "measurement": {
+    "python": "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\windows-packaging\\Kiểm gói đo đạc la9lsai5\\Cài đặt mới\\runtime\\python\\python.exe",
+    "input": "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\windows-packaging\\Kiểm gói đo đạc la9lsai5\\Hồ sơ số đo\\originals\\raw.json",
+    "raw_sha256": "31941039f4608075373f4e1054b0abb291f9c47b54e584ed6015e5df73eabb56",
+    "profile": "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\windows-packaging\\Kiểm gói đo đạc la9lsai5\\Hồ sơ số đo\\selection\\OBSERVED-MAX-2b2e8855d1f41ebb4b4f1a80fde0220b386d49bf886eba5bdcba620a54e36729.json",
+    "profile_file_sha256": "a439c682840a541cb4aab3108ed29d7bb7de2b65d1b3b2a58f46f846e8014851",
+    "selection_hash": "2b2e8855d1f41ebb4b4f1a80fde0220b386d49bf886eba5bdcba620a54e36729",
+    "selected_outer_mm": [
+      472,
+      310,
+      262
+    ],
+    "physical_sample_count": 1,
+    "observation_count": 3,
+    "latest_utc": "2026-12-11T01:04:00Z",
+    "output_job": "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\windows-packaging\\Kiểm gói đo đạc la9lsai5\\Hồ sơ số đo\\selection\\Job-ae49934302fd528ed62842a5034e43928e532a459bc0cc179ba4d42f9c45b119.json",
+    "job_hash": "ae49934302fd528ed62842a5034e43928e532a459bc0cc179ba4d42f9c45b119",
+    "repeat_immutable": true,
+    "reordered_dimensions_unchanged": true,
+    "rejected": {
+      "unit": 2,
+      "fraction": 2,
+      "boolean": 2,
+      "zero": 2,
+      "too_large": 2,
+      "normalized": 2,
+      "different_lot": 2,
+      "different_sku": 2,
+      "different_axes": 2,
+      "different_state": 2,
+      "timezone_missing": 2,
+      "missing_sample": 2,
+      "duplicate_observation": 2,
+      "invalid_record_status": 2,
+      "empty_template": 2,
+      "unresolved_null": 2,
+      "unresolved_issue": 2,
+      "nonfinite_json": 2,
+      "input_size": 2,
+      "nominal": 2,
+      "conservative": 2
+    }
+  },
+  "cas": {
+    "race_http": [
+      200,
+      409
+    ],
+    "before": {
+      "job_id": "SYN-V431-STACKED-POSITIVE",
+      "job_revision": 1,
+      "job_hash": "79fd17878c091afa0af59f551d70d6ed88b21badadc7e012586ff699a8de1b4c"
+    },
+    "winner": {
+      "job_id": "ACTIVE-8861677258054c9996b917893403fab6",
+      "job_revision": 2,
+      "job_hash": "1e2e033d98a989703483fa9dfa5d280f2c26defffa324349e2ac5b79df6a1dee"
+    },
+    "winner_files": {
+      "9e52cb954f438001a7ffa1e4addf4090c46eeca8eacfd609c91591a868fb587d.json": "9e52cb954f438001a7ffa1e4addf4090c46eeca8eacfd609c91591a868fb587d",
+      "active.json": "fcc12c1e1e8722cffaeb4ffb8ddeb8875bc641251760aa99f500530c72297e8d"
+    },
+    "after_staging": {
+      "job_id": "ACTIVE-8861677258054c9996b917893403fab6",
+      "job_revision": 3,
+      "job_hash": "879a4f6a0717ad0e5b0326bb27a83f0f0b4595e57c106ea5fb3068f4e196e087"
+    },
+    "final_files": {
+      "31f0a4c73462dc783d528268a07e469674ca7991ecede21111823d3a08a4825d.json": "31f0a4c73462dc783d528268a07e469674ca7991ecede21111823d3a08a4825d",
+      "9e52cb954f438001a7ffa1e4addf4090c46eeca8eacfd609c91591a868fb587d.json": "9e52cb954f438001a7ffa1e4addf4090c46eeca8eacfd609c91591a868fb587d",
+      "active.json": "2f2c840b345c521953af05380619162f576276930455e7451e46e9220d0485fa"
+    },
+    "invalid_and_canceled_stage_unchanged": true,
+    "id_revision_hash_isolated_conflicts": 3,
+    "duplicate_noop": true,
+    "divergent_same_identity_import": "409"
+  },
+  "integration": {
+    "measurement_run": "PACK-a729c300f46041c9bde6cbde8987f623",
+    "measurement_snapshot_sha256": "751c3c39f14806db1f416270d52e7bcf4fd820da93fead02a7480030094562e6",
+    "partial_run": "PACK-647174522f63462b922f4746afc9aa5e",
+    "partial_snapshot_sha256": "33e3e81bfe8b18b0b48f95a52b997ba234c608ff7323fb695bfc35c7e34d9875",
+    "reserve_mm": [
+      1,
+      3,
+      2,
+      4,
+      0,
+      0
+    ],
+    "solver_size_mm": [
+      106,
+      108,
+      100
+    ],
+    "body_mm": [
+      100,
+      100,
+      100
+    ],
+    "body_origin_mm": [
+      1,
+      2,
+      0
+    ],
+    "required_selected_over_larger_optional": true,
+    "legacy_optional_prefers_larger": true,
+    "required_envelope_outside_blocks_solve": true,
+    "z_reserve_rejected": true
+  }
+}

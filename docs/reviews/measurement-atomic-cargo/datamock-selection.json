@@ -1,0 +1,64 @@
+{
+  "artifact_kind": "MEASUREMENT_PROFILE_SELECTION",
+  "support_record_version": "1.0.0",
+  "record_status": "COMPLETE",
+  "record_revision": 1,
+  "evidence_kind": "SYNTHETIC",
+  "sku": "MOCK-01",
+  "lot": "A",
+  "raw_sources": [
+    {
+      "record_id": "DATAMOCK-CARTON-01",
+      "record_revision": 1,
+      "sha256": "33f0795ebc35d71a53b4c400029e1d091f19b7e7852cf97f5d1d7261779a4957"
+    }
+  ],
+  "selected_observation_ids": [
+    "1",
+    "2",
+    "3"
+  ],
+  "selected_physical_sample_ids": [
+    "MOCK-001"
+  ],
+  "excluded_observations_with_reasons": [
+    {
+      "observation_id": "4",
+      "reason": "Mẫu đang mở nắp."
+    }
+  ],
+  "unresolved_data_issues": [],
+  "selection_rule": "PER_AXIS_OBSERVED_MAX",
+  "selection_rule_version": "1",
+  "selection_reason": "Giữ các quan sát DataMock ở cùng trạng thái.",
+  "selected_outer_mm": [
+    472,
+    310,
+    262
+  ],
+  "sample_count": 1,
+  "selected_observation_count": 3,
+  "last_selected_observation_at": "2026-12-11T01:02:00Z",
+  "prepared_by": "Local QA",
+  "prepared_at": "2026-12-11T02:00:00Z",
+  "limitations": [
+    "Giá trị lớn nhất trên từng trục trong tập quan sát được chọn."
+  ],
+  "record_id": "OBSERVED-MAX-fea293d957a784342d8fa24ada2a602ef44c5b6a5025e32d9048145827507048",
+  "profile_revision": "OBSERVED-MAX-fea293d957a784342d8fa24ada2a602ef44c5b6a5025e32d9048145827507048",
+  "canonical_mapping_preview": {
+    "dimension_mode": "MEASURED",
+    "measured_outer_mm": [
+      472,
+      310,
+      262
+    ],
+    "profile_revision": "OBSERVED-MAX-fea293d957a784342d8fa24ada2a602ef44c5b6a5025e32d9048145827507048",
+    "measurement_source": {
+      "kind": "SYNTHETIC",
+      "reference": "selection-sha256:fea293d957a784342d8fa24ada2a602ef44c5b6a5025e32d9048145827507048",
+      "sample_count": 1,
+      "measured_at": "2026-12-11T01:02:00Z"
+    }
+  }
+}

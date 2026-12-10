@@ -1,0 +1,180 @@
+{
+  "kind": "Job",
+  "schema_version": "0.2.0",
+  "hash_contract_version": "v42-canonical-json-1",
+  "job_id": "ACTIVE-8beeec5dbf214741a2194336ab2cd58b",
+  "job_revision": 4,
+  "container": {
+    "kind": "DRY",
+    "container_id": "20DC",
+    "interior_mm": [
+      5867,
+      2330,
+      2350
+    ],
+    "door_aperture_mm": {
+      "y_min_mm": 22,
+      "y_max_mm": 2308,
+      "z_min_mm": 0,
+      "z_max_mm": 2261
+    },
+    "payload_kg": "20.000",
+    "verified_for_real_unit": false,
+    "source": {
+      "kind": "DOCUMENTED",
+      "revision": "ISO-668-2020",
+      "reference": "ISO 668:2020, Table 3, 1CC. Minimum interior and opening. Door modeled centered at floor level. Payload declared by operator."
+    }
+  },
+  "cargo_types": [
+    {
+      "cargo_type_id": "CT-001",
+      "sku": "REQUIRED",
+      "lot": "L1",
+      "profile_revision": "DECLARED-3-5f5f5fa914b4133ec12e68fe2518aa81d2a7c45d97d4ba4a83f0a6a07e3bc732",
+      "dimension_mode": "MEASURED",
+      "nominal_mm": [
+        200,
+        200,
+        200
+      ],
+      "measured_outer_mm": [
+        200,
+        200,
+        200
+      ],
+      "physical_bulge_faces_mm": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "uncertainty_reserve_faces_mm": [
+        2,
+        3,
+        4,
+        5,
+        0,
+        0
+      ],
+      "measurement_source": {
+        "kind": "DECLARED",
+        "sample_count": 0,
+        "measured_at": null,
+        "reference": "Outer dimensions, mass and loading allowance entered by operator."
+      },
+      "gross_mass_kg": "10.000",
+      "allowed_rotations": [
+        "XYZ"
+      ],
+      "stackability": false,
+      "max_weight_above_kg": "0.000"
+    },
+    {
+      "cargo_type_id": "CT-002",
+      "sku": "OPTIONAL",
+      "lot": "L2",
+      "profile_revision": "DECLARED-1",
+      "dimension_mode": "MEASURED",
+      "nominal_mm": [
+        500,
+        400,
+        300
+      ],
+      "measured_outer_mm": [
+        500,
+        400,
+        300
+      ],
+      "physical_bulge_faces_mm": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "uncertainty_reserve_faces_mm": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "measurement_source": {
+        "kind": "DECLARED",
+        "sample_count": 0,
+        "measured_at": null,
+        "reference": "Outer dimensions, mass and loading allowance entered by operator."
+      },
+      "gross_mass_kg": "10.000",
+      "allowed_rotations": [
+        "XYZ"
+      ],
+      "stackability": false,
+      "max_weight_above_kg": "0.000"
+    }
+  ],
+  "cargo_units": [
+    {
+      "uid": "CT-001-001",
+      "cargo_type_id": "CT-001",
+      "required": true
+    },
+    {
+      "uid": "CT-002-001",
+      "cargo_type_id": "CT-002",
+      "required": false
+    },
+    {
+      "uid": "CT-002-002",
+      "cargo_type_id": "CT-002",
+      "required": false
+    }
+  ],
+  "goal": {
+    "mode": "BEST_FEASIBLE_PARTIAL",
+    "target_uids": [
+      "CT-001-001",
+      "CT-002-001",
+      "CT-002-002"
+    ],
+    "priority_policy_id": "optional-count-then-nominal-volume-v1"
+  },
+  "policy": {
+    "policy_version": "pilot-box-model-v42-1",
+    "required_checks": [
+      "I01",
+      "I02",
+      "I03",
+      "G01",
+      "G02",
+      "G03",
+      "W01",
+      "R01",
+      "S01",
+      "S02",
+      "GOAL01"
+    ],
+    "container_clearance_faces_mm": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "inter_item_gap_world_mm": [
+      2,
+      2,
+      0
+    ],
+    "support_policy": "BOX_MODEL_FULL_BASE",
+    "load_above_policy": "FULL_UNIQUE_DESCENDANTS_PER_SUPPORT",
+    "synthetic_fixture": false
+  },
+  "job_hash": "7bde6e264c5f965b17fd197d12898648a185c7e83b8281a63641cc31969f12e2"
+}

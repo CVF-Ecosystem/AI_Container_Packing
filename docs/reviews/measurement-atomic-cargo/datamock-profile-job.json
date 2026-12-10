@@ -1,0 +1,123 @@
+{
+  "kind": "Job",
+  "schema_version": "0.2.0",
+  "hash_contract_version": "v42-canonical-json-1",
+  "job_id": "CARGO-20DC-1000.000-140d4f3d4a545dba6f19d68ed24ae11952b08a3159d50351e5dd7b4dfdf7fb09",
+  "job_revision": 1,
+  "container": {
+    "kind": "DRY",
+    "container_id": "20DC",
+    "interior_mm": [
+      5867,
+      2330,
+      2350
+    ],
+    "door_aperture_mm": {
+      "y_min_mm": 22,
+      "y_max_mm": 2308,
+      "z_min_mm": 0,
+      "z_max_mm": 2261
+    },
+    "payload_kg": "1000.000",
+    "verified_for_real_unit": false,
+    "source": {
+      "kind": "DOCUMENTED",
+      "revision": "ISO-668-2020",
+      "reference": "ISO 668:2020, Table 3, 1CC. Minimum interior and opening. Door modeled centered at floor level. Payload declared by operator."
+    }
+  },
+  "cargo_types": [
+    {
+      "cargo_type_id": "CT-001",
+      "sku": "MOCK-01",
+      "lot": "A",
+      "profile_revision": "OBSERVED-MAX-fea293d957a784342d8fa24ada2a602ef44c5b6a5025e32d9048145827507048",
+      "dimension_mode": "MEASURED",
+      "nominal_mm": [
+        472,
+        310,
+        262
+      ],
+      "measured_outer_mm": [
+        472,
+        310,
+        262
+      ],
+      "physical_bulge_faces_mm": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "uncertainty_reserve_faces_mm": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "measurement_source": {
+        "kind": "SYNTHETIC",
+        "reference": "selection-sha256:fea293d957a784342d8fa24ada2a602ef44c5b6a5025e32d9048145827507048",
+        "sample_count": 1,
+        "measured_at": "2026-12-11T01:02:00Z"
+      },
+      "gross_mass_kg": "10.000",
+      "allowed_rotations": [
+        "XYZ"
+      ],
+      "stackability": false,
+      "max_weight_above_kg": "0.000"
+    }
+  ],
+  "cargo_units": [
+    {
+      "uid": "CT-001-001",
+      "cargo_type_id": "CT-001",
+      "required": true
+    }
+  ],
+  "goal": {
+    "mode": "CAN_ALL_FIT",
+    "target_uids": [
+      "CT-001-001"
+    ],
+    "priority_policy_id": "optional-count-then-nominal-volume-v1"
+  },
+  "policy": {
+    "policy_version": "pilot-box-model-v42-1",
+    "required_checks": [
+      "I01",
+      "I02",
+      "I03",
+      "G01",
+      "G02",
+      "G03",
+      "W01",
+      "R01",
+      "S01",
+      "S02",
+      "GOAL01"
+    ],
+    "container_clearance_faces_mm": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "inter_item_gap_world_mm": [
+      2,
+      2,
+      0
+    ],
+    "support_policy": "BOX_MODEL_FULL_BASE",
+    "load_above_policy": "FULL_UNIQUE_DESCENDANTS_PER_SUPPORT",
+    "synthetic_fixture": false
+  },
+  "job_hash": "7530af5323129881c6c4ec7eb7725d133d419223788f3741d11332c30cfddb12"
+}

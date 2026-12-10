@@ -5,10 +5,10 @@ Status: ACTIVE
 ## Current State
 
 - Project: AI_Container_Packing_MVP
-- Current mode: REVIEW
-- Active phase: REVIEW
-- Active role: REVIEWER
-- Next allowed move: Close reviewed XLSX/offline action, then admit the bounded measurement, atomic input and cargo successor.
+- Current mode: FREEZE
+- Active phase: FREEZE
+- Active role: CLOSER
+- Next allowed move: Provide the frozen local MVP for the operator walkthrough. Open a separate scope for M3 field pilot.
 - Parked operator checkpoint: none
 
 ## Seven-Step Control Chain
@@ -343,3 +343,26 @@ The independent admission of `docs/work_orders/xlsx-offline-delivery.md` is reco
 ## XLSX and offline REVIEW — 2026-12-11
 
 Independent review `docs/reviews/xlsx-offline-delivery/independent-review.md` accepts E01–E05 for the finite same-host cases and ZIP SHA-256 `80861800b7f354a7a70528a46c672ef77edad55470a63a860e8709236a41eb3b`. Earlier launcher exit-code failure and repair remain recorded. A17, A21, mixed-required partial, separate XY reserve, second-machine validation and field pilot remain open; the A01–A21 matrix records their scope. Next authorized work is the separately admitted successor, not field acceptance.
+
+## Successor role declaration — 2026-12-11
+
+On orchestrator authority, WORK_ORDER_AUTHOR prepares `docs/work_orders/measurement-atomic-cargo.md` and its source criteria. Independent reviewer evaluates exact bytes before BUILD; IMPLEMENTATION_WORKER roles are assigned after admission. Previously reviewed XLSX/offline work was committed as `0b5eb0b` after its gates.
+
+### CVF Agent Declaration — MVP input readiness
+2026-12-11. AI_Container_Packing_MVP, pinned Core ../.Controlled-Vibe-Framework-CVF at 0daaeb87f48f6599177a0a0b7b35ae61cf378623, R2 ceiling, live governance evidence required YES. Local ORCHESTRATOR routes the completed Excel and packaging action to the measurement and atomic cargo WORK_ORDER. Terra prepares control evidence and UI verification, Sol implements CAS and native geometry and rebuilds the package, independent Sol reviews. Local preserves the immutable source and implements the measured profile companion and editor after admission. Active handoff is this file, no parked checkpoint.
+
+## CVF Agent Declaration — measurement and atomic cargo independent review
+
+2026-12-11. Sol is independent Local REVIEWER for AI_Container_Packing_MVP under Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`, current phase WORK_ORDER, risk ceiling R2, live governance evidence required YES for governance claims. This is the active handoff, with no parked operator checkpoint. I acknowledge the transition from the closed XLSX/offline delivery to this work order. My next authorized move is independent review of the exact locally bounded measurement/atomic input/required cargo/reserve and packaging action, followed by Core-only activation and trusted pre-dispatch before BUILD. My role owns review evidence and does not implement production changes, call providers or use external network.
+
+## Measurement and atomic cargo BUILD — 2026-12-11
+
+Independent action admission `docs/reviews/activation/measurement-atomic-cargo/independent-review.md` accepts exact packet and all seven pre-dispatch controls. IMPLEMENTATION_WORKER implements S01–S05; reviewer independently verifies. SESSION_SYNC_STEWARD maintains continuity. Existing field/second-machine limitations remain.
+
+## Internal MVP REVIEW — 2026-12-11
+
+S01–S05 independently accepted for finite cases in `docs/reviews/measurement-atomic-cargo/independent-review.md`. Developer-owned internal MVP readiness and separate machine coverage are recorded in `docs/reviews/measurement-atomic-cargo/mvp-readiness.md`; the exact reviewed package is `release/Container-Lab-MVP-Windows-x64.zip`, SHA-256 `9e572536a037eb8cd2c8b667a8bb61d27aeb6d762d7ed3c8159507452bf40a85`. After final gates the operator may use it; second-machine verification, OS-wide network isolation and M3 field pilot remain unobserved. Preserve admitted packet bytes and evidence history.
+
+## Internal MVP closure — FREEZE
+
+2026-12-11. Local ORCHESTRATOR transitioned to CLOSER after S01–S05 independent review and the integrated exact-package evidence. The [readiness record](../../docs/reviews/measurement-atomic-cargo/mvp-readiness.md) closes the developer-owned one-container MVP. The deliverable is the approved local Windows x64 ZIP. The operator walkthrough follows delivery. Field pilot, another physical Windows host and OS-wide network disconnect remain outside the observed evidence.

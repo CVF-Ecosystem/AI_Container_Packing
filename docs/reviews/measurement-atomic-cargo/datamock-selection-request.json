@@ -1,0 +1,1 @@
+{"excluded_observations_with_reasons":[{"observation_id":"4","reason":"Mẫu đang mở nắp."}],"prepared_at":"2026-12-11T09:00:00+07:00","prepared_by":"Local QA","selected_observation_ids":["2","3","1"],"selection_reason":"Giữ các quan sát DataMock ở cùng trạng thái."}

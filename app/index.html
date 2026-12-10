@@ -13,6 +13,8 @@
 .bulgeGrid .cargo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 .cargo-grid select{width:100%;min-width:0}
 .bodyPreview{margin:8px 0 0;color:#285842}
+.cargo-grid .requiredCargo{width:auto;margin-right:5px}
+.reserveInputs{margin-top:8px}
 @media(max-width:650px){.bulgeGrid .cargo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
@@ -38,6 +40,8 @@
       </label>
       <button class="primary" id="solve" disabled>Tính phương án</button>
       <button type="button" id="cancelSolve" hidden>Hủy tính</button>
+      <button type="button" id="saveJob">Lưu Job</button>
+      <button type="button" id="readActiveJob">Mở Job đang lưu</button>
       <label class="upload">Chọn tệp Job<input id="jobFile" type="file" accept=".json"></label>
       <label class="upload">Mở phương án đã lưu<input id="planFile" type="file" accept=".json"></label>
     </div>
@@ -58,7 +62,7 @@
           </select>
         </label>
       </div>
-      <p id="goalHelp" hidden>Mọi kiện đều có thể để lại. Ưu tiên xếp nhiều kiện, sau đó ưu tiên tổng thể tích hàng lớn hơn trong các phương án tìm được.</p>
+      <p id="goalHelp" hidden>Đánh dấu dòng nào phải xếp đủ. Với các dòng còn lại, ưu tiên xếp nhiều kiện rồi đến tổng thể tích danh nghĩa lớn hơn.</p>
       <div class="csv-actions">
         <a id="cargoCsvTemplate" href="/cargo/template.csv" download>Tải mẫu CSV</a>
         <label class="upload">Nhập danh sách CSV<input id="cargoCsvFile" type="file" accept=".csv,text/csv" aria-describedby="cargoCsvHelp"></label>
@@ -98,6 +102,7 @@
         <label><span data-axis-label="Cao"></span><input data-field="height_mm" type="text" inputmode="numeric" maxlength="6" aria-describedby="cargoMeasureHelp"></label>
         <label>Khối lượng mỗi kiện (kg)<input data-field="mass_kg" type="text" inputmode="decimal" maxlength="10"></label>
         <label>Tải đặt lên mỗi kiện (kg)<input data-field="max_above_kg" type="text" inputmode="decimal" maxlength="10" aria-describedby="cargoLoadHelp"></label>
+        <label class="requiredRow" hidden><input type="checkbox" class="requiredCargo"> Xếp đủ kiện của dòng này</label>
       </div>
       <fieldset class="bulgeGrid" hidden>
         <legend>Độ phồng ước tính từng mặt (mm)</legend>
@@ -105,6 +110,12 @@
         <div class="cargo-grid"></div>
       </fieldset>
       <p class="bodyPreview"></p>
+      <p class="profileSource cargo-note" hidden></p>
+      <details class="bulgeGrid">
+        <summary>Dự phòng theo chiều dài và chiều rộng</summary>
+        <p class="cargo-note">Tính bên ngoài thân kiện. Bỏ trống nếu không chừa ở mặt tương ứng.</p>
+        <div class="cargo-grid reserveInputs"></div>
+      </details>
     </fieldset>
   </template>
 </main>
@@ -115,6 +126,7 @@ const frame = byId('viewer');
 const select = byId('case');
 const payload = byId('payload');
 const solve = byId('solve');
+const saveJob = byId('saveJob');
 const cancelSolve = byId('cancelSolve');
 const cargoMode = byId('cargoMode');
 const goalMode = byId('goalMode');
@@ -127,6 +139,8 @@ let presets = {};
 let uploaded = null;
 let generation = 0;
 let activeSolve = null;
+let activeBase = null;
+let displayedJob = null;
 let pendingCargoImport = null;
 let viewerObserver;
 
@@ -175,6 +189,7 @@ const presetsReady = (async () => {
 })();
 
 function clearResult(text) {
+  displayedJob = null;
   detachSolve();
   if (pendingCargoImport) {
     const {controller, label} = pendingCargoImport;
@@ -204,6 +219,44 @@ async function post(path, data, raw = false, headers = {}) {
   const result = await response.json();
   if (!response.ok) throw Error(result.reason || result.error || 'Yêu cầu thất bại.');
   return result;
+}
+
+async function fetchActiveJob() {
+  const response = await fetch('/job/active');
+  if (!response.ok) throw Error('Không đọc được phiên bản Job đang lưu.');
+  return response.json();
+}
+
+const activeReady = fetchActiveJob().then(result => {activeBase = result.expected;}).catch(() => {});
+
+function isSameJob(a, b) {
+  return ['job_id','job_revision','job_hash'].every(key => a[key] === b[key]);
+}
+
+async function checkDisplayedJob() {
+  const shown = displayedJob;
+  if (!shown || document.visibilityState !== 'visible') return;
+  try {
+    const active = await fetchActiveJob();
+    if (shown === displayedJob && !isSameJob(shown, active.expected)) {
+      displayedJob = null;
+      statusBox.textContent = 'Đang xem phương án đã lưu của Job cũ. Một phiên bản Job mới đang được dùng.';
+    }
+  } catch {
+    // Keep the frozen result available during transient local read errors.
+  }
+}
+
+setInterval(checkDisplayedJob, 2000);
+document.addEventListener('visibilitychange', checkDisplayedJob);
+
+async function commitCurrentJob(candidate) {
+  await activeReady;
+  if (!activeBase) throw Error('Hãy bấm Mở Job đang lưu để lấy phiên bản hiện tại.');
+  const base = activeBase;
+  const result = await post('/job/commit', {expected: base, candidate});
+  if (activeBase === base) activeBase = result.expected;
+  return result.job;
 }
 
 function detachSolve() {
@@ -264,6 +317,7 @@ function refreshCargoRows() {
     const remove = row.querySelector('.removeCargoRow');
     remove.disabled = rows.length === 1;
     remove.setAttribute('aria-label', 'Xóa dòng ' + (index + 1));
+    row.querySelector('.requiredRow').hidden = goalMode.value !== 'BEST_FEASIBLE_PARTIAL';
   });
   byId('addCargoRow').disabled = rows.length >= 100;
 }
@@ -323,6 +377,28 @@ function makeCargoRow(data) {
     grid.append(label);
   });
   updateDimensionPreview(row);
+  row.querySelector('.requiredCargo').checked = data.required === true;
+  if (data.measurement_source && data.profile_revision) {
+    row.dataset.profile = JSON.stringify({
+      profile_revision:data.profile_revision, measurement_source:data.measurement_source
+    });
+    const basis = row.querySelector('.profileSource');
+    const sourceName = data.measurement_source.kind === 'SYNTHETIC' ? 'dữ liệu giả lập' : 'quan sát đã ghi';
+    basis.textContent = 'Hồ sơ số đo · ' + sourceName + ' · ' + data.measurement_source.sample_count + ' carton mẫu.';
+    basis.hidden = false;
+  }
+  const reserves = row.querySelector('.reserveInputs');
+  for (const [i, name] of faceNames.slice(0,4).entries()) {
+    const label = document.createElement('label'), input = document.createElement('input');
+    label.textContent = name + ' (mm)';
+    input.dataset.reserve = String(i);
+    input.inputMode = 'numeric';
+    input.maxLength = 6;
+    input.value = data.uncertainty_reserve_faces_mm?.[i] ?? '';
+    label.append(input);
+    reserves.append(label);
+  }
+  row.querySelector('details').open = Array.from(reserves.querySelectorAll('input')).some(field => Number(field.value) > 0);
   row.querySelector('.removeCargoRow').onclick = () => {
     dropUploaded();
     row.remove();
@@ -461,6 +537,19 @@ function cargoRequest() {
     const item = {sku, lot, quantity, length_mm, width_mm, height_mm, mass_kg, max_above_kg};
     if (dims.mode !== 'MEASURED') item.dimension_mode = dims.mode;
     if (dims.mode === 'CONSERVATIVE') item.physical_bulge_faces_mm = dims.bulge;
+    if (row.dataset.profile) Object.assign(item, JSON.parse(row.dataset.profile));
+    if (goalMode.value === 'BEST_FEASIBLE_PARTIAL' && row.querySelector('.requiredCargo').checked) item.required = true;
+    const reserve = [];
+    for (const field of row.querySelectorAll('[data-reserve]')) {
+      const value = field.value.trim() || '0';
+      if (!/^\d+$/.test(value) || Number(value) > 100000) {
+        field.setAttribute('aria-invalid', 'true');
+        field.focus();
+        throw Error('Dòng ' + (index+1) + ' · Dự phòng phải là số mm nguyên từ 0 đến 100000.');
+      }
+      reserve.push(Number(value));
+    }
+    if (reserve.some(Boolean)) item.uncertainty_reserve_faces_mm = [...reserve,0,0];
     cargo.push(item);
   }
   return cargo;
@@ -473,7 +562,13 @@ cargoMode.onchange = () => {
   clearResult('Đã đổi nguồn hàng. Cần tính phương án mới.');
 };
 cargoRows.oninput = event => {
-  updateDimensionPreview(event.target.closest('.cargo-row'));
+  const row = event.target.closest('.cargo-row');
+  const field = event.target.dataset.field;
+  if (row.dataset.profile && ['sku','lot','dimension_mode',...dimensionKeys].includes(field)) {
+    delete row.dataset.profile;
+    row.querySelector('.profileSource').textContent = 'Kích thước và nguồn sẽ được lưu theo khai báo mới của dòng này.';
+  }
+  updateDimensionPreview(row);
   dropUploaded();
   event.target.removeAttribute('aria-invalid');
   clearResult('Đã sửa danh sách hàng. Cần tính phương án mới.');
@@ -486,6 +581,7 @@ byId('addCargoRow').onclick = () => {
 
 goalMode.onchange = () => {
   dropUploaded();
+  refreshCargoRows();
   clearResult('Đã đổi mục tiêu xếp hàng. Cần tính phương án mới.');
 };
 select.onchange = () => {
@@ -535,42 +631,106 @@ byId('jobFile').onchange = async event => {
   }
 };
 
-solve.onclick = async () => {
+async function chosenJobRequest() {
   const mode = select.value;
   const preset = presets[mode] ? mode : null;
   const declaredPayload = preset ? canonicalKg(payload.value) : null;
   if (preset && declaredPayload === null) {
-    statusBox.textContent = 'Nhập tải hàng cho phép lớn hơn 0 kg, với tối đa ba chữ số thập phân.';
     payload.setAttribute('aria-invalid', 'true');
     payload.focus();
-    return;
+    throw Error('Nhập tải hàng cho phép lớn hơn 0 kg, với tối đa ba chữ số thập phân.');
   }
+  if (uploaded) return {jobText: uploaded};
+  if (preset) {
+    const request = {preset, payload: declaredPayload};
+    if (cargoMode.value === 'custom') {
+      request.cargo = cargoRequest();
+      if (goalMode.value === 'BEST_FEASIBLE_PARTIAL') request.goal_mode = goalMode.value;
+    }
+    return request;
+  }
+  if (mode !== 'base' && mode !== 'negative') throw Error('Chọn container để lập Job.');
+  const response = await fetch('/job');
+  if (!response.ok) throw Error('Không tải được Job mẫu.');
+  return {job: await response.json(), payload: mode === 'negative' ? '50.000' : null};
+}
+
+function loadEditableJob(job, rows, text) {
+  dropUploaded();
+  uploaded = text;
+  const container = job.container;
+  if (presets[container.container_id]) {
+    select.value = container.container_id;
+    payload.value = container.payload_kg;
+  } else {
+    select.add(new Option('Job đang lưu', 'upload'));
+    select.value = 'upload';
+    payload.value = '';
+  }
+  restoreCargo(rows, job.goal.mode);
+  syncInputs();
+}
+
+byId('readActiveJob').onclick = async () => {
+  clearResult('Đang mở Job đang lưu…');
+  const id = generation;
+  try {
+    await Promise.all([activeReady, presetsReady]);
+    const result = await fetchActiveJob();
+    if (id !== generation) return;
+    activeBase = result.expected;
+    loadEditableJob(result.job, result.rows, JSON.stringify(result.job));
+    statusBox.textContent = 'Đã mở Job phiên bản ' + result.job.job_revision + '.';
+  } catch (err) {
+    if (id === generation) statusBox.textContent = err.message;
+  }
+};
+
+saveJob.onclick = async () => {
+  const id = generation;
+  saveJob.disabled = true;
+  try {
+    const request = await chosenJobRequest();
+    if (id !== generation) return;
+    const job = await commitCurrentJob(request);
+    const data = new Blob([JSON.stringify(job, null, 2) + '\n'], {type:'application/json'});
+    const url = URL.createObjectURL(data);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'job-' + job.job_hash.slice(0,12) + '.json';
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    if (id === generation) statusBox.textContent = 'Đã lưu và tải Job phiên bản ' + job.job_revision + '.';
+  } catch (err) {
+    if (id === generation) statusBox.textContent = err.message;
+  } finally {
+    saveJob.disabled = false;
+  }
+};
+
+solve.onclick = async () => {
   clearResult('Đang tính trong một container…');
   const id = generation;
   solve.disabled = true;
   try {
-    let request;
-    if (uploaded) {
-      request = {jobText: uploaded};
-    } else if (preset) {
-      request = {preset, payload: declaredPayload};
-      if (cargoMode.value === 'custom') {
-        request.cargo = cargoRequest();
-        if (goalMode.value === 'BEST_FEASIBLE_PARTIAL') request.goal_mode = goalMode.value;
-      }
-    } else {
-      const response = await fetch('/job');
-      if (!response.ok) throw Error('Không tải được Job mẫu.');
-      request = {job: await response.json(), payload: mode === 'negative' ? '50.000' : null};
-    }
+    const request = await chosenJobRequest();
+    if (id !== generation) return;
+    const job = await commitCurrentJob(request);
     if (id !== generation) return;
     const token = crypto.randomUUID().replaceAll('-', '');
     activeSolve = {token, cancelPending: false};
     cancelSolve.hidden = false;
     cancelSolve.disabled = false;
-    const result = await post('/solve', request, false, {'X-Solve-ID': token});
+    const result = await post('/solve', {job}, false, {'X-Solve-ID': token});
     if (id !== generation) return;
     if (result.ok) {
+      const latest = await fetchActiveJob();
+      if (id !== generation) return;
+      if (!isSameJob(job, latest.expected)) {
+        show(result.view, 'Đang xem phương án đã lưu của Job cũ. Một phiên bản Job mới đang được dùng.');
+        return;
+      }
+      displayedJob = job;
       const target = result.target_units ?? 5;
       const mass = Number(result.mass_kg ?? '54').toLocaleString('vi-VN', {maximumFractionDigits: 3});
       show(result.view, 'Đã xếp ' + result.units + '/' + target +
