@@ -8,7 +8,7 @@ Status: ACTIVE
 - Current mode: REVIEW
 - Active phase: REVIEW
 - Active role: ORCHESTRATOR
-- Next allowed move: Complete final checks and closure for the reviewed cargo CSV action; continue remaining MVP scope separately.
+- Next allowed move: Complete final checks and closure for the reviewed cargo XLSX action; continue remaining MVP scope separately.
 - Parked operator checkpoint: none
 
 ## Seven-Step Control Chain
@@ -173,3 +173,24 @@ Cargo CSV action is prepared at `docs/work_orders/cargo-csv.md`; independent rev
 ## Cargo CSV independent technical review — REVIEW
 
 Sol accepted F01–F06 for finite UTF-8 CSV template/import in [signed review](../../docs/reviews/cargo-csv/independent-review.md). The evidence covers comma/semicolon, quoting, malformed files, transactional form state, blank strength, fresh solve, same-installation reopen and desktop/phone Edge. The old editable-manifest screenshots provide the pre-CSV baseline; the CSV before/after images show the new workflow before and after import/solve. This action remains in REVIEW pending final closure checks. XLSX, general mappings and field acceptance remain open.
+
+
+## CVF Agent Declaration — cargo XLSX preparation
+
+2026-12-10. AI_Container_Packing_MVP, pinned Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`, risk ceiling R2, live evidence YES for governance claims, no parked operator checkpoint. On orchestrator authority Terra serves as SPEC_AUTHOR and WORK_ORDER_AUTHOR, then finite browser verification worker for local XLSX import and template. Sol is independent REVIEWER. Earlier CSV and editable-manifest action/review history remains preserved; no implementation before action-specific admission.
+
+Cargo XLSX action prepared at `docs/work_orders/cargo-xlsx.md`; independent review and activation remain pending.
+
+### Cargo XLSX independent reviewer declaration
+
+2026-12-10. Sol, independent REVIEWER in WORK_ORDER for AI_Container_Packing_MVP. Pinned Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`. Risk ceiling R2 and live evidence required YES for governance-behavior claims. This is the active handoff, no parked operator checkpoint. The orchestrator owns continuity. The next review move is to assess the exact local, value-only XLSX packet and source, then reconcile the action-specific activation before BUILD. The scope uses the existing runtime and makes no provider or network calls.
+
+
+## Cargo XLSX — BUILD
+
+2026-12-10. The exact packet was independently admitted and all seven pre-dispatch controls passed: `docs/reviews/activation/cargo-xlsx/independent-review.md`. Orchestrator assigns Terra as SESSION_SYNC_STEWARD and finite browser verification worker. XLSX implementation and independent result review remain open; prior repair history is preserved.
+
+
+## Cargo XLSX independent technical review — REVIEW
+
+Sol accepted X01–X06 for finite value-only XLSX template/import in [signed review](../../docs/reviews/cargo-xlsx/independent-review.md). Evidence includes XLSX/CSV frozen Job parity, blank/zero, bounded malicious and unsupported inputs, atomic state, races and prior same-installation snapshots on desktop and simulated phone. New-version screenshots show template and result; `docs/reviews/cargo-csv/desktop-before.png` and `phone-before.png` are the pre-XLSX baseline. The work order remains in REVIEW pending final checks; general workbook compatibility and physical safety are not claimed.

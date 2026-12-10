@@ -1,0 +1,4 @@
+﻿"UID","Lo","X_mm","Y_mm","Z_mm","Dai_mm","Rong_mm","Cao_mm","Huong","Khoi_luong_kg","Run_ID","Plan_hash","Loai_container","Tai_cho_phep_kg","Cont_Dai_mm","Cont_Rong_mm","Cont_Cao_mm","SKU"
+"CT-001-001","Lô, Đỏ","0","0","0","500","400","300","XYZ","10.500","PACK-2b2390e7fb8b458daed4c5760b206a52","a9928ae059a933b6aa0aff404fe66ee13cb2e27eb7556125e5aee181eaad2c25","20DC","1000.000","5867","2330","2350","000123"
+"CT-001-002","Lô, Đỏ","502","0","0","500","400","300","XYZ","10.500","PACK-2b2390e7fb8b458daed4c5760b206a52","a9928ae059a933b6aa0aff404fe66ee13cb2e27eb7556125e5aee181eaad2c25","20DC","1000.000","5867","2330","2350","000123"
+"CT-002-001","Lô B","0","804","0","400","300","200","XYZ","12.000","PACK-2b2390e7fb8b458daed4c5760b206a52","a9928ae059a933b6aa0aff404fe66ee13cb2e27eb7556125e5aee181eaad2c25","20DC","1000.000","5867","2330","2350","000124"

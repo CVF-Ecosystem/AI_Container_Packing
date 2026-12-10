@@ -74,3 +74,9 @@ Editable manifest evidence: [Edge results](docs/reviews/editable-cargo/results.j
 [Action](docs/work_orders/cargo-csv.md) · [Criteria](docs/specs/cargo-csv-criteria.md). Action-specific review and activation passed; BUILD is active, with prior evidence and repair history preserved.
 
 Cargo CSV: [independent review](docs/reviews/cargo-csv/independent-review.md) accepted F01–F06; REVIEW remains active for final checks and closure. XLSX and broader MVP remain open.
+
+## Cargo XLSX preparation
+
+[Action](docs/work_orders/cargo-xlsx.md) · [Criteria](docs/specs/cargo-xlsx-criteria.md). Action-specific admission passed; BUILD is active, and earlier action and repair history remain intact.
+
+Cargo XLSX: [independent review](docs/reviews/cargo-xlsx/independent-review.md) accepted X01–X06; REVIEW remains active for final checks and closure. General workbooks and field acceptance remain open.

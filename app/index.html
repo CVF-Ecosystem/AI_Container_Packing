@@ -49,8 +49,11 @@
       <div class="csv-actions">
         <a id="cargoCsvTemplate" href="/cargo/template.csv" download>Tải mẫu CSV</a>
         <label class="upload">Nhập danh sách CSV<input id="cargoCsvFile" type="file" accept=".csv,text/csv" aria-describedby="cargoCsvHelp"></label>
+        <a id="cargoXlsxTemplate" href="/cargo/template.xlsx" download>Tải mẫu Excel</a>
+        <label class="upload">Nhập danh sách Excel<input id="cargoXlsxFile" type="file" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" aria-describedby="cargoCsvHelp cargoXlsxHelp"></label>
       </div>
-      <p class="cargo-note" id="cargoCsvHelp">CSV UTF-8 · Kích thước tính bằng mm nguyên, khối lượng và tải đặt lên kiện tính bằng kg. Ô tải đặt lên kiện để trống nếu chưa biết.</p>
+      <p class="cargo-note" id="cargoCsvHelp">Kích thước tính bằng mm nguyên, khối lượng và tải đặt lên kiện tính bằng kg. Để trống tải đặt lên kiện nếu chưa biết.</p>
+      <p class="cargo-note" id="cargoXlsxHelp">CSV dùng mã UTF-8. Excel nhận tệp .xlsx có một trang tính, dùng giá trị thay cho công thức. Định dạng SKU và lô là văn bản để giữ số 0 đầu.</p>
       <div id="cargoEditor" hidden>
         <p class="cargo-note" id="cargoMeasureHelp">Nhập kích thước phủ bì từng kiện. Chiều cao giữ thẳng đứng.</p>
         <p class="cargo-note" id="cargoLoadHelp">Nhập 0 nếu cấm đặt kiện khác lên trên. Bỏ trống khi chưa biết tải chịu được. Phương án sẽ thiếu dữ liệu để xác nhận.</p>
@@ -88,14 +91,14 @@ const payload = byId('payload');
 const solve = byId('solve');
 const cargoMode = byId('cargoMode');
 const cargoRows = byId('cargoRows');
-const cargoCsvStatus = byId('cargoCsvStatus');
+const cargoImportStatus = byId('cargoCsvStatus');
 const presetKeys = ['20DC', '40DC', '40HC', '45HC'];
 const formatMm = values => values.map(value => value.toLocaleString('vi-VN')).join(' × ');
 
 let presets = {};
 let uploaded = null;
 let generation = 0;
-let pendingCargoCsv = null;
+let pendingCargoImport = null;
 let viewerObserver;
 
 frame.addEventListener('load', () => {
@@ -141,10 +144,11 @@ const presetsReady = (async () => {
 })();
 
 function clearResult(text) {
-  if (pendingCargoCsv) {
-    pendingCargoCsv.abort();
-    pendingCargoCsv = null;
-    setCargoCsvStatus('Đã bỏ qua lượt nhập CSV vì dữ liệu đang dùng đã thay đổi.');
+  if (pendingCargoImport) {
+    const {controller, label} = pendingCargoImport;
+    controller.abort();
+    pendingCargoImport = null;
+    setCargoImportStatus('Đã bỏ qua lượt nhập ' + label + ' vì dữ liệu đang dùng đã thay đổi.');
   }
   generation++;
   frame.hidden = true;
@@ -226,60 +230,72 @@ function restoreCargo(rows) {
   refreshCargoRows();
 }
 
-function setCargoCsvStatus(text, error = false) {
-  cargoCsvStatus.textContent = text;
-  cargoCsvStatus.dataset.error = String(error);
+function setCargoImportStatus(text, error = false) {
+  cargoImportStatus.textContent = text;
+  cargoImportStatus.dataset.error = String(error);
 }
 
-byId('cargoCsvFile').onchange = async event => {
+async function importCargo(event, format, {label, contentType, maxBytes, limit}) {
   const input = event.target;
   const file = input.files[0];
   input.value = '';
   if (!file) return;
-  pendingCargoCsv?.abort();
-  pendingCargoCsv = null;
+  pendingCargoImport?.controller.abort();
+  pendingCargoImport = null;
   const interrupted = solve.disabled && Boolean(select.value);
   const id = ++generation;
   await presetsReady;
   if (id !== generation) return;
   syncInputs();
-  if (interrupted && frame.hidden) statusBox.textContent = 'Đã bỏ qua kết quả đang chờ để nhập tệp CSV.';
+  if (interrupted && frame.hidden) statusBox.textContent = 'Đã bỏ qua kết quả đang chờ để nhập tệp ' + label + '.';
   if (!presets[select.value]) {
-    setCargoCsvStatus('Chọn loại container 20DC, 40DC, 40HC hoặc 45HC để nhập danh sách CSV.', true);
+    setCargoImportStatus('Chọn loại container 20DC, 40DC, 40HC hoặc 45HC để nhập danh sách ' + label + '.', true);
     return;
   }
-  if (!file.size || file.size > 200000) {
-    setCargoCsvStatus('Chọn tệp CSV có dữ liệu và không vượt quá 200 KB. Danh sách hiện tại được giữ nguyên.', true);
+  if (format === 'xlsx' && !file.name.toLowerCase().endsWith('.xlsx')) {
+    setCargoImportStatus('Chọn tệp Excel có đuôi .xlsx. Danh sách hiện tại được giữ nguyên.', true);
     return;
   }
-  const request = new AbortController();
-  pendingCargoCsv = request;
-  setCargoCsvStatus('Đang kiểm tra tệp CSV…');
+  if (!file.size || file.size > maxBytes) {
+    setCargoImportStatus('Chọn tệp ' + label + ' có dữ liệu và không vượt quá ' + limit + '. Danh sách hiện tại được giữ nguyên.', true);
+    return;
+  }
+  const request = {controller: new AbortController(), label};
+  pendingCargoImport = request;
+  setCargoImportStatus('Đang kiểm tra tệp ' + label + '…');
   try {
-    const response = await fetch('/cargo/import-csv', {
+    const response = await fetch('/cargo/import-' + format, {
       method: 'POST',
-      headers: {'Content-Type': 'text/csv'},
+      headers: {'Content-Type': contentType},
       body: file,
-      signal: request.signal
+      signal: request.controller.signal
     });
     const result = await response.json();
-    if (pendingCargoCsv !== request || id !== generation) return;
-    if (!response.ok) throw Error(result.error || 'Không đọc được tệp CSV.');
-    if (!Array.isArray(result.rows) || !result.rows.length) throw Error('Tệp CSV không có dòng hàng hợp lệ.');
+    if (pendingCargoImport !== request || id !== generation) return;
+    if (!response.ok) throw Error(result.error || 'Không đọc được tệp ' + label + '.');
+    if (!Array.isArray(result.rows) || !result.rows.length) throw Error('Tệp ' + label + ' không có dòng hàng hợp lệ.');
     restoreCargo(result.rows);
-    pendingCargoCsv = null;
+    pendingCargoImport = null;
     dropUploaded();
     clearResult('Đã đổi danh sách hàng. Cần tính phương án mới.');
     const units = result.rows.reduce((total, row) => total + row.quantity, 0);
-    setCargoCsvStatus('Đã nhập ' + result.rows.length + ' dòng · ' + units + ' kiện.');
+    setCargoImportStatus('Đã nhập ' + result.rows.length + ' dòng · ' + units + ' kiện.');
   } catch (error) {
-    if (pendingCargoCsv === request && id === generation) {
-      setCargoCsvStatus(error.message + ' Danh sách và phương án hiện tại được giữ nguyên.', true);
+    if (pendingCargoImport === request && id === generation) {
+      setCargoImportStatus(error.message + ' Danh sách và phương án hiện tại được giữ nguyên.', true);
     }
   } finally {
-    if (pendingCargoCsv === request) pendingCargoCsv = null;
+    if (pendingCargoImport === request) pendingCargoImport = null;
   }
-};
+}
+
+byId('cargoCsvFile').onchange = event => importCargo(event, 'csv', {
+  label: 'CSV', contentType: 'text/csv', maxBytes: 200000, limit: '200 KB'
+});
+byId('cargoXlsxFile').onchange = event => importCargo(event, 'xlsx', {
+  label: 'Excel', contentType: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+  maxBytes: 2000000, limit: '2 MB'
+});
 
 function importedCargoRows(job) {
   if (!Array.isArray(job.cargo_types) || !Array.isArray(job.cargo_units) ||

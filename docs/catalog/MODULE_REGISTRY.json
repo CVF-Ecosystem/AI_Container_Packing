@@ -28,8 +28,19 @@
       "name": "Cargo CSV template and import",
       "path": "app/cargo_csv.py",
       "status": "PARTIAL",
-      "description": "Imports bounded UTF-8 cargo CSV with atomic validation and a local template; XLSX and arbitrary mapping are not supported.",
+      "description": "Imports bounded UTF-8 cargo CSV with atomic validation and a local template; arbitrary mapping is not supported.",
       "evidence": "docs/reviews/cargo-csv/independent-review.md",
+      "dependencies": [
+        "m1-local-packing"
+      ]
+    },
+    {
+      "id": "m2-cargo-xlsx",
+      "name": "Cargo XLSX template and import",
+      "path": "app/cargo_xlsx.py",
+      "status": "PARTIAL",
+      "description": "Imports a bounded value-only single-sheet XLSX manifest atomically; arbitrary workbooks and formulas are not supported.",
+      "evidence": "docs/reviews/cargo-xlsx/independent-review.md",
       "dependencies": [
         "m1-local-packing"
       ]

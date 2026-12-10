@@ -1,0 +1,42 @@
+{
+  "action": {
+    "packet": "docs/work_orders/cargo-xlsx.md",
+    "sha256": "8f54ac8118d6ab90c80f2e86fd08262b09e7163f029cb8d53d4dc5b561a1ca87",
+    "criteria": [
+      "X01",
+      "X02",
+      "X03",
+      "X04",
+      "X05",
+      "X06"
+    ]
+  },
+  "controlId": "CVF-DG-COV-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Sol, independent Local REVIEWER",
+  "authority": "Operator request for the bounded local value-only cargo XLSX import and template, as recorded in the active handoff, and the pinned Core profile 1.4.0 review contract",
+  "decision": "ACCEPTED",
+  "rationale": "The pinned normalized source section hash and six criterion IDs match the packet and current registry. The trusted pre-dispatch control passed the source-bound implementation coverage.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/activation/cargo-xlsx/invocation-before.txt",
+      "sha256": "464d8752dab1e353f6ffac93ef153cccb15867b2f2fee84af0deb9aee7a25b96"
+    },
+    "stdout": {
+      "path": "docs/reviews/activation/cargo-xlsx/before-stdout.json",
+      "sha256": "d8fe9c662296c04fdfbcbb215468b20b9e4645c603935b069e0da6af9c7e88df"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/activation/cargo-xlsx/before/pre-dispatch.json",
+      "sha256": "7a7df6f4849d836316014d3bb058f7fe5f27ecd323134131a5480e65683eb024"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/activation/cargo-xlsx/previous-cargo-csv-receipt.json",
+      "sha256": "4ec9d5e4cd3d38c20b7bef0aefd1983fe9c5419e4c71bb4a0a6efa085b753f2a"
+    },
+    "criteria": {
+      "path": "docs/specs/cargo-xlsx-criteria.md",
+      "sha256": "60342b366abad2d5b60eb9089ae592740f76a0582e0651831e177f3f78a368f9"
+    }
+  }
+}

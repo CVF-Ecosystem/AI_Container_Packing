@@ -28,6 +28,10 @@
     "M2_CARGO_CSV": {
       "path": "docs/specs/cargo-csv-criteria.md",
       "heading": "## Cargo CSV acceptance criteria"
+    },
+    "M2_CARGO_XLSX": {
+      "path": "docs/specs/cargo-xlsx-criteria.md",
+      "heading": "## Cargo XLSX acceptance criteria"
     }
   },
   "repairControls": {

@@ -1,0 +1,17 @@
+{
+  "checks": [
+    {
+      "id": "S02",
+      "status": "NOT_CHECKED"
+    }
+  ],
+  "job_hash": "8ae19316e46fdb8a845ee0b0fae0d8aca4641a066f9910fce36a0b8dad22e3df",
+  "job_id": "CARGO-20DC-1000.000-ae565e5280799c47e27f091dd9b52f2eef8a7ebbab819b179baec31f86a7af5e",
+  "job_revision": 1,
+  "ok": false,
+  "outside": [
+    "CT-001-001"
+  ],
+  "reason": "Chưa đủ dữ liệu về tải được đặt lên kiện: 000010 / Lô trống. Nhập 0 nếu cấm đặt hàng lên trên, hoặc nhập tải cho phép.",
+  "status": "INCOMPLETE"
+}

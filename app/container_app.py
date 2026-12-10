@@ -15,6 +15,7 @@ from pathlib import Path
 
 import cargo_manifest
 import cargo_csv
+import cargo_xlsx
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -214,6 +215,10 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path == "/":
             self.send(Path(__file__).with_name("index.html").read_bytes(), "text/html")
+        elif self.path == "/cargo/template.xlsx":
+            self.send(Path(__file__).with_name("mau-danh-sach-kien.xlsx").read_bytes(),
+                      "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                      filename="mau-danh-sach-kien.xlsx")
         elif self.path == "/cargo/template.csv":
             self.send(cargo_csv.TEMPLATE, "text/csv", filename="mau-danh-sach-kien.csv")
         elif self.path == "/presets":
@@ -246,10 +251,12 @@ class Handler(BaseHTTPRequestHandler):
             return self.send({}, status=403)
         try:
             size = int(self.headers.get("Content-Length", "0"))
-            limit = 2000000 if self.path == "/reopen" else 200000
+            limit = 2000000 if self.path in ("/reopen", "/cargo/import-xlsx") else 200000
             if not 0 < size <= limit:
                 raise ValueError("Tệp vượt giới hạn.")
             data = self.rfile.read(size)
+            if self.path == "/cargo/import-xlsx":
+                return self.send({"rows": cargo_xlsx.read_manifest(data)})
             if self.path == "/cargo/import-csv":
                 return self.send({"rows": cargo_csv.read_manifest(data)})
             obj = json.loads(data, object_pairs_hook=unique_fields)

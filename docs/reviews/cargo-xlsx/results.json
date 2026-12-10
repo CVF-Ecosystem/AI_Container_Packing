@@ -1,0 +1,22 @@
+[
+  {
+    "viewport": "desktop",
+    "job_hash": "2a5d87a9752b03615c5c76599f52fabd94e9079e69097d2b3b3a321aadf4367e",
+    "csv_job_hash": "2a5d87a9752b03615c5c76599f52fabd94e9079e69097d2b3b3a321aadf4367e",
+    "run_id": "PACK-b69083debdf344b7935a75b0877c6523",
+    "plan_hash": "98074178c98aae7ae1576371787fa5f84cc8d1f48d4a3e6c04f4937d893a5b41",
+    "json_sha256": "d681bf1610ddbb26a678085e049c43de571ee454c977ebf56447fdb1814b0a47",
+    "invalid_cases": 20,
+    "passed": true
+  },
+  {
+    "viewport": "phone",
+    "job_hash": "2a5d87a9752b03615c5c76599f52fabd94e9079e69097d2b3b3a321aadf4367e",
+    "csv_job_hash": "2a5d87a9752b03615c5c76599f52fabd94e9079e69097d2b3b3a321aadf4367e",
+    "run_id": "PACK-2b2390e7fb8b458daed4c5760b206a52",
+    "plan_hash": "a9928ae059a933b6aa0aff404fe66ee13cb2e27eb7556125e5aee181eaad2c25",
+    "json_sha256": "a38f256c55f3fceabc5dfc8fbcc324a30c28a76ea5cc7e20caaec8b1b803da54",
+    "invalid_cases": 20,
+    "passed": true
+  }
+]

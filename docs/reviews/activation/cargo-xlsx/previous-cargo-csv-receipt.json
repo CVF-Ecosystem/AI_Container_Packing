@@ -1,0 +1,1075 @@
+{
+  "schemaVersion": "cvf.workspaceActivation@1.0.0",
+  "identity": {
+    "projectRootSha256": "82d7c2975e56d9a273d1bda0185356f4e780ba410e19cb96586c16e7b9386505",
+    "manifestSha256": "5876fc97d67e775ab25d774dbde65950ae216928e6e3fa721bf53f912875affa",
+    "policySha256": "032630008af138563cddf787f70722a3c057a1aa4cc974aea570ee82bf40b05c",
+    "lockSha256": "c916d099cf5edcef6e4a153e8fbce10f37ad7c5ac246093d8c8bd5f742c7046c",
+    "coreCommit": "0daaeb87f48f6599177a0a0b7b35ae61cf378623",
+    "profileId": "cvf.downstreamGateProfile@1.4.0",
+    "profileSha256": "cef123ab02f3c4610e14c8b610ef9f2c00d8312d28ff8b72bd3968cb70d09998",
+    "deliveryFingerprint": "75076f8f12fe6840c8aa104c6b61a2a849510dbee00639b2bd182659ef9f5146",
+    "sourceRoute": "PINNED_CORE"
+  },
+  "sourcePolicy": "CORE_ONLY",
+  "reviewer": "Sol, independent Local REVIEWER",
+  "authority": "Operator-authorized local intake, bounded M1 wheel / native verification, one-container integration, ISO presets, editable cargo and CSV import, independently reviewed by exact action",
+  "actions": [
+    {
+      "packet": "docs/work_orders/packing-intake.md",
+      "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+      "criteria": [
+        "V01",
+        "V02"
+      ]
+    },
+    {
+      "packet": "docs/work_orders/m1-wheel-acquisition.md",
+      "sha256": "81d2bf058c06128dd0e5c0027ec7e0da04c4e03a864dcb3ae40eeab6e2acea8f",
+      "criteria": [
+        "A01",
+        "A02"
+      ]
+    },
+    {
+      "packet": "docs/work_orders/m1-native-probe.md",
+      "sha256": "38836cddaa9cec42cbe79e171f332838f928062184245f8f9a146154f4d7bdde",
+      "criteria": [
+        "P01",
+        "P02",
+        "P03"
+      ]
+    },
+    {
+      "packet": "docs/work_orders/m1-local-integration.md",
+      "sha256": "85cc7c31f9a0fd83bcfbd51e26eb764c2c589c1c3a589ac16f75bf13d905ec02",
+      "criteria": [
+        "I01",
+        "I02",
+        "I03",
+        "I04",
+        "I05",
+        "I06"
+      ]
+    },
+    {
+      "packet": "docs/work_orders/iso-presets.md",
+      "sha256": "35f2f43a238c1e39bbe399a60c54cef0426c56d5b1165a79e93410008e1c246a",
+      "criteria": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06"
+      ]
+    },
+    {
+      "packet": "docs/work_orders/editable-cargo.md",
+      "sha256": "ffd3afc8a368546d983915c0baec83f6a14534da28c4d58c05b9cfa8f5ff4ccd",
+      "criteria": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06"
+      ]
+    },
+    {
+      "packet": "docs/work_orders/cargo-csv.md",
+      "sha256": "015dedf7991afc4f04421fa091f571fce6b69761b8af9bd392d1d4e88acd8e0f",
+      "criteria": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ]
+    }
+  ],
+  "supplemental": [
+    {
+      "id": "SUPPLEMENTAL_ASSESSMENT",
+      "mode": "NOT_INSPECTED",
+      "sourceSha256": null,
+      "owner": "Project orchestrator",
+      "actions": [
+        "Future action depending on supplemental pack controls"
+      ],
+      "disposition": "HELD",
+      "independenceEvidence": [
+        {
+          "path": "docs/reviews/activation/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "4fb6dc24d037a70ca1eacac3c22f29d5ba0aa68eb83221a346aeaa87c6adf4a2"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/acquisition-SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "47803e0f94f51119b2f279e9f5fd05228b8a1e537252d6e587eda957d262ccf9"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/probe-SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "7cfe275befc1213a2731702881744a4b0c66ba8e79cf62082babcf7b047422a2"
+        },
+        {
+          "path": "docs/reviews/activation/m1-integration/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "c67fbd7aa93985bebf26120af248bf023eb97b50621bf0e8d1d1a8413054514f"
+        },
+        {
+          "path": "docs/reviews/activation/m1-iso-presets/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "b4c668fb0e847389b2b76532e4e03073a03ec393e6ff4e0ef2080d649a456fba"
+        },
+        {
+          "path": "docs/reviews/activation/cargo-manifest/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "81d9b86b3ea32a6ad6108fc12b40b78463cd6292909302f2d9996fbb0fb8df7a"
+        },
+        {
+          "path": "docs/reviews/activation/cargo-csv/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "05eddc8dadb27d5c9b4cb477cd0dd4cb6697733d3b965970f4326b1400908de1"
+        }
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "id": "CVF-DG-INST-01",
+      "owner": "Project orchestrator",
+      "authority": "Recorded operator scope and independent packet-specific review under the pinned Core",
+      "actions": [
+        "docs/work_orders/packing-intake.md",
+        "docs/work_orders/m1-wheel-acquisition.md",
+        "docs/work_orders/m1-native-probe.md",
+        "docs/work_orders/m1-local-integration.md",
+        "docs/work_orders/iso-presets.md",
+        "docs/work_orders/editable-cargo.md",
+        "docs/work_orders/cargo-csv.md"
+      ],
+      "criteria": [
+        "A01",
+        "A02",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "I01",
+        "I02",
+        "I03",
+        "I04",
+        "I05",
+        "I06",
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "P01",
+        "P02",
+        "P03",
+        "V01",
+        "V02"
+      ],
+      "actionBindings": [
+        {
+          "packet": "docs/work_orders/packing-intake.md",
+          "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+          "criteria": [
+            "V01",
+            "V02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-wheel-acquisition.md",
+          "sha256": "81d2bf058c06128dd0e5c0027ec7e0da04c4e03a864dcb3ae40eeab6e2acea8f",
+          "criteria": [
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-native-probe.md",
+          "sha256": "38836cddaa9cec42cbe79e171f332838f928062184245f8f9a146154f4d7bdde",
+          "criteria": [
+            "P01",
+            "P02",
+            "P03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-local-integration.md",
+          "sha256": "85cc7c31f9a0fd83bcfbd51e26eb764c2c589c1c3a589ac16f75bf13d905ec02",
+          "criteria": [
+            "I01",
+            "I02",
+            "I03",
+            "I04",
+            "I05",
+            "I06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/iso-presets.md",
+          "sha256": "35f2f43a238c1e39bbe399a60c54cef0426c56d5b1165a79e93410008e1c246a",
+          "criteria": [
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05",
+            "C06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/editable-cargo.md",
+          "sha256": "ffd3afc8a368546d983915c0baec83f6a14534da28c4d58c05b9cfa8f5ff4ccd",
+          "criteria": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/cargo-csv.md",
+          "sha256": "015dedf7991afc4f04421fa091f571fce6b69761b8af9bd392d1d4e88acd8e0f",
+          "criteria": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06"
+          ]
+        }
+      ],
+      "disposition": "APPLIED",
+      "reason": "The trusted pinned Core compared the installed profile, runner and bundle with the project lock. Previous action invocation evidence remains individually bound.",
+      "evidence": {
+        "path": "docs/reviews/activation/cargo-csv/independent-review.md",
+        "sha256": "d61d413fdda9a7a7514b508e1452a564b01e286939ef25851509c9341a1cfc17"
+      },
+      "configuredInvocation": {
+        "path": "docs/reviews/activation/cargo-csv/invocation-before.txt",
+        "sha256": "90a78a5a62d51b99f2aa9c3d9559f03ba47487b50a5bae61311c1a8b2c2f70f0"
+      },
+      "invocationEvidence": [
+        {
+          "path": "docs/reviews/activation/review/CVF-DG-INST-01.json",
+          "sha256": "07a5273870ed6b3f8921dae70e9a9f3520794cf0630a263aed51ff684407b507"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/acquisition-CVF-DG-INST-01.json",
+          "sha256": "31a004d2d224647d8789fb348f358d8470ac5c3e53fc9c40208a7e4454198660"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/probe-CVF-DG-INST-01.json",
+          "sha256": "2b34f46aede5a782ecc5ae1482e2e0381b85fb3304aba8cc60ce3078741072fb"
+        },
+        {
+          "path": "docs/reviews/activation/m1-integration/review/CVF-DG-INST-01.json",
+          "sha256": "99547b91aa4e5a6f7fc8fb262f3e23974def2d135b55a3d685ee6741fb92fa62"
+        },
+        {
+          "path": "docs/reviews/activation/m1-iso-presets/review/CVF-DG-INST-01.json",
+          "sha256": "cca4a14b8a1c49673684b9ec23683f49b5957d276292e94338560ffa0375c189"
+        },
+        {
+          "path": "docs/reviews/activation/cargo-manifest/review/CVF-DG-INST-01.json",
+          "sha256": "9e6c3d02ad989140f41f498d980c9719eff98690722db6b92a383cd985023b03"
+        },
+        {
+          "path": "docs/reviews/activation/cargo-csv/review/CVF-DG-INST-01.json",
+          "sha256": "9d71f2d3ede1baa9c8c458e13c5158ffec15807dbf6d80fb78c8ffa7d258127b"
+        }
+      ]
+    },
+    {
+      "id": "CVF-DG-CONT-01",
+      "owner": "Project orchestrator",
+      "authority": "Recorded operator scope and independent packet-specific review under the pinned Core",
+      "actions": [
+        "docs/work_orders/packing-intake.md",
+        "docs/work_orders/m1-wheel-acquisition.md",
+        "docs/work_orders/m1-native-probe.md",
+        "docs/work_orders/m1-local-integration.md",
+        "docs/work_orders/iso-presets.md",
+        "docs/work_orders/editable-cargo.md",
+        "docs/work_orders/cargo-csv.md"
+      ],
+      "criteria": [
+        "A01",
+        "A02",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "I01",
+        "I02",
+        "I03",
+        "I04",
+        "I05",
+        "I06",
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "P01",
+        "P02",
+        "P03",
+        "V01",
+        "V02"
+      ],
+      "actionBindings": [
+        {
+          "packet": "docs/work_orders/packing-intake.md",
+          "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+          "criteria": [
+            "V01",
+            "V02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-wheel-acquisition.md",
+          "sha256": "81d2bf058c06128dd0e5c0027ec7e0da04c4e03a864dcb3ae40eeab6e2acea8f",
+          "criteria": [
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-native-probe.md",
+          "sha256": "38836cddaa9cec42cbe79e171f332838f928062184245f8f9a146154f4d7bdde",
+          "criteria": [
+            "P01",
+            "P02",
+            "P03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-local-integration.md",
+          "sha256": "85cc7c31f9a0fd83bcfbd51e26eb764c2c589c1c3a589ac16f75bf13d905ec02",
+          "criteria": [
+            "I01",
+            "I02",
+            "I03",
+            "I04",
+            "I05",
+            "I06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/iso-presets.md",
+          "sha256": "35f2f43a238c1e39bbe399a60c54cef0426c56d5b1165a79e93410008e1c246a",
+          "criteria": [
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05",
+            "C06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/editable-cargo.md",
+          "sha256": "ffd3afc8a368546d983915c0baec83f6a14534da28c4d58c05b9cfa8f5ff4ccd",
+          "criteria": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/cargo-csv.md",
+          "sha256": "015dedf7991afc4f04421fa091f571fce6b69761b8af9bd392d1d4e88acd8e0f",
+          "criteria": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06"
+          ]
+        }
+      ],
+      "disposition": "APPLIED",
+      "reason": "The trusted pinned Core assessed consistency of the workspace continuity surfaces. The active handoff records the operator's one-container integration request and the independent author/reviewer roles. Previous action invocation evidence remains individually bound.",
+      "evidence": {
+        "path": "docs/reviews/activation/cargo-csv/independent-review.md",
+        "sha256": "d61d413fdda9a7a7514b508e1452a564b01e286939ef25851509c9341a1cfc17"
+      },
+      "configuredInvocation": {
+        "path": "docs/reviews/activation/cargo-csv/invocation-before.txt",
+        "sha256": "90a78a5a62d51b99f2aa9c3d9559f03ba47487b50a5bae61311c1a8b2c2f70f0"
+      },
+      "invocationEvidence": [
+        {
+          "path": "docs/reviews/activation/review/CVF-DG-CONT-01.json",
+          "sha256": "4fb2ed43e23f65ac85ae2768d89ea26a40a6285980ce456d3378aae2fe9e9e9b"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/acquisition-CVF-DG-CONT-01.json",
+          "sha256": "53dd869c15246ddca943d151b3f1c48c6b83e0ef7c23d1840f97b886613cb920"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/probe-CVF-DG-CONT-01.json",
+          "sha256": "a3d58a83d3cd7894e3aa57befd86900f3d894e1f8706c34ca61891a243f92aa0"
+        },
+        {
+          "path": "docs/reviews/activation/m1-integration/review/CVF-DG-CONT-01.json",
+          "sha256": "74198a5106f45e5f187211cb243fa3a885bb7fb43957aff95d40982980c65606"
+        },
+        {
+          "path": "docs/reviews/activation/m1-iso-presets/review/CVF-DG-CONT-01.json",
+          "sha256": "3397628df12fbe1358d0abf1eba4740932f16ab44355e1882662ce2ba455e73e"
+        },
+        {
+          "path": "docs/reviews/activation/cargo-manifest/review/CVF-DG-CONT-01.json",
+          "sha256": "b351f1dfca5b770ef4a270cae81c2ac360da6f083923b1c3f00ba37ef16c856e"
+        },
+        {
+          "path": "docs/reviews/activation/cargo-csv/review/CVF-DG-CONT-01.json",
+          "sha256": "9b7f9e9d359e0e02435b61386b89c23704e7cf253895f3d4b582b6d5781deb4c"
+        }
+      ]
+    },
+    {
+      "id": "CVF-DG-RANGE-01",
+      "owner": "Project orchestrator",
+      "authority": "Recorded operator scope and independent packet-specific review under the pinned Core",
+      "actions": [
+        "docs/work_orders/packing-intake.md",
+        "docs/work_orders/m1-wheel-acquisition.md",
+        "docs/work_orders/m1-native-probe.md",
+        "docs/work_orders/m1-local-integration.md",
+        "docs/work_orders/iso-presets.md",
+        "docs/work_orders/editable-cargo.md",
+        "docs/work_orders/cargo-csv.md"
+      ],
+      "criteria": [
+        "A01",
+        "A02",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "I01",
+        "I02",
+        "I03",
+        "I04",
+        "I05",
+        "I06",
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "P01",
+        "P02",
+        "P03",
+        "V01",
+        "V02"
+      ],
+      "actionBindings": [
+        {
+          "packet": "docs/work_orders/packing-intake.md",
+          "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+          "criteria": [
+            "V01",
+            "V02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-wheel-acquisition.md",
+          "sha256": "81d2bf058c06128dd0e5c0027ec7e0da04c4e03a864dcb3ae40eeab6e2acea8f",
+          "criteria": [
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-native-probe.md",
+          "sha256": "38836cddaa9cec42cbe79e171f332838f928062184245f8f9a146154f4d7bdde",
+          "criteria": [
+            "P01",
+            "P02",
+            "P03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-local-integration.md",
+          "sha256": "85cc7c31f9a0fd83bcfbd51e26eb764c2c589c1c3a589ac16f75bf13d905ec02",
+          "criteria": [
+            "I01",
+            "I02",
+            "I03",
+            "I04",
+            "I05",
+            "I06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/iso-presets.md",
+          "sha256": "35f2f43a238c1e39bbe399a60c54cef0426c56d5b1165a79e93410008e1c246a",
+          "criteria": [
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05",
+            "C06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/editable-cargo.md",
+          "sha256": "ffd3afc8a368546d983915c0baec83f6a14534da28c4d58c05b9cfa8f5ff4ccd",
+          "criteria": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/cargo-csv.md",
+          "sha256": "015dedf7991afc4f04421fa091f571fce6b69761b8af9bd392d1d4e88acd8e0f",
+          "criteria": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06"
+          ]
+        }
+      ],
+      "disposition": "APPLIED",
+      "reason": "The trusted pre-dispatch runner resolved the local worktree, explicitly included the bound cargo CSV packet and reported no candidate range findings. Previous action invocation evidence remains individually bound.",
+      "evidence": {
+        "path": "docs/reviews/activation/cargo-csv/independent-review.md",
+        "sha256": "d61d413fdda9a7a7514b508e1452a564b01e286939ef25851509c9341a1cfc17"
+      },
+      "configuredInvocation": {
+        "path": "docs/reviews/activation/cargo-csv/invocation-before.txt",
+        "sha256": "90a78a5a62d51b99f2aa9c3d9559f03ba47487b50a5bae61311c1a8b2c2f70f0"
+      },
+      "invocationEvidence": [
+        {
+          "path": "docs/reviews/activation/review/CVF-DG-RANGE-01.json",
+          "sha256": "bc433975b42d213b6203879764feade3940d75c5bea91f93d110619c654a1045"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/acquisition-CVF-DG-RANGE-01.json",
+          "sha256": "467870510966b17cd108f7d1d12009fb27f487e169cffb981577457c36fa6f9f"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/probe-CVF-DG-RANGE-01.json",
+          "sha256": "f02786dac1e955edb4b0de4def6a8f1711f6e5f2fd734f0092d596cf54d0972c"
+        },
+        {
+          "path": "docs/reviews/activation/m1-integration/review/CVF-DG-RANGE-01.json",
+          "sha256": "c230f489d7876472ee0696c0c7358f650fc5f552e8fff29192c2b2eb2ee030b8"
+        },
+        {
+          "path": "docs/reviews/activation/m1-iso-presets/review/CVF-DG-RANGE-01.json",
+          "sha256": "ca9dbe0257cd65944dadf96b51d6d86dc82010123d22815027197c66f7e785ad"
+        },
+        {
+          "path": "docs/reviews/activation/cargo-manifest/review/CVF-DG-RANGE-01.json",
+          "sha256": "22ab65fe431df1ea857482865c800713952bfc040bb4209dec50c5b58657ac47"
+        },
+        {
+          "path": "docs/reviews/activation/cargo-csv/review/CVF-DG-RANGE-01.json",
+          "sha256": "ea103224692114589e8eb369c4806c875fe4817e3113ba228668364e379d871b"
+        }
+      ]
+    },
+    {
+      "id": "CVF-DG-APPL-01",
+      "owner": "Project orchestrator",
+      "authority": "Recorded operator scope and independent packet-specific review under the pinned Core",
+      "actions": [
+        "docs/work_orders/packing-intake.md",
+        "docs/work_orders/m1-wheel-acquisition.md",
+        "docs/work_orders/m1-native-probe.md",
+        "docs/work_orders/m1-local-integration.md",
+        "docs/work_orders/iso-presets.md",
+        "docs/work_orders/editable-cargo.md",
+        "docs/work_orders/cargo-csv.md"
+      ],
+      "criteria": [
+        "A01",
+        "A02",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "I01",
+        "I02",
+        "I03",
+        "I04",
+        "I05",
+        "I06",
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "P01",
+        "P02",
+        "P03",
+        "V01",
+        "V02"
+      ],
+      "actionBindings": [
+        {
+          "packet": "docs/work_orders/packing-intake.md",
+          "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+          "criteria": [
+            "V01",
+            "V02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-wheel-acquisition.md",
+          "sha256": "81d2bf058c06128dd0e5c0027ec7e0da04c4e03a864dcb3ae40eeab6e2acea8f",
+          "criteria": [
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-native-probe.md",
+          "sha256": "38836cddaa9cec42cbe79e171f332838f928062184245f8f9a146154f4d7bdde",
+          "criteria": [
+            "P01",
+            "P02",
+            "P03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-local-integration.md",
+          "sha256": "85cc7c31f9a0fd83bcfbd51e26eb764c2c589c1c3a589ac16f75bf13d905ec02",
+          "criteria": [
+            "I01",
+            "I02",
+            "I03",
+            "I04",
+            "I05",
+            "I06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/iso-presets.md",
+          "sha256": "35f2f43a238c1e39bbe399a60c54cef0426c56d5b1165a79e93410008e1c246a",
+          "criteria": [
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05",
+            "C06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/editable-cargo.md",
+          "sha256": "ffd3afc8a368546d983915c0baec83f6a14534da28c4d58c05b9cfa8f5ff4ccd",
+          "criteria": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/cargo-csv.md",
+          "sha256": "015dedf7991afc4f04421fa091f571fce6b69761b8af9bd392d1d4e88acd8e0f",
+          "criteria": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06"
+          ]
+        }
+      ],
+      "disposition": "APPLIED",
+      "reason": "The trusted runner explicitly checked the named READY packet for status grammar and closeability. Previous action invocation evidence remains individually bound.",
+      "evidence": {
+        "path": "docs/reviews/activation/cargo-csv/independent-review.md",
+        "sha256": "d61d413fdda9a7a7514b508e1452a564b01e286939ef25851509c9341a1cfc17"
+      },
+      "configuredInvocation": {
+        "path": "docs/reviews/activation/cargo-csv/invocation-before.txt",
+        "sha256": "90a78a5a62d51b99f2aa9c3d9559f03ba47487b50a5bae61311c1a8b2c2f70f0"
+      },
+      "invocationEvidence": [
+        {
+          "path": "docs/reviews/activation/review/CVF-DG-APPL-01.json",
+          "sha256": "eb3835265394b0cf98a6f5cfc2f8b814c979f8ed919593b63b521e01790122a0"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/acquisition-CVF-DG-APPL-01.json",
+          "sha256": "6447e6c1eaf5deddafc4d416824952f193cfbd604b79189a684635a0b3549385"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/probe-CVF-DG-APPL-01.json",
+          "sha256": "1cc767c25273e33c28ee8db6d8dfa038715bd824fd008c890864554fa190b0dc"
+        },
+        {
+          "path": "docs/reviews/activation/m1-integration/review/CVF-DG-APPL-01.json",
+          "sha256": "b729055e6d56e4c6e3628ff621dffdbda81447636252d8a601000d99c5adbbe8"
+        },
+        {
+          "path": "docs/reviews/activation/m1-iso-presets/review/CVF-DG-APPL-01.json",
+          "sha256": "da1a0b053566d139991229dd1153dd90f5a0c8fc24c68fec615f66ab7d2497bf"
+        },
+        {
+          "path": "docs/reviews/activation/cargo-manifest/review/CVF-DG-APPL-01.json",
+          "sha256": "e22913c1fb7ef168dfe8aaf796472eb4f3be71c58caa000e790a78e9e93718e8"
+        },
+        {
+          "path": "docs/reviews/activation/cargo-csv/review/CVF-DG-APPL-01.json",
+          "sha256": "29a508e01d9e6bd77dd9f4b8da8808cae952f93daa66bbb7d1c2ec6366eb8b00"
+        }
+      ]
+    },
+    {
+      "id": "CVF-DG-ROUTE-01",
+      "owner": "Project orchestrator",
+      "authority": "Recorded operator scope and independent packet-specific review under the pinned Core",
+      "actions": [
+        "docs/work_orders/m1-local-integration.md",
+        "docs/work_orders/iso-presets.md",
+        "docs/work_orders/editable-cargo.md",
+        "docs/work_orders/cargo-csv.md"
+      ],
+      "criteria": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "I01",
+        "I02",
+        "I03",
+        "I04",
+        "I05",
+        "I06",
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06"
+      ],
+      "actionBindings": [
+        {
+          "packet": "docs/work_orders/m1-local-integration.md",
+          "sha256": "85cc7c31f9a0fd83bcfbd51e26eb764c2c589c1c3a589ac16f75bf13d905ec02",
+          "criteria": [
+            "I01",
+            "I02",
+            "I03",
+            "I04",
+            "I05",
+            "I06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/iso-presets.md",
+          "sha256": "35f2f43a238c1e39bbe399a60c54cef0426c56d5b1165a79e93410008e1c246a",
+          "criteria": [
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05",
+            "C06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/editable-cargo.md",
+          "sha256": "ffd3afc8a368546d983915c0baec83f6a14534da28c4d58c05b9cfa8f5ff4ccd",
+          "criteria": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/cargo-csv.md",
+          "sha256": "015dedf7991afc4f04421fa091f571fce6b69761b8af9bd392d1d4e88acd8e0f",
+          "criteria": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06"
+          ]
+        }
+      ],
+      "disposition": "APPLIED",
+      "reason": "The trusted pre-dispatch runner checked the INITIAL dispatch in the exact cargo CSV packet. Previous routing and independence records remain bound to their own actions. Previous action invocation evidence remains individually bound.",
+      "evidence": {
+        "path": "docs/reviews/activation/cargo-csv/independent-review.md",
+        "sha256": "d61d413fdda9a7a7514b508e1452a564b01e286939ef25851509c9341a1cfc17"
+      },
+      "configuredInvocation": {
+        "path": "docs/reviews/activation/cargo-csv/invocation-before.txt",
+        "sha256": "90a78a5a62d51b99f2aa9c3d9559f03ba47487b50a5bae61311c1a8b2c2f70f0"
+      },
+      "invocationEvidence": [
+        {
+          "path": "docs/reviews/activation/m1-integration/review/CVF-DG-ROUTE-01.json",
+          "sha256": "21f960ae99ac9f8c998e657dd9f5986c582982800add1410b260f4ac6d46df0c"
+        },
+        {
+          "path": "docs/reviews/activation/m1-iso-presets/review/CVF-DG-ROUTE-01.json",
+          "sha256": "e523fd7f3892e6cc849676aec0a3a5bcb2b1482d4386c5a0801d921600f9c8f4"
+        },
+        {
+          "path": "docs/reviews/activation/cargo-manifest/review/CVF-DG-ROUTE-01.json",
+          "sha256": "81927bc242a22bd8f47db0a6664c336d4eb0955a17a8deb239392ac827686820"
+        },
+        {
+          "path": "docs/reviews/activation/cargo-csv/review/CVF-DG-ROUTE-01.json",
+          "sha256": "4045ea6c5d4eca5e3f713263b95f70b4d74c64cdfaa88f162cc0c329ad4ae889"
+        }
+      ],
+      "independenceEvidence": [
+        {
+          "path": "docs/reviews/activation/m1-integration/review/prior-packing-intake-route.json",
+          "sha256": "b35df3d434090155aac7ca52a68ba651cde4dffb266bfe23a18c48172b51707f"
+        },
+        {
+          "path": "docs/reviews/activation/m1-integration/review/prior-m1-wheel-acquisition-route.json",
+          "sha256": "3f19012ed9e6db08afbce288f1ee3dd59847f9f1500fd50ce86850c72c735f55"
+        },
+        {
+          "path": "docs/reviews/activation/m1-integration/review/prior-m1-native-probe-route.json",
+          "sha256": "dbb439d4c6f49aa34ca6cb555326b2ed352d653d022b4024abcf98a087d9bd46"
+        }
+      ]
+    },
+    {
+      "id": "CVF-DG-COV-01",
+      "owner": "Project orchestrator",
+      "authority": "Recorded operator scope and independent packet-specific review under the pinned Core",
+      "actions": [
+        "docs/work_orders/packing-intake.md",
+        "docs/work_orders/m1-wheel-acquisition.md",
+        "docs/work_orders/m1-native-probe.md",
+        "docs/work_orders/m1-local-integration.md",
+        "docs/work_orders/iso-presets.md",
+        "docs/work_orders/editable-cargo.md",
+        "docs/work_orders/cargo-csv.md"
+      ],
+      "criteria": [
+        "A01",
+        "A02",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "I01",
+        "I02",
+        "I03",
+        "I04",
+        "I05",
+        "I06",
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "P01",
+        "P02",
+        "P03",
+        "V01",
+        "V02"
+      ],
+      "actionBindings": [
+        {
+          "packet": "docs/work_orders/packing-intake.md",
+          "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+          "criteria": [
+            "V01",
+            "V02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-wheel-acquisition.md",
+          "sha256": "81d2bf058c06128dd0e5c0027ec7e0da04c4e03a864dcb3ae40eeab6e2acea8f",
+          "criteria": [
+            "A01",
+            "A02"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-native-probe.md",
+          "sha256": "38836cddaa9cec42cbe79e171f332838f928062184245f8f9a146154f4d7bdde",
+          "criteria": [
+            "P01",
+            "P02",
+            "P03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/m1-local-integration.md",
+          "sha256": "85cc7c31f9a0fd83bcfbd51e26eb764c2c589c1c3a589ac16f75bf13d905ec02",
+          "criteria": [
+            "I01",
+            "I02",
+            "I03",
+            "I04",
+            "I05",
+            "I06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/iso-presets.md",
+          "sha256": "35f2f43a238c1e39bbe399a60c54cef0426c56d5b1165a79e93410008e1c246a",
+          "criteria": [
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05",
+            "C06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/editable-cargo.md",
+          "sha256": "ffd3afc8a368546d983915c0baec83f6a14534da28c4d58c05b9cfa8f5ff4ccd",
+          "criteria": [
+            "M01",
+            "M02",
+            "M03",
+            "M04",
+            "M05",
+            "M06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/cargo-csv.md",
+          "sha256": "015dedf7991afc4f04421fa091f571fce6b69761b8af9bd392d1d4e88acd8e0f",
+          "criteria": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06"
+          ]
+        }
+      ],
+      "disposition": "APPLIED",
+      "reason": "The locally recomputed normalized authority section SHA-256 matches the packet and registry. The trusted pre-dispatch control passed source-bound implementation coverage for the named packet. Previous action invocation evidence remains individually bound.",
+      "evidence": {
+        "path": "docs/reviews/activation/cargo-csv/independent-review.md",
+        "sha256": "d61d413fdda9a7a7514b508e1452a564b01e286939ef25851509c9341a1cfc17"
+      },
+      "configuredInvocation": {
+        "path": "docs/reviews/activation/cargo-csv/invocation-before.txt",
+        "sha256": "90a78a5a62d51b99f2aa9c3d9559f03ba47487b50a5bae61311c1a8b2c2f70f0"
+      },
+      "invocationEvidence": [
+        {
+          "path": "docs/reviews/activation/review/CVF-DG-COV-01.json",
+          "sha256": "3f71bfceede48ec941ce405f9897302c415a0248c36a03017ac3e4d4bbd9c1d0"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/acquisition-CVF-DG-COV-01.json",
+          "sha256": "f9d460e14943e92cdd4036375a3be0b48dcf899803fda90eab19f33cad83e341"
+        },
+        {
+          "path": "docs/reviews/activation/m1/review/probe-CVF-DG-COV-01.json",
+          "sha256": "656097007d419267cd75df0a47e0065ffb2476f278a9b6e790f1b624e882e167"
+        },
+        {
+          "path": "docs/reviews/activation/m1-integration/review/CVF-DG-COV-01.json",
+          "sha256": "371ce9d3d274953604d36ebe633608bcd88a9420afbba52d1e87e8dcffe59323"
+        },
+        {
+          "path": "docs/reviews/activation/m1-iso-presets/review/CVF-DG-COV-01.json",
+          "sha256": "d607ae9f96012300810f62389aad959f80aa7e4d40271d7979fc0ca91b1edc7d"
+        },
+        {
+          "path": "docs/reviews/activation/cargo-manifest/review/CVF-DG-COV-01.json",
+          "sha256": "0fb992c6658f7d22a2c088599b5634bae4558e65999141b381f8561c54bd03b7"
+        },
+        {
+          "path": "docs/reviews/activation/cargo-csv/review/CVF-DG-COV-01.json",
+          "sha256": "a3682c8acf06fe119d236a5095419538ba63cc3077d51d544a365df60c2a4934"
+        }
+      ]
+    }
+  ]
+}
