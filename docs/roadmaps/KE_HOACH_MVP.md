@@ -23,6 +23,8 @@ Người dùng mở Job mẫu gồm **5 kiện bắt buộc, 2 lô cùng SKU, t�
 
 **Nếu solver chưa vượt ca 5 kiện.** Giữ Job và log, xác định vấn đề thuộc cài đặt/API, đổi đơn vị/hướng, mục tiêu hay bước xử lý làm rơi kiện. Chạy lại ca nhỏ nhất tái hiện được. Chỉ thử một solver dự phòng khi đã xác định giới hạn của ứng viên đầu tiên. Reviewer ghi rõ profile xếp chồng nào đã chạy đạt. [Trình tự thử solver và quyết định sau M1](../../reference/handoff-v4.3.1/03_LOCAL_AGENT_HANDOFF.md)
 
+Hồ sơ M3 đã có quy trình so sánh và kết quả diễn tập DataMock trên bản bàn giao. [Chuẩn bị pilot M3](CHUAN_BI_PILOT_M3.md)
+
 ## Cách dùng kết quả CodeGraph khi triển khai
 
 - **Bộ kiểm.** Dùng luồng `validate_plan → computed_check_report → oriented → body_local` để tìm quy tắc nguồn và chuyển các ca DataMock sang kiểm thử qua đường nhập thật. Bộ kiểm của ứng dụng nhận Job và Plan cuối, tính lại từng kết quả độc lập với solver. [Luồng gọi và kết quả QA](../../../knowledge/container-port/AI_Container_Packing.json)

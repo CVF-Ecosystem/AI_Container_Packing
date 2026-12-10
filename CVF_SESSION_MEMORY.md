@@ -122,3 +122,7 @@ Single-container partial E2E: [results](docs/reviews/single-container-partial/re
 ## Internal MVP readiness — 2026-12-11
 
 The internal MVP is frozen for operator walkthrough. [Readiness evidence](docs/reviews/measurement-atomic-cargo/mvp-readiness.md) binds the independent review and exact package SHA `9e572536a037eb8cd2c8b667a8bb61d27aeb6d762d7ed3c8159507452bf40a85`. Second-host verification, OS-wide disconnect and M3 field pilot remain unobserved.
+
+## M3 pilot intake
+
+[Protocol and rehearsal](docs/roadmaps/CHUAN_BI_PILOT_M3.md). Both DataMock cases ran on the unchanged frozen ZIP. M3 field evidence is NOT_RUN pending the real cases and current-process baseline.

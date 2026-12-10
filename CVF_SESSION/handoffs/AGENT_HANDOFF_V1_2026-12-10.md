@@ -366,3 +366,9 @@ S01–S05 independently accepted for finite cases in `docs/reviews/measurement-a
 ## Internal MVP closure — FREEZE
 
 2026-12-11. Local ORCHESTRATOR transitioned to CLOSER after S01–S05 independent review and the integrated exact-package evidence. The [readiness record](../../docs/reviews/measurement-atomic-cargo/mvp-readiness.md) closes the developer-owned one-container MVP. The deliverable is the approved local Windows x64 ZIP. The operator walkthrough follows delivery. Field pilot, another physical Windows host and OS-wide network disconnect remain outside the observed evidence.
+
+## CVF Agent Declaration — M3 pilot preparation
+
+2026-12-11. AI_Container_Packing_MVP. Core ../.Controlled-Vibe-Framework-CVF at 0daaeb87f48f6599177a0a0b7b35ae61cf378623, risk ceiling R2 and live governance evidence required YES. Role ORCHESTRATOR for finite M3 intake and DataMock verification using the frozen Windows MVP. Active handoff is this file; no parked checkpoint. Next allowed move is to capture the proposed comparison protocol and rehearse it in an isolated package copy. No field measurements, operator results or changes to the released product are authorized by this intake.
+
+M3 intake rehearsal completed on the exact frozen package. Two DataMock cases returned 5/5 and 4/4 with all required checks, 24 mm Y-row remainder in the second case, and byte-identical snapshot retrieval after restart. Field M3 is waiting for a measured calibration lot, a distinct verification lot, current-process baseline and operator criteria. See docs/roadmaps/CHUAN_BI_PILOT_M3.md and docs/reviews/m3-pilot-preflight/results.json.

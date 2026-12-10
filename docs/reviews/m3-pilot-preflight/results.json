@@ -1,0 +1,157 @@
+{
+  "source": "DataMock",
+  "field_status": "NOT_RUN",
+  "protocol_sha256_before_run": "010dd15e5a50a092651ca3b741f4c17068c05cc271207b8313384214cd2b9b16",
+  "archive_sha256": "9e572536a037eb8cd2c8b667a8bb61d27aeb6d762d7ed3c8159507452bf40a85",
+  "isolated_extract": "Diễn tập M3 d3615330",
+  "startup_seconds": 3.094,
+  "local_stop_closed_port": true,
+  "reopen_identical_count": 2,
+  "records": [
+    {
+      "case_id": "MOCK-CAL",
+      "http_status": 200,
+      "run_state": "COMPLETED",
+      "seconds_api_solve": 1.969,
+      "accepted_plan": true,
+      "placed": 5,
+      "mass_kg": "54.000",
+      "required_checks": 11,
+      "required_checks_total": 11,
+      "run_id": "PACK-8c390dec671e4383ba1ec76ec6b75053",
+      "job_hash": "a3d7ba1eef88707f7347ed775ed5b4ef037374f41528c1eb1478fd90f36d71ee",
+      "plan_hash": "0bb7dbceabb3581a9c4788bec72f949c7352527c9e3bc606eac630ad29f84fba",
+      "snapshot_sha256": "3405c7bf82ff109c1b41546265fdb6f4fca4d2b36834cdee16de93ae6bd3fbe6"
+    },
+    {
+      "case_id": "MOCK-ROW",
+      "http_status": 200,
+      "run_state": "COMPLETED",
+      "seconds_api_solve": 1.844,
+      "accepted_plan": true,
+      "placed": 4,
+      "mass_kg": "80.000",
+      "required_checks": 11,
+      "required_checks_total": 11,
+      "run_id": "PACK-c42d903459e34dca8ffd49a861c8f834",
+      "job_hash": "ea973f7badbe35cffb68cecfc4bae7a81cf475ab94f83425cb439a243e374aac",
+      "plan_hash": "05089dcf9186f4c8532d54f91b380f883bbcf767a2c87b560aaa7e6bfd15c558",
+      "snapshot_sha256": "c95b4db465dd9e754c5ef401dd8615bd370ee135469cdc2eb7896fc63f469d94",
+      "row_projection": {
+        "axis": "Y",
+        "bodyTotalMm": 2280,
+        "clearanceMinusMm": 0,
+        "clearancePlusMm": 0,
+        "endSlackMm": 24,
+        "gapMm": 2,
+        "internalExtraMm": [
+          0,
+          0,
+          0
+        ],
+        "members": [
+          {
+            "bodyMm": 570,
+            "endMm": 575,
+            "lot": "DATAMOCK-M3",
+            "measurementSource": {
+              "kind": "DECLARED",
+              "measured_at": null,
+              "reference": "Outer dimensions, mass and loading allowance entered by operator.",
+              "sample_count": 0
+            },
+            "mode": "MEASURED",
+            "orientation": "XYZ",
+            "profileRevision": "DECLARED-3-7549d5cffb7ed2dde7bec20a5ec423899fd08dbe2bce05f0dfa4e8864bcb55c0",
+            "reserveMinusMm": 2,
+            "reservePlusMm": 3,
+            "sku": "MOCK-ROW-LONG",
+            "startMm": 0,
+            "uid": "CT-001-001"
+          },
+          {
+            "bodyMm": 570,
+            "endMm": 1152,
+            "lot": "DATAMOCK-M3",
+            "measurementSource": {
+              "kind": "DECLARED",
+              "measured_at": null,
+              "reference": "Outer dimensions, mass and loading allowance entered by operator.",
+              "sample_count": 0
+            },
+            "mode": "MEASURED",
+            "orientation": "XYZ",
+            "profileRevision": "DECLARED-3-7549d5cffb7ed2dde7bec20a5ec423899fd08dbe2bce05f0dfa4e8864bcb55c0",
+            "reserveMinusMm": 2,
+            "reservePlusMm": 3,
+            "sku": "MOCK-ROW-LONG",
+            "startMm": 577,
+            "uid": "CT-001-002"
+          },
+          {
+            "bodyMm": 570,
+            "endMm": 1729,
+            "lot": "DATAMOCK-M3",
+            "measurementSource": {
+              "kind": "DECLARED",
+              "measured_at": null,
+              "reference": "Outer dimensions, mass and loading allowance entered by operator.",
+              "sample_count": 0
+            },
+            "mode": "MEASURED",
+            "orientation": "XYZ",
+            "profileRevision": "DECLARED-3-7549d5cffb7ed2dde7bec20a5ec423899fd08dbe2bce05f0dfa4e8864bcb55c0",
+            "reserveMinusMm": 2,
+            "reservePlusMm": 3,
+            "sku": "MOCK-ROW-LONG",
+            "startMm": 1154,
+            "uid": "CT-001-003"
+          },
+          {
+            "bodyMm": 570,
+            "endMm": 2306,
+            "lot": "DATAMOCK-M3",
+            "measurementSource": {
+              "kind": "DECLARED",
+              "measured_at": null,
+              "reference": "Outer dimensions, mass and loading allowance entered by operator.",
+              "sample_count": 0
+            },
+            "mode": "MEASURED",
+            "orientation": "XYZ",
+            "profileRevision": "DECLARED-3-7549d5cffb7ed2dde7bec20a5ec423899fd08dbe2bce05f0dfa4e8864bcb55c0",
+            "reserveMinusMm": 2,
+            "reservePlusMm": 3,
+            "sku": "MOCK-ROW-LONG",
+            "startMm": 1731,
+            "uid": "CT-001-004"
+          }
+        ],
+        "minimumGapTotalMm": 6,
+        "requiredSpanMm": 2306,
+        "reserveTotalMm": 20,
+        "residualMm": 24,
+        "rule": "EXACT_XZ_ENVELOPE",
+        "spanMm": 2330,
+        "startSlackMm": 0,
+        "status": "OK",
+        "uids": [
+          "CT-001-001",
+          "CT-001-002",
+          "CT-001-003",
+          "CT-001-004"
+        ],
+        "usableMm": 2330,
+        "xIntervalMm": [
+          0,
+          5800
+        ],
+        "zIntervalMm": [
+          0,
+          1200
+        ]
+      }
+    }
+  ],
+  "frozen_case_section_sha256": "d1a779d61ab1709c41cda7585a15426fb3cbe287c69991f1558c72482410a6a3"
+}
