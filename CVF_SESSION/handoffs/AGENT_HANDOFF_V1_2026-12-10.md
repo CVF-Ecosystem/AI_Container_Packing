@@ -8,7 +8,7 @@ Status: ACTIVE
 - Current mode: FREEZE
 - Active phase: FREEZE
 - Active role: CLOSER
-- Next allowed move: Provide the frozen local MVP for the operator walkthrough. Open a separate scope for M3 field pilot.
+- Next allowed move: Provide the reviewed local MVP for the operator walkthrough; M3 field pilot remains a separate event.
 - Parked operator checkpoint: none
 
 ## Seven-Step Control Chain
@@ -378,3 +378,37 @@ M3 intake rehearsal completed on the exact frozen package. Two DataMock cases re
 2026-12-11. AI_Container_Packing_MVP uses ../.Controlled-Vibe-Framework-CVF at 0daaeb87f48f6599177a0a0b7b35ae61cf378623, R2 ceiling, live evidence required YES. Local ORCHESTRATOR performs a finite M3 intake verification using the frozen one-container release; the active continuity remains at MVP FREEZE. Active handoff is this file, no parked checkpoint. Record the hand-calculated DataMock layouts and metrics before solve; compare on the unchanged local package. Record field results and human timing as unobserved.
 
 M3 comparison applied the prewritten manual coordinates to two new DataMock cases on the exact release. Both manual/native layouts passed all 11 checks. The calibration and held-out results were 3/3 at 31 mm and 4/4 at 9 mm with matching geometry margins. The held-out native layout permuted all four Y coordinates. Frozen snapshots reopened byte-identically after restart. See docs/reviews/m3-datamock-comparison/results.json. Field observation and real workflow timings are NOT_RUN.
+
+## CVF Agent Declaration — M3 feedback rehearsal
+
+2026-12-11. AI_Container_Packing_MVP. Pinned Core ../.Controlled-Vibe-Framework-CVF at 0daaeb87f48f6599177a0a0b7b35ae61cf378623, R2 ceiling, live governance evidence required YES. Local ORCHESTRATOR in the active handoff exercises the released MVP in an isolated installation, using synthetic field notes, frozen before/after results and an actual Excel save/readback. The MVP phase remains FREEZE and no parked checkpoint applies. Record the associated UID, observation, revised Job, run, and restart/reopen outcome. Field evidence remains unobserved.
+
+## Required partial search repair declaration — 2026-12-11
+
+On orchestrator authority WORK_ORDER_AUTHOR prepares `docs/work_orders/required-candidate-repair.md` and its criteria; independent reviewer must admit the exact action before BUILD. The preserved failure is `docs/reviews/required-candidate-repair/original-failure.json`. A newly observed regression narrows earlier internal readiness until repaired and independently reviewed. Real M3 field observations have not occurred.
+
+
+## CVF Agent Declaration — required partial candidate repair independent review
+
+2026-12-11. Sol, independent Local REVIEWER for AI_Container_Packing_MVP, pinned Core ../.Controlled-Vibe-Framework-CVF at 0daaeb87f48f6599177a0a0b7b35ae61cf378623, phase WORK_ORDER, risk ceiling R2, live evidence YES for governance claims. Active handoff is this file and there is no parked checkpoint. I acknowledge the transition from the frozen local MVP and separate DataMock M3 comparison to a first bounded native candidate repair. My next authorized action is to bind the original failure, exact work order and acceptance to reviewed Core-only activation and trusted pre-dispatch. I review and verify independently from implementation, with no provider, external network, customer data or product edits.
+
+## Required partial repair BUILD — 2026-12-11
+
+Independent `docs/reviews/activation/required-candidate-repair/independent-review.md` admitted exact work order and seven controls; IMPLEMENTATION_WORKER acts within the pinned 15 s shared / 22 s watchdog budgets, preserving the original failure. SESSION_SYNC_STEWARD maintains continuity; REVIEW is independent.
+
+## Repair convergence — 2026-12-11
+
+First repair independently UNMET W03; preserve 1673 package and first-repair evidence. Orchestrator assigns WORK_ORDER_AUTHOR to successor and independent reviewer to causal audit and admission. Elapsed cost UNKNOWN.
+
+
+## CVF Agent Declaration — required candidate convergence review
+
+2026-12-11. Sol is independent Local REVIEWER for AI_Container_Packing_MVP. Pinned Core ../.Controlled-Vibe-Framework-CVF commit 0daaeb87f48f6599177a0a0b7b35ae61cf378623. Phase WORK_ORDER, risk ceiling R2, live evidence required YES for governance claims, active handoff is this file and there is no parked operator checkpoint. I acknowledge the first repair failure, held closure, preserved approved archive and W03-only convergence successor. Next authorized move is to verify the reviewed audit/immutable history and bind the exact successor to local Core-only pre-dispatch. No production edits, external network, provider, customer data or field claim.
+
+## Convergence recovery BUILD — 2026-12-11
+
+Reviewed causal assessment `docs/reviews/required-candidate-repair/convergence-assessment.json` binds exact successor and admitted W03, with cumulative cost UNKNOWN; independent pre-dispatch passed. IMPLEMENTATION_WORKER may proceed only within two native calls and shared deadline.
+
+## Required partial convergence FREEZE — 2026-12-11
+
+W01–W04 independently accepted in `docs/reviews/required-candidate-repair/independent-review.md`. Repair history retains UNMET and full-flow MET; signed causal assessment remains on disk and current audit is cleared. The staged ZIP SHA `98011e46c562c88beeaf3bce6d5adbee8eb53e3e4d6c1b3f75ccb4c5a11d1fdf` passed final controls and was promoted to the local release; M3 field observations remain NOT_RUN.

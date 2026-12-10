@@ -1,0 +1,19 @@
+{
+  "candidate": ".cvf/runtime/windows-packaging/required-candidate-convergence.zip",
+  "candidate_sha256": "98011e46c562c88beeaf3bce6d5adbee8eb53e3e4d6c1b3f75ccb4c5a11d1fdf",
+  "candidate_bytes": 14711969,
+  "repeat": ".cvf/runtime/windows-packaging/required-candidate-convergence-rebuild.zip",
+  "repeat_sha256": "98011e46c562c88beeaf3bce6d5adbee8eb53e3e4d6c1b3f75ccb4c5a11d1fdf",
+  "verified_manifest_entries": 659,
+  "included_source_changes_from_approved_archive": [
+    "PACKAGE-MANIFEST.json",
+    "app/cargo_manifest.py",
+    "app/container_app.py"
+  ],
+  "approved_archive": ".cvf/runtime/windows-packaging/before-required-candidate-9e572536.zip",
+  "approved_archive_sha256": "9e572536a037eb8cd2c8b667a8bb61d27aeb6d762d7ed3c8159507452bf40a85",
+  "rejected_first_attempt_archive": ".cvf/runtime/windows-packaging/rejected-required-candidate-1673f833.zip",
+  "rejected_first_attempt_sha256": "1673f833eb1dce07361330670ba0b38e9e4897bbe19cff754e3f6a6ba3cc95e7",
+  "candidate_contains_local_runs": false,
+  "release_alias_sha256_at_staging": "9e572536a037eb8cd2c8b667a8bb61d27aeb6d762d7ed3c8159507452bf40a85"
+}

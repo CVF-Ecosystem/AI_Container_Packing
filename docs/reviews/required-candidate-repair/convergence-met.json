@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "cvf.repairAttempt@1.0.0",
+  "milestoneId": "M2_REQUIRED_CANDIDATE_REPAIR",
+  "criterionIds": [
+    "W03"
+  ],
+  "trancheId": "second-slot-convergence-98011e46",
+  "activity": "REPAIR",
+  "result": "MET",
+  "proofState": "FULL_FLOW_VERIFIED",
+  "elapsedMinutes": "UNKNOWN",
+  "evidence": [
+    {
+      "path": "docs/reviews/required-candidate-repair/independent-review.md",
+      "sha256": "4a3d1d522aad91087cb9a6653bc26a4ae6d4d72f6b3c44d4bdb107bc7d8c3ce1"
+    },
+    {
+      "path": "docs/reviews/required-candidate-repair/independent-convergence-runtime.json",
+      "sha256": "674ab0151da5a11bd9c96e4ec498ffc3c8c1bebac1cb76ecc8657a9d0ee1e28f"
+    },
+    {
+      "path": "docs/reviews/m3-feedback-rehearsal/evidence/results.json",
+      "sha256": "6759e1f881ac066b36518ff1a59fda20d140c55dffe7a2d43e62a369da61ee42"
+    }
+  ]
+}

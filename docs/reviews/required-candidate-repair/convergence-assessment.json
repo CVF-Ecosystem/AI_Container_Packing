@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "cvf.repairChainAssessment@1.0.0",
+  "milestoneId": "M2_REQUIRED_CANDIDATE_REPAIR",
+  "history": [
+    {
+      "path": "docs/reviews/required-candidate-repair/first-repair-attempt-normalized.json",
+      "sha256": "661c6dc6e24cbb7040c073c42bf3a72e79127c323134f2f0bd42bdff79bba9c5"
+    }
+  ],
+  "affectedCriteria": [
+    "W03"
+  ],
+  "failureBoundary": "First bonus repair returns a valid two-item result on a 3 kg Job for which unmodified native search returned a valid three-item result, in both optional row orders.",
+  "observedEvidence": [
+    {
+      "path": "docs/reviews/required-candidate-repair/original-failure.json",
+      "sha256": "6a5e3bc077a05f5eea1145badff778e7ba2bf449a615daf475a7560b34402871"
+    },
+    {
+      "path": "docs/reviews/required-candidate-repair/optional-count-regression.json",
+      "sha256": "2e9afba6e338a803a544dd3cf7a0f40a40ec3ef6e9023df16fecaa81a782f722"
+    },
+    {
+      "path": "docs/reviews/required-candidate-repair/independent-attempt-review.md",
+      "sha256": "d3f234faeaa9a6c4a8a53fbbb6cbd30a26aa61e104140c7056d4d8c9365c85be"
+    }
+  ],
+  "causeStatus": "HYPOTHESIS",
+  "causeOrHypothesis": "Changing profit for every search changes native candidate generation despite equal relative ranking among required-complete candidates; direct A/B observes loss but does not prove solver internal cause.",
+  "remainingChain": [
+    "Preserve original Knapsack and existing eligible no-stack alternate and original valid candidate.",
+    "Only without valid required-complete candidate and when historical alternate is inapplicable, run at most one boosted retry in the existing second slot and shared budget.",
+    "Independently rerun both A/B row orders, exact 310 mm failure, boundary and timeout/cancel cases.",
+    "Rebuild package and rerun archived Excel feedback workflow before readiness."
+  ],
+  "discriminator": {
+    "question": "Does original valid 3-item candidate remain selected while the exact 310 mm Job obtains a validated required-complete candidate within the shared deadline?",
+    "expected": "Both fixture orders preserve three items and the 310 mm run places required plus two optional with 11 checks PASS, without over two native calls.",
+    "budgetMinutes": 180
+  },
+  "correctiveAction": "Bounded second-slot recovery only after original nonempty validated candidate is absent, while retaining original search and all validation.",
+  "owner": "Local implementation worker",
+  "cumulativeMinutes": "UNKNOWN",
+  "additionalCeilingMinutes": 180,
+  "stopCondition": "Stop on altered original valid result, more than two calls, deadline violation, invalid candidate or new failed repair; preserve evidence.",
+  "reopenCondition": "Reopen only with a newly reviewed causal assessment and exact action after a further failed tranche.",
+  "disposition": "REPAIR_ADMITTED",
+  "admittedAction": {
+    "kind": "IMPLEMENT",
+    "selected": [
+      "W03"
+    ],
+    "owner": "Local implementation worker",
+    "output": "app/; preview/; probes/m1_native_probe.py; packaging/; release/; scripts/package_windows.py; .cvf/runtime/windows-packaging/; docs/reviews/required-candidate-repair/; docs/reviews/m3-feedback-rehearsal/; project continuity and documentation records",
+    "packet": {
+      "path": "docs/work_orders/required-candidate-convergence.md",
+      "sha256": "6fa70a60409d283d9f7b1135a218dfa9c103ee04e661fcb0e8a2ab3904b21ed4"
+    }
+  },
+  "review": {
+    "reviewer": "independent Local reviewer",
+    "decision": "ACCEPTED",
+    "evidence": [
+      {
+        "path": "docs/reviews/required-candidate-repair/independent-causal-review.md",
+        "sha256": "9cca64b5c2c650ebac9145a1dbfdbac92bc77fe89ba037e8593732ecdfeedd8c"
+      }
+    ]
+  }
+}

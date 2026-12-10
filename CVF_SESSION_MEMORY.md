@@ -128,3 +128,13 @@ The internal MVP is frozen for operator walkthrough. [Readiness evidence](docs/r
 [Protocol and rehearsal](docs/roadmaps/CHUAN_BI_PILOT_M3.md). Both DataMock cases ran on the unchanged frozen ZIP. M3 field evidence is NOT_RUN pending the real cases and current-process baseline.
 
 [M3 DataMock manual/native comparison](docs/reviews/m3-datamock-comparison/results.json) adds two prewritten reference layouts and exact frozen runs. Field baseline and pilot acceptance still require observed data.
+
+## Required-item partial regression — 2026-12-11
+
+A finite synthetic feedback rehearsal exposed a native empty result despite a required UID; `docs/reviews/required-candidate-repair/original-failure.json` preserves its Job, candidate and GOAL01 failure. Previous package was reviewed for finite cases but this successor is now open; no new internal readiness claim until independent repair and package review.
+
+First repair has independently observed W03 count regression; first-repair-attempt records REPAIR/UNMET with elapsed UNKNOWN. Repair convergence and exact successor admission are required before implementation.
+
+## Required partial convergence reviewed — 2026-12-11
+
+Full-flow W03 MET and prior UNMET remain in repair history; the reviewed staged package SHA `98011e46c562c88beeaf3bce6d5adbee8eb53e3e4d6c1b3f75ccb4c5a11d1fdf` passed final controls and was promoted locally. Synthetic review is not a field pilot.

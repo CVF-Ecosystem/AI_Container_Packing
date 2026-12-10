@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "projectName": "AI_Container_Packing_MVP",
-  "overallStatus": "INTERNAL_MVP_READY",
+  "overallStatus": "INTERNAL_MVP_READY_REVIEWED",
   "currentPhase": "FREEZE",
   "completedCapabilities": [
     "Reviewed local Job-to-plan workflow for the fixed synthetic five-carton case and its low-payload derivative, with same-machine export and reopen.",
@@ -15,7 +15,8 @@
     "Independent review accepted finite selected-row world-Y margin projection with whole-corridor ambiguity handling.",
     "Independent review accepted per-line nominal, measured-outer and conservative physical-bulge modes for the bounded editable manifest.",
     "Independent review accepted source-bound per-UID XLSX export and a local Windows x64 package on finite same-host synthetic cases.",
-    "Independent finite review accepted measurement source selection, shared active Job CAS, mixed required cargo, separate XY reserve, Job save and the rebuilt Windows package."
+    "Independent finite review accepted measurement source selection, shared active Job CAS, mixed required cargo, separate XY reserve, Job save and the rebuilt Windows package.",
+    "Convergence recovery independently verified both observed native counterexamples and full synthetic Excel feedback flow within the shared budget."
   ],
   "activeWorkOrders": [],
   "knownLimitations": [
@@ -132,7 +133,16 @@
     "docs/reviews/measurement-atomic-cargo/mvp-readiness.md",
     "docs/reviews/measurement-atomic-cargo/acceptance-matrix-update.md",
     "docs/reviews/measurement-atomic-cargo/representative/representative-results.json",
-    "docs/reviews/measurement-atomic-cargo/portable-results.json"
+    "docs/reviews/measurement-atomic-cargo/portable-results.json",
+    "docs/reviews/required-candidate-repair/original-failure.json",
+    "docs/reviews/activation/required-candidate-repair/independent-review.md",
+    "docs/reviews/required-candidate-repair/first-repair-attempt.json",
+    "docs/reviews/required-candidate-repair/independent-attempt-review.md",
+    "docs/reviews/required-candidate-repair/convergence-assessment.json",
+    "docs/reviews/required-candidate-repair/independent-review.md",
+    "docs/reviews/required-candidate-repair/convergence-met.json",
+    "docs/reviews/required-candidate-repair/closure.md",
+    "docs/reviews/m3-feedback-rehearsal/evidence/results.json"
   ],
   "updatedAt": "2026-12-11"
 }

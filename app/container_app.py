@@ -142,20 +142,25 @@ def search_partial(job, options, identity, run_id):
     eligible_mass = sum(Decimal(item["weight_kg"]) * item["copies"] for item in items)
     try_no_stack_alternate = (eligible_mass <= Decimal(options["bin_payload_kg"])
                               and all(Decimal(item["maximum_weight_above_kg"]) == 0 for item in items))
-    for objective in ("Knapsack", "OpenDimensionZ") if try_no_stack_alternate else ("Knapsack",):
+    alternate = "OpenDimensionZ" if try_no_stack_alternate else "Knapsack"
+    for objective in ("Knapsack", alternate):
         attempt_options = options
         if attempts:
-            if selected and selected["score"][0] == eligible_count:
+            if selected and (objective == "Knapsack" or selected["score"][0] == eligible_count):
                 break
             remaining = int(options["time_limit_s"] - (time.monotonic() - start))
             if remaining < 1:
                 break
-            # This alternate tries to place all offered units in the fixed bin.
-            # The independent checker still enforces the Job's fixed Z bound.
-            attempt_options = dict(options, objective=objective, time_limit_s=remaining, items=[
-                {k: v for k, v in item.items() if k != "profit"} | {"copies_min": None} for item in items
-            ])
-            attempt_options.pop("priority")
+            if objective == "Knapsack":
+                attempt_options = cargo_manifest.required_retry_options(options, remaining)
+                if attempt_options is None:
+                    break
+            else:
+                # The existing all-offered alternate keeps the independent fixed Z check.
+                attempt_options = dict(options, objective=objective, time_limit_s=remaining, items=[
+                    {k: v for k, v in item.items() if k != "profit"} | {"copies_min": None} for item in items
+                ])
+                attempt_options.pop("priority")
         raw = {"artifact": identity}
         native.run_native(attempt_options, identity, raw)
         if raw["native_result"].get("KnapsackBound") == float("inf"):

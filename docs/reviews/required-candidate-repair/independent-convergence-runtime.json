@@ -1,0 +1,149 @@
+{
+  "archive_sha256": "98011e46c562c88beeaf3bce6d5adbee8eb53e3e4d6c1b3f75ccb4c5a11d1fdf",
+  "archive_members": 660,
+  "launcher": {
+    "startup_s": 1.516,
+    "url": "http://127.0.0.1:62334/",
+    "launcher_pid": 23132,
+    "stopped_by_ctrl_c": true,
+    "launcher_exit": 255,
+    "port_closed_after_stop": true
+  },
+  "exact_score": {
+    "eligible_units": 100,
+    "required_units": 99,
+    "volume_mm3": 83772843300,
+    "proof_upper": 2513185299010099,
+    "actual_score": 2513185299010099,
+    "exact_double_limit": 9007199254740992,
+    "oversized_internal_vector_refused": true
+  },
+  "same_job_native": [
+    {
+      "job_hash": "d30ca69cb9422f8a9dbf4010ac50e7cba16c1671725d7fd6284b0e50b85fa558",
+      "job_revision": 2,
+      "run_id": "PACK-e0b5363c97db475c9d773b0d2e86554e",
+      "selected": [
+        "CT-001-001",
+        "CT-002-001",
+        "CT-002-002"
+      ],
+      "body_mm": [
+        450,
+        300,
+        220
+      ],
+      "snapshot_sha256": "fee01c89d940a63d442138a2e01bc282b5fb8d982c6a98aecfa6606268da3407",
+      "attempt_budgets_seconds": [
+        15
+      ],
+      "attempt_native_seconds": [
+        0.0039491
+      ],
+      "selected_attempt": 1,
+      "profits": [
+        64279217001,
+        64308667001
+      ],
+      "published_certificate_sha256": "6769acf0d9deabb14920f9c92a0b1b0b1b9d73bb3fc3db5195c3d457d4dcfbe1"
+    },
+    {
+      "job_hash": "ffa22486e55ae9496685ea4a96a0856515cba7bf2a3e2b8881714287ed5a5fa6",
+      "job_revision": 3,
+      "run_id": "PACK-51326bc46ee04280924fbf8929b61343",
+      "selected": [
+        "CT-001-001",
+        "CT-002-001",
+        "CT-002-002"
+      ],
+      "body_mm": [
+        450,
+        310,
+        220
+      ],
+      "snapshot_sha256": "5c192edd38db518f97077926a82e4ca1209f0dad3a6664fbc068a2073ce6f422",
+      "attempt_budgets_seconds": [
+        15,
+        14
+      ],
+      "attempt_native_seconds": [
+        0.0030643,
+        0.0022425
+      ],
+      "selected_attempt": 2,
+      "profits": [
+        321486415006,
+        64308667001
+      ],
+      "published_certificate_sha256": "ec815a68d699f7de3ddbb2ccf7ba2d9b5005ffce8081047dfb143f01e63a7511"
+    }
+  ],
+  "ranking_and_failure": {
+    "optional_count": [
+      "CT-001-001",
+      "CT-003-001",
+      "CT-003-002"
+    ],
+    "optional_count_reordered": [
+      "CT-001-001",
+      "CT-002-001",
+      "CT-002-002"
+    ],
+    "optional_nominal": [
+      "CT-001-001",
+      "CT-002-001"
+    ],
+    "legacy_optional_only": [
+      "CT-002-001"
+    ],
+    "legacy_no_stack_alternate": [
+      "CT-001-001",
+      "CT-001-002"
+    ],
+    "legacy_all_fit": [
+      "STACK-A-001",
+      "STACK-A-002",
+      "STACK-A-003",
+      "STACK-B-001",
+      "STACK-B-002"
+    ],
+    "required_hard_overweight": "REQUIRED_CARGO_INFEASIBLE",
+    "all_optional_too_heavy": "NO_VALIDATED_PLAN",
+    "unknown_stack_strength": "INCOMPLETE"
+  },
+  "lifecycle": {
+    "cancel": {
+      "state": "CANCELED",
+      "run_id": "PACK-5208d37c94be4ed18650f3890df5b2b6",
+      "pids_observed_and_exited": [
+        21164,
+        21676
+      ],
+      "worker_stopped": true,
+      "no_view": true
+    },
+    "timeout": {
+      "run_state": "TIMEOUT",
+      "run_id": "PACK-39066b6328424226889d4d56776ca3ef",
+      "elapsed_seconds": 16.5,
+      "view": true,
+      "placed": 31,
+      "snapshot_sha256": "3ac1760d654ee6fefb5a8db483304d69729841dc5a5790d9e960a9bc8868be66"
+    },
+    "subsequent_normal_solve": "PACK-51ff8cf202b14d9491d92f66c57a45b1"
+  },
+  "legacy_all_fit_custom_limit": {
+    "job_hash": "d72f4ac5f9f8968b6c3401f20079a18f1ee2181cc96b9d318bc716c7cda84af3",
+    "prior": {
+      "archive_sha256": "9e572536a037eb8cd2c8b667a8bb61d27aeb6d762d7ed3c8159507452bf40a85",
+      "run_id": "PACK-238c01c07ce240689bd59004b50c60ed",
+      "outcome_sha256": "46a38d3b6fff19e53edef57c4552dfa61ce09c4abc685a4bdd807b394018142f"
+    },
+    "candidate": {
+      "archive_sha256": "98011e46c562c88beeaf3bce6d5adbee8eb53e3e4d6c1b3f75ccb4c5a11d1fdf",
+      "run_id": "PACK-ea134a27462b4d35872198d02820dd5d",
+      "outcome_sha256": "b98d5a18eb4ba193005f2ca6e30d8a0524bafa2dad70ce12b4559b264588ec67"
+    },
+    "result": "NO_VALIDATED_PLAN on both, each candidate count 0 from BinPacking and OpenDimensionZ"
+  }
+}

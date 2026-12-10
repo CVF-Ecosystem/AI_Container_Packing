@@ -1,0 +1,41 @@
+{
+  "action": {
+    "packet": "docs/work_orders/required-candidate-convergence.md",
+    "sha256": "6fa70a60409d283d9f7b1135a218dfa9c103ee04e661fcb0e8a2ab3904b21ed4",
+    "criteria": [
+      "W03"
+    ]
+  },
+  "controlId": "CVF-DG-COV-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Sol, independent Local REVIEWER",
+  "authority": "Operator-authorized local MVP completion, as recorded in the active handoff, and the pinned Core profile 1.4.0 review contract",
+  "decision": "ACCEPTED",
+  "rationale": "The exact W03 selection is joined to registry-owned M2_REQUIRED_CANDIDATE_REPAIR and reviewed repair convergence. The prior UNMET attempt remains immutable.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/activation/required-candidate-convergence/invocation-before.txt",
+      "sha256": "4976829e52ab77ee1391aedcd10d8cf9f8a5caef218287a47ffb624b12921d51"
+    },
+    "stdout": {
+      "path": "docs/reviews/activation/required-candidate-convergence/before-stdout.json",
+      "sha256": "ee64ee245ae6884a62bde0b9cc70debdda5b5a2a4220e6338a37d67e67674c78"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/activation/required-candidate-convergence/before/pre-dispatch.json",
+      "sha256": "d289996127f209608434ca13cd1ff9e9ca0f08300f5ca2af09163576cefbeb4e"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/activation/required-candidate-convergence/previous-required-candidate-repair-receipt.json",
+      "sha256": "d6d7fe2fa28dab590bec46e18f62d6b3defc0fcdd7691f72b1b5dc5828ef59df"
+    },
+    "criteria": {
+      "path": "docs/specs/required-candidate-repair-criteria.md",
+      "sha256": "3d55d2ac7324dc1a00e53e5b8774615890cadcbe04350d35b16a50e98a7200fa"
+    },
+    "convergenceAssessment": {
+      "path": "docs/reviews/required-candidate-repair/convergence-assessment.json",
+      "sha256": "42ef3d4b0557fe80ed17b4328b39f361ae9cc793a235a32aa0a07677beba514d"
+    }
+  }
+}

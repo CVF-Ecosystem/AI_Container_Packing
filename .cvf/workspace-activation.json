@@ -13,7 +13,7 @@
   },
   "sourcePolicy": "CORE_ONLY",
   "reviewer": "Sol, independent Local REVIEWER",
-  "authority": "Operator-authorized local intake, bounded M1 wheel / native verification, one-container integration, ISO presets, editable cargo, CSV and value-only XLSX import, the single-container utilization panel, explicit single-container partial packing, local run cancellation and timeout handling, selected-row width margin, per-row dimension modes, and XLSX result export and offline Windows delivery, independently reviewed by exact action; exact local measurement provenance, atomic active Job input, mixed required cargo, lateral reserve and Windows delivery successor",
+  "authority": "Operator-authorized local intake, bounded M1 wheel / native verification, one-container integration, ISO presets, editable cargo, CSV and value-only XLSX import, the single-container utilization panel, explicit single-container partial packing, local run cancellation and timeout handling, selected-row width margin, per-row dimension modes, and XLSX result export and offline Windows delivery, independently reviewed by exact action; exact local measurement provenance, atomic active Job input, mixed required cargo, lateral reserve and Windows delivery successor; exact local native required candidate repair and packaged synthetic feedback rehearsal; exact independently assessed required candidate convergence",
   "actions": [
     {
       "packet": "docs/work_orders/packing-intake.md",
@@ -176,6 +176,23 @@
         "S04",
         "S05"
       ]
+    },
+    {
+      "packet": "docs/work_orders/required-candidate-repair.md",
+      "sha256": "dbd412e712dae4fa3ac7964a2463a44ae947403f02196eefee847ad116a00038",
+      "criteria": [
+        "W01",
+        "W02",
+        "W03",
+        "W04"
+      ]
+    },
+    {
+      "packet": "docs/work_orders/required-candidate-convergence.md",
+      "sha256": "6fa70a60409d283d9f7b1135a218dfa9c103ee04e661fcb0e8a2ab3904b21ed4",
+      "criteria": [
+        "W03"
+      ]
     }
   ],
   "supplemental": [
@@ -248,6 +265,14 @@
         {
           "path": "docs/reviews/activation/measurement-atomic-cargo/review/SUPPLEMENTAL_ASSESSMENT.json",
           "sha256": "c9651efd2e8244b6603854d07675de832edd12d1eba6ff9d557161899f2e3b96"
+        },
+        {
+          "path": "docs/reviews/activation/required-candidate-repair/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "cdf0e8b5b7bd32df0f462dd440d3619737efa8b72fe8a9be52b2e0bef8815113"
+        },
+        {
+          "path": "docs/reviews/activation/required-candidate-convergence/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "18b62a2335ed5523c0131b8de3252c99d7564df3822822aaf117a850303a9d8d"
         }
       ]
     }
@@ -272,7 +297,9 @@
         "docs/work_orders/identified-row-margin.md",
         "docs/work_orders/dimension-profile.md",
         "docs/work_orders/xlsx-offline-delivery.md",
-        "docs/work_orders/measurement-atomic-cargo.md"
+        "docs/work_orders/measurement-atomic-cargo.md",
+        "docs/work_orders/required-candidate-repair.md",
+        "docs/work_orders/required-candidate-convergence.md"
       ],
       "criteria": [
         "A01",
@@ -338,6 +365,10 @@
         "U05",
         "V01",
         "V02",
+        "W01",
+        "W02",
+        "W03",
+        "W04",
         "X01",
         "X02",
         "X03",
@@ -507,17 +538,34 @@
             "S04",
             "S05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/required-candidate-repair.md",
+          "sha256": "dbd412e712dae4fa3ac7964a2463a44ae947403f02196eefee847ad116a00038",
+          "criteria": [
+            "W01",
+            "W02",
+            "W03",
+            "W04"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/required-candidate-convergence.md",
+          "sha256": "6fa70a60409d283d9f7b1135a218dfa9c103ee04e661fcb0e8a2ab3904b21ed4",
+          "criteria": [
+            "W03"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "The trusted runner and launcher confirmed the pinned clean Core, exact profile identity and mandatory installed source inventory under CORE_ONLY. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/measurement-atomic-cargo/independent-review.md",
-        "sha256": "f95b5fad43a8516df1acf51e7f7f3ad2dc8aa657c369f0c9eb9d1f9eddd1f44e"
+        "path": "docs/reviews/activation/required-candidate-convergence/independent-review.md",
+        "sha256": "21379bf51a57e1c3a9e2aa750dd61dff222b93067507cd1478e68ff132084395"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/measurement-atomic-cargo/invocation-before.txt",
-        "sha256": "f062b4095b4e60f2a3bcd590f5a0b206d3cf949430dbc6a64e1f09f9bf0db58d"
+        "path": "docs/reviews/activation/required-candidate-convergence/invocation-before.txt",
+        "sha256": "4976829e52ab77ee1391aedcd10d8cf9f8a5caef218287a47ffb624b12921d51"
       },
       "invocationEvidence": [
         {
@@ -579,6 +627,14 @@
         {
           "path": "docs/reviews/activation/measurement-atomic-cargo/review/CVF-DG-INST-01.json",
           "sha256": "6abbd27c823f5cd95cae05a430913a989256814d13edcea48a1070c2a6d9177a"
+        },
+        {
+          "path": "docs/reviews/activation/required-candidate-repair/review/CVF-DG-INST-01.json",
+          "sha256": "2af94cdf8b480cb9e0b5ce4913ba8ac52e9d72df93c9ad31ab9dd91b0fc390d8"
+        },
+        {
+          "path": "docs/reviews/activation/required-candidate-convergence/review/CVF-DG-INST-01.json",
+          "sha256": "b063e67ddccdd31be6c65ef987ada3f0db6beb92ace97a5a9c1967be7e0c812b"
         }
       ]
     },
@@ -601,7 +657,9 @@
         "docs/work_orders/identified-row-margin.md",
         "docs/work_orders/dimension-profile.md",
         "docs/work_orders/xlsx-offline-delivery.md",
-        "docs/work_orders/measurement-atomic-cargo.md"
+        "docs/work_orders/measurement-atomic-cargo.md",
+        "docs/work_orders/required-candidate-repair.md",
+        "docs/work_orders/required-candidate-convergence.md"
       ],
       "criteria": [
         "A01",
@@ -667,6 +725,10 @@
         "U05",
         "V01",
         "V02",
+        "W01",
+        "W02",
+        "W03",
+        "W04",
         "X01",
         "X02",
         "X03",
@@ -836,17 +898,34 @@
             "S04",
             "S05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/required-candidate-repair.md",
+          "sha256": "dbd412e712dae4fa3ac7964a2463a44ae947403f02196eefee847ad116a00038",
+          "criteria": [
+            "W01",
+            "W02",
+            "W03",
+            "W04"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/required-candidate-convergence.md",
+          "sha256": "6fa70a60409d283d9f7b1135a218dfa9c103ee04e661fcb0e8a2ab3904b21ed4",
+          "criteria": [
+            "W03"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "Active phase and handoff identify the operator-authorized XLSX and offline Windows delivery scope and independent reviewer. The continuity checker passed for this exact dispatch. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/measurement-atomic-cargo/independent-review.md",
-        "sha256": "f95b5fad43a8516df1acf51e7f7f3ad2dc8aa657c369f0c9eb9d1f9eddd1f44e"
+        "path": "docs/reviews/activation/required-candidate-convergence/independent-review.md",
+        "sha256": "21379bf51a57e1c3a9e2aa750dd61dff222b93067507cd1478e68ff132084395"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/measurement-atomic-cargo/invocation-before.txt",
-        "sha256": "f062b4095b4e60f2a3bcd590f5a0b206d3cf949430dbc6a64e1f09f9bf0db58d"
+        "path": "docs/reviews/activation/required-candidate-convergence/invocation-before.txt",
+        "sha256": "4976829e52ab77ee1391aedcd10d8cf9f8a5caef218287a47ffb624b12921d51"
       },
       "invocationEvidence": [
         {
@@ -908,6 +987,14 @@
         {
           "path": "docs/reviews/activation/measurement-atomic-cargo/review/CVF-DG-CONT-01.json",
           "sha256": "d8137690ca2679252579b307a5a50ca3f5f6a95f284673b62ea29312faf9840b"
+        },
+        {
+          "path": "docs/reviews/activation/required-candidate-repair/review/CVF-DG-CONT-01.json",
+          "sha256": "f285d50ba717baace78669b1124aaeb4261da000b7554a1e04b93eb689fc9d9e"
+        },
+        {
+          "path": "docs/reviews/activation/required-candidate-convergence/review/CVF-DG-CONT-01.json",
+          "sha256": "e0f1b59c3cf06f90627ae816ac839a3dbf030cebb08885052b4439b9ec62a89e"
         }
       ]
     },
@@ -930,7 +1017,9 @@
         "docs/work_orders/identified-row-margin.md",
         "docs/work_orders/dimension-profile.md",
         "docs/work_orders/xlsx-offline-delivery.md",
-        "docs/work_orders/measurement-atomic-cargo.md"
+        "docs/work_orders/measurement-atomic-cargo.md",
+        "docs/work_orders/required-candidate-repair.md",
+        "docs/work_orders/required-candidate-convergence.md"
       ],
       "criteria": [
         "A01",
@@ -996,6 +1085,10 @@
         "U05",
         "V01",
         "V02",
+        "W01",
+        "W02",
+        "W03",
+        "W04",
         "X01",
         "X02",
         "X03",
@@ -1165,17 +1258,34 @@
             "S04",
             "S05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/required-candidate-repair.md",
+          "sha256": "dbd412e712dae4fa3ac7964a2463a44ae947403f02196eefee847ad116a00038",
+          "criteria": [
+            "W01",
+            "W02",
+            "W03",
+            "W04"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/required-candidate-convergence.md",
+          "sha256": "6fa70a60409d283d9f7b1135a218dfa9c103ee04e661fcb0e8a2ab3904b21ed4",
+          "criteria": [
+            "W03"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "The trusted gate assessed the current worktree range. Reviewed mutation families are the local application, preview, portable output, and acceptance evidence and project continuity. No unrelated dirty paths were accepted. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/measurement-atomic-cargo/independent-review.md",
-        "sha256": "f95b5fad43a8516df1acf51e7f7f3ad2dc8aa657c369f0c9eb9d1f9eddd1f44e"
+        "path": "docs/reviews/activation/required-candidate-convergence/independent-review.md",
+        "sha256": "21379bf51a57e1c3a9e2aa750dd61dff222b93067507cd1478e68ff132084395"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/measurement-atomic-cargo/invocation-before.txt",
-        "sha256": "f062b4095b4e60f2a3bcd590f5a0b206d3cf949430dbc6a64e1f09f9bf0db58d"
+        "path": "docs/reviews/activation/required-candidate-convergence/invocation-before.txt",
+        "sha256": "4976829e52ab77ee1391aedcd10d8cf9f8a5caef218287a47ffb624b12921d51"
       },
       "invocationEvidence": [
         {
@@ -1237,6 +1347,14 @@
         {
           "path": "docs/reviews/activation/measurement-atomic-cargo/review/CVF-DG-RANGE-01.json",
           "sha256": "0af62d1986ba26075cdd850d25edea485bf758f69205aa4674a69e89992aaf6d"
+        },
+        {
+          "path": "docs/reviews/activation/required-candidate-repair/review/CVF-DG-RANGE-01.json",
+          "sha256": "98546f09e93c891775ebebe6488f9ff15f57f9b8fc49bb9e5ca29dc1c70cf718"
+        },
+        {
+          "path": "docs/reviews/activation/required-candidate-convergence/review/CVF-DG-RANGE-01.json",
+          "sha256": "e2aef6897dbb22b882895421d351784a151756e3cca2e695486987bf4a0c6685"
         }
       ]
     },
@@ -1259,7 +1377,9 @@
         "docs/work_orders/identified-row-margin.md",
         "docs/work_orders/dimension-profile.md",
         "docs/work_orders/xlsx-offline-delivery.md",
-        "docs/work_orders/measurement-atomic-cargo.md"
+        "docs/work_orders/measurement-atomic-cargo.md",
+        "docs/work_orders/required-candidate-repair.md",
+        "docs/work_orders/required-candidate-convergence.md"
       ],
       "criteria": [
         "A01",
@@ -1325,6 +1445,10 @@
         "U05",
         "V01",
         "V02",
+        "W01",
+        "W02",
+        "W03",
+        "W04",
         "X01",
         "X02",
         "X03",
@@ -1494,17 +1618,34 @@
             "S04",
             "S05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/required-candidate-repair.md",
+          "sha256": "dbd412e712dae4fa3ac7964a2463a44ae947403f02196eefee847ad116a00038",
+          "criteria": [
+            "W01",
+            "W02",
+            "W03",
+            "W04"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/required-candidate-convergence.md",
+          "sha256": "6fa70a60409d283d9f7b1135a218dfa9c103ee04e661fcb0e8a2ab3904b21ed4",
+          "criteria": [
+            "W03"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "The exact read-only snapshot export and offline packaging contract, work-order status and role closeability fit the finite local implementation. Trusted applicability passed for the named packet. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/measurement-atomic-cargo/independent-review.md",
-        "sha256": "f95b5fad43a8516df1acf51e7f7f3ad2dc8aa657c369f0c9eb9d1f9eddd1f44e"
+        "path": "docs/reviews/activation/required-candidate-convergence/independent-review.md",
+        "sha256": "21379bf51a57e1c3a9e2aa750dd61dff222b93067507cd1478e68ff132084395"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/measurement-atomic-cargo/invocation-before.txt",
-        "sha256": "f062b4095b4e60f2a3bcd590f5a0b206d3cf949430dbc6a64e1f09f9bf0db58d"
+        "path": "docs/reviews/activation/required-candidate-convergence/invocation-before.txt",
+        "sha256": "4976829e52ab77ee1391aedcd10d8cf9f8a5caef218287a47ffb624b12921d51"
       },
       "invocationEvidence": [
         {
@@ -1566,6 +1707,14 @@
         {
           "path": "docs/reviews/activation/measurement-atomic-cargo/review/CVF-DG-APPL-01.json",
           "sha256": "0dbc6e0444b8249a0f418be2b3d4a4764557ebde5928eb5b6a42c8d1225bf4de"
+        },
+        {
+          "path": "docs/reviews/activation/required-candidate-repair/review/CVF-DG-APPL-01.json",
+          "sha256": "81bb5d117a8b78a602708e95fd3f2e35cffff894c0e14c41faad04b072bf6c2f"
+        },
+        {
+          "path": "docs/reviews/activation/required-candidate-convergence/review/CVF-DG-APPL-01.json",
+          "sha256": "3e9cbe98edd4e12e03562bbf7f498abd1b3e5f22900485b34618f92ab441f2f1"
         }
       ]
     },
@@ -1585,7 +1734,9 @@
         "docs/work_orders/identified-row-margin.md",
         "docs/work_orders/dimension-profile.md",
         "docs/work_orders/xlsx-offline-delivery.md",
-        "docs/work_orders/measurement-atomic-cargo.md"
+        "docs/work_orders/measurement-atomic-cargo.md",
+        "docs/work_orders/required-candidate-repair.md",
+        "docs/work_orders/required-candidate-convergence.md"
       ],
       "criteria": [
         "C01",
@@ -1647,6 +1798,10 @@
         "U03",
         "U04",
         "U05",
+        "W01",
+        "W02",
+        "W03",
+        "W04",
         "X01",
         "X02",
         "X03",
@@ -1791,17 +1946,34 @@
             "S04",
             "S05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/required-candidate-repair.md",
+          "sha256": "dbd412e712dae4fa3ac7964a2463a44ae947403f02196eefee847ad116a00038",
+          "criteria": [
+            "W01",
+            "W02",
+            "W03",
+            "W04"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/required-candidate-convergence.md",
+          "sha256": "6fa70a60409d283d9f7b1135a218dfa9c103ee04e661fcb0e8a2ab3904b21ed4",
+          "criteria": [
+            "W03"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "The trusted pre-dispatch runner checked INITIAL for this exact xlsx-offline-delivery packet. Prior routing outcomes remain bound to their own packets. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/measurement-atomic-cargo/independent-review.md",
-        "sha256": "f95b5fad43a8516df1acf51e7f7f3ad2dc8aa657c369f0c9eb9d1f9eddd1f44e"
+        "path": "docs/reviews/activation/required-candidate-convergence/independent-review.md",
+        "sha256": "21379bf51a57e1c3a9e2aa750dd61dff222b93067507cd1478e68ff132084395"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/measurement-atomic-cargo/invocation-before.txt",
-        "sha256": "f062b4095b4e60f2a3bcd590f5a0b206d3cf949430dbc6a64e1f09f9bf0db58d"
+        "path": "docs/reviews/activation/required-candidate-convergence/invocation-before.txt",
+        "sha256": "4976829e52ab77ee1391aedcd10d8cf9f8a5caef218287a47ffb624b12921d51"
       },
       "invocationEvidence": [
         {
@@ -1851,6 +2023,14 @@
         {
           "path": "docs/reviews/activation/measurement-atomic-cargo/review/CVF-DG-ROUTE-01.json",
           "sha256": "026ba07d4c63b8da7904ff0b1996ee59f34f9eeb8321021bf17172346089e1de"
+        },
+        {
+          "path": "docs/reviews/activation/required-candidate-repair/review/CVF-DG-ROUTE-01.json",
+          "sha256": "e7515e70a1150779a87d552f02b8d98e4eba9261e9fee323e3412a01e2c88b05"
+        },
+        {
+          "path": "docs/reviews/activation/required-candidate-convergence/review/CVF-DG-ROUTE-01.json",
+          "sha256": "e86a55dff01c333491d91b341992238a671e25c6c24d24c2dee23437f942ba96"
         }
       ],
       "independenceEvidence": [
@@ -1887,7 +2067,9 @@
         "docs/work_orders/identified-row-margin.md",
         "docs/work_orders/dimension-profile.md",
         "docs/work_orders/xlsx-offline-delivery.md",
-        "docs/work_orders/measurement-atomic-cargo.md"
+        "docs/work_orders/measurement-atomic-cargo.md",
+        "docs/work_orders/required-candidate-repair.md",
+        "docs/work_orders/required-candidate-convergence.md"
       ],
       "criteria": [
         "A01",
@@ -1953,6 +2135,10 @@
         "U05",
         "V01",
         "V02",
+        "W01",
+        "W02",
+        "W03",
+        "W04",
         "X01",
         "X02",
         "X03",
@@ -2122,17 +2308,34 @@
             "S04",
             "S05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/required-candidate-repair.md",
+          "sha256": "dbd412e712dae4fa3ac7964a2463a44ae947403f02196eefee847ad116a00038",
+          "criteria": [
+            "W01",
+            "W02",
+            "W03",
+            "W04"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/required-candidate-convergence.md",
+          "sha256": "6fa70a60409d283d9f7b1135a218dfa9c103ee04e661fcb0e8a2ab3904b21ed4",
+          "criteria": [
+            "W03"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "The pinned normalized source section hash and selected criterion IDs match the packet and current registry. The trusted pre-dispatch control passed the source-bound implementation coverage. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/measurement-atomic-cargo/independent-review.md",
-        "sha256": "f95b5fad43a8516df1acf51e7f7f3ad2dc8aa657c369f0c9eb9d1f9eddd1f44e"
+        "path": "docs/reviews/activation/required-candidate-convergence/independent-review.md",
+        "sha256": "21379bf51a57e1c3a9e2aa750dd61dff222b93067507cd1478e68ff132084395"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/measurement-atomic-cargo/invocation-before.txt",
-        "sha256": "f062b4095b4e60f2a3bcd590f5a0b206d3cf949430dbc6a64e1f09f9bf0db58d"
+        "path": "docs/reviews/activation/required-candidate-convergence/invocation-before.txt",
+        "sha256": "4976829e52ab77ee1391aedcd10d8cf9f8a5caef218287a47ffb624b12921d51"
       },
       "invocationEvidence": [
         {
@@ -2194,6 +2397,14 @@
         {
           "path": "docs/reviews/activation/measurement-atomic-cargo/review/CVF-DG-COV-01.json",
           "sha256": "d637fa6bf44167c917526e323bb25f58131ad1d0ccecdf50b243bd481a74af92"
+        },
+        {
+          "path": "docs/reviews/activation/required-candidate-repair/review/CVF-DG-COV-01.json",
+          "sha256": "e377cc091cfee649a1dcab10df4e85393d2ded1fbdcc1b8700ad51271d3fddcf"
+        },
+        {
+          "path": "docs/reviews/activation/required-candidate-convergence/review/CVF-DG-COV-01.json",
+          "sha256": "68814016efc1c912baf6ca6c0243cc2e7d486df31f0262530111495dd17c2564"
         }
       ]
     }

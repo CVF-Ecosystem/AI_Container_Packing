@@ -240,3 +240,22 @@ def solver_input(job, time_limit, excluded_types=()):
         options["priority"] = {"policy_id": job["goal"]["priority_policy_id"],
                                "count_multiplier": count_multiplier, "max_offered_score": max_score}
     return options
+
+
+def required_retry_options(options, remaining):
+    """Build a separate exact-score retry for a mixed required/optional offer."""
+    items = options["items"]
+    required_items = [item for item in items if item["copies_min"]]
+    if not 0 < len(required_items) < len(items):
+        return None
+    priority = options["priority"]
+    base_score = priority["max_offered_score"]
+    # One more required unit outweighs all offered base scores. The bonus
+    # is constant across plans that include every required UID.
+    bonus = base_score + 1
+    max_score = base_score + bonus * sum(item["copies"] for item in required_items)
+    if max_score >= 2**53:
+        raise ValueError("Điểm ưu tiên vượt giới hạn số nguyên chính xác của bộ giải.")
+    return dict(options, time_limit_s=remaining,
+                items=[dict(item, profit=item["profit"] + bonus) if item["copies_min"] else item for item in items],
+                priority=dict(priority, required_bonus=bonus, max_offered_score=max_score))

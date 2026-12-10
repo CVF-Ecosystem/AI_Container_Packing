@@ -1,0 +1,5 @@
+﻿"UID","Lo","X_mm","Y_mm","Z_mm","Dai_mm","Rong_mm","Cao_mm","Huong","Khoi_luong_kg","Run_ID","Plan_hash","Loai_container","Tai_cho_phep_kg","Cont_Dai_mm","Cont_Rong_mm","Cont_Cao_mm","SKU","Trang_thai","Ly_do"
+"CT-001-001","DATAMOCK-M3","0","0","0","450","310","220","XYZ","14.000","PACK-08fb762c69b142158e14fba0d08c06ad","8af24581da8d4cabd576ae55451f016b6206089c9442e8ecdb515f469de86a29","20DC","34.000","5867","2330","2350","MOCK-REQ","PLACED",""
+"CT-002-001","DATAMOCK-M3","1104","0","0","650","350","260","XYZ","10.000","PACK-08fb762c69b142158e14fba0d08c06ad","8af24581da8d4cabd576ae55451f016b6206089c9442e8ecdb515f469de86a29","20DC","34.000","5867","2330","2350","MOCK-OPT","PLACED",""
+"CT-002-002","DATAMOCK-M3","1756","0","0","650","350","260","XYZ","10.000","PACK-08fb762c69b142158e14fba0d08c06ad","8af24581da8d4cabd576ae55451f016b6206089c9442e8ecdb515f469de86a29","20DC","34.000","5867","2330","2350","MOCK-OPT","PLACED",""
+"CT-002-003","DATAMOCK-M3","","","","","","","","10.000","PACK-08fb762c69b142158e14fba0d08c06ad","8af24581da8d4cabd576ae55451f016b6206089c9442e8ecdb515f469de86a29","20DC","34.000","5867","2330","2350","MOCK-OPT","UNPLACED","UNKNOWN"

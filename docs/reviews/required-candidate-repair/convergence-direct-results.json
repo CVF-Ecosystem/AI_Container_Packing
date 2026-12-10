@@ -1,0 +1,2378 @@
+{
+  "same_witness": {
+    "job_ref": {
+      "job_id": "ACTIVE-33e83d4fe23d49f38949b2295a1ca9f7",
+      "job_revision": 3,
+      "job_hash": "ffa22486e55ae9496685ea4a96a0856515cba7bf2a3e2b8881714287ed5a5fa6"
+    },
+    "run": {
+      "kind": "RunRecord",
+      "schema_version": "0.2.0",
+      "run_id": "PACK-5a1ce4e77bdb4faa80d48095500a3039",
+      "job_ref": {
+        "job_id": "ACTIVE-33e83d4fe23d49f38949b2295a1ca9f7",
+        "job_revision": 3,
+        "job_hash": "ffa22486e55ae9496685ea4a96a0856515cba7bf2a3e2b8881714287ed5a5fa6"
+      },
+      "run_state": "COMPLETED",
+      "evidence_kind": "RUNTIME_EXECUTION",
+      "solver": {
+        "name": "packingsolver-box",
+        "version": "0.1.1373",
+        "artifact_sha256": "986f4676ec5274039c6e18ffeff6311ebf2c5e426f6d46b82dcf7c45c686c9f3",
+        "source_commit": "a0669529ef8f07bd46c69084b484a36e9a7642e0"
+      },
+      "options": {
+        "time_budget_s": 15,
+        "seed": null
+      },
+      "started_at": "2026-12-10T23:29:22.012Z",
+      "ended_at": "2026-12-10T23:29:22.019Z"
+    },
+    "plan_hash": "7113097836f8bbe2ae270a8464182722f81fc33109b8ad42ccb534f843b7036b",
+    "validation": "VALIDATED_DECLARED_CHECKS",
+    "placed": [
+      {
+        "uid": "CT-001-001",
+        "body_origin_mm": [
+          0,
+          0,
+          0
+        ],
+        "body_size_mm": [
+          450,
+          310,
+          220
+        ],
+        "orientation": "XYZ"
+      },
+      {
+        "uid": "CT-002-001",
+        "body_origin_mm": [
+          1104,
+          0,
+          0
+        ],
+        "body_size_mm": [
+          650,
+          350,
+          260
+        ],
+        "orientation": "XYZ"
+      },
+      {
+        "uid": "CT-002-002",
+        "body_origin_mm": [
+          1756,
+          0,
+          0
+        ],
+        "body_size_mm": [
+          650,
+          350,
+          260
+        ],
+        "orientation": "XYZ"
+      }
+    ],
+    "unplaced": [
+      {
+        "uid": "CT-002-003",
+        "reason_code": "UNKNOWN"
+      }
+    ],
+    "checks": [
+      {
+        "id": "I01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "I02",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "I03",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "R01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "G01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "G02",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "G03",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "W01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "GOAL01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "S01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "S02",
+        "status": "PASS",
+        "required": true,
+        "method": "FULL_UNIQUE_DESCENDANTS_PER_SUPPORT",
+        "evidence": "See s02_per_uid in this probe artifact, from frozen Job and normalized BODY contact graph."
+      }
+    ],
+    "mass_kg": "34.000",
+    "solver_options": {
+      "objective": "Knapsack",
+      "bin_size_mm": [
+        5869,
+        2332,
+        2350
+      ],
+      "bin_copies": 1,
+      "bin_payload_kg": "34.000",
+      "items": [
+        {
+          "cargo_type_id": "CT-001",
+          "lot": "DATAMOCK-M3",
+          "uids": [
+            "CT-001-001"
+          ],
+          "size_mm": [
+            452,
+            312,
+            220
+          ],
+          "weight_kg": "14.000",
+          "maximum_weight_above_kg": "0.000",
+          "rotation": "XYZ",
+          "copies": 1,
+          "copies_min": 1,
+          "profit": 321486415006
+        },
+        {
+          "cargo_type_id": "CT-002",
+          "lot": "DATAMOCK-M3",
+          "uids": [
+            "CT-002-001",
+            "CT-002-002",
+            "CT-002-003"
+          ],
+          "size_mm": [
+            652,
+            352,
+            260
+          ],
+          "weight_kg": "10.000",
+          "maximum_weight_above_kg": "0.000",
+          "rotation": "XYZ",
+          "copies": 3,
+          "copies_min": 0,
+          "profit": 64308667001
+        }
+      ],
+      "static_stability": true,
+      "time_limit_s": 14,
+      "solution_pool_size": 8,
+      "priority": {
+        "policy_id": "optional-count-then-nominal-volume-v1",
+        "count_multiplier": 64249517001,
+        "max_offered_score": 514412416009,
+        "required_bonus": 257206208005
+      },
+      "canonical_job_sha256": "6be302351db2dd2dda4e740a51628f354d173ae6e4fa2801b042876b9cab0c64"
+    },
+    "native_certificate": "TYPE,ID,COPIES,BIN,X,Y,Z,LX,LY,LZ,ROTATION\nBIN,0,1,0,0,0,0,5869,2332,2350,\nITEM,0,1,0,0,0,0,452,312,220,XYZ\nITEM,1,1,0,1104,0,0,652,352,260,XYZ\nITEM,1,1,0,1756,0,0,652,352,260,XYZ\n",
+    "attempts": [
+      {
+        "options": {
+          "objective": "Knapsack",
+          "bin_size_mm": [
+            5869,
+            2332,
+            2350
+          ],
+          "bin_copies": 1,
+          "bin_payload_kg": "34.000",
+          "items": [
+            {
+              "cargo_type_id": "CT-001",
+              "lot": "DATAMOCK-M3",
+              "uids": [
+                "CT-001-001"
+              ],
+              "size_mm": [
+                452,
+                312,
+                220
+              ],
+              "weight_kg": "14.000",
+              "maximum_weight_above_kg": "0.000",
+              "rotation": "XYZ",
+              "copies": 1,
+              "copies_min": 1,
+              "profit": 64280207001
+            },
+            {
+              "cargo_type_id": "CT-002",
+              "lot": "DATAMOCK-M3",
+              "uids": [
+                "CT-002-001",
+                "CT-002-002",
+                "CT-002-003"
+              ],
+              "size_mm": [
+                652,
+                352,
+                260
+              ],
+              "weight_kg": "10.000",
+              "maximum_weight_above_kg": "0.000",
+              "rotation": "XYZ",
+              "copies": 3,
+              "copies_min": 0,
+              "profit": 64308667001
+            }
+          ],
+          "static_stability": true,
+          "time_limit_s": 15,
+          "solution_pool_size": 8,
+          "priority": {
+            "policy_id": "optional-count-then-nominal-volume-v1",
+            "count_multiplier": 64249517001,
+            "max_offered_score": 257206208004
+          },
+          "canonical_job_sha256": "6be302351db2dd2dda4e740a51628f354d173ae6e4fa2801b042876b9cab0c64"
+        },
+        "started_at": "2026-12-10T23:29:22.012Z",
+        "ended_at": "2026-12-10T23:29:22.014Z",
+        "seconds": 0.0019815,
+        "native_result": {
+          "BinPackingBound": 0,
+          "IsProvenInfeasible": false,
+          "KnapsackBound": 257206208004.0,
+          "OpenDimensionXBound": 0,
+          "OpenDimensionYBound": 0,
+          "OpenDimensionZBound": 0,
+          "Solution": {
+            "AreaLoad": 0.0,
+            "BinArea": 0,
+            "BinCost": 0.0,
+            "BinVolume": 0,
+            "BinWeight": 0.0,
+            "FullWaste": 0,
+            "FullWastePercentage": 0.0,
+            "ItemProfit": 0.0,
+            "ItemVolume": 0,
+            "ItemWeight": 0.0,
+            "LeftoverValue": 0.0,
+            "NumberOfBins": 0,
+            "NumberOfItems": 0,
+            "NumberOfStacks": 0,
+            "NumberOfUnpackedItems": 4,
+            "StackArea": 0,
+            "StaircaseLeftoverValue": 0,
+            "TotalLeftoverValue": 0,
+            "TotalStaircaseLeftoverValue": 0,
+            "VolumeLoad": 0.0,
+            "Waste": 0,
+            "WastePercentage": 0.0,
+            "WeightLoad": 0.0,
+            "XMax": 0,
+            "YMax": 0,
+            "ZMax": 0
+          },
+          "Time": 0.0019815,
+          "VariableSizedBinPackingBound": 0.0
+        },
+        "observed_candidates": [
+          {
+            "certificate": "TYPE,ID,COPIES,BIN,X,Y,Z,LX,LY,LZ,ROTATION\n",
+            "native_summary": {
+              "AreaLoad": 0.0,
+              "BinArea": 0,
+              "BinCost": 0.0,
+              "BinVolume": 0,
+              "BinWeight": 0.0,
+              "FullWaste": 0,
+              "FullWastePercentage": 0.0,
+              "ItemProfit": 0.0,
+              "ItemVolume": 0,
+              "ItemWeight": 0.0,
+              "LeftoverValue": 0.0,
+              "NumberOfBins": 0,
+              "NumberOfItems": 0,
+              "NumberOfStacks": 0,
+              "NumberOfUnpackedItems": 4,
+              "StackArea": 0,
+              "StaircaseLeftoverValue": 0,
+              "TotalLeftoverValue": 0,
+              "TotalStaircaseLeftoverValue": 0,
+              "VolumeLoad": 0.0,
+              "Waste": 0,
+              "WastePercentage": 0.0,
+              "WeightLoad": 0.0,
+              "XMax": 0,
+              "YMax": 0,
+              "ZMax": 0
+            },
+            "placed": 0,
+            "nominal_volume_mm3": 0,
+            "validation": "FAILED",
+            "checks": [
+              {
+                "id": "I01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "I02",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "I03",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "R01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "G01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "G02",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "G03",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "W01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "GOAL01",
+                "status": "FAIL",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "S01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "S02",
+                "status": "PASS",
+                "required": true,
+                "method": "FULL_UNIQUE_DESCENDANTS_PER_SUPPORT",
+                "evidence": "See s02_per_uid in this probe artifact, from frozen Job and normalized BODY contact graph."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "options": {
+          "objective": "Knapsack",
+          "bin_size_mm": [
+            5869,
+            2332,
+            2350
+          ],
+          "bin_copies": 1,
+          "bin_payload_kg": "34.000",
+          "items": [
+            {
+              "cargo_type_id": "CT-001",
+              "lot": "DATAMOCK-M3",
+              "uids": [
+                "CT-001-001"
+              ],
+              "size_mm": [
+                452,
+                312,
+                220
+              ],
+              "weight_kg": "14.000",
+              "maximum_weight_above_kg": "0.000",
+              "rotation": "XYZ",
+              "copies": 1,
+              "copies_min": 1,
+              "profit": 321486415006
+            },
+            {
+              "cargo_type_id": "CT-002",
+              "lot": "DATAMOCK-M3",
+              "uids": [
+                "CT-002-001",
+                "CT-002-002",
+                "CT-002-003"
+              ],
+              "size_mm": [
+                652,
+                352,
+                260
+              ],
+              "weight_kg": "10.000",
+              "maximum_weight_above_kg": "0.000",
+              "rotation": "XYZ",
+              "copies": 3,
+              "copies_min": 0,
+              "profit": 64308667001
+            }
+          ],
+          "static_stability": true,
+          "time_limit_s": 14,
+          "solution_pool_size": 8,
+          "priority": {
+            "policy_id": "optional-count-then-nominal-volume-v1",
+            "count_multiplier": 64249517001,
+            "max_offered_score": 514412416009,
+            "required_bonus": 257206208005
+          },
+          "canonical_job_sha256": "6be302351db2dd2dda4e740a51628f354d173ae6e4fa2801b042876b9cab0c64"
+        },
+        "started_at": "2026-12-10T23:29:22.015Z",
+        "ended_at": "2026-12-10T23:29:22.019Z",
+        "seconds": 0.0034112,
+        "native_result": {
+          "BinPackingBound": 0,
+          "IsProvenInfeasible": false,
+          "KnapsackBound": 514412416009.0,
+          "OpenDimensionXBound": 0,
+          "OpenDimensionYBound": 0,
+          "OpenDimensionZBound": 0,
+          "Solution": {
+            "AreaLoad": 0.0,
+            "BinArea": 13686508,
+            "BinCost": 32163293800.0,
+            "BinVolume": 32163293800,
+            "BinWeight": 34.0,
+            "FullWaste": 32012926440,
+            "FullWastePercentage": 0.995324876832111,
+            "ItemProfit": 450103749008.0,
+            "ItemVolume": 150367360,
+            "ItemWeight": 34.0,
+            "LeftoverValue": 31942913640.0,
+            "NumberOfBins": 1,
+            "NumberOfItems": 3,
+            "NumberOfStacks": 0,
+            "NumberOfUnpackedItems": 1,
+            "StackArea": 0,
+            "StaircaseLeftoverValue": 31942913640,
+            "TotalLeftoverValue": 31942913640,
+            "TotalStaircaseLeftoverValue": 31942913640,
+            "VolumeLoad": 0.00467512316788898,
+            "Waste": 70012800,
+            "WastePercentage": 0.3176910299003322,
+            "WeightLoad": 1.0,
+            "XMax": 2408,
+            "YMax": 352,
+            "ZMax": 260
+          },
+          "Time": 0.0034112,
+          "VariableSizedBinPackingBound": 0.0
+        },
+        "observed_candidates": [
+          {
+            "certificate": "TYPE,ID,COPIES,BIN,X,Y,Z,LX,LY,LZ,ROTATION\nBIN,0,1,0,0,0,0,5869,2332,2350,\nITEM,0,1,0,0,0,0,452,312,220,XYZ\nITEM,1,1,0,1104,0,0,652,352,260,XYZ\nITEM,1,1,0,1756,0,0,652,352,260,XYZ\n",
+            "native_summary": {
+              "AreaLoad": 0.0,
+              "BinArea": 13686508,
+              "BinCost": 32163293800.0,
+              "BinVolume": 32163293800,
+              "BinWeight": 34.0,
+              "FullWaste": 32012926440,
+              "FullWastePercentage": 0.995324876832111,
+              "ItemProfit": 450103749008.0,
+              "ItemVolume": 150367360,
+              "ItemWeight": 34.0,
+              "LeftoverValue": 31942913640.0,
+              "NumberOfBins": 1,
+              "NumberOfItems": 3,
+              "NumberOfStacks": 0,
+              "NumberOfUnpackedItems": 1,
+              "StackArea": 0,
+              "StaircaseLeftoverValue": 31942913640,
+              "TotalLeftoverValue": 31942913640,
+              "TotalStaircaseLeftoverValue": 31942913640,
+              "VolumeLoad": 0.00467512316788898,
+              "Waste": 70012800,
+              "WastePercentage": 0.3176910299003322,
+              "WeightLoad": 1.0,
+              "XMax": 2408,
+              "YMax": 352,
+              "ZMax": 260
+            },
+            "placed": 3,
+            "nominal_volume_mm3": 148990000,
+            "validation": "VALIDATED_DECLARED_CHECKS",
+            "checks": [
+              {
+                "id": "I01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "I02",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "I03",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "R01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "G01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "G02",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "G03",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "W01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "GOAL01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "S01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "S02",
+                "status": "PASS",
+                "required": true,
+                "method": "FULL_UNIQUE_DESCENDANTS_PER_SUPPORT",
+                "evidence": "See s02_per_uid in this probe artifact, from frozen Job and normalized BODY contact graph."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "width300": {
+    "job_ref": {
+      "job_id": "ACTIVE-33e83d4fe23d49f38949b2295a1ca9f7",
+      "job_revision": 2,
+      "job_hash": "d30ca69cb9422f8a9dbf4010ac50e7cba16c1671725d7fd6284b0e50b85fa558"
+    },
+    "run": {
+      "kind": "RunRecord",
+      "schema_version": "0.2.0",
+      "run_id": "PACK-459c9d5bcedc455ab63495c023fbc0c6",
+      "job_ref": {
+        "job_id": "ACTIVE-33e83d4fe23d49f38949b2295a1ca9f7",
+        "job_revision": 2,
+        "job_hash": "d30ca69cb9422f8a9dbf4010ac50e7cba16c1671725d7fd6284b0e50b85fa558"
+      },
+      "run_state": "COMPLETED",
+      "evidence_kind": "RUNTIME_EXECUTION",
+      "solver": {
+        "name": "packingsolver-box",
+        "version": "0.1.1373",
+        "artifact_sha256": "986f4676ec5274039c6e18ffeff6311ebf2c5e426f6d46b82dcf7c45c686c9f3",
+        "source_commit": "a0669529ef8f07bd46c69084b484a36e9a7642e0"
+      },
+      "options": {
+        "time_budget_s": 15,
+        "seed": null
+      },
+      "started_at": "2026-12-10T23:29:22.158Z",
+      "ended_at": "2026-12-10T23:29:22.161Z"
+    },
+    "plan_hash": "71cf9e6ced80a9a809a22b65eaf0d8d2324f4b5c7b3722e4e459e5da1052b21c",
+    "validation": "VALIDATED_DECLARED_CHECKS",
+    "placed": [
+      {
+        "uid": "CT-001-001",
+        "body_origin_mm": [
+          0,
+          0,
+          0
+        ],
+        "body_size_mm": [
+          450,
+          300,
+          220
+        ],
+        "orientation": "XYZ"
+      },
+      {
+        "uid": "CT-002-001",
+        "body_origin_mm": [
+          1104,
+          0,
+          0
+        ],
+        "body_size_mm": [
+          650,
+          350,
+          260
+        ],
+        "orientation": "XYZ"
+      },
+      {
+        "uid": "CT-002-002",
+        "body_origin_mm": [
+          1756,
+          0,
+          0
+        ],
+        "body_size_mm": [
+          650,
+          350,
+          260
+        ],
+        "orientation": "XYZ"
+      }
+    ],
+    "unplaced": [
+      {
+        "uid": "CT-002-003",
+        "reason_code": "UNKNOWN"
+      }
+    ],
+    "checks": [
+      {
+        "id": "I01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "I02",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "I03",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "R01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "G01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "G02",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "G03",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "W01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "GOAL01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "S01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "S02",
+        "status": "PASS",
+        "required": true,
+        "method": "FULL_UNIQUE_DESCENDANTS_PER_SUPPORT",
+        "evidence": "See s02_per_uid in this probe artifact, from frozen Job and normalized BODY contact graph."
+      }
+    ],
+    "mass_kg": "34.000",
+    "solver_options": {
+      "objective": "Knapsack",
+      "bin_size_mm": [
+        5869,
+        2332,
+        2350
+      ],
+      "bin_copies": 1,
+      "bin_payload_kg": "34.000",
+      "items": [
+        {
+          "cargo_type_id": "CT-001",
+          "lot": "DATAMOCK-M3",
+          "uids": [
+            "CT-001-001"
+          ],
+          "size_mm": [
+            452,
+            302,
+            220
+          ],
+          "weight_kg": "14.000",
+          "maximum_weight_above_kg": "0.000",
+          "rotation": "XYZ",
+          "copies": 1,
+          "copies_min": 1,
+          "profit": 64279217001
+        },
+        {
+          "cargo_type_id": "CT-002",
+          "lot": "DATAMOCK-M3",
+          "uids": [
+            "CT-002-001",
+            "CT-002-002",
+            "CT-002-003"
+          ],
+          "size_mm": [
+            652,
+            352,
+            260
+          ],
+          "weight_kg": "10.000",
+          "maximum_weight_above_kg": "0.000",
+          "rotation": "XYZ",
+          "copies": 3,
+          "copies_min": 0,
+          "profit": 64308667001
+        }
+      ],
+      "static_stability": true,
+      "time_limit_s": 15,
+      "solution_pool_size": 8,
+      "priority": {
+        "policy_id": "optional-count-then-nominal-volume-v1",
+        "count_multiplier": 64249517001,
+        "max_offered_score": 257205218004
+      },
+      "canonical_job_sha256": "5d4f1acee8b7b3eadf0c75f9c1b7f42ec589ebd29f94206647b83daa0a6c2c4c"
+    },
+    "native_certificate": "TYPE,ID,COPIES,BIN,X,Y,Z,LX,LY,LZ,ROTATION\nBIN,0,1,0,0,0,0,5869,2332,2350,\nITEM,0,1,0,0,0,0,452,302,220,XYZ\nITEM,1,1,0,1104,0,0,652,352,260,XYZ\nITEM,1,1,0,1756,0,0,652,352,260,XYZ\n"
+  },
+  "unchanged_count_rivals": {
+    "order1": {
+      "job_ref": {
+        "job_id": "CARGO-20DC-3.000-002efec787d93a2e76d909ea239ebbc025a3d2b11b27c79db7419e96c901bdc8",
+        "job_revision": 2,
+        "job_hash": "f1c3d51048d3ff104fe6eb13dae3c8aafdd834c5904f79bf09e3f7c8e90bbe51"
+      },
+      "run": {
+        "kind": "RunRecord",
+        "schema_version": "0.2.0",
+        "run_id": "PACK-f017fd2d6e614760863178e99b15cbe2",
+        "job_ref": {
+          "job_id": "CARGO-20DC-3.000-002efec787d93a2e76d909ea239ebbc025a3d2b11b27c79db7419e96c901bdc8",
+          "job_revision": 2,
+          "job_hash": "f1c3d51048d3ff104fe6eb13dae3c8aafdd834c5904f79bf09e3f7c8e90bbe51"
+        },
+        "run_state": "COMPLETED",
+        "evidence_kind": "RUNTIME_EXECUTION",
+        "solver": {
+          "name": "packingsolver-box",
+          "version": "0.1.1373",
+          "artifact_sha256": "986f4676ec5274039c6e18ffeff6311ebf2c5e426f6d46b82dcf7c45c686c9f3",
+          "source_commit": "a0669529ef8f07bd46c69084b484a36e9a7642e0"
+        },
+        "options": {
+          "time_budget_s": 15,
+          "seed": null
+        },
+        "started_at": "2026-12-10T23:29:22.279Z",
+        "ended_at": "2026-12-10T23:29:22.281Z"
+      },
+      "plan_hash": "e35083aea5e9808461ffa415620b62f9f03182062a0b0e6d3145ec71abc1e9a5",
+      "validation": "VALIDATED_DECLARED_CHECKS",
+      "placed": [
+        {
+          "uid": "CT-001-001",
+          "body_origin_mm": [
+            0,
+            576,
+            0
+          ],
+          "body_size_mm": [
+            100,
+            100,
+            100
+          ],
+          "orientation": "XYZ"
+        },
+        {
+          "uid": "CT-003-001",
+          "body_origin_mm": [
+            0,
+            0,
+            0
+          ],
+          "body_size_mm": [
+            120,
+            110,
+            100
+          ],
+          "orientation": "XYZ"
+        },
+        {
+          "uid": "CT-003-002",
+          "body_origin_mm": [
+            122,
+            0,
+            0
+          ],
+          "body_size_mm": [
+            120,
+            110,
+            100
+          ],
+          "orientation": "XYZ"
+        }
+      ],
+      "unplaced": [
+        {
+          "uid": "CT-002-001",
+          "reason_code": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "id": "I01",
+          "status": "PASS",
+          "required": true,
+          "method": "finite-reference-fixture-check",
+          "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+        },
+        {
+          "id": "I02",
+          "status": "PASS",
+          "required": true,
+          "method": "finite-reference-fixture-check",
+          "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+        },
+        {
+          "id": "I03",
+          "status": "PASS",
+          "required": true,
+          "method": "finite-reference-fixture-check",
+          "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+        },
+        {
+          "id": "R01",
+          "status": "PASS",
+          "required": true,
+          "method": "finite-reference-fixture-check",
+          "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+        },
+        {
+          "id": "G01",
+          "status": "PASS",
+          "required": true,
+          "method": "finite-reference-fixture-check",
+          "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+        },
+        {
+          "id": "G02",
+          "status": "PASS",
+          "required": true,
+          "method": "finite-reference-fixture-check",
+          "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+        },
+        {
+          "id": "G03",
+          "status": "PASS",
+          "required": true,
+          "method": "finite-reference-fixture-check",
+          "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+        },
+        {
+          "id": "W01",
+          "status": "PASS",
+          "required": true,
+          "method": "finite-reference-fixture-check",
+          "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+        },
+        {
+          "id": "GOAL01",
+          "status": "PASS",
+          "required": true,
+          "method": "finite-reference-fixture-check",
+          "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+        },
+        {
+          "id": "S01",
+          "status": "PASS",
+          "required": true,
+          "method": "finite-reference-fixture-check",
+          "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+        },
+        {
+          "id": "S02",
+          "status": "PASS",
+          "required": true,
+          "method": "FULL_UNIQUE_DESCENDANTS_PER_SUPPORT",
+          "evidence": "See s02_per_uid in this probe artifact, from frozen Job and normalized BODY contact graph."
+        }
+      ],
+      "mass_kg": "3.000",
+      "solver_options": {
+        "objective": "Knapsack",
+        "bin_size_mm": [
+          5869,
+          2332,
+          2350
+        ],
+        "bin_copies": 1,
+        "bin_payload_kg": "3.000",
+        "items": [
+          {
+            "cargo_type_id": "CT-001",
+            "lot": "DATAMOCK-QA",
+            "uids": [
+              "CT-001-001"
+            ],
+            "size_mm": [
+              102,
+              102,
+              100
+            ],
+            "weight_kg": "1.000",
+            "maximum_weight_above_kg": "0.000",
+            "rotation": "XYZ",
+            "copies": 1,
+            "copies_min": 1,
+            "profit": 64250517001
+          },
+          {
+            "cargo_type_id": "CT-002",
+            "lot": "DATAMOCK-QA",
+            "uids": [
+              "CT-002-001"
+            ],
+            "size_mm": [
+              652,
+              352,
+              260
+            ],
+            "weight_kg": "2.000",
+            "maximum_weight_above_kg": "0.000",
+            "rotation": "XYZ",
+            "copies": 1,
+            "copies_min": 0,
+            "profit": 64308667001
+          },
+          {
+            "cargo_type_id": "CT-003",
+            "lot": "DATAMOCK-QA",
+            "uids": [
+              "CT-003-001",
+              "CT-003-002"
+            ],
+            "size_mm": [
+              122,
+              112,
+              100
+            ],
+            "weight_kg": "1.000",
+            "maximum_weight_above_kg": "0.000",
+            "rotation": "XYZ",
+            "copies": 2,
+            "copies_min": 0,
+            "profit": 64250837001
+          }
+        ],
+        "static_stability": true,
+        "time_limit_s": 15,
+        "solution_pool_size": 8,
+        "priority": {
+          "policy_id": "optional-count-then-nominal-volume-v1",
+          "count_multiplier": 64249517001,
+          "max_offered_score": 257060858004
+        },
+        "canonical_job_sha256": "723bfba606a68e6c35cd904fb5bc11c0a2b79dc6122df7ddefa13e9b2773c2e5"
+      },
+      "native_certificate": "TYPE,ID,COPIES,BIN,X,Y,Z,LX,LY,LZ,ROTATION\nBIN,0,1,0,0,0,0,5869,2332,2350,\nITEM,2,1,0,0,0,0,122,112,100,XYZ\nITEM,2,1,0,122,0,0,122,112,100,XYZ\nITEM,0,1,0,0,576,0,102,102,100,XYZ\n"
+    },
+    "order2": {
+      "job_ref": {
+        "job_id": "CARGO-20DC-3.000-35a44742c3f5874482992d1feeb9d60f419fd9115c680335e9bfe96db692c60e",
+        "job_revision": 2,
+        "job_hash": "af28eeb3fc5bb93608d0a9bf1a4b3f2ffcff76349bba2e237bfb5a366690b618"
+      },
+      "run": {
+        "kind": "RunRecord",
+        "schema_version": "0.2.0",
+        "run_id": "PACK-0cc3f105fc8c4f17840295aabb4e364c",
+        "job_ref": {
+          "job_id": "CARGO-20DC-3.000-35a44742c3f5874482992d1feeb9d60f419fd9115c680335e9bfe96db692c60e",
+          "job_revision": 2,
+          "job_hash": "af28eeb3fc5bb93608d0a9bf1a4b3f2ffcff76349bba2e237bfb5a366690b618"
+        },
+        "run_state": "COMPLETED",
+        "evidence_kind": "RUNTIME_EXECUTION",
+        "solver": {
+          "name": "packingsolver-box",
+          "version": "0.1.1373",
+          "artifact_sha256": "986f4676ec5274039c6e18ffeff6311ebf2c5e426f6d46b82dcf7c45c686c9f3",
+          "source_commit": "a0669529ef8f07bd46c69084b484a36e9a7642e0"
+        },
+        "options": {
+          "time_budget_s": 15,
+          "seed": null
+        },
+        "started_at": "2026-12-10T23:29:22.431Z",
+        "ended_at": "2026-12-10T23:29:22.440Z"
+      },
+      "plan_hash": "3e4f527d7bb0e3a64e7a571eaf36ff49c68bc1c21183ba3b0d61638c4928d94b",
+      "validation": "VALIDATED_DECLARED_CHECKS",
+      "placed": [
+        {
+          "uid": "CT-001-001",
+          "body_origin_mm": [
+            0,
+            576,
+            0
+          ],
+          "body_size_mm": [
+            100,
+            100,
+            100
+          ],
+          "orientation": "XYZ"
+        },
+        {
+          "uid": "CT-002-001",
+          "body_origin_mm": [
+            0,
+            0,
+            0
+          ],
+          "body_size_mm": [
+            120,
+            110,
+            100
+          ],
+          "orientation": "XYZ"
+        },
+        {
+          "uid": "CT-002-002",
+          "body_origin_mm": [
+            122,
+            0,
+            0
+          ],
+          "body_size_mm": [
+            120,
+            110,
+            100
+          ],
+          "orientation": "XYZ"
+        }
+      ],
+      "unplaced": [
+        {
+          "uid": "CT-003-001",
+          "reason_code": "UNKNOWN"
+        }
+      ],
+      "checks": [
+        {
+          "id": "I01",
+          "status": "PASS",
+          "required": true,
+          "method": "finite-reference-fixture-check",
+          "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+        },
+        {
+          "id": "I02",
+          "status": "PASS",
+          "required": true,
+          "method": "finite-reference-fixture-check",
+          "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+        },
+        {
+          "id": "I03",
+          "status": "PASS",
+          "required": true,
+          "method": "finite-reference-fixture-check",
+          "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+        },
+        {
+          "id": "R01",
+          "status": "PASS",
+          "required": true,
+          "method": "finite-reference-fixture-check",
+          "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+        },
+        {
+          "id": "G01",
+          "status": "PASS",
+          "required": true,
+          "method": "finite-reference-fixture-check",
+          "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+        },
+        {
+          "id": "G02",
+          "status": "PASS",
+          "required": true,
+          "method": "finite-reference-fixture-check",
+          "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+        },
+        {
+          "id": "G03",
+          "status": "PASS",
+          "required": true,
+          "method": "finite-reference-fixture-check",
+          "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+        },
+        {
+          "id": "W01",
+          "status": "PASS",
+          "required": true,
+          "method": "finite-reference-fixture-check",
+          "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+        },
+        {
+          "id": "GOAL01",
+          "status": "PASS",
+          "required": true,
+          "method": "finite-reference-fixture-check",
+          "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+        },
+        {
+          "id": "S01",
+          "status": "PASS",
+          "required": true,
+          "method": "finite-reference-fixture-check",
+          "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+        },
+        {
+          "id": "S02",
+          "status": "PASS",
+          "required": true,
+          "method": "FULL_UNIQUE_DESCENDANTS_PER_SUPPORT",
+          "evidence": "See s02_per_uid in this probe artifact, from frozen Job and normalized BODY contact graph."
+        }
+      ],
+      "mass_kg": "3.000",
+      "solver_options": {
+        "objective": "Knapsack",
+        "bin_size_mm": [
+          5869,
+          2332,
+          2350
+        ],
+        "bin_copies": 1,
+        "bin_payload_kg": "3.000",
+        "items": [
+          {
+            "cargo_type_id": "CT-001",
+            "lot": "DATAMOCK-QA",
+            "uids": [
+              "CT-001-001"
+            ],
+            "size_mm": [
+              102,
+              102,
+              100
+            ],
+            "weight_kg": "1.000",
+            "maximum_weight_above_kg": "0.000",
+            "rotation": "XYZ",
+            "copies": 1,
+            "copies_min": 1,
+            "profit": 64250517001
+          },
+          {
+            "cargo_type_id": "CT-002",
+            "lot": "DATAMOCK-QA",
+            "uids": [
+              "CT-002-001",
+              "CT-002-002"
+            ],
+            "size_mm": [
+              122,
+              112,
+              100
+            ],
+            "weight_kg": "1.000",
+            "maximum_weight_above_kg": "0.000",
+            "rotation": "XYZ",
+            "copies": 2,
+            "copies_min": 0,
+            "profit": 64250837001
+          },
+          {
+            "cargo_type_id": "CT-003",
+            "lot": "DATAMOCK-QA",
+            "uids": [
+              "CT-003-001"
+            ],
+            "size_mm": [
+              652,
+              352,
+              260
+            ],
+            "weight_kg": "2.000",
+            "maximum_weight_above_kg": "0.000",
+            "rotation": "XYZ",
+            "copies": 1,
+            "copies_min": 0,
+            "profit": 64308667001
+          }
+        ],
+        "static_stability": true,
+        "time_limit_s": 15,
+        "solution_pool_size": 8,
+        "priority": {
+          "policy_id": "optional-count-then-nominal-volume-v1",
+          "count_multiplier": 64249517001,
+          "max_offered_score": 257060858004
+        },
+        "canonical_job_sha256": "f15e0145c869c9ad470d1f0df8e6efb608c987a65cee5f5f9c505c1d18530860"
+      },
+      "native_certificate": "TYPE,ID,COPIES,BIN,X,Y,Z,LX,LY,LZ,ROTATION\nBIN,0,1,0,0,0,0,5869,2332,2350,\nITEM,1,1,0,0,0,0,122,112,100,XYZ\nITEM,1,1,0,122,0,0,122,112,100,XYZ\nITEM,0,1,0,0,576,0,102,102,100,XYZ\n"
+    }
+  },
+  "all_offered_alternate": {
+    "job_ref": {
+      "job_id": "CARGO-20DC-2.000-8df83a24b5f7ef70db1a3e92a8d0e4d04b977ac110540e370af63f87dc16103c",
+      "job_revision": 2,
+      "job_hash": "9f0a7d847030c2cf4b7d55b4a506e6f6fd602e9a3f679e4fd2f656ca45bc4af7"
+    },
+    "run": {
+      "kind": "RunRecord",
+      "schema_version": "0.2.0",
+      "run_id": "PACK-fa9cf4129dd0432d907f09fb607f2db7",
+      "job_ref": {
+        "job_id": "CARGO-20DC-2.000-8df83a24b5f7ef70db1a3e92a8d0e4d04b977ac110540e370af63f87dc16103c",
+        "job_revision": 2,
+        "job_hash": "9f0a7d847030c2cf4b7d55b4a506e6f6fd602e9a3f679e4fd2f656ca45bc4af7"
+      },
+      "run_state": "COMPLETED",
+      "evidence_kind": "RUNTIME_EXECUTION",
+      "solver": {
+        "name": "packingsolver-box",
+        "version": "0.1.1373",
+        "artifact_sha256": "986f4676ec5274039c6e18ffeff6311ebf2c5e426f6d46b82dcf7c45c686c9f3",
+        "source_commit": "a0669529ef8f07bd46c69084b484a36e9a7642e0"
+      },
+      "options": {
+        "time_budget_s": 15,
+        "seed": null
+      },
+      "started_at": "2026-12-10T23:29:22.555Z",
+      "ended_at": "2026-12-10T23:29:22.600Z"
+    },
+    "plan_hash": "b779ba924b0e15f6a5807f943a8c9d068ab52ad47c6d71532c69d6152cfe7dce",
+    "validation": "VALIDATED_DECLARED_CHECKS",
+    "placed": [
+      {
+        "uid": "CT-001-001",
+        "body_origin_mm": [
+          0,
+          0,
+          0
+        ],
+        "body_size_mm": [
+          100,
+          100,
+          100
+        ],
+        "orientation": "XYZ"
+      },
+      {
+        "uid": "CT-001-002",
+        "body_origin_mm": [
+          102,
+          0,
+          0
+        ],
+        "body_size_mm": [
+          100,
+          100,
+          100
+        ],
+        "orientation": "XYZ"
+      }
+    ],
+    "unplaced": [],
+    "checks": [
+      {
+        "id": "I01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "I02",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "I03",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "R01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "G01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "G02",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "G03",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "W01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "GOAL01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "S01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "S02",
+        "status": "PASS",
+        "required": true,
+        "method": "FULL_UNIQUE_DESCENDANTS_PER_SUPPORT",
+        "evidence": "See s02_per_uid in this probe artifact, from frozen Job and normalized BODY contact graph."
+      }
+    ],
+    "mass_kg": "2.000",
+    "solver_options": {
+      "objective": "OpenDimensionZ",
+      "bin_size_mm": [
+        5869,
+        2332,
+        2350
+      ],
+      "bin_copies": 1,
+      "bin_payload_kg": "2.000",
+      "items": [
+        {
+          "cargo_type_id": "CT-001",
+          "lot": "TEST",
+          "uids": [
+            "CT-001-001",
+            "CT-001-002"
+          ],
+          "size_mm": [
+            102,
+            102,
+            100
+          ],
+          "weight_kg": "1.000",
+          "maximum_weight_above_kg": "0.000",
+          "rotation": "XYZ",
+          "copies": 2,
+          "copies_min": null
+        }
+      ],
+      "static_stability": true,
+      "time_limit_s": 14,
+      "solution_pool_size": 8,
+      "canonical_job_sha256": "5b30e31f0bc5f8dc37b5ab8e74ef0d66c4cb07dcff6db7cc2d6738c814669cb8"
+    },
+    "native_certificate": "TYPE,ID,COPIES,BIN,X,Y,Z,LX,LY,LZ,ROTATION\nBIN,0,1,0,0,0,0,5869,2332,2350,\nITEM,0,1,0,0,0,0,102,102,100,XYZ\nITEM,0,1,0,102,0,0,102,102,100,XYZ\n",
+    "attempts": [
+      {
+        "options": {
+          "objective": "Knapsack",
+          "bin_size_mm": [
+            5869,
+            2332,
+            2350
+          ],
+          "bin_copies": 1,
+          "bin_payload_kg": "2.000",
+          "items": [
+            {
+              "cargo_type_id": "CT-001",
+              "lot": "TEST",
+              "uids": [
+                "CT-001-001",
+                "CT-001-002"
+              ],
+              "size_mm": [
+                102,
+                102,
+                100
+              ],
+              "weight_kg": "1.000",
+              "maximum_weight_above_kg": "0.000",
+              "rotation": "XYZ",
+              "copies": 2,
+              "copies_min": 0,
+              "profit": 64250517001
+            }
+          ],
+          "static_stability": true,
+          "time_limit_s": 15,
+          "solution_pool_size": 8,
+          "priority": {
+            "policy_id": "optional-count-then-nominal-volume-v1",
+            "count_multiplier": 64249517001,
+            "max_offered_score": 128501034002
+          },
+          "canonical_job_sha256": "5b30e31f0bc5f8dc37b5ab8e74ef0d66c4cb07dcff6db7cc2d6738c814669cb8"
+        },
+        "started_at": "2026-12-10T23:29:22.555Z",
+        "ended_at": "2026-12-10T23:29:22.568Z",
+        "seconds": 0.013302,
+        "native_result": {
+          "BinPackingBound": 0,
+          "IsProvenInfeasible": false,
+          "KnapsackBound": 128501034002.0,
+          "OpenDimensionXBound": 0,
+          "OpenDimensionYBound": 0,
+          "OpenDimensionZBound": 0,
+          "Solution": {
+            "AreaLoad": 0.0,
+            "BinArea": 13686508,
+            "BinCost": 32163293800.0,
+            "BinVolume": 32163293800,
+            "BinWeight": 2.0,
+            "FullWaste": 32162253400,
+            "FullWastePercentage": 0.9999676525667281,
+            "ItemProfit": 64250517001.0,
+            "ItemVolume": 1040400,
+            "ItemWeight": 1.0,
+            "LeftoverValue": 32162253400.0,
+            "NumberOfBins": 1,
+            "NumberOfItems": 1,
+            "NumberOfStacks": 0,
+            "NumberOfUnpackedItems": 1,
+            "StackArea": 0,
+            "StaircaseLeftoverValue": 32162253400,
+            "TotalLeftoverValue": 32162253400,
+            "TotalStaircaseLeftoverValue": 32162253400,
+            "VolumeLoad": 3.234743327189953e-05,
+            "Waste": 0,
+            "WastePercentage": 0.0,
+            "WeightLoad": 0.5,
+            "XMax": 102,
+            "YMax": 102,
+            "ZMax": 100
+          },
+          "Time": 0.013302,
+          "VariableSizedBinPackingBound": 0.0
+        },
+        "observed_candidates": [
+          {
+            "certificate": "TYPE,ID,COPIES,BIN,X,Y,Z,LX,LY,LZ,ROTATION\nBIN,0,1,0,0,0,0,5869,2332,2350,\nITEM,0,1,0,0,0,0,102,102,100,XYZ\n",
+            "native_summary": {
+              "AreaLoad": 0.0,
+              "BinArea": 13686508,
+              "BinCost": 32163293800.0,
+              "BinVolume": 32163293800,
+              "BinWeight": 2.0,
+              "FullWaste": 32162253400,
+              "FullWastePercentage": 0.9999676525667281,
+              "ItemProfit": 64250517001.0,
+              "ItemVolume": 1040400,
+              "ItemWeight": 1.0,
+              "LeftoverValue": 32162253400.0,
+              "NumberOfBins": 1,
+              "NumberOfItems": 1,
+              "NumberOfStacks": 0,
+              "NumberOfUnpackedItems": 1,
+              "StackArea": 0,
+              "StaircaseLeftoverValue": 32162253400,
+              "TotalLeftoverValue": 32162253400,
+              "TotalStaircaseLeftoverValue": 32162253400,
+              "VolumeLoad": 3.234743327189953e-05,
+              "Waste": 0,
+              "WastePercentage": 0.0,
+              "WeightLoad": 0.5,
+              "XMax": 102,
+              "YMax": 102,
+              "ZMax": 100
+            },
+            "placed": 1,
+            "nominal_volume_mm3": 1000000,
+            "validation": "VALIDATED_DECLARED_CHECKS",
+            "checks": [
+              {
+                "id": "I01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "I02",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "I03",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "R01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "G01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "G02",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "G03",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "W01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "GOAL01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "S01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "S02",
+                "status": "PASS",
+                "required": true,
+                "method": "FULL_UNIQUE_DESCENDANTS_PER_SUPPORT",
+                "evidence": "See s02_per_uid in this probe artifact, from frozen Job and normalized BODY contact graph."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "options": {
+          "objective": "OpenDimensionZ",
+          "bin_size_mm": [
+            5869,
+            2332,
+            2350
+          ],
+          "bin_copies": 1,
+          "bin_payload_kg": "2.000",
+          "items": [
+            {
+              "cargo_type_id": "CT-001",
+              "lot": "TEST",
+              "uids": [
+                "CT-001-001",
+                "CT-001-002"
+              ],
+              "size_mm": [
+                102,
+                102,
+                100
+              ],
+              "weight_kg": "1.000",
+              "maximum_weight_above_kg": "0.000",
+              "rotation": "XYZ",
+              "copies": 2,
+              "copies_min": null
+            }
+          ],
+          "static_stability": true,
+          "time_limit_s": 14,
+          "solution_pool_size": 8,
+          "canonical_job_sha256": "5b30e31f0bc5f8dc37b5ab8e74ef0d66c4cb07dcff6db7cc2d6738c814669cb8"
+        },
+        "started_at": "2026-12-10T23:29:22.570Z",
+        "ended_at": "2026-12-10T23:29:22.600Z",
+        "seconds": 0.0288167,
+        "native_result": {
+          "BinPackingBound": 0,
+          "IsProvenInfeasible": false,
+          "KnapsackBound": "+Infinity",
+          "OpenDimensionXBound": 0,
+          "OpenDimensionYBound": 0,
+          "OpenDimensionZBound": 100,
+          "Solution": {
+            "AreaLoad": 0.0,
+            "BinArea": 13686508,
+            "BinCost": 32163293800.0,
+            "BinVolume": 32163293800,
+            "BinWeight": 2.0,
+            "FullWaste": 32161213000,
+            "FullWastePercentage": 0.9999353051334562,
+            "ItemProfit": 2080800.0,
+            "ItemVolume": 2080800,
+            "ItemWeight": 2.0,
+            "LeftoverValue": 32161213000.0,
+            "NumberOfBins": 1,
+            "NumberOfItems": 2,
+            "NumberOfStacks": 0,
+            "NumberOfUnpackedItems": 0,
+            "StackArea": 0,
+            "StaircaseLeftoverValue": 32161213000,
+            "TotalLeftoverValue": 32161213000,
+            "TotalStaircaseLeftoverValue": 32161213000,
+            "VolumeLoad": 6.469486654379907e-05,
+            "Waste": 0,
+            "WastePercentage": 0.0,
+            "WeightLoad": 1.0,
+            "XMax": 204,
+            "YMax": 102,
+            "ZMax": 100
+          },
+          "Time": 0.0288167,
+          "VariableSizedBinPackingBound": 0.0
+        },
+        "observed_candidates": [
+          {
+            "certificate": "TYPE,ID,COPIES,BIN,X,Y,Z,LX,LY,LZ,ROTATION\nBIN,0,1,0,0,0,0,5869,2332,2350,\nITEM,0,1,0,0,0,0,102,102,100,XYZ\nITEM,0,1,0,102,0,0,102,102,100,XYZ\n",
+            "native_summary": {
+              "AreaLoad": 0.0,
+              "BinArea": 13686508,
+              "BinCost": 32163293800.0,
+              "BinVolume": 32163293800,
+              "BinWeight": 2.0,
+              "FullWaste": 32161213000,
+              "FullWastePercentage": 0.9999353051334562,
+              "ItemProfit": 2080800.0,
+              "ItemVolume": 2080800,
+              "ItemWeight": 2.0,
+              "LeftoverValue": 32161213000.0,
+              "NumberOfBins": 1,
+              "NumberOfItems": 2,
+              "NumberOfStacks": 0,
+              "NumberOfUnpackedItems": 0,
+              "StackArea": 0,
+              "StaircaseLeftoverValue": 32161213000,
+              "TotalLeftoverValue": 32161213000,
+              "TotalStaircaseLeftoverValue": 32161213000,
+              "VolumeLoad": 6.469486654379907e-05,
+              "Waste": 0,
+              "WastePercentage": 0.0,
+              "WeightLoad": 1.0,
+              "XMax": 204,
+              "YMax": 102,
+              "ZMax": 100
+            },
+            "placed": 2,
+            "nominal_volume_mm3": 2000000,
+            "validation": "VALIDATED_DECLARED_CHECKS",
+            "checks": [
+              {
+                "id": "I01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "I02",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "I03",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "R01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "G01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "G02",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "G03",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "W01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "GOAL01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "S01",
+                "status": "PASS",
+                "required": true,
+                "method": "finite-reference-fixture-check",
+                "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+              },
+              {
+                "id": "S02",
+                "status": "PASS",
+                "required": true,
+                "method": "FULL_UNIQUE_DESCENDANTS_PER_SUPPORT",
+                "evidence": "See s02_per_uid in this probe artifact, from frozen Job and normalized BODY contact graph."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "nominal_volume_tie": {
+    "job_ref": {
+      "job_id": "CARGO-20DC-1.000-61d7ddf137fd6690f0ac14bb1c1f95c1a9ab1153b43933348198e12d0a1fab4f",
+      "job_revision": 2,
+      "job_hash": "9cc0fdfa7207421359c0080f88f94265b6e1311c7e8d2261bdbd943ca0ef583c"
+    },
+    "run": {
+      "kind": "RunRecord",
+      "schema_version": "0.2.0",
+      "run_id": "PACK-999dc7519e534901a4f4eee98bab3c3f",
+      "job_ref": {
+        "job_id": "CARGO-20DC-1.000-61d7ddf137fd6690f0ac14bb1c1f95c1a9ab1153b43933348198e12d0a1fab4f",
+        "job_revision": 2,
+        "job_hash": "9cc0fdfa7207421359c0080f88f94265b6e1311c7e8d2261bdbd943ca0ef583c"
+      },
+      "run_state": "COMPLETED",
+      "evidence_kind": "RUNTIME_EXECUTION",
+      "solver": {
+        "name": "packingsolver-box",
+        "version": "0.1.1373",
+        "artifact_sha256": "986f4676ec5274039c6e18ffeff6311ebf2c5e426f6d46b82dcf7c45c686c9f3",
+        "source_commit": "a0669529ef8f07bd46c69084b484a36e9a7642e0"
+      },
+      "options": {
+        "time_budget_s": 15,
+        "seed": null
+      },
+      "started_at": "2026-12-10T23:29:22.711Z",
+      "ended_at": "2026-12-10T23:29:22.713Z"
+    },
+    "plan_hash": "ab629e69a601074223d6e0198102d637e27b11243d85faed4cd5b173b561d083",
+    "validation": "VALIDATED_DECLARED_CHECKS",
+    "placed": [
+      {
+        "uid": "CT-002-001",
+        "body_origin_mm": [
+          0,
+          0,
+          0
+        ],
+        "body_size_mm": [
+          650,
+          350,
+          260
+        ],
+        "orientation": "XYZ"
+      }
+    ],
+    "unplaced": [
+      {
+        "uid": "CT-001-001",
+        "reason_code": "UNKNOWN"
+      }
+    ],
+    "checks": [
+      {
+        "id": "I01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "I02",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "I03",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "R01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "G01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "G02",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "G03",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "W01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "GOAL01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "S01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "S02",
+        "status": "PASS",
+        "required": true,
+        "method": "FULL_UNIQUE_DESCENDANTS_PER_SUPPORT",
+        "evidence": "See s02_per_uid in this probe artifact, from frozen Job and normalized BODY contact graph."
+      }
+    ],
+    "mass_kg": "1.000",
+    "solver_options": {
+      "objective": "Knapsack",
+      "bin_size_mm": [
+        5869,
+        2332,
+        2350
+      ],
+      "bin_copies": 1,
+      "bin_payload_kg": "1.000",
+      "items": [
+        {
+          "cargo_type_id": "CT-001",
+          "lot": "DATAMOCK-QA",
+          "uids": [
+            "CT-001-001"
+          ],
+          "size_mm": [
+            122,
+            112,
+            100
+          ],
+          "weight_kg": "1.000",
+          "maximum_weight_above_kg": "0.000",
+          "rotation": "XYZ",
+          "copies": 1,
+          "copies_min": 0,
+          "profit": 64250837001
+        },
+        {
+          "cargo_type_id": "CT-002",
+          "lot": "DATAMOCK-QA",
+          "uids": [
+            "CT-002-001"
+          ],
+          "size_mm": [
+            652,
+            352,
+            260
+          ],
+          "weight_kg": "1.000",
+          "maximum_weight_above_kg": "0.000",
+          "rotation": "XYZ",
+          "copies": 1,
+          "copies_min": 0,
+          "profit": 64308667001
+        }
+      ],
+      "static_stability": true,
+      "time_limit_s": 15,
+      "solution_pool_size": 8,
+      "priority": {
+        "policy_id": "optional-count-then-nominal-volume-v1",
+        "count_multiplier": 64249517001,
+        "max_offered_score": 128559504002
+      },
+      "canonical_job_sha256": "358513118c70d73177d96d9b9542e3503928a0f521fb3fb9bafe41ea42ea7470"
+    },
+    "native_certificate": "TYPE,ID,COPIES,BIN,X,Y,Z,LX,LY,LZ,ROTATION\nBIN,0,1,0,0,0,0,5869,2332,2350,\nITEM,1,1,0,0,0,0,652,352,260,XYZ\n"
+  },
+  "legacy_all_fit": {
+    "job_ref": {
+      "job_id": "SYN-V431-STACKED-POSITIVE",
+      "job_revision": 1,
+      "job_hash": "79fd17878c091afa0af59f551d70d6ed88b21badadc7e012586ff699a8de1b4c"
+    },
+    "run": {
+      "kind": "RunRecord",
+      "schema_version": "0.2.0",
+      "run_id": "PACK-1c9abbe1c0d54e82b7804536773aafd5",
+      "job_ref": {
+        "job_id": "SYN-V431-STACKED-POSITIVE",
+        "job_revision": 1,
+        "job_hash": "79fd17878c091afa0af59f551d70d6ed88b21badadc7e012586ff699a8de1b4c"
+      },
+      "run_state": "COMPLETED",
+      "evidence_kind": "RUNTIME_EXECUTION",
+      "solver": {
+        "name": "packingsolver-box",
+        "version": "0.1.1373",
+        "artifact_sha256": "986f4676ec5274039c6e18ffeff6311ebf2c5e426f6d46b82dcf7c45c686c9f3",
+        "source_commit": "a0669529ef8f07bd46c69084b484a36e9a7642e0"
+      },
+      "options": {
+        "time_budget_s": 15,
+        "seed": null
+      },
+      "started_at": "2026-12-10T23:29:22.824Z",
+      "ended_at": "2026-12-10T23:29:22.855Z"
+    },
+    "plan_hash": "098ace2a592b12c0a148856376adff75fe800ee8e5dd1afc63068e6bdace2a07",
+    "validation": "VALIDATED_DECLARED_CHECKS",
+    "placed": [
+      {
+        "uid": "STACK-A-001",
+        "body_origin_mm": [
+          5,
+          5,
+          0
+        ],
+        "body_size_mm": [
+          580,
+          430,
+          300
+        ],
+        "orientation": "XYZ"
+      },
+      {
+        "uid": "STACK-A-002",
+        "body_origin_mm": [
+          5,
+          5,
+          300
+        ],
+        "body_size_mm": [
+          580,
+          430,
+          300
+        ],
+        "orientation": "XYZ"
+      },
+      {
+        "uid": "STACK-A-003",
+        "body_origin_mm": [
+          5,
+          447,
+          0
+        ],
+        "body_size_mm": [
+          580,
+          430,
+          300
+        ],
+        "orientation": "XYZ"
+      },
+      {
+        "uid": "STACK-B-001",
+        "body_origin_mm": [
+          5,
+          447,
+          300
+        ],
+        "body_size_mm": [
+          580,
+          430,
+          300
+        ],
+        "orientation": "XYZ"
+      },
+      {
+        "uid": "STACK-B-002",
+        "body_origin_mm": [
+          597,
+          5,
+          0
+        ],
+        "body_size_mm": [
+          580,
+          430,
+          300
+        ],
+        "orientation": "XYZ"
+      }
+    ],
+    "unplaced": [],
+    "checks": [
+      {
+        "id": "I01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "I02",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "I03",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "R01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "G01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "G02",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "G03",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "W01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "GOAL01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "S01",
+        "status": "PASS",
+        "required": true,
+        "method": "finite-reference-fixture-check",
+        "evidence": "Recomputed from the Job and body placements; no solver or field evidence."
+      },
+      {
+        "id": "S02",
+        "status": "PASS",
+        "required": true,
+        "method": "FULL_UNIQUE_DESCENDANTS_PER_SUPPORT",
+        "evidence": "See s02_per_uid in this probe artifact, from frozen Job and normalized BODY contact graph."
+      }
+    ],
+    "mass_kg": "54.000",
+    "solver_options": {
+      "job_file_sha256": "b63f9bc0a90e30c8c27b4b5364ce8beff509ccad6d6b31a30dc70a5b4f96d338",
+      "objective": "Knapsack",
+      "bin_size_mm": [
+        1202,
+        902,
+        1000
+      ],
+      "bin_copies": 1,
+      "bin_payload_kg": "150.000",
+      "items": [
+        {
+          "cargo_type_id": "TYPE-STACK-A",
+          "lot": "LOT-STACK-A",
+          "uids": [
+            "STACK-A-001",
+            "STACK-A-002",
+            "STACK-A-003"
+          ],
+          "size_mm": [
+            592,
+            442,
+            300
+          ],
+          "weight_kg": "10.000",
+          "maximum_weight_above_kg": "40.000",
+          "rotation": "XYZ",
+          "copies": 3,
+          "copies_min": 3
+        },
+        {
+          "cargo_type_id": "TYPE-STACK-B",
+          "lot": "LOT-STACK-B",
+          "uids": [
+            "STACK-B-001",
+            "STACK-B-002"
+          ],
+          "size_mm": [
+            592,
+            442,
+            300
+          ],
+          "weight_kg": "12.000",
+          "maximum_weight_above_kg": "30.000",
+          "rotation": "XYZ",
+          "copies": 2,
+          "copies_min": 2
+        }
+      ],
+      "static_stability": true,
+      "time_limit_s": 15
+    },
+    "native_certificate": "TYPE,ID,COPIES,BIN,X,Y,Z,LX,LY,LZ,ROTATION\nBIN,0,1,0,0,0,0,1202,902,1000,\nITEM,0,1,0,0,0,0,592,442,300,XYZ\nITEM,0,1,0,0,0,300,592,442,300,XYZ\nITEM,0,1,0,0,442,0,592,442,300,XYZ\nITEM,1,1,0,0,442,300,592,442,300,XYZ\nITEM,1,1,0,592,0,0,592,442,300,XYZ\n"
+  },
+  "failures": {
+    "required_outside": "REQUIRED_CARGO_INFEASIBLE",
+    "no_fit": "NO_VALIDATED_PLAN"
+  },
+  "deadline_guard_at_retry_boundary": "PASS (isolated clock)",
+  "largest_45HC_100_units_offer_exact_score": 2513185299010099,
+  "unsupported_retry_overflow_rejected": true
+}

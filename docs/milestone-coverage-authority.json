@@ -86,6 +86,22 @@
         "M06"
       ],
       "audit": null
+    },
+    "M2_REQUIRED_CANDIDATE_REPAIR": {
+      "history": [
+        {
+          "path": "docs/reviews/required-candidate-repair/first-repair-attempt-normalized.json",
+          "sha256": "661c6dc6e24cbb7040c073c42bf3a72e79127c323134f2f0bd42bdff79bba9c5"
+        },
+        {
+          "path": "docs/reviews/required-candidate-repair/convergence-met.json",
+          "sha256": "02fae5606f9bcb099f907f5a3e3a819b08ee67fc6c720998675b2070ec531c58"
+        }
+      ],
+      "affectedCriteria": [
+        "W03"
+      ],
+      "audit": null
     }
   }
 }

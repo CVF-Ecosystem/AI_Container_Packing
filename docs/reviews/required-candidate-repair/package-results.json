@@ -1,0 +1,64 @@
+{
+  "archive_sha256": "1673f833eb1dce07361330670ba0b38e9e4897bbe19cff754e3f6a6ba3cc95e7",
+  "entries": 660,
+  "pristine": {
+    "startup_s": 1.682,
+    "url": "http://127.0.0.1:63901/",
+    "launcher_pid": 2956,
+    "runtime": [
+      ".cvf\\runtime\\m1-native\\venv\\Scripts\\python.exe",
+      "runtime\\python",
+      ".cvf\\runtime\\m1-native\\venv\\Lib\\site-packages\\packingsolver\\__init__.py"
+    ],
+    "stopped_by_ctrl_c": true,
+    "launcher_exit": 255,
+    "port_closed_after_stop": true
+  },
+  "guarded": {
+    "startup_s": 1.664,
+    "url": "http://127.0.0.1:63914/",
+    "launcher_pid": 3060,
+    "stopped_by_ctrl_c": true,
+    "launcher_exit": 255,
+    "port_closed_after_stop": true
+  },
+  "cancel": {
+    "response": {
+      "request_id": "97a369f103ad476da18a1341f8b07e71",
+      "run_id": "PACK-a5c70987246c40729ba09a341bb24dbf",
+      "run_state": "CANCELED",
+      "worker_stopped": true
+    },
+    "solve_wall_s": 0.526
+  },
+  "timeout": {
+    "wall_s": 16.133,
+    "accepted": true,
+    "snapshot_sha256": "cc3796a235e76857826bb6ceaa28710dafdbdba013944353ea2085d5fdc7fcc6",
+    "run_id": "PACK-37962f32c1b94630b1f2a0283e9f5ab5"
+  },
+  "witness": {
+    "solve_wall_s": 1.243,
+    "job_hash": "ffa22486e55ae9496685ea4a96a0856515cba7bf2a3e2b8881714287ed5a5fa6",
+    "plan_hash": "efb46b649f35a66fd1179e3e879a1f73bfcb1503ba1d4741127de8d1f847deda",
+    "snapshot_sha256": "c5e9a59a95a6da8ada88b486c60c88474a8448d7f0b1511dbb024404d6e901db"
+  },
+  "network": {
+    "python_canary_denied": true,
+    "observed_socket_calls": [
+      [
+        11880,
+        "socket.bind",
+        "127.0.0.1",
+        true
+      ],
+      [
+        27048,
+        "socket.getaddrinfo",
+        "203.0.113.1",
+        false
+      ]
+    ]
+  },
+  "scope": "Fresh extraction on current Windows host. Python socket audit, no system-level offline claim."
+}

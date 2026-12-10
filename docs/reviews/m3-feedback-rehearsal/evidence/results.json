@@ -1,0 +1,78 @@
+{
+  "dataset": "DataMock",
+  "field_status": "NOT_RUN",
+  "archive_sha256": "98011e46c562c88beeaf3bce6d5adbee8eb53e3e4d6c1b3f75ccb4c5a11d1fdf",
+  "isolated_installation": ".cvf/runtime/windows-packaging/Pilot ph\u1ea3n h\u1ed3i 4c55423d",
+  "excel_review": {
+    "observation": "DataMock (synthetic): width_mm 300 -> 310",
+    "run_id": "PACK-e1092b710d744bc9a0f6e0b9933aec21",
+    "excel_version": "16.0",
+    "uid": "CT-001-001"
+  },
+  "original_excel_export_sha256": "dd3e6bf29289a745712ce7f85ccd2a861963b2c1b096b9f6033e90599fe58ad3",
+  "feedback_copy_sha256": "d0766928cca39a5cb4f533e214ca35e8079f92c31cd69fcfec437c01079963f4",
+  "before": {
+    "placed": 3,
+    "left_out": [
+      "CT-002-003"
+    ],
+    "required_width_mm": 300,
+    "job_id": "ACTIVE-3edf3c6efaca4a80a24da41b61986405",
+    "job_revision": 2,
+    "job_hash": "d30ca69cb9422f8a9dbf4010ac50e7cba16c1671725d7fd6284b0e50b85fa558",
+    "run_id": "PACK-e1092b710d744bc9a0f6e0b9933aec21",
+    "plan_hash": "f50a796c1c14bb6d216470dbdd035322e01f93278edf3cba1900c3fa17cfec47",
+    "snapshot_sha256": "238c204329272f024b1525184541f1b2b61d8a8d2947ecc91ab089282ef43688",
+    "required_checks_passed": 11,
+    "selected_search_attempt": 1,
+    "attempts": [
+      {
+        "objective": "Knapsack",
+        "seconds": 0.0023421,
+        "budget_seconds": 15,
+        "required_bonus": null
+      }
+    ]
+  },
+  "after": {
+    "placed": 3,
+    "left_out": [
+      "CT-002-003"
+    ],
+    "required_width_mm": 310,
+    "job_id": "ACTIVE-3edf3c6efaca4a80a24da41b61986405",
+    "job_revision": 3,
+    "job_hash": "ffa22486e55ae9496685ea4a96a0856515cba7bf2a3e2b8881714287ed5a5fa6",
+    "run_id": "PACK-08fb762c69b142158e14fba0d08c06ad",
+    "plan_hash": "8af24581da8d4cabd576ae55451f016b6206089c9442e8ecdb515f469de86a29",
+    "snapshot_sha256": "027769bb3c53b326a67e3424266b9c5fb03d7efa408d29cfa4e7c4ccfb2d44d3",
+    "required_checks_passed": 11,
+    "selected_search_attempt": 2,
+    "attempts": [
+      {
+        "objective": "Knapsack",
+        "seconds": 0.0045854,
+        "budget_seconds": 15,
+        "required_bonus": null
+      },
+      {
+        "objective": "Knapsack",
+        "seconds": 0.0043012,
+        "budget_seconds": 14,
+        "required_bonus": 257206208005
+      }
+    ]
+  },
+  "exact_reopen_after_restart": [
+    "before.json",
+    "after.json"
+  ],
+  "tested_viewports": [
+    "desktop",
+    "phone_simulated"
+  ],
+  "csv_xlsx_alignment": "PASS",
+  "original_release_snapshot_reopened_identical": "a8859f60ef1912d97022e607a9c77fff81ab2f20f8734d72130c908eeac09f1d",
+  "listeners_closed": true,
+  "non_loopback_browser_requests": []
+}
