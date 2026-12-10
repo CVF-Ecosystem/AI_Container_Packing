@@ -1,0 +1,54 @@
+{
+  "dataset": "DataMock",
+  "field_status": "NOT_RUN",
+  "archive_sha256": "1673f833eb1dce07361330670ba0b38e9e4897bbe19cff754e3f6a6ba3cc95e7",
+  "isolated_installation": ".cvf/runtime/windows-packaging/Pilot ph\u1ea3n h\u1ed3i e6b7b1d4",
+  "excel_review": {
+    "observation": "DataMock (synthetic): width_mm 300 -> 310",
+    "run_id": "PACK-aef63f5ee0b844c391a3af0b696a49a8",
+    "excel_version": "16.0",
+    "uid": "CT-001-001"
+  },
+  "original_excel_export_sha256": "9195a502829fcf7dd7f9f09d893efdd9fcf0732a9c020d1d6c137527bb56816f",
+  "feedback_copy_sha256": "9b7f7005d8bb5383df2bf08181027a4259381496730c1e6b227c9c4544b01603",
+  "before": {
+    "placed": 3,
+    "left_out": [
+      "CT-002-003"
+    ],
+    "required_width_mm": 300,
+    "job_id": "ACTIVE-77f713a51c30475fb2be4bafeecd53bb",
+    "job_revision": 2,
+    "job_hash": "d30ca69cb9422f8a9dbf4010ac50e7cba16c1671725d7fd6284b0e50b85fa558",
+    "run_id": "PACK-aef63f5ee0b844c391a3af0b696a49a8",
+    "plan_hash": "62b7a6eb5305093ea3c88f0d33c421da93f688750da9f7ec0c2e8c3d3c004b0a",
+    "snapshot_sha256": "d37314acd26b202c827461d29f0109142ca2eaa9a2d6ff5adfdfbedd7f2bddf8",
+    "required_checks_passed": 11
+  },
+  "after": {
+    "placed": 3,
+    "left_out": [
+      "CT-002-003"
+    ],
+    "required_width_mm": 310,
+    "job_id": "ACTIVE-77f713a51c30475fb2be4bafeecd53bb",
+    "job_revision": 3,
+    "job_hash": "ffa22486e55ae9496685ea4a96a0856515cba7bf2a3e2b8881714287ed5a5fa6",
+    "run_id": "PACK-31a22212c7f94499adfdaeb9722746f9",
+    "plan_hash": "97cb2688d7a1214dc82158726e92015b2e3c2c9f2beaa116a2e722441a689c85",
+    "snapshot_sha256": "e778759a53bfdeed59a7486417f9dabbe0d076ed79db33af56a399a9ba20264f",
+    "required_checks_passed": 11
+  },
+  "exact_reopen_after_restart": [
+    "before.json",
+    "after.json"
+  ],
+  "tested_viewports": [
+    "desktop",
+    "phone_simulated"
+  ],
+  "csv_xlsx_alignment": "PASS",
+  "original_release_snapshot_reopened_identical": "a8859f60ef1912d97022e607a9c77fff81ab2f20f8734d72130c908eeac09f1d",
+  "listeners_closed": true,
+  "non_loopback_browser_requests": []
+}

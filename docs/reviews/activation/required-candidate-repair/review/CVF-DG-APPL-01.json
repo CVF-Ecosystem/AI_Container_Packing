@@ -1,0 +1,40 @@
+{
+  "action": {
+    "packet": "docs/work_orders/required-candidate-repair.md",
+    "sha256": "dbd412e712dae4fa3ac7964a2463a44ae947403f02196eefee847ad116a00038",
+    "criteria": [
+      "W01",
+      "W02",
+      "W03",
+      "W04"
+    ]
+  },
+  "controlId": "CVF-DG-APPL-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Sol, independent Local REVIEWER",
+  "authority": "Operator-authorized local MVP completion, as recorded in the active handoff, and the pinned Core profile 1.4.0 review contract",
+  "decision": "ACCEPTED",
+  "rationale": "READY status, finite local IMPLEMENT and closeability join passed. The four criteria require preserved adverse evidence, verified same-Job native candidate, unchanged ranking/geometry/timeout/cancellation, actual Excel rehearsal and rebuilt archive without external effects.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/activation/required-candidate-repair/invocation-before.txt",
+      "sha256": "1d0c0812c98df7ec6e2ea43233dd03089296d2570cd245de0c0c5a17e4ba3a55"
+    },
+    "stdout": {
+      "path": "docs/reviews/activation/required-candidate-repair/before-stdout.json",
+      "sha256": "ce95eee8f0ab3cc60f77d0022291dbcd424dad83f8333d49953eb9df9a688b98"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/activation/required-candidate-repair/before/pre-dispatch.json",
+      "sha256": "54432d6cc5fe29e9f4a91d84035c92006a6d9bbf57e8b6caf22bd8aaae4a3de1"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/activation/required-candidate-repair/previous-measurement-atomic-cargo-receipt.json",
+      "sha256": "8df5a3ee3489999aa46a120f728aad6918b4f06aa54e4d262b1eb000415d1155"
+    },
+    "criteria": {
+      "path": "docs/specs/required-candidate-repair-criteria.md",
+      "sha256": "3d55d2ac7324dc1a00e53e5b8774615890cadcbe04350d35b16a50e98a7200fa"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+# Required partial candidate repair
+
+The frozen installed package `9e572536a037eb8cd2c8b667a8bb61d27aeb6d762d7ed3c8159507452bf40a85` failed a synthetic M3 feedback rehearsal after one declared width changed from 300 to 310 mm. The original record `docs/reviews/required-candidate-repair/original-failure.json` preserves exact rejected Job and native result: Knapsack returned an empty certificate despite copies_min=1, GOAL01 FAIL and NO_VALIDATED_PLAN. It is evidence of a finite failure, not proof of infeasibility. Previous two-unit evidence did not cover this case. Native feasibility and search behavior must be assessed on the unchanged Job and independently validated outputs; do not infer optimum or physical loading safety.
+
+## Required partial candidate repair criteria
+
+| ID | Required result |
+| --- | --- |
+| W01 | Preserve the exact failed Job, result, native options, candidate/checks, timing, prior 300 mm Plan and causal comparison. Reproduce the failure when possible on the pinned package; if nondeterministic, report actual observations and limits rather than claiming universal cause. |
+| W02 | On the unchanged 310 mm Job, execute real native search and find a nonempty candidate including required CT-001-001 and two optional units within payload 34 kg, with all eleven required independent checks PASS. Preserve actual attempts, objective/options, native certificate, single Job identity and finite shared budget; no output without validated required coverage. |
+| W03 | Keep count-first then nominal-volume goal for optional items and retain unchanged UID mapping, geometry, payload, supported XYZ, support, stability and source. Verify competing required/optional cases, no required fit, no fit, timeout/cancel and legacy all-fit/partial; never declare global optimality or proven infeasibility absent proof. Failure or budget exhaustion remains honest and does not expose a stale or invalid Plan. |
+| W04 | Rerun the original synthetic review feedback workflow with the same 300→310 mm change, Excel feedback from the actual first export, new revision/hash, native validated second Plan, both archived snapshots reopened after restart, JSON/CSV/XLSX alignment and desktop/phone same-workflow evidence. Rebuild exact local Windows x64 archive, independently check clean extraction, hashes, local runtime and bounded loopback execution. Preserve previous archive and evidence; no real field or second-host claim. |
+
+The current native 15 s shared search budget and 22 s worker watchdog are upper bounds, not per-attempt allowances to reset. Cancellation remains actual worker stop before result publication. No external network, dependencies, provider, or customer data. If the first repair attempt fails, preserve it and invoke the pinned Repair Convergence Admission before a dependent successor; no irreversible effects.

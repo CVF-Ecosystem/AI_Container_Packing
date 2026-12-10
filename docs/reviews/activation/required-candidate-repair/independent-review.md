@@ -1,0 +1,15 @@
+# Independent admission — required-item candidate repair
+
+**Accepted for the exact bounded local IMPLEMENT action.** Local DataMock in the unchanged prior Windows ZIP discovered a reproducible partial candidate miss during the Excel feedback workflow. This initial repair is limited to required-row native scoring and its admitted verification and delivery. [Packet](../../../work_orders/required-candidate-repair.md) · [Criteria](../../../specs/required-candidate-repair-criteria.md)
+
+- Raw packet SHA-256 `dbd412e712dae4fa3ac7964a2463a44ae947403f02196eefee847ad116a00038`.
+- Normalized criteria section SHA-256 `274a7ac21a358b0ebc3dcb2364da33ce2ef1b726338e1eb121328196405cbb7b`.
+- `M2_REQUIRED_CANDIDATE_REPAIR`, W01–W04. Predecessor HEAD `2919c72070019837481ceeca80e1b139b71dabfe`.
+
+I verified the stored original bytes and reproduced the differing native results on the original implementation. The 300 mm Job at revision 2 retained 3/4 with GOAL01 PASS. Changing only the selected width to 310 mm on revision 3 of the same Job retained zero placements from its native 15 s Knapsack request, with GOAL01 FAIL and no Plan exposed. The recorded baseline native duration is about 0.00345 s, so this evidence does not imply a timeout or geometric infeasibility. Exact preserved failure SHA-256 `6a5e3bc077a05f5eea1145badff778e7ba2bf449a615daf475a7560b34402871`, paired before snapshot `a8859f60ef1912d97022e607a9c77fff81ab2f20f8734d72130c908eeac09f1d`. [Original failure](../../required-candidate-repair/original-failure.json) · [Before snapshot](../../required-candidate-repair/original-width300.json)
+
+The admitted change keeps original Job identity, copies/minimums, UID mapping, constraints and finite Run budgets. Adding a required bonus can prefer valid coverage in the actual native search. Required bonuses sum to a constant across independently validated candidates, so the optional ranking remains unchanged. For bounded eligible XYZ items and 100 units, the conservative whole score is below 2^53 on all current ISO presets. Runtime must verify exactness. Actual solver output, certificate, native runtime, independent GOAL01 and full Excel-to-revision-to-archive verification still require result review. This first repair has no failed REPAIR predecessor for this milestone. Keep adverse evidence and invoke convergence admission if this repair fails. No provider, external network, new dependency, customer data or field claim is authorized.
+
+Trusted pre-dispatch passed INST, CONT, RANGE, APPL, ROUTE and COV before the new binding. The sole before-admission blocker was `ACT_ACTION_MISSING`. The workspace launcher matched `CORE_ONLY` and pinned Core. Earlier exact action evidence remains intact. Supplemental remains HELD and NOT_INSPECTED with independent local applicability for this action. [Launcher](comparison-before.json) · [Invocation](invocation-before.txt) · [Trusted output](before-stdout.json) · [Runner receipt](before/pre-dispatch.json) · [Prior receipt](previous-measurement-atomic-cargo-receipt.json)
+
+Signed in text, /s/ Sol, independent Local REVIEWER, 2026-12-11.

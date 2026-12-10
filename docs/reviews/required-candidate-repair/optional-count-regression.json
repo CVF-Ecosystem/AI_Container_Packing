@@ -1,0 +1,558 @@
+{
+  "order1": {
+    "old": {
+      "archive_sha256": "9e572536a037eb8cd2c8b667a8bb61d27aeb6d762d7ed3c8159507452bf40a85",
+      "run_id": "PACK-243543c0d88b405a9bf75273096c4dcd",
+      "source_job_hash": "f1c3d51048d3ff104fe6eb13dae3c8aafdd834c5904f79bf09e3f7c8e90bbe51",
+      "required": "CT-001-001",
+      "placed": [
+        "CT-001-001",
+        "CT-003-001",
+        "CT-003-002"
+      ],
+      "snapshot_sha256": "feeea91b75b58063f67ebcf30de16df7287f6c0c1947d461929d14baf08cb0d7",
+      "plan_hash": "617eede6bdecb2a68ef90de97d3f46394e94eaefbbc9f97ae121a14e986855bb",
+      "native_certificate": "TYPE,ID,COPIES,BIN,X,Y,Z,LX,LY,LZ,ROTATION\nBIN,0,1,0,0,0,0,5869,2332,2350,\nITEM,2,1,0,0,0,0,122,112,100,XYZ\nITEM,2,1,0,122,0,0,122,112,100,XYZ\nITEM,0,1,0,0,576,0,102,102,100,XYZ\n",
+      "native_result": {
+        "BinPackingBound": 0,
+        "IsProvenInfeasible": false,
+        "KnapsackBound": 257060858004,
+        "OpenDimensionXBound": 0,
+        "OpenDimensionYBound": 0,
+        "OpenDimensionZBound": 0,
+        "Solution": {
+          "AreaLoad": 0,
+          "BinArea": 13686508,
+          "BinCost": 32163293800,
+          "BinVolume": 32163293800,
+          "BinWeight": 3,
+          "FullWaste": 32159520600,
+          "FullWastePercentage": 0.9998826861445391,
+          "ItemProfit": 192752191003,
+          "ItemVolume": 3773200,
+          "ItemWeight": 3,
+          "LeftoverValue": 32146750600,
+          "NumberOfBins": 1,
+          "NumberOfItems": 3,
+          "NumberOfStacks": 0,
+          "NumberOfUnpackedItems": 1,
+          "StackArea": 0,
+          "StaircaseLeftoverValue": 32154787800,
+          "TotalLeftoverValue": 32146750600,
+          "TotalStaircaseLeftoverValue": 32154787800,
+          "VolumeLoad": 0.00011731385546091053,
+          "Waste": 12770000,
+          "WastePercentage": 0.77191837129455,
+          "WeightLoad": 1,
+          "XMax": 244,
+          "YMax": 678,
+          "ZMax": 100
+        },
+        "Time": 0.0028853,
+        "VariableSizedBinPackingBound": 0
+      },
+      "expected_check_count": 11,
+      "native_options": {
+        "bin_copies": 1,
+        "bin_payload_kg": "3.000",
+        "bin_size_mm": [
+          5869,
+          2332,
+          2350
+        ],
+        "canonical_job_sha256": "723bfba606a68e6c35cd904fb5bc11c0a2b79dc6122df7ddefa13e9b2773c2e5",
+        "items": [
+          {
+            "cargo_type_id": "CT-001",
+            "copies": 1,
+            "copies_min": 1,
+            "lot": "DATAMOCK-QA",
+            "maximum_weight_above_kg": "0.000",
+            "profit": 64250517001,
+            "rotation": "XYZ",
+            "size_mm": [
+              102,
+              102,
+              100
+            ],
+            "uids": [
+              "CT-001-001"
+            ],
+            "weight_kg": "1.000"
+          },
+          {
+            "cargo_type_id": "CT-002",
+            "copies": 1,
+            "copies_min": 0,
+            "lot": "DATAMOCK-QA",
+            "maximum_weight_above_kg": "0.000",
+            "profit": 64308667001,
+            "rotation": "XYZ",
+            "size_mm": [
+              652,
+              352,
+              260
+            ],
+            "uids": [
+              "CT-002-001"
+            ],
+            "weight_kg": "2.000"
+          },
+          {
+            "cargo_type_id": "CT-003",
+            "copies": 2,
+            "copies_min": 0,
+            "lot": "DATAMOCK-QA",
+            "maximum_weight_above_kg": "0.000",
+            "profit": 64250837001,
+            "rotation": "XYZ",
+            "size_mm": [
+              122,
+              112,
+              100
+            ],
+            "uids": [
+              "CT-003-001",
+              "CT-003-002"
+            ],
+            "weight_kg": "1.000"
+          }
+        ],
+        "objective": "Knapsack",
+        "priority": {
+          "count_multiplier": 64249517001,
+          "max_offered_score": 257060858004,
+          "policy_id": "optional-count-then-nominal-volume-v1"
+        },
+        "solution_pool_size": 8,
+        "static_stability": true,
+        "time_limit_s": 15
+      },
+      "seconds": 0.0028853,
+      "launcher": {
+        "startup_s": 1.515,
+        "url": "http://127.0.0.1:50865/",
+        "launcher_pid": 8152,
+        "stopped_by_ctrl_c": true,
+        "launcher_exit": 255,
+        "port_closed_after_stop": true
+      }
+    },
+    "bonus": {
+      "archive_sha256": "1673f833eb1dce07361330670ba0b38e9e4897bbe19cff754e3f6a6ba3cc95e7",
+      "run_id": "PACK-9b92a53114064989b7fe3b1e423bc0cd",
+      "source_job_hash": "f1c3d51048d3ff104fe6eb13dae3c8aafdd834c5904f79bf09e3f7c8e90bbe51",
+      "required": "CT-001-001",
+      "placed": [
+        "CT-001-001",
+        "CT-002-001"
+      ],
+      "snapshot_sha256": "2502d2d38f0856601f5ce3768483073f6fe16b0cd6bd76425f6b47dfc848f272",
+      "plan_hash": "b703b89317923203869b0e022f0eef9cc19fd6258778acee0806c9eaa007a2c1",
+      "native_certificate": "TYPE,ID,COPIES,BIN,X,Y,Z,LX,LY,LZ,ROTATION\nBIN,0,1,0,0,0,0,5869,2332,2350,\nITEM,0,1,0,0,0,0,102,102,100,XYZ\nITEM,1,1,0,346,0,0,652,352,260,XYZ\n",
+      "native_result": {
+        "BinPackingBound": 0,
+        "IsProvenInfeasible": false,
+        "KnapsackBound": 514121716009,
+        "OpenDimensionXBound": 0,
+        "OpenDimensionYBound": 0,
+        "OpenDimensionZBound": 0,
+        "Solution": {
+          "AreaLoad": 0,
+          "BinArea": 13686508,
+          "BinCost": 32163293800,
+          "BinVolume": 32163293800,
+          "BinWeight": 3,
+          "FullWaste": 32102582360,
+          "FullWastePercentage": 0.9981123997940783,
+          "ItemProfit": 385620042007,
+          "ItemVolume": 60711440,
+          "ItemWeight": 3,
+          "LeftoverValue": 32071956840,
+          "NumberOfBins": 1,
+          "NumberOfItems": 2,
+          "NumberOfStacks": 0,
+          "NumberOfUnpackedItems": 2,
+          "StackArea": 0,
+          "StaircaseLeftoverValue": 32071956840,
+          "TotalLeftoverValue": 32071956840,
+          "TotalStaircaseLeftoverValue": 32071956840,
+          "VolumeLoad": 0.0018876002059216958,
+          "Waste": 30625520,
+          "WastePercentage": 0.3353025982033998,
+          "WeightLoad": 1,
+          "XMax": 998,
+          "YMax": 352,
+          "ZMax": 260
+        },
+        "Time": 0.0115947,
+        "VariableSizedBinPackingBound": 0
+      },
+      "expected_check_count": 11,
+      "native_options": {
+        "bin_copies": 1,
+        "bin_payload_kg": "3.000",
+        "bin_size_mm": [
+          5869,
+          2332,
+          2350
+        ],
+        "canonical_job_sha256": "723bfba606a68e6c35cd904fb5bc11c0a2b79dc6122df7ddefa13e9b2773c2e5",
+        "items": [
+          {
+            "cargo_type_id": "CT-001",
+            "copies": 1,
+            "copies_min": 1,
+            "lot": "DATAMOCK-QA",
+            "maximum_weight_above_kg": "0.000",
+            "profit": 321311375006,
+            "rotation": "XYZ",
+            "size_mm": [
+              102,
+              102,
+              100
+            ],
+            "uids": [
+              "CT-001-001"
+            ],
+            "weight_kg": "1.000"
+          },
+          {
+            "cargo_type_id": "CT-002",
+            "copies": 1,
+            "copies_min": 0,
+            "lot": "DATAMOCK-QA",
+            "maximum_weight_above_kg": "0.000",
+            "profit": 64308667001,
+            "rotation": "XYZ",
+            "size_mm": [
+              652,
+              352,
+              260
+            ],
+            "uids": [
+              "CT-002-001"
+            ],
+            "weight_kg": "2.000"
+          },
+          {
+            "cargo_type_id": "CT-003",
+            "copies": 2,
+            "copies_min": 0,
+            "lot": "DATAMOCK-QA",
+            "maximum_weight_above_kg": "0.000",
+            "profit": 64250837001,
+            "rotation": "XYZ",
+            "size_mm": [
+              122,
+              112,
+              100
+            ],
+            "uids": [
+              "CT-003-001",
+              "CT-003-002"
+            ],
+            "weight_kg": "1.000"
+          }
+        ],
+        "objective": "Knapsack",
+        "priority": {
+          "count_multiplier": 64249517001,
+          "max_offered_score": 514121716009,
+          "policy_id": "optional-count-then-nominal-volume-v1",
+          "required_bonus": 257060858005
+        },
+        "solution_pool_size": 8,
+        "static_stability": true,
+        "time_limit_s": 15
+      },
+      "seconds": 0.0115947,
+      "launcher": {
+        "startup_s": 1.516,
+        "url": "http://127.0.0.1:50882/",
+        "launcher_pid": 10548,
+        "stopped_by_ctrl_c": true,
+        "launcher_exit": 255,
+        "port_closed_after_stop": true
+      }
+    }
+  },
+  "order2": {
+    "old": {
+      "archive_sha256": "9e572536a037eb8cd2c8b667a8bb61d27aeb6d762d7ed3c8159507452bf40a85",
+      "run_id": "PACK-e340dc354dcd43709c36e6791a66dc08",
+      "source_job_hash": "af28eeb3fc5bb93608d0a9bf1a4b3f2ffcff76349bba2e237bfb5a366690b618",
+      "required": "CT-001-001",
+      "placed": [
+        "CT-001-001",
+        "CT-002-001",
+        "CT-002-002"
+      ],
+      "snapshot_sha256": "8d03e221c2df44fb5bfd174ac4ac82a40b67448561c64887e7de5118808c5caf",
+      "plan_hash": "e198712b8f05a6c41fad5f2da010b4544e9dfb0c0cc55e033a7b04c1af5592c9",
+      "native_certificate": "TYPE,ID,COPIES,BIN,X,Y,Z,LX,LY,LZ,ROTATION\nBIN,0,1,0,0,0,0,5869,2332,2350,\nITEM,1,1,0,0,0,0,122,112,100,XYZ\nITEM,1,1,0,122,0,0,122,112,100,XYZ\nITEM,0,1,0,0,576,0,102,102,100,XYZ\n",
+      "native_result": {
+        "BinPackingBound": 0,
+        "IsProvenInfeasible": false,
+        "KnapsackBound": 257060858004,
+        "OpenDimensionXBound": 0,
+        "OpenDimensionYBound": 0,
+        "OpenDimensionZBound": 0,
+        "Solution": {
+          "AreaLoad": 0,
+          "BinArea": 13686508,
+          "BinCost": 32163293800,
+          "BinVolume": 32163293800,
+          "BinWeight": 3,
+          "FullWaste": 32159520600,
+          "FullWastePercentage": 0.9998826861445391,
+          "ItemProfit": 192752191003,
+          "ItemVolume": 3773200,
+          "ItemWeight": 3,
+          "LeftoverValue": 32146750600,
+          "NumberOfBins": 1,
+          "NumberOfItems": 3,
+          "NumberOfStacks": 0,
+          "NumberOfUnpackedItems": 1,
+          "StackArea": 0,
+          "StaircaseLeftoverValue": 32154787800,
+          "TotalLeftoverValue": 32146750600,
+          "TotalStaircaseLeftoverValue": 32154787800,
+          "VolumeLoad": 0.00011731385546091053,
+          "Waste": 12770000,
+          "WastePercentage": 0.77191837129455,
+          "WeightLoad": 1,
+          "XMax": 244,
+          "YMax": 678,
+          "ZMax": 100
+        },
+        "Time": 0.0021014,
+        "VariableSizedBinPackingBound": 0
+      },
+      "expected_check_count": 11,
+      "native_options": {
+        "bin_copies": 1,
+        "bin_payload_kg": "3.000",
+        "bin_size_mm": [
+          5869,
+          2332,
+          2350
+        ],
+        "canonical_job_sha256": "f15e0145c869c9ad470d1f0df8e6efb608c987a65cee5f5f9c505c1d18530860",
+        "items": [
+          {
+            "cargo_type_id": "CT-001",
+            "copies": 1,
+            "copies_min": 1,
+            "lot": "DATAMOCK-QA",
+            "maximum_weight_above_kg": "0.000",
+            "profit": 64250517001,
+            "rotation": "XYZ",
+            "size_mm": [
+              102,
+              102,
+              100
+            ],
+            "uids": [
+              "CT-001-001"
+            ],
+            "weight_kg": "1.000"
+          },
+          {
+            "cargo_type_id": "CT-002",
+            "copies": 2,
+            "copies_min": 0,
+            "lot": "DATAMOCK-QA",
+            "maximum_weight_above_kg": "0.000",
+            "profit": 64250837001,
+            "rotation": "XYZ",
+            "size_mm": [
+              122,
+              112,
+              100
+            ],
+            "uids": [
+              "CT-002-001",
+              "CT-002-002"
+            ],
+            "weight_kg": "1.000"
+          },
+          {
+            "cargo_type_id": "CT-003",
+            "copies": 1,
+            "copies_min": 0,
+            "lot": "DATAMOCK-QA",
+            "maximum_weight_above_kg": "0.000",
+            "profit": 64308667001,
+            "rotation": "XYZ",
+            "size_mm": [
+              652,
+              352,
+              260
+            ],
+            "uids": [
+              "CT-003-001"
+            ],
+            "weight_kg": "2.000"
+          }
+        ],
+        "objective": "Knapsack",
+        "priority": {
+          "count_multiplier": 64249517001,
+          "max_offered_score": 257060858004,
+          "policy_id": "optional-count-then-nominal-volume-v1"
+        },
+        "solution_pool_size": 8,
+        "static_stability": true,
+        "time_limit_s": 15
+      },
+      "seconds": 0.0021014,
+      "launcher": {
+        "startup_s": 1.515,
+        "url": "http://127.0.0.1:50865/",
+        "launcher_pid": 8152,
+        "stopped_by_ctrl_c": true,
+        "launcher_exit": 255,
+        "port_closed_after_stop": true
+      }
+    },
+    "bonus": {
+      "archive_sha256": "1673f833eb1dce07361330670ba0b38e9e4897bbe19cff754e3f6a6ba3cc95e7",
+      "run_id": "PACK-8dcfdd24f2684b588417c1ae75248a36",
+      "source_job_hash": "af28eeb3fc5bb93608d0a9bf1a4b3f2ffcff76349bba2e237bfb5a366690b618",
+      "required": "CT-001-001",
+      "placed": [
+        "CT-001-001",
+        "CT-003-001"
+      ],
+      "snapshot_sha256": "464970e7b02b8333aca7c4058773de5b0b5068ec06058f1e6273091a37bbe2f2",
+      "plan_hash": "f6de8712380c5e7aff7fbd14f141acf504117664e58d1cbc7affa8c805906b30",
+      "native_certificate": "TYPE,ID,COPIES,BIN,X,Y,Z,LX,LY,LZ,ROTATION\nBIN,0,1,0,0,0,0,5869,2332,2350,\nITEM,0,1,0,0,0,0,102,102,100,XYZ\nITEM,2,1,0,346,0,0,652,352,260,XYZ\n",
+      "native_result": {
+        "BinPackingBound": 0,
+        "IsProvenInfeasible": false,
+        "KnapsackBound": 514121716009,
+        "OpenDimensionXBound": 0,
+        "OpenDimensionYBound": 0,
+        "OpenDimensionZBound": 0,
+        "Solution": {
+          "AreaLoad": 0,
+          "BinArea": 13686508,
+          "BinCost": 32163293800,
+          "BinVolume": 32163293800,
+          "BinWeight": 3,
+          "FullWaste": 32102582360,
+          "FullWastePercentage": 0.9981123997940783,
+          "ItemProfit": 385620042007,
+          "ItemVolume": 60711440,
+          "ItemWeight": 3,
+          "LeftoverValue": 32071956840,
+          "NumberOfBins": 1,
+          "NumberOfItems": 2,
+          "NumberOfStacks": 0,
+          "NumberOfUnpackedItems": 2,
+          "StackArea": 0,
+          "StaircaseLeftoverValue": 32071956840,
+          "TotalLeftoverValue": 32071956840,
+          "TotalStaircaseLeftoverValue": 32071956840,
+          "VolumeLoad": 0.0018876002059216958,
+          "Waste": 30625520,
+          "WastePercentage": 0.3353025982033998,
+          "WeightLoad": 1,
+          "XMax": 998,
+          "YMax": 352,
+          "ZMax": 260
+        },
+        "Time": 0.0143628,
+        "VariableSizedBinPackingBound": 0
+      },
+      "expected_check_count": 11,
+      "native_options": {
+        "bin_copies": 1,
+        "bin_payload_kg": "3.000",
+        "bin_size_mm": [
+          5869,
+          2332,
+          2350
+        ],
+        "canonical_job_sha256": "f15e0145c869c9ad470d1f0df8e6efb608c987a65cee5f5f9c505c1d18530860",
+        "items": [
+          {
+            "cargo_type_id": "CT-001",
+            "copies": 1,
+            "copies_min": 1,
+            "lot": "DATAMOCK-QA",
+            "maximum_weight_above_kg": "0.000",
+            "profit": 321311375006,
+            "rotation": "XYZ",
+            "size_mm": [
+              102,
+              102,
+              100
+            ],
+            "uids": [
+              "CT-001-001"
+            ],
+            "weight_kg": "1.000"
+          },
+          {
+            "cargo_type_id": "CT-002",
+            "copies": 2,
+            "copies_min": 0,
+            "lot": "DATAMOCK-QA",
+            "maximum_weight_above_kg": "0.000",
+            "profit": 64250837001,
+            "rotation": "XYZ",
+            "size_mm": [
+              122,
+              112,
+              100
+            ],
+            "uids": [
+              "CT-002-001",
+              "CT-002-002"
+            ],
+            "weight_kg": "1.000"
+          },
+          {
+            "cargo_type_id": "CT-003",
+            "copies": 1,
+            "copies_min": 0,
+            "lot": "DATAMOCK-QA",
+            "maximum_weight_above_kg": "0.000",
+            "profit": 64308667001,
+            "rotation": "XYZ",
+            "size_mm": [
+              652,
+              352,
+              260
+            ],
+            "uids": [
+              "CT-003-001"
+            ],
+            "weight_kg": "2.000"
+          }
+        ],
+        "objective": "Knapsack",
+        "priority": {
+          "count_multiplier": 64249517001,
+          "max_offered_score": 514121716009,
+          "policy_id": "optional-count-then-nominal-volume-v1",
+          "required_bonus": 257060858005
+        },
+        "solution_pool_size": 8,
+        "static_stability": true,
+        "time_limit_s": 15
+      },
+      "seconds": 0.0143628,
+      "launcher": {
+        "startup_s": 1.516,
+        "url": "http://127.0.0.1:50882/",
+        "launcher_pid": 10548,
+        "stopped_by_ctrl_c": true,
+        "launcher_exit": 255,
+        "port_closed_after_stop": true
+      }
+    }
+  }
+}

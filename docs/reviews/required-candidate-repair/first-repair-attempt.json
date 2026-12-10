@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "cvf.repairAttempt@1.0.0",
+  "milestoneId": "M2_REQUIRED_CANDIDATE_REPAIR",
+  "criterionIds": [
+    "W03"
+  ],
+  "trancheId": "first-bonus-1673f833",
+  "activity": "REPAIR",
+  "result": "UNMET",
+  "proofState": "UNPROVED",
+  "elapsedMinutes": "UNKNOWN",
+  "evidence": [
+    {
+      "path": "docs/reviews/required-candidate-repair/optional-count-regression.json",
+      "sha256": "2e9afba6e338a803a544dd3cf7a0f40a40ec3ef6e9023df16fecaa81a782f722"
+    },
+    {
+      "path": "docs/reviews/required-candidate-repair/independent-attempt-review.md",
+      "sha256": "d3f234faeaa9a6c4a8a53fbbb6cbd30a26aa61e104140c7056d4d8c9365c85be"
+    },
+    {
+      "path": "docs/reviews/m3-feedback-rehearsal/first-repair-evidence/results.json",
+      "sha256": "4bb8b161c36f74d11c152a3e83ac489ffdb2c1b859d78608e9cddc6d1133fafc"
+    }
+  ]
+}
