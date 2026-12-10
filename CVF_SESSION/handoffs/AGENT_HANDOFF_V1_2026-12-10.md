@@ -1,4 +1,4 @@
-﻿# Agent Handoff V1
+# Agent Handoff V1
 
 Status: ACTIVE
 
@@ -8,7 +8,7 @@ Status: ACTIVE
 - Current mode: INTAKE
 - Active phase: INTAKE
 - Active role: ORCHESTRATOR
-- Next allowed move: Complete INTAKE: record intent, context, constraints, risk, authority, and acceptance boundary.
+- Next allowed move: Use intake verification in M1 design and prepare a separately scoped solver/validator work order before dependent BUILD.
 - Parked operator checkpoint: none
 
 ## Seven-Step Control Chain
@@ -36,7 +36,7 @@ independent reviewer.
 
 ## Open Work
 
-- Capture the first governed request through INTAKE.
+- Carry the verified handoff and five-carton acceptance criteria into M1 design. Technical execution of solver or viewer needs a separate product action.
 
 ## CVF Agent Declaration
 
@@ -45,6 +45,14 @@ independent reviewer.
 The operator requested local CVF enrollment of the planned offline carton-packing application. Intake covers local source identity, project governance setup and the bounded assessment of the handoff. The 5-carton DataMock is product test input. M1 solver work, viewer implementation, external release, provider use and field acceptance require their own scope and evidence.
 
 Within INTAKE the ORCHESTRATOR assigns WORK_ORDER_AUTHOR to Terra for drafting the bounded local VERIFY packet and its source criteria. The ORCHESTRATOR retains coordination and supplies observed invocation logs. Sol serves as the independent REVIEWER of those logs and action bindings. No product implementation role is assigned.
+
+### Independent reviewer declaration
+
+2026-12-10. Sol, acting as the independent REVIEWER for AI_Container_Packing_MVP within INTAKE. The project uses `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`. Risk ceiling R2. Live evidence required YES for claims about governance behavior. Active handoff `CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md`. Next allowed move is to assess the invocation and authority of the bounded intake VERIFY packet. Parked operator checkpoint none. BOOTSTRAP_MIGRATION_PENDING for the optional compact read model. The continuity owner remains ORCHESTRATOR. This review is limited to local mechanical controls and the proposed read-only packet.
+
+## Current assessment
+
+The project-local launcher returned CURRENT_ASSESSED and the trusted runner returned exit 0 for the bounded VERIFY packet. Five mandatory controls were applied, ROUTE was reviewed as inapplicable, and supplemental coverage remains held under CORE_ONLY. The approved action uses local reference bytes and pinned Core only. The worker verified V01 and V02 in [the action report](../../docs/reviews/packing-intake-verification.md). The earlier agent declarations record the context at the time of the checks.
 
 ## Claim Boundary
 

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "cvf.milestoneAuthority@1.0.0",
+  "milestones": {
+    "INTAKE_VERIFY": {
+      "path": "docs/specs/packing-intake-criteria.md",
+      "heading": "## Intake verification criteria"
+    }
+  }
+}

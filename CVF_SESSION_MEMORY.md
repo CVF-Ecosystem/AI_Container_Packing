@@ -48,3 +48,7 @@ Active state: `CVF_SESSION/ACTIVE_SESSION_STATE.json`
 Initial active handoff: `CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md`
 
 Provider-local files may assist execution but are not project source authority.
+
+## Packing project entry
+
+[Project roadmap](docs/roadmaps/KE_HOACH_MVP.md) · [Intake verification](docs/reviews/packing-intake-verification.md). The reviewed scope covers the sealed reference and local governance identity. M1 requires its own product action.

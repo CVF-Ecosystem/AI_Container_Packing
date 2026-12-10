@@ -1,0 +1,34 @@
+{
+  "action": {
+    "packet": "docs/work_orders/packing-intake.md",
+    "sha256": "c9d5af09805bbe1c9556f789b1538d0999c4c651f13554699575bccb4374aced",
+    "criteria": [
+      "V01",
+      "V02"
+    ]
+  },
+  "controlId": "CVF-DG-COV-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Sol, independent Local REVIEWER",
+  "authority": "Operator's local CVF enrollment request as bounded in the active INTAKE handoff, with the pinned Core profile 1.4.0 review contract",
+  "decision": "ACCEPTED",
+  "rationale": "The trusted Core pre-dispatch runner reported PASS for the named packet. The authority registry binds INTAKE_VERIFY to the exact specification section, the normalized section hash matches, and the packet selects both V01 and V02. Verification and product conclusions are PENDING.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/activation/invocation.txt",
+      "sha256": "fd2feff29d8905b68608de4d0b982224073b49460a3380c95d1cdc21e05db0a3"
+    },
+    "stdout": {
+      "path": "docs/reviews/activation/before-stdout.json",
+      "sha256": "a6fe030abb4785e8a5e731e8db4b2f83a23f9f58583c8b0ce332438548958fd2"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/activation/before/pre-dispatch.json",
+      "sha256": "7586d2a60565b3ef81581b1fba9fa5e36553e4d830cb08d6e0e17dc947f99105"
+    },
+    "comparison": {
+      "path": "docs/reviews/activation/comparison-before.json",
+      "sha256": "3fe282c87cf66395314e4e93f7b6a962e004a31799263c6e3a5fc658f8b8f101"
+    }
+  }
+}

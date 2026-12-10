@@ -1,19 +1,17 @@
-﻿{
-    "schemaVersion":  "1.0",
-    "projectName":  "AI_Container_Packing_MVP",
-    "overallStatus":  "BOOTSTRAPPED",
-    "currentPhase":  "INTAKE",
-    "completedCapabilities":  [
-
-                              ],
-    "activeWorkOrders":  [
-
-                         ],
-    "knownLimitations":  [
-                             "Project implementation status has not yet been assessed."
-                         ],
-    "evidence":  [
-
-                 ],
-    "updatedAt":  "2026-12-10"
+{
+  "schemaVersion": "1.0",
+  "projectName": "AI_Container_Packing_MVP",
+  "overallStatus": "BOOTSTRAPPED",
+  "currentPhase": "INTAKE",
+  "completedCapabilities": [],
+  "activeWorkOrders": [],
+  "knownLimitations": [
+    "Local governance enrollment and intake verification only. No M1 product feature, solver integration, viewer, field pilot or hosted service has been validated."
+  ],
+  "evidence": [
+    "docs/reviews/activation/independent-review.md",
+    "docs/reviews/activation/after/pre-dispatch.json",
+    "docs/reviews/packing-intake-verification.md"
+  ],
+  "updatedAt": "2026-12-10"
 }
