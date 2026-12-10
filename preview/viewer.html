@@ -131,10 +131,11 @@ const displayNumber = value => numberFormat.format(value);
 const grossMass = placements.reduce((total, placement) => total + Math.round(Number(typeFor(placement).gross_mass_kg) * 1000), 0);
 const required = plan.checks.filter(check => check.required);
 $('headingTitle').textContent = count + ' carton trong một container';
-if (partialGoal) {
-  document.querySelector('.heading p').textContent = run.run_state === 'TIMEOUT'
-    ? 'Cho phép xếp một phần · Đã hết thời gian tìm kiếm. Đây là phương án đã qua kiểm tra của lần chạy này.'
-    : 'Cho phép xếp một phần · Phương án tìm được trong thời gian tìm kiếm của lần chạy này.';
+if (run.run_state === 'TIMEOUT') {
+  document.querySelector('.heading p').textContent = (partialGoal ? 'Cho phép xếp một phần · ' : '') +
+    'Đã hết thời gian tìm kiếm. Đây là phương án đã qua kiểm tra của lần chạy này; chưa xác định được phương án tối ưu.';
+} else if (partialGoal) {
+  document.querySelector('.heading p').textContent = 'Cho phép xếp một phần · Phương án tìm được trong thời gian tìm kiếm của lần chạy này.';
 }
 $('dataLabel').textContent = hasCustomCargo ? 'Thông số do người dùng khai' : 'Dữ liệu mẫu';
 $('sourceLabel').textContent = hasCustomCargo ? 'Dữ liệu người dùng nhập' : 'Dữ liệu tổng hợp';

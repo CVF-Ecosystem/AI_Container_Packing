@@ -9,8 +9,8 @@
       "name": "M1 local packing workflow",
       "path": "app/container_app.py",
       "status": "PARTIAL",
-      "description": "Locally solves bounded 1–100 unit editable manifests in one ISO preset, with all-fit default or explicit all-optional partial mode; no global optimality claim.",
-      "evidence": "docs/reviews/single-container-partial/independent-review.md"
+      "description": "Locally solves bounded manifests in one ISO preset with guarded cancellation, timeout and opt-in partial mode; no global optimality claim.",
+      "evidence": "docs/reviews/cancel-timeout/independent-review.md"
     },
     {
       "id": "m1-replay",

@@ -96,3 +96,9 @@ Utilization E2E: [results](docs/reviews/container-utilization/results.json), sam
 Single-container partial E2E: [results](docs/reviews/single-container-partial/results.json), same 3-carton/20 kg input before and after on desktop/phone. Independent review accepted P01–P05; REVIEW remains active pending final checks.
 
 [Partial independent review](docs/reviews/single-container-partial/independent-review.md): bounded one-container partial candidate with all-optional input; no global optimality or field safety claim.
+
+## Cancel and timeout preparation
+
+[Action](docs/work_orders/cancel-timeout.md) · [Criteria](docs/specs/cancel-timeout-criteria.md). Action-specific admission passed; BUILD is active and previous evidence and repair history remain intact.
+
+[Cancel/timeout independent review](docs/reviews/cancel-timeout/independent-review.md) accepted T01–T05 in finite Windows cases, including real worker reap and native timeout with valid same-run candidate. REVIEW remains active for final checks; full MVP and field safety remain open.

@@ -1,0 +1,16 @@
+[
+  {
+    "viewport": "desktop",
+    "ui_completed_before_cancel": "PASS",
+    "ui_stale_response": "PASS",
+    "legacy_reopen": "PASS",
+    "timing": "browser-delayed real response; not worker-cancellation proof"
+  },
+  {
+    "viewport": "phone",
+    "ui_completed_before_cancel": "PASS",
+    "ui_stale_response": "PASS",
+    "legacy_reopen": "PASS",
+    "timing": "browser-delayed real response; not worker-cancellation proof"
+  }
+]

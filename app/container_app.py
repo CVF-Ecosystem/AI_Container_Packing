@@ -17,6 +17,7 @@ from pathlib import Path
 import cargo_manifest
 import cargo_csv
 import cargo_xlsx
+from solve_lifecycle import SolveConflict, SolveRegistry, WORKER_LIMIT_S, canceled_outcome
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -185,7 +186,7 @@ def partial_response(job, rows, options, identity, run_id, omission_reasons):
                        "native_certificate": selected["certificate_csv"], "native_result": selected["native_result"]}}
 
 
-def run_job(job):
+def run_job(job, run_id=None):
     payload = job["container"]["payload_kg"]
     validate_payload(payload)
     code = job["container"]["container_id"]
@@ -242,7 +243,7 @@ def run_job(job):
             options["inventory_template_sha256"] = native.JOB_SHA
         options["canonical_job_sha256"] = hashlib.sha256(canonical(job)).hexdigest()
     started = time.monotonic()
-    run_id = "PACK-" + uuid.uuid4().hex
+    run_id = run_id or "PACK-" + uuid.uuid4().hex
     if partial:
         return partial_response(job, rows, options, identity, run_id, omission_reasons)
     attempts = []
@@ -306,7 +307,85 @@ def snapshot(bundle):
     return STORE / (hashlib.sha256(canonical(bundle)).hexdigest() + ".json")
 
 
+def execute_solve(registry, ticket, job):
+    process = registry.start(ticket, Path(__file__).resolve())
+    if process is None:
+        return canceled_outcome(ticket), 200
+    try:
+        try:
+            output, _ = process.communicate(input=canonical(job), timeout=WORKER_LIMIT_S)
+        except subprocess.TimeoutExpired:
+            process.kill()
+            process.communicate()
+            reason = "Quá thời gian chạy bộ giải. Chưa có phương án được kiểm tra."
+            return no_plan(job, reason, "TIMEOUT", run_state="TIMEOUT", error=reason), 408
+    finally:
+        if process.poll() is None:
+            process.kill()
+            process.communicate()
+        registry.worker_finished(ticket)
+    if process.returncode:
+        raise ValueError("Lỗi bộ giải hoặc môi trường cục bộ.")
+    result = json.loads(output)
+    if "error" in result:
+        raise ValueError(result["error"])
+    state = result.get("run_state") or result.get("run", {}).get("run_state") or "COMPLETED"
+    result["run_state"] = state
+    return result, 200
+
+
+def validate_published_result(ticket, job, result):
+    if not result["ok"]:
+        return
+    bundle = result["bundle"]
+    run, plan = bundle["run"], bundle["plan"]
+    job_ref = {key: job[key] for key in ("job_id", "job_revision", "job_hash")}
+    if (run["run_id"] != ticket.run_id or run["job_ref"] != job_ref
+            or run["run_state"] != result["run_state"]
+            or run["run_state"] not in ("COMPLETED", "TIMEOUT")
+            or plan["source"] != dict(job_ref, run_id=ticket.run_id)
+            or canonical(bundle["job"]) != canonical(job)):
+        raise ValueError("Kết quả không khớp lần chạy và Job đang tính.")
+    if (plan["evidence_kind"] != "SOLVER_OUTPUT" or plan["plan_hash"] != checks.digest(plan, "Plan")
+            or plan["plan_validation"] != "VALIDATED_DECLARED_CHECKS"
+            or plan["validation_policy_version"] != job["policy"]["policy_version"]
+            or not plan["placements"]):
+        raise ValueError("Phương án không có đủ dữ liệu đã xác minh.")
+    required = checks.required_check_ids(job)
+    saved = {row["id"]: row for row in plan["checks"] if row["required"]}
+    derived = checks.computed_check_report(job, plan)
+    expected_goal = ("REQUIRED_PLACED_PARTIAL" if job["goal"]["mode"] == "BEST_FEASIBLE_PARTIAL"
+                     else "ALL_TARGET_UNITS_PLACED")
+    if (len({row["id"] for row in plan["checks"]}) != len(plan["checks"])
+            or plan["goal_result"] != expected_goal or derived["GOAL01"]["status"] != "PASS"
+            or saved.keys() != required
+            or any(saved[key]["status"] != "PASS" or derived[key]["status"] != "PASS" for key in required)):
+        raise ValueError("Phương án chưa đạt mục tiêu hoặc còn phép kiểm bắt buộc chưa đạt.")
+
+
+def publish_solve(ticket, job, result):
+    if result["ok"]:
+        bundle = result.pop("bundle")
+        STORE.mkdir(parents=True, exist_ok=True)
+        path = snapshot(bundle)
+        tmp = path.with_suffix(".tmp")
+        tmp.write_bytes(canonical(bundle))
+        tmp.replace(path)
+        result["view"] = "/view/" + path.stem
+        result["units"] = len(bundle["plan"]["placements"])
+    elif "job_hash" in result or result["run_state"] in ("CANCELED", "ERROR"):
+        STORE.mkdir(parents=True, exist_ok=True)
+        path = STORE / ("failure-" + uuid.uuid4().hex + ".json")
+        tmp = path.with_suffix(".tmp")
+        tmp.write_bytes(canonical({
+            "job": job, "outcome": {**result, **ticket.status(), "run_state": result["run_state"]}
+        }))
+        tmp.replace(path)
+
+
 class Handler(BaseHTTPRequestHandler):
+    solves = SolveRegistry()
+
     def send(self, data, mime="application/json", status=200, filename=None):
         if not isinstance(data, bytes):
             data = json.dumps(data, ensure_ascii=False).encode()
@@ -367,6 +446,8 @@ class Handler(BaseHTTPRequestHandler):
         try:
             size = int(self.headers.get("Content-Length", "0"))
             limit = 2000000 if self.path in ("/reopen", "/cargo/import-xlsx") else 200000
+            if self.path == "/cancel":
+                limit = 1024
             if not 0 < size <= limit:
                 raise ValueError("Tệp vượt giới hạn.")
             data = self.rfile.read(size)
@@ -375,6 +456,10 @@ class Handler(BaseHTTPRequestHandler):
             if self.path == "/cargo/import-csv":
                 return self.send({"rows": cargo_csv.read_manifest(data)})
             obj = json.loads(data, object_pairs_hook=unique_fields)
+            if self.path == "/cancel":
+                if not isinstance(obj, dict) or set(obj) != {"request_id"}:
+                    raise ValueError("Chọn đúng lượt tính phương án cần dừng.")
+                return self.send(self.solves.cancel(obj["request_id"]))
             if self.path == "/reopen":
                 if not isinstance(obj, dict):
                     raise ValueError("Tệp phương án không hợp lệ.")
@@ -403,27 +488,21 @@ class Handler(BaseHTTPRequestHandler):
                     job["container"]["payload_kg"] = override
                     job["job_revision"] += 1
                     job["job_hash"] = checks.digest(job, "Job")
-            child = subprocess.run([sys.executable, "-B", __file__, "--worker"], input=canonical(job), capture_output=True, timeout=22)
-            if child.returncode:
-                raise ValueError("Lỗi bộ giải hoặc môi trường cục bộ.")
-            result = json.loads(child.stdout)
-            if not result.get("ok") and "job_hash" in result:
-                STORE.mkdir(parents=True, exist_ok=True)
-                (STORE / ("failure-" + uuid.uuid4().hex + ".json")).write_bytes(canonical({"job":job,"outcome":result}))
-            if "error" in result:
-                raise ValueError(result["error"])
-            if result["ok"]:
-                bundle = result.pop("bundle")
-                STORE.mkdir(parents=True, exist_ok=True)
-                path = snapshot(bundle)
-                tmp = path.with_suffix(".tmp")
-                tmp.write_bytes(canonical(bundle))
-                tmp.replace(path)
-                result["view"] = "/view/" + path.stem
-                result["units"] = len(bundle["plan"]["placements"])
-            self.send(result)
-        except subprocess.TimeoutExpired:
-            self.send({"error": "Quá thời gian chạy bộ giải. Chưa có phương án được kiểm tra."}, status=408)
+            job_identity = tuple(job[key] for key in ("job_id", "job_revision", "job_hash"))
+            ticket = self.solves.begin(self.headers.get("X-Solve-ID"), job_identity)
+            try:
+                result, status = execute_solve(self.solves, ticket, job)
+                validate_published_result(ticket, job, result)
+            except (AssertionError, ValueError, TypeError, KeyError, OSError, RecursionError) as exc:
+                result, status = {"ok": False, "run_state": "ERROR", "error": str(exc)}, 400
+            try:
+                result, status = self.solves.finish(ticket, lambda value: publish_solve(ticket, job, value),
+                                                     result, status)
+            except (ValueError, TypeError, KeyError, OSError) as exc:
+                result, status = {**ticket.status(), "ok": False, "error": str(exc)}, 400
+            self.send(result, status=status)
+        except SolveConflict as exc:
+            self.send({"error": str(exc)}, status=409)
         except (ValueError, TypeError, KeyError, OSError, RecursionError) as exc:
             self.send({"error": str(exc)}, status=400)
 
@@ -431,12 +510,13 @@ class Handler(BaseHTTPRequestHandler):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--worker", action="store_true")
+    parser.add_argument("--run-id", help=argparse.SUPPRESS)
     parser.add_argument("--port", type=int, default=0)
     parser.add_argument("--no-browser", action="store_true")
     args = parser.parse_args()
     if args.worker:
         try:
-            result = run_job(json.load(sys.stdin.buffer))
+            result = run_job(json.load(sys.stdin.buffer), args.run_id)
         except Exception as exc:
             result = {"error": str(exc)}
         sys.stdout.buffer.write(canonical(result))
@@ -450,3 +530,5 @@ if __name__ == "__main__":
                 server.serve_forever()
             except KeyboardInterrupt:
                 pass
+            finally:
+                Handler.solves.shutdown()

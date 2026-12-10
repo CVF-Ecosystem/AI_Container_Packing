@@ -32,6 +32,7 @@
         <input id="payload" type="text" inputmode="decimal" maxlength="12" autocomplete="off" spellcheck="false">
       </label>
       <button class="primary" id="solve" disabled>Tính phương án</button>
+      <button type="button" id="cancelSolve" hidden>Hủy tính</button>
       <label class="upload">Chọn tệp Job<input id="jobFile" type="file" accept=".json"></label>
       <label class="upload">Mở phương án đã lưu<input id="planFile" type="file" accept=".json"></label>
     </div>
@@ -96,6 +97,7 @@ const frame = byId('viewer');
 const select = byId('case');
 const payload = byId('payload');
 const solve = byId('solve');
+const cancelSolve = byId('cancelSolve');
 const cargoMode = byId('cargoMode');
 const goalMode = byId('goalMode');
 const cargoRows = byId('cargoRows');
@@ -106,6 +108,7 @@ const formatMm = values => values.map(value => value.toLocaleString('vi-VN')).jo
 let presets = {};
 let uploaded = null;
 let generation = 0;
+let activeSolve = null;
 let pendingCargoImport = null;
 let viewerObserver;
 
@@ -154,6 +157,7 @@ const presetsReady = (async () => {
 })();
 
 function clearResult(text) {
+  detachSolve();
   if (pendingCargoImport) {
     const {controller, label} = pendingCargoImport;
     controller.abort();
@@ -173,16 +177,49 @@ function show(view, text) {
   statusBox.textContent = text;
 }
 
-async function post(path, data, raw = false) {
+async function post(path, data, raw = false, headers = {}) {
   const response = await fetch(path, {
     method: 'POST',
-    headers: {'Content-Type': 'application/json'},
+    headers: {'Content-Type': 'application/json', ...headers},
     body: raw ? data : JSON.stringify(data)
   });
   const result = await response.json();
-  if (!response.ok) throw Error(result.error || 'Yêu cầu thất bại.');
+  if (!response.ok) throw Error(result.reason || result.error || 'Yêu cầu thất bại.');
   return result;
 }
+
+function detachSolve() {
+  const previous = activeSolve;
+  activeSolve = null;
+  cancelSolve.hidden = true;
+  if (previous && !previous.cancelPending) {
+    post('/cancel', {request_id: previous.token}).catch(() => {});
+  }
+}
+
+cancelSolve.onclick = async () => {
+  const current = activeSolve;
+  if (!current || current.cancelPending) return;
+  current.cancelPending = true;
+  cancelSolve.disabled = true;
+  statusBox.textContent = 'Đang yêu cầu hủy lần tính này…';
+  try {
+    const result = await post('/cancel', {request_id: current.token});
+    if (current !== activeSolve) return;
+    if (result.run_state === 'CANCELED') {
+      statusBox.textContent = result.worker_stopped
+        ? 'Đã hủy lần tính này. Chưa lưu phương án mới.'
+        : 'Đã nhận yêu cầu hủy. Đang chờ bộ giải dừng…';
+    } else {
+      statusBox.textContent = 'Lần tính đã kết thúc. Đang nhận kết quả…';
+    }
+  } catch (err) {
+    if (current !== activeSolve) return;
+    current.cancelPending = false;
+    cancelSolve.disabled = false;
+    statusBox.textContent = 'Chưa xác nhận được việc hủy. ' + err.message;
+  }
+};
 
 async function read(file, maxBytes = 200000) {
   if (file.size > maxBytes) throw Error('Tệp JSON vượt giới hạn ' + (maxBytes / 1000) + ' KB.');
@@ -254,6 +291,7 @@ async function importCargo(event, format, {label, contentType, maxBytes, limit})
   pendingCargoImport?.controller.abort();
   pendingCargoImport = null;
   const interrupted = solve.disabled && Boolean(select.value);
+  detachSolve();
   const id = ++generation;
   await presetsReady;
   if (id !== generation) return;
@@ -462,7 +500,11 @@ solve.onclick = async () => {
       request = {job: await response.json(), payload: mode === 'negative' ? '50.000' : null};
     }
     if (id !== generation) return;
-    const result = await post('/solve', request);
+    const token = crypto.randomUUID().replaceAll('-', '');
+    activeSolve = {token, cancelPending: false};
+    cancelSolve.hidden = false;
+    cancelSolve.disabled = false;
+    const result = await post('/solve', request, false, {'X-Solve-ID': token});
     if (id !== generation) return;
     if (result.ok) {
       const target = result.target_units ?? 5;
@@ -482,7 +524,11 @@ solve.onclick = async () => {
   } catch (err) {
     if (id === generation) statusBox.textContent = err.message;
   } finally {
-    if (id === generation) solve.disabled = false;
+    if (id === generation) {
+      activeSolve = null;
+      cancelSolve.hidden = true;
+      solve.disabled = false;
+    }
   }
 };
 

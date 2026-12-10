@@ -1,0 +1,41 @@
+{
+  "action": {
+    "packet": "docs/work_orders/cancel-timeout.md",
+    "sha256": "7ddc41b2fcc5eeb7cf11e7b18668df2ef6ad1e237a15e068850c42e707be2264",
+    "criteria": [
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05"
+    ]
+  },
+  "controlId": "CVF-DG-APPL-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Sol, independent Local REVIEWER",
+  "authority": "Operator request for the bounded local run cancellation and timeout handling, as recorded in the active handoff, and the pinned Core profile 1.4.0 review contract",
+  "decision": "ACCEPTED",
+  "rationale": "The exact run lifecycle and publication contract, work-order status and role closeability fit the finite local implementation. Trusted applicability passed for the named packet.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/activation/cancel-timeout/invocation-before.txt",
+      "sha256": "0dbdc97e0bc32f53feedaa16b2a8a170cfacef44eaf418e1c95693349b8d778c"
+    },
+    "stdout": {
+      "path": "docs/reviews/activation/cancel-timeout/before-stdout.json",
+      "sha256": "6393ddb2c8f5593045b0d0b66779e7abcbb525b877909d3fbde51558b73f23da"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/activation/cancel-timeout/before/pre-dispatch.json",
+      "sha256": "e1d76af49a69d80044e08530272ba97b4784ebfeb10a64b995c3d1d7698f2a3c"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/activation/cancel-timeout/previous-single-container-partial-receipt.json",
+      "sha256": "8b2e0544a2d8185d8b30aaf0546f4ac4081021d8109af36a8fd990fcde04067a"
+    },
+    "criteria": {
+      "path": "docs/specs/cancel-timeout-criteria.md",
+      "sha256": "2ec8f2b5443e189e368a09242f230b0baa77abe97d851dab48b455d33e1f9e1b"
+    }
+  }
+}

@@ -40,6 +40,10 @@
     "M2_SINGLE_CONTAINER_PARTIAL": {
       "path": "docs/specs/single-container-partial-criteria.md",
       "heading": "## Single-container partial acceptance criteria"
+    },
+    "M2_CANCEL_TIMEOUT": {
+      "path": "docs/specs/cancel-timeout-criteria.md",
+      "heading": "## Cancel and timeout acceptance criteria"
     }
   },
   "repairControls": {

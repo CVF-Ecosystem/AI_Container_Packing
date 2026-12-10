@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "projectName": "AI_Container_Packing_MVP",
-  "overallStatus": "SINGLE_CONTAINER_PARTIAL_REVIEWED",
+  "overallStatus": "CANCEL_TIMEOUT_REVIEWED",
   "currentPhase": "REVIEW",
   "completedCapabilities": [
     "Reviewed local Job-to-plan workflow for the fixed synthetic five-carton case and its low-payload derivative, with same-machine export and reopen.",
@@ -10,7 +10,8 @@
     "Independent review accepted local UTF-8 cargo CSV template and atomic import for the bounded editable one-container workflow.",
     "Independent review accepted a bounded value-only XLSX cargo template and atomic import, with CSV parity on finite cases.",
     "Independent review accepted selected-snapshot BODY volume and declared payload utilization display for finite cases.",
-    "Independent review accepted explicit one-container partial mode for bounded editable manifests, with validated placed/unplaced accounting."
+    "Independent review accepted explicit one-container partial mode for bounded editable manifests, with validated placed/unplaced accounting.",
+    "Independent review accepted bounded local worker cancellation and truthful timeout handling, including a verified native timeout candidate in finite cases."
   ],
   "activeWorkOrders": [
     "docs/work_orders/m1-local-integration.md",
@@ -19,17 +20,19 @@
     "docs/work_orders/cargo-csv.md",
     "docs/work_orders/cargo-xlsx.md",
     "docs/work_orders/container-utilization.md",
-    "docs/work_orders/single-container-partial.md"
+    "docs/work_orders/single-container-partial.md",
+    "docs/work_orders/cancel-timeout.md"
   ],
   "knownLimitations": [
     "The integration review accepts I01–I06 only for the finite synthetic cases; work-order closure and full M1 remain open.",
     "Editable manifest technical review accepted bounded cases; the milestone authority registry records the verified repair history. Only XYZ upright, four presets and one bin are supported.",
     "Reopening an exported JSON requires the corresponding locally retained run snapshot on the same machine.",
-    "Presentation order does not verify loading paths, real carton strength or transport safety; timeout with incumbent, representative workload and field acceptance are not verified.",
+    "Presentation order does not verify loading paths, real carton strength or transport safety; representative workload and field acceptance are not verified.",
     "Cargo import supports the documented UTF-8 CSV schema and a bounded value-only XLSX format; broad arbitrary spreadsheet compatibility is not claimed.",
     "XLSX finite integration has independent technical review; final action closure remains pending.",
     "Utilization display has independent finite review; final action closure remains pending. Geometric unused volume does not guarantee additional fit.",
-    "Single-container partial packing has independent finite review; final action closure remains pending. No global optimality or multi-container claim."
+    "Single-container partial packing has independent finite review; final action closure remains pending. No global optimality or multi-container claim.",
+    "Cancel/timeout has independent finite review; final action closure remains pending."
   ],
   "evidence": [
     "docs/reviews/activation/independent-review.md",
@@ -93,7 +96,19 @@
     "docs/reviews/single-container-partial/phone-after.png",
     "docs/reviews/single-container-partial/independent-review.md",
     "docs/reviews/single-container-partial/desktop-partial.csv",
-    "docs/reviews/single-container-partial/phone-partial.csv"
+    "docs/reviews/single-container-partial/phone-partial.csv",
+    "docs/reviews/cancel-timeout/check_flow.py",
+    "docs/reviews/cancel-timeout/results.json",
+    "docs/reviews/cancel-timeout/actual_cancel.py",
+    "docs/reviews/cancel-timeout/actual-cancel-results.json",
+    "docs/reviews/cancel-timeout/desktop-before.png",
+    "docs/reviews/cancel-timeout/desktop-pending.png",
+    "docs/reviews/cancel-timeout/phone-before.png",
+    "docs/reviews/cancel-timeout/phone-pending.png",
+    "docs/reviews/cancel-timeout/independent-review.md",
+    "docs/reviews/cancel-timeout/check_process_lifecycle.py",
+    "docs/reviews/cancel-timeout/check_native_deadlines.py",
+    "docs/reviews/cancel-timeout/native-rerun.jsonl"
   ],
   "updatedAt": "2026-12-10"
 }

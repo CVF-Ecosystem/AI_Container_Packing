@@ -8,7 +8,7 @@ Status: ACTIVE
 - Current mode: REVIEW
 - Active phase: REVIEW
 - Active role: ORCHESTRATOR
-- Next allowed move: Complete final checks and closure for the reviewed single-container partial action; continue remaining MVP scope separately.
+- Next allowed move: Complete final checks and closure for the reviewed cancellation and timeout action; continue remaining MVP scope separately.
 - Parked operator checkpoint: none
 
 ## Seven-Step Control Chain
@@ -249,3 +249,27 @@ Desktop and phone E2E passed the same 3-carton/20 kg case, validated 2/3 partial
 ## Single-container partial independent review — REVIEW
 
 Sol accepted P01–P05 in [signed review](../../docs/reviews/single-container-partial/independent-review.md), including native objective ranking, candidate validation, timeout, unplaced CSV and same-installation replay. Evidence includes desktop/phone before/after of identical three-carton input. This action remains REVIEW pending final checks and closure; full MVP, mathematical optimum and operational safety remain unclaimed.
+
+### CVF Agent Declaration — cancel and timeout
+2026-12-11. AI_Container_Packing_MVP, ../.Controlled-Vibe-Framework-CVF at 0daaeb87f48f6599177a0a0b7b35ae61cf378623, REVIEW to new SPEC/WORK_ORDER, R2 ceiling and live governance evidence required YES. Active handoff CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md, no parked checkpoint. ORCHESTRATOR assigns Terra scope and local browser QA, Sol backend implementation and independent reviewer separately. After admission Local implements frontend, then verifies the reviewed range as COMMIT_STEWARD.
+
+
+## CVF Agent Declaration — cancel and timeout preparation
+
+2026-12-11. AI_Container_Packing_MVP; pinned Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`; current phase REVIEW, risk ceiling R2, live evidence YES for governance behavior claims, no parked operator checkpoint. On orchestrator authority Terra is SPEC_AUTHOR and WORK_ORDER_AUTHOR then browser verification/SESSION_SYNC_STEWARD; Sol is independent REVIEWER. Workspace doctor returned 29/29 PASS and existing Core-only activation CURRENT_ASSESSED; neither admits this new action. Prior evidence and repair history remain intact. No BUILD until action-specific admission.
+
+### Cancellation and timeout independent reviewer declaration
+
+2026-12-11. Sol, independent REVIEWER of the new WORK_ORDER for AI_Container_Packing_MVP. The project uses pinned Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`, with risk ceiling R2 and live evidence required YES for governance-behavior claims. This is the active handoff and no operator checkpoint is parked. The orchestrator owns continuity. My next move is to review the stable local lifecycle packet, verify its authority and accepted run and artifact boundaries, reconcile activation and check pre-dispatch before BUILD. Evidence is local, with no provider or external network calls.
+
+Cancel and timeout action prepared at `docs/work_orders/cancel-timeout.md`; independent review and activation pending.
+
+
+## Cancel and timeout — BUILD
+
+2026-12-11. Exact packet independently admitted with seven pre-dispatch controls passing: `docs/reviews/activation/cancel-timeout/independent-review.md`. Orchestrator assigns Terra SESSION_SYNC_STEWARD and finite browser verification worker; implementation separately assigned. Desktop and phone baseline images use the same five-carton 20DC/payload 1000 input. Actual process and timeout evidence and independent review remain pending.
+
+
+## Cancellation and timeout independent review — REVIEW
+
+Sol accepted T01–T05 in [signed review](../../docs/reviews/cancel-timeout/independent-review.md). Browser tests requested cancellation of a real 90-unit workload and received worker-stopped responses; a separate controlled Windows child test confirmed an already-started PID was terminated and reaped. Native timeout evidence includes a same-run independently validated 31/90 candidate and a rejected failed-check candidate with no view. [Native rerun](../../docs/reviews/cancel-timeout/native-rerun.jsonl). Final action closure remains open; no global optimality or field safety claim.

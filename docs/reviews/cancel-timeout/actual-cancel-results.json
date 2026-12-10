@@ -1,0 +1,24 @@
+[
+  {
+    "viewport": "desktop",
+    "cancel_response": {
+      "request_id": "be6c60d6cf6a4180b95d62ce65d9e2b2",
+      "run_id": "PACK-dfed7627bb62405394ac77bfe6413ca3",
+      "run_state": "CANCELED",
+      "worker_stopped": true
+    },
+    "cancel_latency_ms": 79.0,
+    "next_sample_run": "PASS"
+  },
+  {
+    "viewport": "phone",
+    "cancel_response": {
+      "request_id": "2378d99cd2264dfbaa9222c3cd182463",
+      "run_id": "PACK-18f463c5a468474399bf991109ab0459",
+      "run_state": "CANCELED",
+      "worker_stopped": true
+    },
+    "cancel_latency_ms": 78.0,
+    "next_sample_run": "PASS"
+  }
+]
