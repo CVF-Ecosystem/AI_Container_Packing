@@ -7,6 +7,12 @@ from math import prod
 import re
 
 
+DIMENSION_KEYS = ("length_mm", "width_mm", "height_mm")
+DIMENSION_MODES = ("NOMINAL", "MEASURED", "CONSERVATIVE")
+MAX_DIMENSION_MM = 100000
+NO_BULGE = (0, 0, 0, 0, 0, 0)
+
+
 def integer(value, maximum, label):
     if type(value) is not int or not 1 <= value <= maximum:
         raise ValueError(f"{label} phải là số nguyên từ 1 đến {maximum}.")
@@ -28,15 +34,36 @@ def label(value, name):
     return value.strip()
 
 
+def dimension_data(row):
+    mode = row.get("dimension_mode", "MEASURED")
+    if mode not in DIMENSION_MODES:
+        raise ValueError("Chế độ kích thước cần là NOMINAL, MEASURED hoặc CONSERVATIVE.")
+    dimensions = {key: integer(row[key], MAX_DIMENSION_MM, "Kích thước kiện (mm)") for key in DIMENSION_KEYS}
+    faces = row.get("physical_bulge_faces_mm", NO_BULGE)
+    if ("physical_bulge_faces_mm" in row or mode == "CONSERVATIVE") and (
+            not isinstance(faces, list) or len(faces) != 6
+            or not all(type(value) is int and 0 <= value <= MAX_DIMENSION_MM for value in faces)):
+        raise ValueError("Nhập đủ sáu mặt độ phồng từ 0 đến 100000 mm theo X−, X+, Y−, Y+, Z−, Z+.")
+    if mode == "CONSERVATIVE":
+        if any(dimensions[key] + faces[2*i] + faces[2*i+1] > MAX_DIMENSION_MM
+               for i, key in enumerate(DIMENSION_KEYS)):
+            raise ValueError("Kích thước thân sau khi cộng độ phồng không được vượt 100000 mm mỗi chiều.")
+        return {**dimensions, "dimension_mode": mode, "physical_bulge_faces_mm": list(faces)}
+    if any(faces):
+        raise ValueError("Chỉ chế độ ước lượng độ phồng (CONSERVATIVE) nhận độ phồng khác 0.")
+    return dimensions if mode == "MEASURED" else {**dimensions, "dimension_mode": mode}
+
+
 def normalize_rows(rows):
     if not isinstance(rows, list) or not 1 <= len(rows) <= 100:
         raise ValueError("Danh sách hàng cần từ 1 đến 100 kiện.")
     normalized = []
     total = 0
-    fields = {"sku", "lot", "quantity", "length_mm", "width_mm", "height_mm", "mass_kg"}
+    fields = {"sku", "lot", "quantity", *DIMENSION_KEYS, "mass_kg"}
+    optional = {"max_above_kg", "dimension_mode", "physical_bulge_faces_mm"}
     for index, row in enumerate(rows, start=1):
         try:
-            if not isinstance(row, dict) or set(row) - {"max_above_kg"} != fields:
+            if not isinstance(row, dict) or set(row) - optional != fields:
                 raise ValueError("Hàng thiếu trường hoặc chứa trường chưa hỗ trợ.")
             sku = label(row["sku"], "SKU")
             lot = label(row["lot"], "Lô hàng")
@@ -45,14 +72,42 @@ def normalize_rows(rows):
             if total > 100:
                 raise ValueError("Tổng số kiện vượt 100.")
             limit = row.get("max_above_kg")
-            dimensions = {key: integer(row[key], 100000, "Kích thước ngoài (mm)")
-                          for key in ("length_mm", "width_mm", "height_mm")}
-            normalized.append({"sku": sku, "lot": lot, "quantity": qty, **dimensions,
+            normalized.append({"sku": sku, "lot": lot, "quantity": qty, **dimension_data(row),
                                "mass_kg": kilograms(row["mass_kg"]),
                                "max_above_kg": None if limit in (None, "") else kilograms(limit, True)})
         except ValueError as exc:
             raise ValueError(f"Dòng {index}: {exc}") from exc
     return normalized
+
+
+def profile_from_row(row):
+    mode = row.get("dimension_mode", "MEASURED")
+    dims = [row[key] for key in DIMENSION_KEYS]
+    bulge = row.get("physical_bulge_faces_mm", list(NO_BULGE))
+    profile = "DECLARED-1"
+    source = "Outer dimensions, mass and loading allowance entered by operator."
+    if mode != "MEASURED":
+        profile_key = [row["sku"], row["lot"], mode, dims, bulge]
+        version = hashlib.sha256(json.dumps(profile_key, ensure_ascii=False).encode()).hexdigest()
+        profile = f"DECLARED-2-{version}"
+        source = ("Nominal dimensions and estimated physical bulge per face entered by operator."
+                  if mode == "CONSERVATIVE" else "Nominal dimensions entered by operator.")
+    return {"profile_revision": profile, "dimension_mode": mode, "nominal_mm": dims,
+            "measured_outer_mm": dims if mode == "MEASURED" else None,
+            "physical_bulge_faces_mm": bulge, "uncertainty_reserve_faces_mm": [0]*6,
+            "measurement_source": {"kind": "DECLARED", "sample_count": 0, "measured_at": None, "reference": source}}
+
+
+def body_size_mm(cargo):
+    mode, nominal = cargo["dimension_mode"], cargo["nominal_mm"]
+    if mode == "MEASURED":
+        return cargo["measured_outer_mm"]
+    if mode == "CONSERVATIVE":
+        bulge = cargo["physical_bulge_faces_mm"]
+        return [length + bulge[2*i] + bulge[2*i+1] for i, length in enumerate(nominal)]
+    if mode != "NOMINAL":
+        raise ValueError("Chế độ kích thước kiện chưa được hỗ trợ.")
+    return nominal
 
 
 def set_inventory(job, rows, goal_mode="CAN_ALL_FIT"):
@@ -61,17 +116,12 @@ def set_inventory(job, rows, goal_mode="CAN_ALL_FIT"):
     types, units = [], []
     for index, row in enumerate(rows, start=1):
         ident = f"CT-{index:03d}"
-        dims = [row[key] for key in ("length_mm", "width_mm", "height_mm")]
         limit = row["max_above_kg"]
         types.append({
             "cargo_type_id": ident, "sku": row["sku"], "lot": row["lot"],
-            "profile_revision": "DECLARED-1", "dimension_mode": "MEASURED",
-            "measured_outer_mm": dims, "nominal_mm": dims,
-            "physical_bulge_faces_mm": [0]*6, "uncertainty_reserve_faces_mm": [0]*6,
+            **profile_from_row(row),
             "gross_mass_kg": row["mass_kg"], "allowed_rotations": ["XYZ"],
             "stackability": limit is not None and Decimal(limit) > 0, "max_weight_above_kg": limit,
-            "measurement_source": {"kind": "DECLARED", "sample_count": 0, "measured_at": None,
-                                   "reference": "Outer dimensions, mass and loading allowance entered by operator."},
         })
         for number in range(1, row["quantity"] + 1):
             units.append({"uid": f"{ident}-{number:03d}", "cargo_type_id": ident,
@@ -89,10 +139,16 @@ def rows_from_job(job):
     counts = Counter(u["cargo_type_id"] for u in job["cargo_units"])
     rows = []
     for cargo in job["cargo_types"]:
-        length, width, height = cargo["measured_outer_mm"]
-        rows.append({"sku": cargo["sku"], "lot": cargo["lot"], "quantity": counts[cargo["cargo_type_id"]],
-                     "length_mm": length, "width_mm": width, "height_mm": height,
-                     "mass_kg": cargo["gross_mass_kg"], "max_above_kg": cargo["max_weight_above_kg"]})
+        mode = cargo["dimension_mode"]
+        dims = cargo["measured_outer_mm"] if mode == "MEASURED" else cargo["nominal_mm"]
+        row = {"sku": cargo["sku"], "lot": cargo["lot"], "quantity": counts[cargo["cargo_type_id"]],
+               **dict(zip(DIMENSION_KEYS, dims, strict=True)),
+               "mass_kg": cargo["gross_mass_kg"], "max_above_kg": cargo["max_weight_above_kg"]}
+        if mode != "MEASURED":
+            row["dimension_mode"] = mode
+        if mode == "CONSERVATIVE":
+            row["physical_bulge_faces_mm"] = cargo["physical_bulge_faces_mm"]
+        rows.append(row)
     return rows
 
 
@@ -103,7 +159,7 @@ def partial_exclusions(job):
     payload = Decimal(container["payload_kg"])
     reasons = {}
     for cargo in job["cargo_types"]:
-        if any(size > bound for size, bound in zip(cargo["measured_outer_mm"], bounds, strict=True)):
+        if any(size > bound for size, bound in zip(body_size_mm(cargo), bounds, strict=True)):
             reasons[cargo["cargo_type_id"]] = "ITEM_OUT_OF_BOUNDS"
         elif Decimal(cargo["gross_mass_kg"]) > payload:
             reasons[cargo["cargo_type_id"]] = "ITEM_OVER_PAYLOAD"
@@ -113,8 +169,8 @@ def partial_exclusions(job):
 def solver_input(job, time_limit, excluded_types=()):
     gap = job["policy"]["inter_item_gap_world_mm"]
     partial = job["goal"]["mode"] == "BEST_FEASIBLE_PARTIAL"
-    # In this profile nominal dimensions equal BODY. A validated candidate's
-    # total BODY volume cannot exceed the fixed bin volume.
+    # Editable nominal dimensions are at most BODY in every supported mode,
+    # so a validated candidate's total nominal volume cannot exceed the bin.
     count_multiplier = 2 * prod(job["container"]["interior_mm"]) + 1
     # The editable profile has zero wall clearance and includes each inter-item gap once.
     items = []
@@ -124,7 +180,7 @@ def solver_input(job, time_limit, excluded_types=()):
             continue
         uids = [u["uid"] for u in job["cargo_units"] if u["cargo_type_id"] == ident]
         items.append({"cargo_type_id": ident, "lot": cargo["lot"], "uids": uids,
-                      "size_mm": [a+b for a,b in zip(cargo["measured_outer_mm"], gap)],
+                      "size_mm": [a+b for a,b in zip(body_size_mm(cargo), gap, strict=True)],
                       "weight_kg": cargo["gross_mass_kg"], "maximum_weight_above_kg": cargo["max_weight_above_kg"],
                       "rotation": "XYZ", "copies": len(uids), "copies_min": 0 if partial else None})
         if partial:

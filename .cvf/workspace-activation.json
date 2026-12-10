@@ -13,7 +13,7 @@
   },
   "sourcePolicy": "CORE_ONLY",
   "reviewer": "Sol, independent Local REVIEWER",
-  "authority": "Operator-authorized local intake, bounded M1 wheel / native verification, one-container integration, ISO presets, editable cargo, CSV and value-only XLSX import, the single-container utilization panel, explicit single-container partial packing, local run cancellation and timeout handling, and selected-row width margin, independently reviewed by exact action",
+  "authority": "Operator-authorized local intake, bounded M1 wheel / native verification, one-container integration, ISO presets, editable cargo, CSV and value-only XLSX import, the single-container utilization panel, explicit single-container partial packing, local run cancellation and timeout handling, selected-row width margin, and per-row dimension modes, independently reviewed by exact action",
   "actions": [
     {
       "packet": "docs/work_orders/packing-intake.md",
@@ -143,6 +143,17 @@
         "R04",
         "R05"
       ]
+    },
+    {
+      "packet": "docs/work_orders/dimension-profile.md",
+      "sha256": "1b2bf3be547d3d93a0e3bf9f8a9583dbd3afafee51239575bae3cd12ad0ab833",
+      "criteria": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05"
+      ]
     }
   ],
   "supplemental": [
@@ -203,6 +214,10 @@
         {
           "path": "docs/reviews/activation/identified-row-margin/review/SUPPLEMENTAL_ASSESSMENT.json",
           "sha256": "eeeba68b681b73403e81064bfd68fa7a5fd7f84377d7a4f6952457c94c0020f0"
+        },
+        {
+          "path": "docs/reviews/activation/dimension-profile/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "9384a1e9ca8ed131d4c5bd57123f21125845159993e5667189e3e1b7ae639f6d"
         }
       ]
     }
@@ -224,7 +239,8 @@
         "docs/work_orders/container-utilization.md",
         "docs/work_orders/single-container-partial.md",
         "docs/work_orders/cancel-timeout.md",
-        "docs/work_orders/identified-row-margin.md"
+        "docs/work_orders/identified-row-margin.md",
+        "docs/work_orders/dimension-profile.md"
       ],
       "criteria": [
         "A01",
@@ -235,6 +251,11 @@
         "C04",
         "C05",
         "C06",
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
         "F01",
         "F02",
         "F03",
@@ -411,17 +432,28 @@
             "R04",
             "R05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/dimension-profile.md",
+          "sha256": "1b2bf3be547d3d93a0e3bf9f8a9583dbd3afafee51239575bae3cd12ad0ab833",
+          "criteria": [
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "The trusted runner and launcher confirmed the pinned clean Core, exact profile identity and mandatory installed source inventory under CORE_ONLY. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/identified-row-margin/independent-review.md",
-        "sha256": "baff43ee69256023c22896be65c4ab3a72507c0b07bdc4a7b5ccc8c52499f085"
+        "path": "docs/reviews/activation/dimension-profile/independent-review.md",
+        "sha256": "adb0a1fdafaafc865f15decf1776c3dfa40e1521ca7dbdf6e2794a65f8580848"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/identified-row-margin/invocation-before.txt",
-        "sha256": "4eeb2ae284afeba5093f06e2987dbea3f9d38d7ab04330dc3a7571ea4eefeac7"
+        "path": "docs/reviews/activation/dimension-profile/invocation-before.txt",
+        "sha256": "835d230002961e1b998e4cd1e344256eeed2c0ef0a27911ef86cbf2d2b41167e"
       },
       "invocationEvidence": [
         {
@@ -471,6 +503,10 @@
         {
           "path": "docs/reviews/activation/identified-row-margin/review/CVF-DG-INST-01.json",
           "sha256": "14ef700a34e3d778f63700648dcb6b9b8d00c2463581e5795de6616e6215d985"
+        },
+        {
+          "path": "docs/reviews/activation/dimension-profile/review/CVF-DG-INST-01.json",
+          "sha256": "c3c80397a9330533dcfdfef6fc36406cac3a4e1039cdae5d384d557eb859870b"
         }
       ]
     },
@@ -490,7 +526,8 @@
         "docs/work_orders/container-utilization.md",
         "docs/work_orders/single-container-partial.md",
         "docs/work_orders/cancel-timeout.md",
-        "docs/work_orders/identified-row-margin.md"
+        "docs/work_orders/identified-row-margin.md",
+        "docs/work_orders/dimension-profile.md"
       ],
       "criteria": [
         "A01",
@@ -501,6 +538,11 @@
         "C04",
         "C05",
         "C06",
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
         "F01",
         "F02",
         "F03",
@@ -677,17 +719,28 @@
             "R04",
             "R05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/dimension-profile.md",
+          "sha256": "1b2bf3be547d3d93a0e3bf9f8a9583dbd3afafee51239575bae3cd12ad0ab833",
+          "criteria": [
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "Active phase and handoff identify the operator-authorized selected-row margin scope and independent reviewer. The continuity checker passed for this exact dispatch. Earlier action invocation evidence remains individually bound.",
+      "reason": "Active phase and handoff identify the operator-authorized per-row dimension-mode scope and independent reviewer. The continuity checker passed for this exact dispatch. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/identified-row-margin/independent-review.md",
-        "sha256": "baff43ee69256023c22896be65c4ab3a72507c0b07bdc4a7b5ccc8c52499f085"
+        "path": "docs/reviews/activation/dimension-profile/independent-review.md",
+        "sha256": "adb0a1fdafaafc865f15decf1776c3dfa40e1521ca7dbdf6e2794a65f8580848"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/identified-row-margin/invocation-before.txt",
-        "sha256": "4eeb2ae284afeba5093f06e2987dbea3f9d38d7ab04330dc3a7571ea4eefeac7"
+        "path": "docs/reviews/activation/dimension-profile/invocation-before.txt",
+        "sha256": "835d230002961e1b998e4cd1e344256eeed2c0ef0a27911ef86cbf2d2b41167e"
       },
       "invocationEvidence": [
         {
@@ -737,6 +790,10 @@
         {
           "path": "docs/reviews/activation/identified-row-margin/review/CVF-DG-CONT-01.json",
           "sha256": "8859266feb7eaa28c11d8c9b7060fe8aaefa8a4c81434f2c5ba589fed690d256"
+        },
+        {
+          "path": "docs/reviews/activation/dimension-profile/review/CVF-DG-CONT-01.json",
+          "sha256": "33875698914246d5929b760ce555306747c71ed910cce244f320545141dfd2f7"
         }
       ]
     },
@@ -756,7 +813,8 @@
         "docs/work_orders/container-utilization.md",
         "docs/work_orders/single-container-partial.md",
         "docs/work_orders/cancel-timeout.md",
-        "docs/work_orders/identified-row-margin.md"
+        "docs/work_orders/identified-row-margin.md",
+        "docs/work_orders/dimension-profile.md"
       ],
       "criteria": [
         "A01",
@@ -767,6 +825,11 @@
         "C04",
         "C05",
         "C06",
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
         "F01",
         "F02",
         "F03",
@@ -943,17 +1006,28 @@
             "R04",
             "R05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/dimension-profile.md",
+          "sha256": "1b2bf3be547d3d93a0e3bf9f8a9583dbd3afafee51239575bae3cd12ad0ab833",
+          "criteria": [
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "The trusted gate assessed the current worktree range. Reviewed mutation families are the local application, preview and selected-row evidence and project continuity. No unrelated dirty paths were accepted. Earlier action invocation evidence remains individually bound.",
+      "reason": "The trusted gate assessed the current worktree range. Reviewed mutation families are the local application, native adapter, preview and dimension-mode evidence and project continuity. No unrelated dirty paths were accepted. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/identified-row-margin/independent-review.md",
-        "sha256": "baff43ee69256023c22896be65c4ab3a72507c0b07bdc4a7b5ccc8c52499f085"
+        "path": "docs/reviews/activation/dimension-profile/independent-review.md",
+        "sha256": "adb0a1fdafaafc865f15decf1776c3dfa40e1521ca7dbdf6e2794a65f8580848"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/identified-row-margin/invocation-before.txt",
-        "sha256": "4eeb2ae284afeba5093f06e2987dbea3f9d38d7ab04330dc3a7571ea4eefeac7"
+        "path": "docs/reviews/activation/dimension-profile/invocation-before.txt",
+        "sha256": "835d230002961e1b998e4cd1e344256eeed2c0ef0a27911ef86cbf2d2b41167e"
       },
       "invocationEvidence": [
         {
@@ -1003,6 +1077,10 @@
         {
           "path": "docs/reviews/activation/identified-row-margin/review/CVF-DG-RANGE-01.json",
           "sha256": "7abb81b818bb730d94056b8da186ade5bede84e1d489c24f80b6985bb0c0c129"
+        },
+        {
+          "path": "docs/reviews/activation/dimension-profile/review/CVF-DG-RANGE-01.json",
+          "sha256": "d681ce19fac2391fe15bd94f98ddf93212b429673e69777aeb6faf2e76794283"
         }
       ]
     },
@@ -1022,7 +1100,8 @@
         "docs/work_orders/container-utilization.md",
         "docs/work_orders/single-container-partial.md",
         "docs/work_orders/cancel-timeout.md",
-        "docs/work_orders/identified-row-margin.md"
+        "docs/work_orders/identified-row-margin.md",
+        "docs/work_orders/dimension-profile.md"
       ],
       "criteria": [
         "A01",
@@ -1033,6 +1112,11 @@
         "C04",
         "C05",
         "C06",
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
         "F01",
         "F02",
         "F03",
@@ -1209,17 +1293,28 @@
             "R04",
             "R05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/dimension-profile.md",
+          "sha256": "1b2bf3be547d3d93a0e3bf9f8a9583dbd3afafee51239575bae3cd12ad0ab833",
+          "criteria": [
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "The exact snapshot-based row-width derivation contract, work-order status and role closeability fit the finite local implementation. Trusted applicability passed for the named packet. Earlier action invocation evidence remains individually bound.",
+      "reason": "The exact native dimension-mode and backward-compatibility contract, work-order status and role closeability fit the finite local implementation. Trusted applicability passed for the named packet. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/identified-row-margin/independent-review.md",
-        "sha256": "baff43ee69256023c22896be65c4ab3a72507c0b07bdc4a7b5ccc8c52499f085"
+        "path": "docs/reviews/activation/dimension-profile/independent-review.md",
+        "sha256": "adb0a1fdafaafc865f15decf1776c3dfa40e1521ca7dbdf6e2794a65f8580848"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/identified-row-margin/invocation-before.txt",
-        "sha256": "4eeb2ae284afeba5093f06e2987dbea3f9d38d7ab04330dc3a7571ea4eefeac7"
+        "path": "docs/reviews/activation/dimension-profile/invocation-before.txt",
+        "sha256": "835d230002961e1b998e4cd1e344256eeed2c0ef0a27911ef86cbf2d2b41167e"
       },
       "invocationEvidence": [
         {
@@ -1269,6 +1364,10 @@
         {
           "path": "docs/reviews/activation/identified-row-margin/review/CVF-DG-APPL-01.json",
           "sha256": "6d4255baf05855762e0d10e51ef1d8ec7dd9849062aaf93c6639790fbf6ff4f5"
+        },
+        {
+          "path": "docs/reviews/activation/dimension-profile/review/CVF-DG-APPL-01.json",
+          "sha256": "224492394f582a02288fe8453bf69854542573b6e0586f2026840c47d1d27583"
         }
       ]
     },
@@ -1285,7 +1384,8 @@
         "docs/work_orders/container-utilization.md",
         "docs/work_orders/single-container-partial.md",
         "docs/work_orders/cancel-timeout.md",
-        "docs/work_orders/identified-row-margin.md"
+        "docs/work_orders/identified-row-margin.md",
+        "docs/work_orders/dimension-profile.md"
       ],
       "criteria": [
         "C01",
@@ -1294,6 +1394,11 @@
         "C04",
         "C05",
         "C06",
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
         "F01",
         "F02",
         "F03",
@@ -1443,17 +1548,28 @@
             "R04",
             "R05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/dimension-profile.md",
+          "sha256": "1b2bf3be547d3d93a0e3bf9f8a9583dbd3afafee51239575bae3cd12ad0ab833",
+          "criteria": [
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "The trusted pre-dispatch runner checked INITIAL for this exact selected-row margin packet. Prior routing outcomes remain bound to their own packets. Earlier action invocation evidence remains individually bound.",
+      "reason": "The trusted pre-dispatch runner checked INITIAL for this exact dimension-profile packet. Prior routing outcomes remain bound to their own packets. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/identified-row-margin/independent-review.md",
-        "sha256": "baff43ee69256023c22896be65c4ab3a72507c0b07bdc4a7b5ccc8c52499f085"
+        "path": "docs/reviews/activation/dimension-profile/independent-review.md",
+        "sha256": "adb0a1fdafaafc865f15decf1776c3dfa40e1521ca7dbdf6e2794a65f8580848"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/identified-row-margin/invocation-before.txt",
-        "sha256": "4eeb2ae284afeba5093f06e2987dbea3f9d38d7ab04330dc3a7571ea4eefeac7"
+        "path": "docs/reviews/activation/dimension-profile/invocation-before.txt",
+        "sha256": "835d230002961e1b998e4cd1e344256eeed2c0ef0a27911ef86cbf2d2b41167e"
       },
       "invocationEvidence": [
         {
@@ -1491,6 +1607,10 @@
         {
           "path": "docs/reviews/activation/identified-row-margin/review/CVF-DG-ROUTE-01.json",
           "sha256": "e4ee26a6347fd6d13e57d1222f6c2ab3d869a60a3a7c24c5e069e09656ca4968"
+        },
+        {
+          "path": "docs/reviews/activation/dimension-profile/review/CVF-DG-ROUTE-01.json",
+          "sha256": "29d2209bbf5575ae4bd855c67ad7dec368a505fa2f8e10e4f607ff7b4b577e84"
         }
       ],
       "independenceEvidence": [
@@ -1524,7 +1644,8 @@
         "docs/work_orders/container-utilization.md",
         "docs/work_orders/single-container-partial.md",
         "docs/work_orders/cancel-timeout.md",
-        "docs/work_orders/identified-row-margin.md"
+        "docs/work_orders/identified-row-margin.md",
+        "docs/work_orders/dimension-profile.md"
       ],
       "criteria": [
         "A01",
@@ -1535,6 +1656,11 @@
         "C04",
         "C05",
         "C06",
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
         "F01",
         "F02",
         "F03",
@@ -1711,17 +1837,28 @@
             "R04",
             "R05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/dimension-profile.md",
+          "sha256": "1b2bf3be547d3d93a0e3bf9f8a9583dbd3afafee51239575bae3cd12ad0ab833",
+          "criteria": [
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "The pinned normalized source section hash and selected criterion IDs match the packet and current registry. The trusted pre-dispatch control passed the source-bound implementation coverage. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/identified-row-margin/independent-review.md",
-        "sha256": "baff43ee69256023c22896be65c4ab3a72507c0b07bdc4a7b5ccc8c52499f085"
+        "path": "docs/reviews/activation/dimension-profile/independent-review.md",
+        "sha256": "adb0a1fdafaafc865f15decf1776c3dfa40e1521ca7dbdf6e2794a65f8580848"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/identified-row-margin/invocation-before.txt",
-        "sha256": "4eeb2ae284afeba5093f06e2987dbea3f9d38d7ab04330dc3a7571ea4eefeac7"
+        "path": "docs/reviews/activation/dimension-profile/invocation-before.txt",
+        "sha256": "835d230002961e1b998e4cd1e344256eeed2c0ef0a27911ef86cbf2d2b41167e"
       },
       "invocationEvidence": [
         {
@@ -1771,6 +1908,10 @@
         {
           "path": "docs/reviews/activation/identified-row-margin/review/CVF-DG-COV-01.json",
           "sha256": "5403f3859aed65dc48104e81f31446e5e3b31422019b8e3fc02c49e5cf75c830"
+        },
+        {
+          "path": "docs/reviews/activation/dimension-profile/review/CVF-DG-COV-01.json",
+          "sha256": "6c726ad1b13d75898dcb260b68258a7574725cbb587bf8a20a26b43244bd5868"
         }
       ]
     }

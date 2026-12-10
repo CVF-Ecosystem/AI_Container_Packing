@@ -187,13 +187,14 @@ def partial_response(job, rows, options, identity, run_id, omission_reasons):
                        "native_certificate": selected["certificate_csv"], "native_result": selected["native_result"]}}
 
 
-def run_job(job, run_id=None):
+def compatible_job_rows(job):
+    if not isinstance(job, dict) or job.get("kind") != "Job":
+        raise ValueError("Chọn tệp Job hợp lệ.")
     payload = job["container"]["payload_kg"]
     validate_payload(payload)
     code = job["container"]["container_id"]
     rows = None
     goal_mode = job["goal"]["mode"]
-    partial = goal_mode == "BEST_FEASIBLE_PARTIAL"
     if code in PRESETS:
         if job["job_id"].startswith("CARGO-"):
             rows = cargo_manifest.rows_from_job(job)
@@ -208,6 +209,14 @@ def run_job(job, run_id=None):
             original["job_hash"] = checks.digest(original, "Job")
     if canonical(original) != canonical(job):
         raise ValueError("Dữ liệu Job hoặc mã kiểm tra không khớp cấu hình đã chọn.")
+    return rows
+
+
+def run_job(job, run_id=None):
+    rows = compatible_job_rows(job)
+    code = job["container"]["container_id"]
+    payload = job["container"]["payload_kg"]
+    partial = job["goal"]["mode"] == "BEST_FEASIBLE_PARTIAL"
     types = {t["cargo_type_id"]: t for t in job["cargo_types"]}
     mass = sum(Decimal(types[u["cargo_type_id"]]["gross_mass_kg"]) for u in job["cargo_units"])
     unknown = [r for r in (rows or []) if r["max_above_kg"] is None]
@@ -217,7 +226,8 @@ def run_job(job, run_id=None):
                        "PAYLOAD_EXCEEDED", checks=prechecks + [{"id": "W01", "status": "FAIL"}])
     if rows and not partial:
         bounds = job["container"]["interior_mm"]
-        oversized = [t for t in types.values() if any(x > y for x,y in zip(t["measured_outer_mm"], bounds))]
+        oversized = [t for t in types.values()
+                     if any(x > y for x, y in zip(cargo_manifest.body_size_mm(t), bounds, strict=True))]
         if oversized:
             labels = ", ".join(t["sku"] + " / " + t["lot"] for t in oversized)
             return no_plan(job, f"Kiện vượt kích thước lọt lòng ở hướng XYZ: {labels}.",
@@ -460,6 +470,13 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send({"rows": cargo_xlsx.read_manifest(data)})
             if self.path == "/cargo/import-csv":
                 return self.send({"rows": cargo_csv.read_manifest(data)})
+            if self.path == "/job/inspect":
+                try:
+                    obj = json.loads(data.decode("utf-8"), object_pairs_hook=unique_fields)
+                    rows = compatible_job_rows(obj)
+                except (KeyError, TypeError, AttributeError) as exc:
+                    raise ValueError("Tệp Job thiếu dữ liệu hoặc có cấu hình chưa được hỗ trợ.") from exc
+                return self.send({"rows": rows})
             obj = json.loads(data, object_pairs_hook=unique_fields)
             if self.path == "/cancel":
                 if not isinstance(obj, dict) or set(obj) != {"request_id"}:

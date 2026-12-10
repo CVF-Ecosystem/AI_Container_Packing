@@ -9,6 +9,11 @@
 .cargo{margin-top:16px;padding-top:16px;border-top:1px solid #d9e4db}.cargo-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.cargo h2{margin:0;font-size:19px}.cargo-note{margin:8px 0 12px;font-size:14px}.cargo-row{min-width:0;margin:0 0 10px;padding:10px 12px 12px;border:1px solid #d9e4db;border-radius:8px}.cargo-row legend{padding:0 4px;font-weight:650}.cargo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end;gap:10px}.cargo-grid label{font-size:14px}.cargo-grid input{min-width:0;width:100%;padding:8px;border:1px solid #95ab9c;border-radius:6px;color:#183d30;font:inherit}.cargo-grid input:focus-visible{outline:3px solid #c78929}.cargo-grid [aria-invalid=true],#payload[aria-invalid=true]{border-color:#aa3b25}.removeCargoRow{justify-self:start;font-size:14px;padding:7px 10px}.cargo-actions{margin-top:10px}
 @media(max-width:650px){.cargo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cargo-row{padding:8px}.cargo{margin-top:12px}}
 .csv-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}.csv-actions a{display:inline-flex;border:1px solid #95ab9c;background:white;color:#183d30;border-radius:6px;padding:10px 14px;text-decoration:none}.csv-actions a:focus-visible{outline:3px solid #c78929}.csv-actions a:hover,.csv-actions .upload:hover{background:#edf4ee}#cargoCsvStatus{margin:6px 0 0;font-size:14px;font-weight:600}#cargoCsvStatus:empty{margin:0}#cargoCsvStatus[data-error=true]{color:#993a29}
+.bulgeGrid{border:1px solid #d9e4db;border-radius:6px;margin:12px 0 0;padding:8px 12px 12px;min-width:0}
+.bulgeGrid .cargo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cargo-grid select{width:100%;min-width:0}
+.bodyPreview{margin:8px 0 0;color:#285842}
+@media(max-width:650px){.bulgeGrid .cargo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -63,7 +68,7 @@
       <p class="cargo-note" id="cargoCsvHelp">Kích thước tính bằng mm nguyên, khối lượng và tải đặt lên kiện tính bằng kg. Để trống tải đặt lên kiện nếu chưa biết.</p>
       <p class="cargo-note" id="cargoXlsxHelp">CSV dùng mã UTF-8. Excel nhận tệp .xlsx có một trang tính, dùng giá trị thay cho công thức. Định dạng SKU và lô là văn bản để giữ số 0 đầu.</p>
       <div id="cargoEditor" hidden>
-        <p class="cargo-note" id="cargoMeasureHelp">Nhập kích thước phủ bì từng kiện. Chiều cao giữ thẳng đứng.</p>
+        <p class="cargo-note" id="cargoMeasureHelp">Chọn cách tính kích thước cho từng dòng. Kích thước và độ phồng do người lập phương án khai theo SKU và lô. Carton giữ thẳng đứng.</p>
         <p class="cargo-note" id="cargoLoadHelp">Nhập 0 nếu cấm đặt kiện khác lên trên. Bỏ trống khi chưa biết tải chịu được. Phương án sẽ thiếu dữ liệu để xác nhận.</p>
         <div id="cargoRows"></div>
         <div class="cargo-actions"><button id="addCargoRow" type="button">Thêm dòng hàng</button></div>
@@ -81,12 +86,25 @@
         <label>Lô<input data-field="lot" type="text" autocomplete="off"></label>
         <label>Số kiện<input data-field="quantity" type="text" inputmode="numeric" maxlength="3" autocomplete="off"></label>
         <button type="button" class="removeCargoRow">Xóa dòng</button>
-        <label>Dài (mm)<input data-field="length_mm" type="text" inputmode="numeric" maxlength="6" aria-describedby="cargoMeasureHelp"></label>
-        <label>Rộng (mm)<input data-field="width_mm" type="text" inputmode="numeric" maxlength="6" aria-describedby="cargoMeasureHelp"></label>
-        <label>Cao (mm)<input data-field="height_mm" type="text" inputmode="numeric" maxlength="6" aria-describedby="cargoMeasureHelp"></label>
+        <label>Cách tính kích thước
+          <select data-field="dimension_mode">
+            <option value="MEASURED">Phủ bì đo được</option>
+            <option value="NOMINAL">Danh nghĩa</option>
+            <option value="CONSERVATIVE">Danh nghĩa cộng độ phồng</option>
+          </select>
+        </label>
+        <label><span data-axis-label="Dài"></span><input data-field="length_mm" type="text" inputmode="numeric" maxlength="6" aria-describedby="cargoMeasureHelp"></label>
+        <label><span data-axis-label="Rộng"></span><input data-field="width_mm" type="text" inputmode="numeric" maxlength="6" aria-describedby="cargoMeasureHelp"></label>
+        <label><span data-axis-label="Cao"></span><input data-field="height_mm" type="text" inputmode="numeric" maxlength="6" aria-describedby="cargoMeasureHelp"></label>
         <label>Khối lượng mỗi kiện (kg)<input data-field="mass_kg" type="text" inputmode="decimal" maxlength="10"></label>
         <label>Tải đặt lên mỗi kiện (kg)<input data-field="max_above_kg" type="text" inputmode="decimal" maxlength="10" aria-describedby="cargoLoadHelp"></label>
       </div>
+      <fieldset class="bulgeGrid" hidden>
+        <legend>Độ phồng ước tính từng mặt (mm)</legend>
+        <p class="cargo-note">Nhập 0 cho mặt giữ nguyên kích thước danh nghĩa.</p>
+        <div class="cargo-grid"></div>
+      </fieldset>
+      <p class="bodyPreview"></p>
     </fieldset>
   </template>
 </main>
@@ -250,9 +268,61 @@ function refreshCargoRows() {
   byId('addCargoRow').disabled = rows.length >= 100;
 }
 
+const dimensionKeys = ['length_mm','width_mm','height_mm'];
+const faceNames = ['Đầu (X−)','Cuối (X+)','Trái (Y−)','Phải (Y+)','Đáy (Z−)','Nắp (Z+)'];
+
+function readDimensions(row) {
+  const mode = row.querySelector('[data-field="dimension_mode"]').value;
+  const sides = dimensionKeys.map(key => row.querySelector('[data-field="' + key + '"]'));
+  const faces = mode === 'CONSERVATIVE' ? Array.from(row.querySelectorAll('[data-face]')) : [];
+  for (const field of [...sides, ...faces]) {
+    const min = field.hasAttribute('data-face') ? 0 : 1;
+    const value = field.value.trim();
+    if (!/^\d+$/.test(value) || Number(value) < min || Number(value) > 100000) {
+      return {field, error: 'Nhập số mm nguyên từ ' + min + ' đến 100000 cho ' +
+        (min === 0 ? 'độ phồng mặt ' + faceNames[field.dataset.face] : field.closest('label').innerText.trim()) + '.'};
+    }
+  }
+  const base = sides.map(field => Number(field.value));
+  const bulge = faces.map(field => Number(field.value));
+  const body = base.map((size,i) => faces.length ? size + bulge[2*i] + bulge[2*i+1] : size);
+  const over = body.findIndex(size => size > 100000);
+  if (over >= 0) return {field:sides[over], error:'Kích thước sau khi cộng độ phồng vượt 100000 mm.'};
+  return {mode, base, bulge, body};
+}
+
+function updateDimensionPreview(row) {
+  const mode = row.querySelector('[data-field="dimension_mode"]').value;
+  row.querySelector('.bulgeGrid').hidden = mode !== 'CONSERVATIVE';
+  for (const label of row.querySelectorAll('[data-axis-label]')) {
+    label.textContent = label.dataset.axisLabel + (mode === 'MEASURED' ? ' phủ bì' : ' danh nghĩa') + ' (mm)';
+  }
+  const dims = readDimensions(row);
+  const preview = row.querySelector('.bodyPreview');
+  if (dims.error) {
+    preview.textContent = dims.field.value.trim() ? dims.error : 'Nhập đủ các kích thước' +
+      (mode === 'CONSERVATIVE' ? ' và độ phồng của sáu mặt' : '') + ' để xem kích thước dùng để xếp.';
+  } else {
+    preview.textContent = 'Kích thước dùng để xếp: ' + dims.body.join(' × ') + ' mm.';
+  }
+}
+
 function makeCargoRow(data) {
   const row = byId('cargoRowTemplate').content.firstElementChild.cloneNode(true);
-  for (const input of row.querySelectorAll('input')) input.value = data[input.dataset.field] ?? '';
+  for (const input of row.querySelectorAll('input[data-field]')) input.value = data[input.dataset.field] ?? '';
+  row.querySelector('[data-field="dimension_mode"]').value = data.dimension_mode ?? 'MEASURED';
+  const grid = row.querySelector('.bulgeGrid .cargo-grid');
+  faceNames.forEach((name,i) => {
+    const label = document.createElement('label'), input = document.createElement('input');
+    label.textContent = name;
+    input.dataset.face = String(i);
+    input.inputMode = 'numeric';
+    input.maxLength = 6;
+    input.value = data.physical_bulge_faces_mm?.[i] ?? '';
+    label.append(input);
+    grid.append(label);
+  });
+  updateDimensionPreview(row);
   row.querySelector('.removeCargoRow').onclick = () => {
     dropUploaded();
     row.remove();
@@ -346,22 +416,6 @@ byId('cargoXlsxFile').onchange = event => importCargo(event, 'xlsx', {
   maxBytes: 2000000, limit: '2 MB'
 });
 
-function importedCargoRows(job) {
-  if (!Array.isArray(job.cargo_types) || !Array.isArray(job.cargo_units) ||
-      !job.cargo_types.every(type => type.dimension_mode === 'MEASURED' && Array.isArray(type.measured_outer_mm))) {
-    return null;
-  }
-  return job.cargo_types.map(type => {
-    const [length_mm, width_mm, height_mm] = type.measured_outer_mm;
-    return {
-      sku: type.sku, lot: type.lot,
-      quantity: job.cargo_units.filter(unit => unit.cargo_type_id === type.cargo_type_id).length,
-      length_mm, width_mm, height_mm,
-      mass_kg: type.gross_mass_kg, max_above_kg: type.max_weight_above_kg
-    };
-  });
-}
-
 function cargoRequest() {
   const cargo = [];
   let count = 0;
@@ -397,10 +451,17 @@ function cargoRequest() {
     const maxAbove = input('max_above_kg').value.trim();
     const max_above_kg = maxAbove ? canonicalKg(maxAbove, true) : null;
     if (maxAbove && max_above_kg === null) fail('max_above_kg', 'Tải đặt lên kiện cần là số kg không âm, tối đa ba chữ số thập phân.');
-    const length_mm = integer('length_mm', 100000, 'Chiều dài');
-    const width_mm = integer('width_mm', 100000, 'Chiều rộng');
-    const height_mm = integer('height_mm', 100000, 'Chiều cao');
-    cargo.push({sku, lot, quantity, length_mm, width_mm, height_mm, mass_kg, max_above_kg});
+    const dims = readDimensions(row);
+    if (dims.error) {
+      dims.field.setAttribute('aria-invalid', 'true');
+      dims.field.focus();
+      throw Error('Dòng ' + (index + 1) + ' · ' + dims.error);
+    }
+    const [length_mm,width_mm,height_mm] = dims.base;
+    const item = {sku, lot, quantity, length_mm, width_mm, height_mm, mass_kg, max_above_kg};
+    if (dims.mode !== 'MEASURED') item.dimension_mode = dims.mode;
+    if (dims.mode === 'CONSERVATIVE') item.physical_bulge_faces_mm = dims.bulge;
+    cargo.push(item);
   }
   return cargo;
 }
@@ -412,6 +473,7 @@ cargoMode.onchange = () => {
   clearResult('Đã đổi nguồn hàng. Cần tính phương án mới.');
 };
 cargoRows.oninput = event => {
+  updateDimensionPreview(event.target.closest('.cargo-row'));
   dropUploaded();
   event.target.removeAttribute('aria-invalid');
   clearResult('Đã sửa danh sách hàng. Cần tính phương án mới.');
@@ -449,13 +511,15 @@ byId('jobFile').onchange = async event => {
     await presetsReady;
     if (id !== generation) return;
     if (data?.kind !== 'Job') throw Error('Cần chọn JSON loại Job.');
+    const inspected = await post('/job/inspect', text, true);
+    if (id !== generation) return;
     dropUploaded();
     uploaded = text;
     const container = data.container;
     if (presets[container?.container_id]) {
       select.value = container.container_id;
       payload.value = container.payload_kg ?? '';
-      restoreCargo(importedCargoRows(data), data.goal?.mode);
+      restoreCargo(inspected.rows, data.goal?.mode);
     } else {
       select.add(new Option(file.name, 'upload'));
       select.value = 'upload';

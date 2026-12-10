@@ -8,7 +8,7 @@ Status: ACTIVE
 - Current mode: REVIEW
 - Active phase: REVIEW
 - Active role: ORCHESTRATOR
-- Next allowed move: Complete final checks and closure for the reviewed identified row margin action; continue remaining MVP scope separately.
+- Next allowed move: Complete final checks and closure for the reviewed per-line dimension profile action; continue remaining MVP scope separately.
 - Parked operator checkpoint: none
 
 ## Seven-Step Control Chain
@@ -297,3 +297,27 @@ Identified row margin action prepared at `docs/work_orders/identified-row-margin
 ## Identified row margin independent review — REVIEW
 
 Sol accepted R01–R05 in [signed review](../../docs/reviews/identified-row-margin/independent-review.md), including 18 geometry cases, selection, ambiguous corridor N/A, source-bound projection and desktop/phone before/after of the same M1 snapshot. Final UI evidence: [results](../../docs/reviews/identified-row-margin/final-results.json), [desktop after](../../docs/reviews/identified-row-margin/desktop-final-after.png), [phone after](../../docs/reviews/identified-row-margin/phone-final-after.png). Final closure remains open; no extra-fit or field safety claim.
+
+
+## CVF Agent Declaration — per-line dimension profile preparation
+
+2026-12-11. AI_Container_Packing_MVP; pinned Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`; current phase REVIEW; R2 ceiling; live evidence YES for governance behavior claims; no parked operator checkpoint. On orchestrator authority Terra is SPEC_AUTHOR, WORK_ORDER_AUTHOR and finite browser verification/SESSION_SYNC_STEWARD; Sol is independent REVIEWER. Existing Core-only activation CURRENT_ASSESSED applies to previously assessed bindings only. Prior action evidence and repair history remain preserved; no BUILD before new action admission.
+
+### CVF Agent Declaration — editable carton dimensions
+2026-12-11. AI_Container_Packing_MVP, ../.Controlled-Vibe-Framework-CVF at 0daaeb87f48f6599177a0a0b7b35ae61cf378623, R2 ceiling, live governance evidence required YES. ORCHESTRATOR routes REVIEW to new SPEC/WORK_ORDER for carton dimension modes; Terra owns preparation and browser verification, Sol backend, independent Sol review. Local owns editor after BUILD admission and final range verification. Active handoff is this file; no parked checkpoint.
+
+### Dimension modes independent reviewer declaration
+
+2026-12-11. Sol, independent REVIEWER of the per-line dimension-mode work order in AI_Container_Packing_MVP. The project uses pinned Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`, with R2 ceiling and live governance evidence required YES. This is the active handoff with no parked operator checkpoint. The orchestrator owns continuity. My next move is to review the exact packet, three BODY-mode rules, legacy identity and solver boundary, then reconcile activation and verify pre-dispatch before BUILD. Assessment uses local evidence without provider or network calls.
+
+Dimension profile action prepared at `docs/work_orders/dimension-profile.md`; independent review and activation pending.
+
+
+## Per-line dimension profile — BUILD
+
+2026-12-11. Exact action independently admitted with seven pre-dispatch controls passing: `docs/reviews/activation/dimension-profile/independent-review.md`. Orchestrator assigns Terra SESSION_SYNC_STEWARD and finite browser verification worker; implementation separately assigned. Desktop and phone baseline uses the same previously reviewed XLSX snapshot. Result review remains pending.
+
+
+## Dimension profile independent review — REVIEW
+
+Sol accepted D01–D05 in [signed review](../../docs/reviews/dimension-profile/independent-review.md). Evidence covers 19 direct profile/native groups, raw Job inspection, CSV/XLSX defaults and desktop/phone UI. Same-snapshot before/after and explicit conservative controls are in `docs/reviews/dimension-profile/`. Final action closure remains open; values are operator-declared, virtual reserves remain zero and no physical safety is claimed.

@@ -288,7 +288,8 @@ function renderSelection() {
   }).map(other => other.uid);
   const entries = [
     ['UID', placement.uid], ['SKU', type.sku], ['Lô', type.lot],
-    ['Kích thước phủ bì', size.join(' × ') + ' mm'],
+    ['Cách tính kích thước', {MEASURED:'Theo kích thước phủ bì', NOMINAL:'Danh nghĩa', CONSERVATIVE:'Danh nghĩa cộng độ phồng'}[type.dimension_mode]],
+    ['Kích thước dùng để xếp', size.join(' × ') + ' mm'],
     ['Gốc thân', origin.join(', ') + ' mm'],
     ['Khối lượng', displayNumber(type.gross_mass_kg) + ' kg'],
     ['Tải đặt lên kiện', type.max_weight_above_kg === null ? 'Chưa khai báo' : displayNumber(type.max_weight_above_kg) + ' kg'],

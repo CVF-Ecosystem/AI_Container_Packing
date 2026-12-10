@@ -48,6 +48,10 @@
     "M2_IDENTIFIED_ROW_MARGIN": {
       "path": "docs/specs/identified-row-margin-criteria.md",
       "heading": "## Identified row margin acceptance criteria"
+    },
+    "M2_DIMENSION_PROFILE": {
+      "path": "docs/specs/dimension-profile-criteria.md",
+      "heading": "## Per-line dimension profile criteria"
     }
   },
   "repairControls": {

@@ -1,0 +1,41 @@
+{
+  "action": {
+    "packet": "docs/work_orders/dimension-profile.md",
+    "sha256": "1b2bf3be547d3d93a0e3bf9f8a9583dbd3afafee51239575bae3cd12ad0ab833",
+    "criteria": [
+      "D01",
+      "D02",
+      "D03",
+      "D04",
+      "D05"
+    ]
+  },
+  "controlId": "CVF-DG-ROUTE-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Sol, independent Local REVIEWER",
+  "authority": "Operator request for the bounded per-row dimension modes, as recorded in the active handoff, and the pinned Core profile 1.4.0 review contract",
+  "decision": "ACCEPTED",
+  "rationale": "The trusted pre-dispatch runner checked INITIAL for this exact dimension-profile packet. Prior routing outcomes remain bound to their own packets.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/activation/dimension-profile/invocation-before.txt",
+      "sha256": "835d230002961e1b998e4cd1e344256eeed2c0ef0a27911ef86cbf2d2b41167e"
+    },
+    "stdout": {
+      "path": "docs/reviews/activation/dimension-profile/before-stdout.json",
+      "sha256": "db54595dbbd2f76438398f83ed1ccf8f4f95e4c08769bef0b5cf430b3d5f4560"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/activation/dimension-profile/before/pre-dispatch.json",
+      "sha256": "63bb001e37dc736e7e4747f4c618f1298ab592326be0275057f14715495c4dbb"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/activation/dimension-profile/previous-identified-row-margin-receipt.json",
+      "sha256": "f7f62a2c41059c336ab48bacfaae6fd8b1e00824c265fddf9433edb94d576dd0"
+    },
+    "criteria": {
+      "path": "docs/specs/dimension-profile-criteria.md",
+      "sha256": "51b4affd27d1e5614d61045569e837f16d50582debe30e78184f0b35245465c4"
+    }
+  }
+}

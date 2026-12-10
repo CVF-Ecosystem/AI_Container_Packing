@@ -4,6 +4,8 @@ from dataclasses import dataclass
 from itertools import combinations
 import re
 
+from cargo_manifest import DIMENSION_MODES, body_size_mm
+
 
 CORE_SCHEMA = "0.2.0"
 SOURCE_KINDS = {"DOCUMENTED", "DECLARED", "MEASURED", "SYNTHETIC"}
@@ -146,18 +148,15 @@ def read_boxes(job, plan, lower, upper):
         require(placement["orientation"] == "XYZ" and isinstance(cargo["allowed_rotations"], list)
                 and "XYZ" in cargo["allowed_rotations"],
                 "UNSUPPORTED_GEOMETRY", "Khoảng dư chỉ hỗ trợ kiện giữ nguyên hướng XYZ.")
-        nominal = millimeters(cargo["nominal_mm"], 3, 1)
-        bulge = millimeters(cargo["physical_bulge_faces_mm"], 6)
+        millimeters(cargo["nominal_mm"], 3, 1)
+        millimeters(cargo["physical_bulge_faces_mm"], 6)
         reserve = millimeters(cargo["uncertainty_reserve_faces_mm"], 6)
         require(not any(reserve[4:]), "UNSUPPORTED_GEOMETRY", "Mô hình hàng này không hỗ trợ dự phòng theo chiều cao.")
         mode = cargo["dimension_mode"]
+        require(mode in DIMENSION_MODES, "UNSUPPORTED_GEOMETRY", "Chưa hỗ trợ cách xác định kích thước thân kiện này.")
         if mode == "MEASURED":
-            body = millimeters(cargo["measured_outer_mm"], 3, 1)
-        elif mode == "CONSERVATIVE":
-            body = tuple(size + bulge[2*i] + bulge[2*i+1] for i, size in enumerate(nominal))
-        else:
-            require(mode == "NOMINAL", "UNSUPPORTED_GEOMETRY", "Chưa hỗ trợ cách xác định kích thước thân kiện này.")
-            body = nominal
+            millimeters(cargo["measured_outer_mm"], 3, 1)
+        body = tuple(body_size_mm(cargo))
         require(body == millimeters(placement["body_size_mm"], 3, 1)
                 and ("body_size_local_mm" not in cargo or body == millimeters(cargo["body_size_local_mm"], 3, 1)),
                 "INVALID_GEOMETRY", "Kích thước thân kiện trên phương án không khớp với Job.")

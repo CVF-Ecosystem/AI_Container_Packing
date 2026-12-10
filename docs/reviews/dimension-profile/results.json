@@ -1,0 +1,26 @@
+[
+  {
+    "viewport": "desktop",
+    "conservative_body_mm": [
+      503,
+      407,
+      311
+    ],
+    "conservative_job_hash": "b3acbe668ee6bae02db3a288a637ff28dc95e7e7eef6aef4942dc9580fc07dc2",
+    "nominal_job_hash": "60c81de33d190b9b4bb2a45190696c2fc909c48a648742eb634122c2f9dacb4d",
+    "legacy_bytes_equal": true,
+    "passed": true
+  },
+  {
+    "viewport": "phone",
+    "conservative_body_mm": [
+      503,
+      407,
+      311
+    ],
+    "conservative_job_hash": "b3acbe668ee6bae02db3a288a637ff28dc95e7e7eef6aef4942dc9580fc07dc2",
+    "nominal_job_hash": "60c81de33d190b9b4bb2a45190696c2fc909c48a648742eb634122c2f9dacb4d",
+    "legacy_bytes_equal": true,
+    "passed": true
+  }
+]

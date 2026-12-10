@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "projectName": "AI_Container_Packing_MVP",
-  "overallStatus": "IDENTIFIED_ROW_MARGIN_REVIEWED",
+  "overallStatus": "DIMENSION_PROFILE_REVIEWED",
   "currentPhase": "REVIEW",
   "completedCapabilities": [
     "Reviewed local Job-to-plan workflow for the fixed synthetic five-carton case and its low-payload derivative, with same-machine export and reopen.",
@@ -12,7 +12,8 @@
     "Independent review accepted selected-snapshot BODY volume and declared payload utilization display for finite cases.",
     "Independent review accepted explicit one-container partial mode for bounded editable manifests, with validated placed/unplaced accounting.",
     "Independent review accepted bounded local worker cancellation and truthful timeout handling, including a verified native timeout candidate in finite cases.",
-    "Independent review accepted finite selected-row world-Y margin projection with whole-corridor ambiguity handling."
+    "Independent review accepted finite selected-row world-Y margin projection with whole-corridor ambiguity handling.",
+    "Independent review accepted per-line nominal, measured-outer and conservative physical-bulge modes for the bounded editable manifest."
   ],
   "activeWorkOrders": [
     "docs/work_orders/m1-local-integration.md",
@@ -23,7 +24,8 @@
     "docs/work_orders/container-utilization.md",
     "docs/work_orders/single-container-partial.md",
     "docs/work_orders/cancel-timeout.md",
-    "docs/work_orders/identified-row-margin.md"
+    "docs/work_orders/identified-row-margin.md",
+    "docs/work_orders/dimension-profile.md"
   ],
   "knownLimitations": [
     "The integration review accepts I01–I06 only for the finite synthetic cases; work-order closure and full M1 remain open.",
@@ -35,7 +37,8 @@
     "Utilization display has independent finite review; final action closure remains pending. Geometric unused volume does not guarantee additional fit.",
     "Single-container partial packing has independent finite review; final action closure remains pending. No global optimality or multi-container claim.",
     "Cancel/timeout has independent finite review; final action closure remains pending.",
-    "Identified row margin has independent finite review; final action closure remains pending. It is not a fit guarantee."
+    "Identified row margin has independent finite review; final action closure remains pending. It is not a fit guarantee.",
+    "Per-line dimension profile has independent finite review; final action closure remains pending. Editable virtual reserves are not supported and remain zero."
   ],
   "evidence": [
     "docs/reviews/activation/independent-review.md",
@@ -122,7 +125,18 @@
     "docs/reviews/identified-row-margin/check_geometry.py",
     "docs/reviews/identified-row-margin/final-results.json",
     "docs/reviews/identified-row-margin/desktop-final-after.png",
-    "docs/reviews/identified-row-margin/phone-final-after.png"
+    "docs/reviews/identified-row-margin/phone-final-after.png",
+    "docs/reviews/dimension-profile/check_flow.py",
+    "docs/reviews/dimension-profile/results.json",
+    "docs/reviews/dimension-profile/desktop-before.png",
+    "docs/reviews/dimension-profile/desktop-after.png",
+    "docs/reviews/dimension-profile/phone-before.png",
+    "docs/reviews/dimension-profile/phone-after.png",
+    "docs/reviews/dimension-profile/desktop-conservative.png",
+    "docs/reviews/dimension-profile/phone-conservative.png",
+    "docs/reviews/dimension-profile/independent-review.md",
+    "docs/reviews/dimension-profile/check_profiles.py",
+    "docs/reviews/dimension-profile/check_job_upload.py"
   ],
   "updatedAt": "2026-12-10"
 }

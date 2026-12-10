@@ -108,3 +108,9 @@ Single-container partial E2E: [results](docs/reviews/single-container-partial/re
 [Action](docs/work_orders/identified-row-margin.md) · [Criteria](docs/specs/identified-row-margin-criteria.md). Action-specific admission passed; BUILD active, earlier evidence and repair history preserved.
 
 [Identified row margin review](docs/reviews/identified-row-margin/independent-review.md) accepted R01–R05 in finite cases; REVIEW remains active for final checks. Margin is modeled row slack, not an extra-fit guarantee.
+
+## Dimension profile preparation
+
+[Action](docs/work_orders/dimension-profile.md) · [Criteria](docs/specs/dimension-profile-criteria.md). Action-specific admission passed; BUILD active and prior evidence and repair history preserved.
+
+[Dimension profile independent review](docs/reviews/dimension-profile/independent-review.md) accepted D01–D05 in finite cases; REVIEW remains active pending final checks. Physical bulge is declared by the operator; virtual reserves remain zero.
