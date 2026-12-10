@@ -1,0 +1,52 @@
+{
+  "dataset": "DataMock",
+  "archive_sha256": "9e572536a037eb8cd2c8b667a8bb61d27aeb6d762d7ed3c8159507452bf40a85",
+  "shared": {
+    "preset": "20DC",
+    "payload_kg": "100.000",
+    "body_length_mm": 5800,
+    "body_height_mm": 1200,
+    "max_above_kg": "0.000",
+    "uncertainty_reserve_faces_mm": [0, 0, 2, 3, 0, 0],
+    "goal_mode": "CAN_ALL_FIT",
+    "usable_width_mm": 2330,
+    "minimum_gap_y_mm": 2
+  },
+  "cases": [
+    {
+      "id": "DATAMOCK-CAL-02",
+      "role": "SYNTHETIC_CALIBRATION",
+      "rows": [
+        {"sku": "CAL-A", "quantity": 2, "width_mm": 665, "mass_kg": "20.000"},
+        {"sku": "CAL-B", "quantity": 1, "width_mm": 950, "mass_kg": "35.000"}
+      ],
+      "manual_body_origins_mm": {
+        "CT-001-001": [0, 2, 0],
+        "CT-001-002": [0, 674, 0],
+        "CT-002-001": [0, 1346, 0]
+      },
+      "expected_placed": 3,
+      "expected_mass_kg": "75.000",
+      "expected_margin_mm": 31
+    },
+    {
+      "id": "DATAMOCK-HOLD-02",
+      "role": "SYNTHETIC_HELD_OUT",
+      "rows": [
+        {"sku": "HOLD-A", "quantity": 1, "width_mm": 545, "mass_kg": "18.000"},
+        {"sku": "HOLD-B", "quantity": 1, "width_mm": 635, "mass_kg": "22.000"},
+        {"sku": "HOLD-C", "quantity": 1, "width_mm": 565, "mass_kg": "23.000"},
+        {"sku": "HOLD-D", "quantity": 1, "width_mm": 550, "mass_kg": "24.000"}
+      ],
+      "manual_body_origins_mm": {
+        "CT-001-001": [0, 2, 0],
+        "CT-002-001": [0, 554, 0],
+        "CT-003-001": [0, 1196, 0],
+        "CT-004-001": [0, 1768, 0]
+      },
+      "expected_placed": 4,
+      "expected_mass_kg": "87.000",
+      "expected_margin_mm": 9
+    }
+  ]
+}

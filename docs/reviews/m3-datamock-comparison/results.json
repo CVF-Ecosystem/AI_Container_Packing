@@ -1,0 +1,110 @@
+{
+  "dataset": "DataMock",
+  "field_status": "NOT_RUN",
+  "human_baseline_time_status": "NOT_RUN",
+  "archive_sha256": "9e572536a037eb8cd2c8b667a8bb61d27aeb6d762d7ed3c8159507452bf40a85",
+  "cases_sha256": "fcac0864fa65c52e54a437a46657486a9330ca3006ca3ce4b848acc7795a007d",
+  "isolated_extract": "Đối chiếu M3 c6b4652e",
+  "snapshots_reopened_identical": 2,
+  "listener_closed_after_both_runs": true,
+  "results": [
+    {
+      "id": "DATAMOCK-CAL-02",
+      "role": "SYNTHETIC_CALIBRATION",
+      "placed": 3,
+      "mass_kg": "75.000",
+      "required_checks_each_layout": 11,
+      "manual_margin_mm": 31,
+      "app_margin_mm": 31,
+      "app_gap_distribution_mm": [
+        0,
+        0,
+        0,
+        31
+      ],
+      "different_origins": [],
+      "run_state": "COMPLETED",
+      "run_id": "PACK-d480c1fed3a249539370606c176d9b45",
+      "job_hash": "ec9920de24c2a7578fbe02c06141c48c81cffffe25a2c54a73b815ce2a328d78",
+      "plan_hash": "f2ea1237221cf88525e92854106d2eaa764b8b8d5836e3dc071b41dcbafa6a86",
+      "snapshot_sha256": "f3152064207ec3f31c41051c98750bfa57697a0a6b573a12a8474f864333b153",
+      "seconds_api_solve": 2.219
+    },
+    {
+      "id": "DATAMOCK-HOLD-02",
+      "role": "SYNTHETIC_HELD_OUT",
+      "placed": 4,
+      "mass_kg": "87.000",
+      "required_checks_each_layout": 11,
+      "manual_margin_mm": 9,
+      "app_margin_mm": 9,
+      "app_gap_distribution_mm": [
+        0,
+        0,
+        0,
+        0,
+        9
+      ],
+      "different_origins": [
+        {
+          "uid": "CT-001-001",
+          "manual_mm": [
+            0,
+            2,
+            0
+          ],
+          "solver_mm": [
+            0,
+            1773,
+            0
+          ]
+        },
+        {
+          "uid": "CT-002-001",
+          "manual_mm": [
+            0,
+            554,
+            0
+          ],
+          "solver_mm": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "uid": "CT-003-001",
+          "manual_mm": [
+            0,
+            1196,
+            0
+          ],
+          "solver_mm": [
+            0,
+            644,
+            0
+          ]
+        },
+        {
+          "uid": "CT-004-001",
+          "manual_mm": [
+            0,
+            1768,
+            0
+          ],
+          "solver_mm": [
+            0,
+            1216,
+            0
+          ]
+        }
+      ],
+      "run_state": "COMPLETED",
+      "run_id": "PACK-0c236937d1da4e6eb6efe7d8f764d65b",
+      "job_hash": "cdca08471ef09878b926cc1b49711e007c0d93e24d89fedeffe5b552e468271a",
+      "plan_hash": "c6f6f3deb2c47229bce1509c7abd14c83ea47ebec47f92fc7ddfd68b027fc5a7",
+      "snapshot_sha256": "8247034ea71daaa2312b4b7a50363dbe7b7a2ee7434d05200a0f56f2c97d38a7",
+      "seconds_api_solve": 1.625
+    }
+  ]
+}

@@ -29,3 +29,14 @@ Mẫu gốc đã có các trường cho bằng chứng, người nhận xét, th
 Kết quả diễn tập đạt 5/5 và 4/4. Cả hai phương án đạt 11/11 phép kiểm và dữ liệu tải lại trùng byte sau khi khởi động lại. Ca MOCK-ROW có dư 24 mm ở cuối hàng theo tọa độ của phương án. Lượt chạy dùng đường tính chuẩn trên bản giải nén riêng, với cổng loopback đóng sau khi dừng. [Biên bản chạy gói](../reviews/m3-pilot-preflight/results.json)
 
 Mốc dự án dùng Core ghim `0daaeb87f48f6599177a0a0b7b35ae61cf378623` và chuẩn áp dụng dự án SHA-256 `391619dd9877acd57baa95d60ee4c8b2a4bfe9dcc79211cefb522e273a18338d`.
+
+## Đối chiếu phương án thủ công và bộ giải
+
+Hai hàng DataMock mới dùng chung một 20DC, bố trí XYZ, cấm chồng, giới hạn tải 100 kg và dự phòng Y 2/3 mm cho mỗi kiện. Tọa độ thủ công, ca hiệu chỉnh, ca giữ riêng và kỳ vọng được ghi vào tệp ca trước khi chạy bộ giải. Cả hai bố trí trong mỗi ca đều qua 11 phép kiểm. [Đầu vào và bố trí thủ công](../reviews/m3-datamock-comparison/cases.json) · [Kết quả và tọa độ từng UID](../reviews/m3-datamock-comparison/results.json)
+
+| Ca | Số kiện và tải | Dư ngang thủ công / bộ giải | Chênh vị trí |
+|---|---|---|---|
+| Hiệu chỉnh | 3/3 kiện, 75 kg | 31 / 31 mm | Ba kiện giữ nguyên tọa độ. |
+| Giữ riêng | 4/4 kiện, 87 kg | 9 / 9 mm | Cả bốn tọa độ Y đổi. Thứ tự theo Y của bộ giải là HOLD-B, HOLD-C, HOLD-D, HOLD-A. |
+
+Tổng khoảng dư ngang khớp ở cả hai ca. Trong phương án bộ giải, phần dư nằm ở cuối hàng. Số vị trí chênh phản ánh bố trí giữa hai bản tính. Số lần người đóng hàng phải đổi kiện và thời gian làm việc theo quy trình hiện tại chưa có quan sát. Cả hai bản JSON được tải lại trùng byte sau khi khởi động lại cùng bản cài thử. [Phương án hiệu chỉnh](../reviews/m3-datamock-comparison/DATAMOCK-CAL-02-snapshot.json) · [Phương án giữ riêng](../reviews/m3-datamock-comparison/DATAMOCK-HOLD-02-snapshot.json)

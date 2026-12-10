@@ -126,3 +126,5 @@ The internal MVP is frozen for operator walkthrough. [Readiness evidence](docs/r
 ## M3 pilot intake
 
 [Protocol and rehearsal](docs/roadmaps/CHUAN_BI_PILOT_M3.md). Both DataMock cases ran on the unchanged frozen ZIP. M3 field evidence is NOT_RUN pending the real cases and current-process baseline.
+
+[M3 DataMock manual/native comparison](docs/reviews/m3-datamock-comparison/results.json) adds two prewritten reference layouts and exact frozen runs. Field baseline and pilot acceptance still require observed data.
