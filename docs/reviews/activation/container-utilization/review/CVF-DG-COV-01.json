@@ -1,0 +1,41 @@
+{
+  "action": {
+    "packet": "docs/work_orders/container-utilization.md",
+    "sha256": "f850006f5f7dc544c93c274f8e0e75cb793a0e4231b748fb6361a6f4cc447a04",
+    "criteria": [
+      "U01",
+      "U02",
+      "U03",
+      "U04",
+      "U05"
+    ]
+  },
+  "controlId": "CVF-DG-COV-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Sol, independent Local REVIEWER",
+  "authority": "Operator request for the bounded local single-container utilization panel, as recorded in the active handoff, and the pinned Core profile 1.4.0 review contract",
+  "decision": "ACCEPTED",
+  "rationale": "The pinned normalized source section hash and selected criterion IDs match the packet and current registry. The trusted pre-dispatch control passed the source-bound implementation coverage.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/activation/container-utilization/invocation-before.txt",
+      "sha256": "42db471e3655f2687ecb6c5a64d8030ad0e362fe379b573f10554bf8058cb981"
+    },
+    "stdout": {
+      "path": "docs/reviews/activation/container-utilization/before-stdout.json",
+      "sha256": "55d3ea9845880317caf652128ae7e14af698ddaca13dc08efdfebe8c07f4f82a"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/activation/container-utilization/before/pre-dispatch.json",
+      "sha256": "2626eef15fc940ac7ef248a1cb81b32a8f3ee045c22496e6d4a3c38d370f07f9"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/activation/container-utilization/previous-cargo-xlsx-receipt.json",
+      "sha256": "ef01ac5946a7d7f34256418584ce2cfc757903a5da31cc0e0fd3ced6bc4d34ff"
+    },
+    "criteria": {
+      "path": "docs/specs/container-utilization-criteria.md",
+      "sha256": "8ec2fe7e4bf31e0d2ca3d799775316a5c8d5f8f2c75ed513b5668be8b2734217"
+    }
+  }
+}

@@ -32,6 +32,10 @@
     "M2_CARGO_XLSX": {
       "path": "docs/specs/cargo-xlsx-criteria.md",
       "heading": "## Cargo XLSX acceptance criteria"
+    },
+    "M2_CONTAINER_UTILIZATION": {
+      "path": "docs/specs/container-utilization-criteria.md",
+      "heading": "## Container utilization acceptance criteria"
     }
   },
   "repairControls": {

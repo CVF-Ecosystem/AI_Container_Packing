@@ -1,21 +1,23 @@
 {
   "schemaVersion": "1.0",
   "projectName": "AI_Container_Packing_MVP",
-  "overallStatus": "CARGO_XLSX_REVIEWED",
+  "overallStatus": "CONTAINER_UTILIZATION_REVIEWED",
   "currentPhase": "REVIEW",
   "completedCapabilities": [
     "Reviewed local Job-to-plan workflow for the fixed synthetic five-carton case and its low-payload derivative, with same-machine export and reopen.",
     "Independently reviewed one-container packing for four ISO presets with declared payload and the supported five cartons.",
     "Independent technical review accepted the bounded editable manifest of 1–100 units using XYZ in one ISO preset with explicit payload.",
     "Independent review accepted local UTF-8 cargo CSV template and atomic import for the bounded editable one-container workflow.",
-    "Independent review accepted a bounded value-only XLSX cargo template and atomic import, with CSV parity on finite cases."
+    "Independent review accepted a bounded value-only XLSX cargo template and atomic import, with CSV parity on finite cases.",
+    "Independent review accepted selected-snapshot BODY volume and declared payload utilization display for finite cases."
   ],
   "activeWorkOrders": [
     "docs/work_orders/m1-local-integration.md",
     "docs/work_orders/iso-presets.md",
     "docs/work_orders/editable-cargo.md",
     "docs/work_orders/cargo-csv.md",
-    "docs/work_orders/cargo-xlsx.md"
+    "docs/work_orders/cargo-xlsx.md",
+    "docs/work_orders/container-utilization.md"
   ],
   "knownLimitations": [
     "The integration review accepts I01–I06 only for the finite synthetic cases; work-order closure and full M1 remain open.",
@@ -23,7 +25,8 @@
     "Reopening an exported JSON requires the corresponding locally retained run snapshot on the same machine.",
     "Presentation order does not verify loading paths, real carton strength or transport safety; timeout with incumbent, representative workload and field acceptance are not verified.",
     "Cargo import supports the documented UTF-8 CSV schema and a bounded value-only XLSX format; broad arbitrary spreadsheet compatibility is not claimed.",
-    "XLSX finite integration has independent technical review; final action closure remains pending."
+    "XLSX finite integration has independent technical review; final action closure remains pending.",
+    "Utilization display has independent finite review; final action closure remains pending. Geometric unused volume does not guarantee additional fit."
   ],
   "evidence": [
     "docs/reviews/activation/independent-review.md",
@@ -67,7 +70,18 @@
     "docs/reviews/cargo-xlsx/desktop-after.png",
     "docs/reviews/cargo-xlsx/phone-before.png",
     "docs/reviews/cargo-xlsx/phone-after.png",
-    "docs/reviews/cargo-xlsx/independent-review.md"
+    "docs/reviews/cargo-xlsx/independent-review.md",
+    "docs/reviews/container-utilization/check_flow.py",
+    "docs/reviews/container-utilization/results.json",
+    "docs/reviews/container-utilization/desktop-before.png",
+    "docs/reviews/container-utilization/desktop-after.png",
+    "docs/reviews/container-utilization/phone-before.png",
+    "docs/reviews/container-utilization/phone-after.png",
+    "docs/reviews/container-utilization/independent-review.md",
+    "docs/reviews/container-utilization/final-results.json",
+    "docs/reviews/container-utilization/check_projection.py",
+    "docs/reviews/container-utilization/desktop-final-after.png",
+    "docs/reviews/container-utilization/phone-final-after.png"
   ],
   "updatedAt": "2026-12-10"
 }

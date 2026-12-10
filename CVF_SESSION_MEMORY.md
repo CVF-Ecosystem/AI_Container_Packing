@@ -80,3 +80,11 @@ Cargo CSV: [independent review](docs/reviews/cargo-csv/independent-review.md) ac
 [Action](docs/work_orders/cargo-xlsx.md) · [Criteria](docs/specs/cargo-xlsx-criteria.md). Action-specific admission passed; BUILD is active, and earlier action and repair history remain intact.
 
 Cargo XLSX: [independent review](docs/reviews/cargo-xlsx/independent-review.md) accepted X01–X06; REVIEW remains active for final checks and closure. General workbooks and field acceptance remain open.
+
+## Container utilization preparation
+
+[Action](docs/work_orders/container-utilization.md) · [Criteria](docs/specs/container-utilization-criteria.md). Action-specific admission passed; BUILD is active and earlier evidence and repair history remain intact.
+
+Utilization E2E: [results](docs/reviews/container-utilization/results.json), same legacy snapshot before/after on desktop and phone. Independent review accepted U01–U05; REVIEW remains active for final checks and closure.
+
+[Utilization independent review](docs/reviews/container-utilization/independent-review.md): exact selected snapshot metrics and finite rounding/source checks accepted; no extra-fit guarantee.

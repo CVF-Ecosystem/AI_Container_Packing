@@ -17,8 +17,8 @@
       "name": "M1 carton replay and export",
       "path": "preview/viewer.html",
       "status": "PARTIAL",
-      "description": "Presents checked placements, exports JSON/CSV, and reopens same-installation snapshots; loading path is unverified.",
-      "evidence": "docs/reviews/editable-cargo/independent-review.md",
+      "description": "Presents placements and selected-snapshot volume/payload usage, exports JSON/CSV, and reopens same-installation snapshots; geometric remainder is not a fit guarantee.",
+      "evidence": "docs/reviews/container-utilization/independent-review.md",
       "dependencies": [
         "m1-local-packing"
       ]

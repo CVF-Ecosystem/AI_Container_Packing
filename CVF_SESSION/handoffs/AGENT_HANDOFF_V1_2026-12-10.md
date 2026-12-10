@@ -8,7 +8,7 @@ Status: ACTIVE
 - Current mode: REVIEW
 - Active phase: REVIEW
 - Active role: ORCHESTRATOR
-- Next allowed move: Complete final checks and closure for the reviewed cargo XLSX action; continue remaining MVP scope separately.
+- Next allowed move: Complete final checks and closure for the reviewed utilization display; continue remaining MVP scope separately.
 - Parked operator checkpoint: none
 
 ## Seven-Step Control Chain
@@ -194,3 +194,29 @@ Cargo XLSX action prepared at `docs/work_orders/cargo-xlsx.md`; independent revi
 ## Cargo XLSX independent technical review — REVIEW
 
 Sol accepted X01–X06 for finite value-only XLSX template/import in [signed review](../../docs/reviews/cargo-xlsx/independent-review.md). Evidence includes XLSX/CSV frozen Job parity, blank/zero, bounded malicious and unsupported inputs, atomic state, races and prior same-installation snapshots on desktop and simulated phone. New-version screenshots show template and result; `docs/reviews/cargo-csv/desktop-before.png` and `phone-before.png` are the pre-XLSX baseline. The work order remains in REVIEW pending final checks; general workbook compatibility and physical safety are not claimed.
+
+
+## CVF Agent Declaration — container utilization preparation
+
+2026-12-10. AI_Container_Packing_MVP; pinned Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`; risk ceiling R2; live evidence YES for governance behavior claims. This is the active handoff; no parked operator checkpoint. On orchestrator authority Terra is SPEC_AUTHOR, WORK_ORDER_AUTHOR and finite browser verification worker for the requested one-container utilization presentation. Sol is independent REVIEWER. Previous action evidence and repair history remain preserved. No implementation before action-specific admission.
+
+Container utilization action prepared at `docs/work_orders/container-utilization.md`; independent review and activation remain pending.
+
+### Container utilization independent reviewer declaration
+
+2026-12-10. Sol, independent REVIEWER in WORK_ORDER for AI_Container_Packing_MVP. Pinned Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`, R2 risk ceiling and live evidence required YES for governance-behavior claims. This is the active handoff with no parked operator checkpoint. The orchestrator owns continuity. The next move is to assess the exact local utilization display packet and source, reconcile activation, and check pre-dispatch before BUILD. This action uses local snapshot and application evidence without network or provider calls.
+
+
+## Container utilization — BUILD
+
+2026-12-10. Exact action was independently admitted with all seven pre-dispatch controls passing: `docs/reviews/activation/container-utilization/independent-review.md`. Orchestrator assigns Terra SESSION_SYNC_STEWARD and finite browser verification worker; implementation is separately assigned. Desktop and phone pre-change baseline images use the same reviewed XLSX snapshot. Result review remains pending.
+
+
+## Container utilization implementation evidence — BUILD
+
+The desktop and simulated-phone E2E passed using the same reviewed XLSX snapshot before and after the viewer change, plus a fresh different Job and stale/reopen check. [Results](../../docs/reviews/container-utilization/results.json) · [before desktop](../../docs/reviews/container-utilization/desktop-before.png) / [after desktop](../../docs/reviews/container-utilization/desktop-after.png) · [before phone](../../docs/reviews/container-utilization/phone-before.png) / [after phone](../../docs/reviews/container-utilization/phone-after.png). Independent result review remains pending; BUILD remains active. Geometric unused volume is not a fit guarantee.
+
+
+## Container utilization independent review — REVIEW
+
+Sol accepted U01–U05 for finite selected-snapshot calculations in [signed review](../../docs/reviews/container-utilization/independent-review.md). Evidence includes a partial fixture, source/rounding/invalid cases and the same legacy snapshot before/after on desktop and simulated phone. The work order remains in REVIEW pending final closure checks. Modeled geometric unused volume does not guarantee further fit or field safety.

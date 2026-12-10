@@ -1,0 +1,56 @@
+[
+  {
+    "viewport": "desktop",
+    "legacy_run": "PACK-b69083debdf344b7935a75b0877c6523",
+    "legacy_metrics": {
+      "volumeUsed": "0,144",
+      "volumeTotal": "32,124759",
+      "volumeRemaining": "31,980759",
+      "volumePercent": "0,45%",
+      "payloadUsed": "33",
+      "payloadLimit": "1.000",
+      "payloadRemaining": "967",
+      "payloadPercent": "3,3%"
+    },
+    "fresh_run": "PACK-c0a6ba40849e49c98241240e91b83a1a",
+    "fresh_metrics": {
+      "volumeUsed": "0,008",
+      "volumeTotal": "32,124759",
+      "volumeRemaining": "32,116759",
+      "volumePercent": "0,02%",
+      "payloadUsed": "2",
+      "payloadLimit": "200",
+      "payloadRemaining": "198",
+      "payloadPercent": "1%"
+    },
+    "source_sha256": "d681bf1610ddbb26a678085e049c43de571ee454c977ebf56447fdb1814b0a47",
+    "passed": true
+  },
+  {
+    "viewport": "phone",
+    "legacy_run": "PACK-b69083debdf344b7935a75b0877c6523",
+    "legacy_metrics": {
+      "volumeUsed": "0,144",
+      "volumeTotal": "32,124759",
+      "volumeRemaining": "31,980759",
+      "volumePercent": "0,45%",
+      "payloadUsed": "33",
+      "payloadLimit": "1.000",
+      "payloadRemaining": "967",
+      "payloadPercent": "3,3%"
+    },
+    "fresh_run": "PACK-c07208a4eefd4ca7aaf250341a80e401",
+    "fresh_metrics": {
+      "volumeUsed": "0,008",
+      "volumeTotal": "32,124759",
+      "volumeRemaining": "32,116759",
+      "volumePercent": "0,02%",
+      "payloadUsed": "2",
+      "payloadLimit": "200",
+      "payloadRemaining": "198",
+      "payloadPercent": "1%"
+    },
+    "source_sha256": "d681bf1610ddbb26a678085e049c43de571ee454c977ebf56447fdb1814b0a47",
+    "passed": true
+  }
+]
