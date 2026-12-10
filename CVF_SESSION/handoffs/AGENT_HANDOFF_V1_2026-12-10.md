@@ -8,7 +8,7 @@ Status: ACTIVE
 - Current mode: REVIEW
 - Active phase: REVIEW
 - Active role: ORCHESTRATOR
-- Next allowed move: Complete final checks and closure for the reviewed cancellation and timeout action; continue remaining MVP scope separately.
+- Next allowed move: Complete final checks and closure for the reviewed identified row margin action; continue remaining MVP scope separately.
 - Parked operator checkpoint: none
 
 ## Seven-Step Control Chain
@@ -273,3 +273,27 @@ Cancel and timeout action prepared at `docs/work_orders/cancel-timeout.md`; inde
 ## Cancellation and timeout independent review — REVIEW
 
 Sol accepted T01–T05 in [signed review](../../docs/reviews/cancel-timeout/independent-review.md). Browser tests requested cancellation of a real 90-unit workload and received worker-stopped responses; a separate controlled Windows child test confirmed an already-started PID was terminated and reaped. Native timeout evidence includes a same-run independently validated 31/90 candidate and a rejected failed-check candidate with no view. [Native rerun](../../docs/reviews/cancel-timeout/native-rerun.jsonl). Final action closure remains open; no global optimality or field safety claim.
+
+
+## CVF Agent Declaration — identified row margin preparation
+
+2026-12-11. AI_Container_Packing_MVP; pinned Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`; current phase REVIEW, risk ceiling R2, live evidence YES for governance behavior claims; no parked operator checkpoint. Orchestrator assigns Terra SPEC_AUTHOR and WORK_ORDER_AUTHOR then finite browser verification/SESSION_SYNC_STEWARD for identified row margin. Sol independently reviews. Existing Core-only activation CURRENT_ASSESSED for previous bindings only. Previous evidence, repair history and closure state remain preserved. No BUILD before action-specific admission.
+
+### CVF Agent Declaration — selected carton row margin
+2026-12-11. AI_Container_Packing_MVP, ../.Controlled-Vibe-Framework-CVF at 0daaeb87f48f6599177a0a0b7b35ae61cf378623. REVIEW to SPEC/WORK_ORDER for the selected carton row, R2 ceiling, live governance evidence required YES. ORCHESTRATOR routes Terra to preparation, browser verification and continuity, Sol implementation worker to geometry, independent reviewer to admission and acceptance. Local implements the result panel following admission and verifies commit range. Active handoff is this file, no parked checkpoint.
+
+### Identified row margin independent reviewer declaration
+
+2026-12-11. Sol, independent REVIEWER of the selected-row work order for AI_Container_Packing_MVP. The project uses pinned Core `../.Controlled-Vibe-Framework-CVF` at `0daaeb87f48f6599177a0a0b7b35ae61cf378623`, with R2 ceiling and live evidence required YES for governance-behavior claims. This is the active handoff with no parked operator checkpoint. The orchestrator owns continuity. My next move is to review exact authority, row/corridor boundaries and source identity, then reconcile activation and check pre-dispatch before BUILD. Assessment uses local data without a provider or network call.
+
+Identified row margin action prepared at `docs/work_orders/identified-row-margin.md`; independent review and activation pending.
+
+
+## Identified row margin — BUILD
+
+2026-12-11. Exact packet independently admitted with seven pre-dispatch controls passing: `docs/reviews/activation/identified-row-margin/independent-review.md`. Orchestrator assigns Terra SESSION_SYNC_STEWARD and finite browser verification worker; implementation separately assigned. Desktop and phone pre-change baseline uses same M1 snapshot and UID STACK-A-001. Result review remains pending.
+
+
+## Identified row margin independent review — REVIEW
+
+Sol accepted R01–R05 in [signed review](../../docs/reviews/identified-row-margin/independent-review.md), including 18 geometry cases, selection, ambiguous corridor N/A, source-bound projection and desktop/phone before/after of the same M1 snapshot. Final UI evidence: [results](../../docs/reviews/identified-row-margin/final-results.json), [desktop after](../../docs/reviews/identified-row-margin/desktop-final-after.png), [phone after](../../docs/reviews/identified-row-margin/phone-final-after.png). Final closure remains open; no extra-fit or field safety claim.

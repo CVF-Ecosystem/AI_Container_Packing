@@ -44,6 +44,17 @@
       "dependencies": [
         "m1-local-packing"
       ]
+    },
+    {
+      "id": "m2-row-margin",
+      "name": "Identified row margin projection",
+      "path": "app/row_margin.py",
+      "status": "PARTIAL",
+      "description": "Projects conservative world-Y row slack from a selected validated snapshot; ambiguous corridors return N/A and extra fit is not guaranteed.",
+      "evidence": "docs/reviews/identified-row-margin/independent-review.md",
+      "dependencies": [
+        "m1-local-packing"
+      ]
     }
   ]
 }

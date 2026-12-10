@@ -102,3 +102,9 @@ Single-container partial E2E: [results](docs/reviews/single-container-partial/re
 [Action](docs/work_orders/cancel-timeout.md) · [Criteria](docs/specs/cancel-timeout-criteria.md). Action-specific admission passed; BUILD is active and previous evidence and repair history remain intact.
 
 [Cancel/timeout independent review](docs/reviews/cancel-timeout/independent-review.md) accepted T01–T05 in finite Windows cases, including real worker reap and native timeout with valid same-run candidate. REVIEW remains active for final checks; full MVP and field safety remain open.
+
+## Identified row margin preparation
+
+[Action](docs/work_orders/identified-row-margin.md) · [Criteria](docs/specs/identified-row-margin-criteria.md). Action-specific admission passed; BUILD active, earlier evidence and repair history preserved.
+
+[Identified row margin review](docs/reviews/identified-row-margin/independent-review.md) accepted R01–R05 in finite cases; REVIEW remains active for final checks. Margin is modeled row slack, not an extra-fit guarantee.

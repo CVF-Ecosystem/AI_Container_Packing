@@ -1,0 +1,22 @@
+[
+  {
+    "viewport": "desktop",
+    "selected": "STACK-A-001",
+    "margin": "18 mm",
+    "scope": "STACK-A-001 · STACK-B-002 — phần dư theo chiều ngang (Y) sau khi trừ thân kiện, dự phòng và khe hở. Phần dư có thể nằm ở nhiều vị trí. Muốn biết có xếp thêm được kiện, cần tính lại phương án.",
+    "details": "Chiều rộng lọt lòng\n900 mm\nChừa vách đầu / cuối\n0 mm / 0 mm\nChiều rộng sử dụng\n900 mm\nTổng thân kiện\n860 mm\nTổng dự phòng\n20 mm\nKhe hở tối thiểu\n1 × 2 mm = 2 mm\nChiều rộng cần\n882 mm\nDư phân theo vị trí\nĐầu hàng 0 mm · khe 1 dư 0 mm · cuối hàng 18 mm\nTiết diện chung của các kiện\nX 0–590 mm · Z 0–300 mm (gồm dự phòng)",
+    "ambiguous": "N/A",
+    "exports_unchanged": true,
+    "passed": true
+  },
+  {
+    "viewport": "phone",
+    "selected": "STACK-A-001",
+    "margin": "18 mm",
+    "scope": "STACK-A-001 · STACK-B-002 — phần dư theo chiều ngang (Y) sau khi trừ thân kiện, dự phòng và khe hở. Phần dư có thể nằm ở nhiều vị trí. Muốn biết có xếp thêm được kiện, cần tính lại phương án.",
+    "details": "Chiều rộng lọt lòng\n900 mm\nChừa vách đầu / cuối\n0 mm / 0 mm\nChiều rộng sử dụng\n900 mm\nTổng thân kiện\n860 mm\nTổng dự phòng\n20 mm\nKhe hở tối thiểu\n1 × 2 mm = 2 mm\nChiều rộng cần\n882 mm\nDư phân theo vị trí\nĐầu hàng 0 mm · khe 1 dư 0 mm · cuối hàng 18 mm\nTiết diện chung của các kiện\nX 0–590 mm · Z 0–300 mm (gồm dự phòng)",
+    "ambiguous": "N/A",
+    "exports_unchanged": true,
+    "passed": true
+  }
+]

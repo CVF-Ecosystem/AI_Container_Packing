@@ -11,6 +11,14 @@
 #outsideHeading{font-size:16px;margin:0 0 8px}
 #outsideList{max-height:15rem;overflow:auto;padding-left:1.5rem;margin:0;overflow-wrap:anywhere}
 #outsideList li+li{margin-top:6px}
+#rowMargin{margin-top:16px;overflow-wrap:anywhere}
+#rowMargin h2{font-size:17px;margin:0}
+#rowMarginValue{color:var(--accent);margin-left:8px}
+#rowMargin p{margin:6px 0;color:var(--muted)}
+#rowMargin summary{cursor:pointer;color:var(--accent)}
+#rowMarginBreakdown{display:grid;grid-template-columns:minmax(8rem,1fr) 2fr;gap:5px 18px}
+#rowMarginBreakdown dd{margin:0;font-variant-numeric:tabular-nums}
+#rowMarginMembers{padding-left:1.3rem}
 @media(max-width:640px){.capacity-grid{grid-template-columns:1fr}}
 </style></head><body><header class="top"><div class="brand"><span class="logo">◈</span> Container Lab</div><span class="tag" id="dataLabel"></span></header><main class="shell"><div class="crumb">Phương án xếp hàng &nbsp;/&nbsp; Tổng quan</div><div class="heading"><div><h1 id="headingTitle">Phương án xếp hàng</h1><p>Quan sát thứ tự hiển thị và kiểm tra từng kiện trong container.</p></div><div class="head-actions"><button class="btn" id="open">Mở JSON</button><input id="file" type="file" accept=".json,application/json" hidden><button class="btn" id="csv">Xuất CSV</button><button class="btn primary" id="json">Xuất JSON ↓</button></div></div><div id="notice" class="notice" role="status"></div><section class="stats"><div class="stat"><div class="label">Kiện đã xếp</div><strong id="placedTotal"></strong><small id="placedDetail"></small></div><div class="stat"><div class="label">Tổng khối lượng</div><strong id="totalMass"></strong><small id="containerPayload"></small></div><div class="stat"><div id="containerLabel" class="label">Container</div><strong id="containerDimensions" class="dimensions"></strong><small id="containerBasis"></small></div><div class="stat"><div class="label">Kiểm tra phương án</div><strong class="green" id="checkTotal"></strong><small>Trong phạm vi ca thử</small></div></section>
 <section id="outsidePanel" class="capacity" hidden aria-labelledby="outsideHeading">
@@ -32,7 +40,19 @@
   </div>
   <p class="capacity-note">Thể tích còn lại gồm cả khe hở, khoảng chừa vách và phần dự phòng. Các khoảng trống có thể nằm rải rác; cần tính lại phương án khi thêm kiện.</p>
 </section>
-<div class="content"><section class="panel"><div class="panel-head"><div><h2>Không gian xếp hàng</h2><p>Mỗi kiện chuyển động đến vị trí của phương án</p></div><span class="pill">◉ &nbsp; Góc nhìn 3D</span></div><div class="canvas-wrap"><div class="legend"><span><i class="dot" style="background:#1a7253"></i>Viền đậm: kiện đang chọn</span></div><canvas id="scene" aria-label="Sơ đồ thùng carton trong container"></canvas><div class="scene-note">Nhấn vào kiện để xem chi tiết </div></div><div class="controls"><div class="progress"><span id="stepLabel">Sẵn sàng phát</span><span id="count"></span></div><div class="track"><div id="bar" class="fill"></div></div><div class="control-row"><button class="btn" id="reset" title="Về đầu">↺ <span class="sr">Đặt lại</span></button><button class="btn" id="prev" title="Bước trước">|◀</button><button class="btn primary" id="play">▶ &nbsp;Phát</button><button class="btn" id="next" title="Bước tiếp">▶|</button><label class="speed">Tốc độ <select id="speed"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label></div></div><div class="warn"><strong>Thứ tự chỉ để trình bày · Đường đi chưa được kiểm tra</strong>Chuyển động không xác nhận tránh va chạm, thao tác bốc xếp hoặc an toàn vận chuyển.</div></section><aside class="panel"><div class="panel-head"><div><h2>Danh sách kiện</h2><p>Chọn một kiện để xem thông tin</p></div><span id="listTotal" class="pill"></span></div><div class="side-body"><div id="list" class="box-list"></div><div class="detail"><h3>Chi tiết kiện</h3><div id="detail"></div></div></div></aside></div><div class="foot"><span id="sourceLabel"></span> · Run <span id="run-id"></span> · Kích thước là thân kiện (mm)</div></main>
+<div class="content"><section class="panel"><div class="panel-head"><div><h2>Không gian xếp hàng</h2><p>Mỗi kiện chuyển động đến vị trí của phương án</p></div><span class="pill">◉ &nbsp; Góc nhìn 3D</span></div><div class="canvas-wrap"><div class="legend"><span><i class="dot" style="background:#1a7253"></i>Viền đậm: kiện đang chọn</span></div><canvas id="scene" aria-label="Sơ đồ thùng carton trong container"></canvas><div class="scene-note">Nhấn vào kiện để xem chi tiết </div></div><div class="controls"><div class="progress"><span id="stepLabel">Sẵn sàng phát</span><span id="count"></span></div><div class="track"><div id="bar" class="fill"></div></div><div class="control-row"><button class="btn" id="reset" title="Về đầu">↺ <span class="sr">Đặt lại</span></button><button class="btn" id="prev" title="Bước trước">|◀</button><button class="btn primary" id="play">▶ &nbsp;Phát</button><button class="btn" id="next" title="Bước tiếp">▶|</button><label class="speed">Tốc độ <select id="speed"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label></div></div><div class="warn"><strong>Thứ tự chỉ để trình bày · Đường đi chưa được kiểm tra</strong>Chuyển động không xác nhận tránh va chạm, thao tác bốc xếp hoặc an toàn vận chuyển.</div></section><aside class="panel"><div class="panel-head"><div><h2>Danh sách kiện</h2><p>Chọn một kiện để xem thông tin</p></div><span id="listTotal" class="pill"></span></div><div class="side-body"><div id="list" class="box-list"></div><div class="detail"><h3>Chi tiết kiện</h3><div id="detail"></div></div></div></aside></div>
+<section class="capacity" id="rowMargin" aria-labelledby="rowMarginTitle">
+  <h2 id="rowMarginTitle">Khoảng dư ngang của hàng <strong id="rowMarginValue">N/A</strong></h2>
+  <p id="rowMarginScope">Chưa xác định được hàng của kiện đang chọn.</p>
+  <details id="rowMarginDetails" hidden>
+    <summary>Chi tiết kích thước và cách tính</summary>
+    <dl id="rowMarginBreakdown"></dl>
+    <ul id="rowMarginMembers"></ul>
+    <p id="rowMarginSource"></p>
+  </details>
+</section>
+<div class="foot"><span id="sourceLabel"></span> · Run <span id="run-id"></span> · Kích thước là thân kiện (mm)</div></main>
+<script id="row-margin-data" type="application/json">{}</script>
 <script id="source" type="application/json">{"format":"cvf.carton-preview@1","job":{"kind":"Job","schema_version":"0.2.0","hash_contract_version":"v42-canonical-json-1","job_id":"SYN-V431-STACKED-POSITIVE","job_revision":1,"container":{"container_id":"SYN-DRY-STACK-1200","kind":"DRY_TEST_FIXTURE","interior_mm":[1200,900,1000],"door_aperture_mm":{"y_min_mm":0,"y_max_mm":880,"z_min_mm":0,"z_max_mm":900},"payload_kg":"150.000","verified_for_real_unit":false,"source":{"kind":"SYNTHETIC","reference":"v4.3.1 hand-authored stacked reference; not measured equipment","revision":"SYN-V431-1"}},"cargo_types":[{"cargo_type_id":"TYPE-STACK-A","sku":"CARTON-STACK-DEMO","lot":"LOT-STACK-A","profile_revision":"SYN-V431-1","dimension_mode":"CONSERVATIVE","nominal_mm":[570,420,290],"measured_outer_mm":null,"physical_bulge_faces_mm":[5,5,5,5,5,5],"uncertainty_reserve_faces_mm":[5,5,5,5,0,0],"gross_mass_kg":"10.000","allowed_rotations":["XYZ"],"stackability":true,"max_weight_above_kg":"40.000","measurement_source":{"kind":"SYNTHETIC","reference":"v4.3.1 authored reference; no physical measurement or strength test","sample_count":0,"measured_at":null}},{"cargo_type_id":"TYPE-STACK-B","sku":"CARTON-STACK-DEMO","lot":"LOT-STACK-B","profile_revision":"SYN-V431-1","dimension_mode":"CONSERVATIVE","nominal_mm":[570,420,290],"measured_outer_mm":null,"physical_bulge_faces_mm":[5,5,5,5,5,5],"uncertainty_reserve_faces_mm":[5,5,5,5,0,0],"gross_mass_kg":"12.000","allowed_rotations":["XYZ"],"stackability":true,"max_weight_above_kg":"30.000","measurement_source":{"kind":"SYNTHETIC","reference":"v4.3.1 authored reference; no physical measurement or strength test","sample_count":0,"measured_at":null}}],"cargo_units":[{"uid":"STACK-A-001","cargo_type_id":"TYPE-STACK-A","required":true},{"uid":"STACK-A-002","cargo_type_id":"TYPE-STACK-A","required":true},{"uid":"STACK-A-003","cargo_type_id":"TYPE-STACK-A","required":true},{"uid":"STACK-B-001","cargo_type_id":"TYPE-STACK-B","required":true},{"uid":"STACK-B-002","cargo_type_id":"TYPE-STACK-B","required":true}],"goal":{"mode":"CAN_ALL_FIT","target_uids":["STACK-A-001","STACK-A-002","STACK-A-003","STACK-B-001","STACK-B-002"],"priority_policy_id":"optional-count-then-nominal-volume-v1"},"policy":{"policy_version":"pilot-box-model-v42-1","required_checks":["I01","I02","I03","G01","G02","G03","W01","R01","S01","S02","GOAL01"],"container_clearance_faces_mm":[0,0,0,0,0,0],"inter_item_gap_world_mm":[2,2,0],"support_policy":"BOX_MODEL_FULL_BASE","load_above_policy":"FULL_UNIQUE_DESCENDANTS_PER_SUPPORT","synthetic_fixture":true},"job_hash":"79fd17878c091afa0af59f551d70d6ed88b21badadc7e012586ff699a8de1b4c"},"run":{"kind":"RunRecord","schema_version":"0.2.0","run_id":"M1-NATIVE-STACK-20261210T150400744392Z","job_ref":{"job_id":"SYN-V431-STACKED-POSITIVE","job_revision":1,"job_hash":"79fd17878c091afa0af59f551d70d6ed88b21badadc7e012586ff699a8de1b4c"},"run_state":"COMPLETED","evidence_kind":"RUNTIME_EXECUTION","solver":{"name":"packingsolver-box","version":"0.1.1373","artifact_sha256":"986f4676ec5274039c6e18ffeff6311ebf2c5e426f6d46b82dcf7c45c686c9f3","source_commit":"a0669529ef8f07bd46c69084b484a36e9a7642e0"},"options":{"time_budget_s":15,"seed":null},"started_at":"2026-12-10T15:04:01.330Z","ended_at":"2026-12-10T15:04:01.350Z"},"plan":{"kind":"Plan","schema_version":"0.2.0","source":{"job_id":"SYN-V431-STACKED-POSITIVE","job_revision":1,"job_hash":"79fd17878c091afa0af59f551d70d6ed88b21badadc7e012586ff699a8de1b4c","run_id":"M1-NATIVE-STACK-20261210T150400744392Z"},"validation_policy_version":"pilot-box-model-v42-1","placements":[{"uid":"STACK-A-001","body_origin_mm":[5,5,0],"body_size_mm":[580,430,300],"orientation":"XYZ"},{"uid":"STACK-A-002","body_origin_mm":[5,5,300],"body_size_mm":[580,430,300],"orientation":"XYZ"},{"uid":"STACK-A-003","body_origin_mm":[5,447,0],"body_size_mm":[580,430,300],"orientation":"XYZ"},{"uid":"STACK-B-001","body_origin_mm":[5,447,300],"body_size_mm":[580,430,300],"orientation":"XYZ"},{"uid":"STACK-B-002","body_origin_mm":[597,5,0],"body_size_mm":[580,430,300],"orientation":"XYZ"}],"unplaced":[],"evidence_kind":"SOLVER_OUTPUT","disclosure":["SYNTHETIC_JOB","OPERATIONAL_SAFETY_NOT_CERTIFIED","UNVERIFIED_LOADING_PATH"],"plan_validation":"VALIDATED_DECLARED_CHECKS","goal_result":"ALL_TARGET_UNITS_PLACED","checks":[{"id":"I01","status":"PASS","required":true,"method":"finite-reference-fixture-check","evidence":"Recomputed from the Job and body placements; no solver or field evidence."},{"id":"I02","status":"PASS","required":true,"method":"finite-reference-fixture-check","evidence":"Recomputed from the Job and body placements; no solver or field evidence."},{"id":"I03","status":"PASS","required":true,"method":"finite-reference-fixture-check","evidence":"Recomputed from the Job and body placements; no solver or field evidence."},{"id":"R01","status":"PASS","required":true,"method":"finite-reference-fixture-check","evidence":"Recomputed from the Job and body placements; no solver or field evidence."},{"id":"G01","status":"PASS","required":true,"method":"finite-reference-fixture-check","evidence":"Recomputed from the Job and body placements; no solver or field evidence."},{"id":"G02","status":"PASS","required":true,"method":"finite-reference-fixture-check","evidence":"Recomputed from the Job and body placements; no solver or field evidence."},{"id":"G03","status":"PASS","required":true,"method":"finite-reference-fixture-check","evidence":"Recomputed from the Job and body placements; no solver or field evidence."},{"id":"W01","status":"PASS","required":true,"method":"finite-reference-fixture-check","evidence":"Recomputed from the Job and body placements; no solver or field evidence."},{"id":"GOAL01","status":"PASS","required":true,"method":"finite-reference-fixture-check","evidence":"Recomputed from the Job and body placements; no solver or field evidence."},{"id":"S01","status":"PASS","required":true,"method":"finite-reference-fixture-check","evidence":"Recomputed from the Job and body placements; no solver or field evidence."},{"id":"S02","status":"PASS","required":true,"method":"FULL_UNIQUE_DESCENDANTS_PER_SUPPORT","evidence":"See s02_per_uid in this probe artifact, from frozen Job and normalized BODY contact graph."}],"plan_hash":"eb52017efbf3368f472a219d52d87bca3250825877e20e5f8d38655231a960f5"}}</script><script>
 'use strict';const source=JSON.parse(document.getElementById('source').textContent), job=source.job, plan=source.plan, run=source.run;
 
@@ -191,9 +211,65 @@ function buildList() {
   }
 }
 
+const rowProjection = JSON.parse($('row-margin-data').textContent);
+function renderRowMargin(uid) {
+  const source = rowProjection.source;
+  const sameSnapshot = source && source.jobId === job.job_id && source.jobRevision === job.job_revision &&
+    source.jobHash === job.job_hash && source.runId === run.run_id && source.planHash === plan.plan_hash;
+  const row = sameSnapshot ? rowProjection.byUid?.[uid] : null;
+  const valid = row?.status === 'OK';
+  $('rowMarginDetails').hidden = !valid;
+  $('rowMarginValue').textContent = valid ? displayNumber(row.residualMm) + ' mm' : 'N/A';
+  if (!valid) {
+    $('rowMarginScope').textContent = (uid ? uid + ' · ' : '') + (row?.reason || rowProjection.reason ||
+      'Chưa có dữ liệu nhận diện hàng khớp với phương án đang xem.');
+    return;
+  }
+  $('rowMarginScope').textContent = row.uids.join(' · ') +
+    ' — phần dư theo chiều ngang (Y) sau khi trừ thân kiện, dự phòng và khe hở. Phần dư có thể nằm ở nhiều vị trí. Muốn biết có xếp thêm được kiện, cần tính lại phương án.';
+  const mm = value => displayNumber(value) + ' mm';
+  const lines = [
+    ['Chiều rộng lọt lòng', mm(row.spanMm)],
+    ['Chừa vách đầu / cuối', mm(row.clearanceMinusMm) + ' / ' + mm(row.clearancePlusMm)],
+    ['Chiều rộng sử dụng', mm(row.usableMm)],
+    ['Tổng thân kiện', mm(row.bodyTotalMm)],
+    ['Tổng dự phòng', mm(row.reserveTotalMm)],
+    ['Khe hở tối thiểu', row.internalExtraMm.length + ' × ' + mm(row.gapMm) + ' = ' + mm(row.minimumGapTotalMm)],
+    ['Chiều rộng cần', mm(row.requiredSpanMm)],
+    ['Dư phân theo vị trí', ['Đầu hàng ' + mm(row.startSlackMm),
+      ...row.internalExtraMm.map((extra,i) => 'khe ' + (i+1) + ' dư ' + mm(extra)),
+      'cuối hàng ' + mm(row.endSlackMm)].join(' · ')],
+    ['Tiết diện chung của các kiện', 'X ' + row.xIntervalMm.map(displayNumber).join('–') +
+      ' mm · Z ' + row.zIntervalMm.map(displayNumber).join('–') + ' mm (gồm dự phòng)']
+  ];
+  const breakdown = $('rowMarginBreakdown');
+  breakdown.replaceChildren();
+  for (const [label,value] of lines) {
+    const term = document.createElement('dt'), description = document.createElement('dd');
+    term.textContent = label;
+    description.textContent = value;
+    breakdown.append(term, description);
+  }
+  const modes = {NOMINAL:'Danh nghĩa', MEASURED:'Theo kích thước phủ bì', CONSERVATIVE:'Bảo thủ'};
+  const origins = {SYNTHETIC:'dữ liệu mẫu', DECLARED:'người dùng khai', DOCUMENTED:'theo tài liệu', MEASURED:'đã đo'};
+  const members = $('rowMarginMembers');
+  members.replaceChildren();
+  for (const member of row.members) {
+    const line = document.createElement('li');
+    line.textContent = member.uid + ' · ' + member.sku + ' · lô ' + member.lot + ' · ' + modes[member.mode] +
+      ' · thân ' + mm(member.bodyMm) + ' · dự phòng hai phía ' + mm(member.reserveMinusMm) +
+      ' / ' + mm(member.reservePlusMm) + ' · hồ sơ ' + member.profileRevision +
+      ' (' + (origins[member.measurementSource.kind] || member.measurementSource.kind) + ')';
+    members.append(line);
+  }
+  $('rowMarginSource').textContent = 'Nguồn phương án đã lưu: ' + source.jobId + ' (v' + source.jobRevision +
+    ') · ' + source.runId + ' · ' + source.containerId + ' · ' + source.containerSource.reference;
+}
+
 function renderSelection() {
   if (renderedSelection === selected) return;
   renderedSelection = selected;
+  renderRowMargin(selected);
   for (const [uid, button] of entriesByUid) {
     button.classList.toggle('active', selected === uid);
     button.setAttribute('aria-pressed', String(selected === uid));

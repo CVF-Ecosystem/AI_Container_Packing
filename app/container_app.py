@@ -17,6 +17,7 @@ from pathlib import Path
 import cargo_manifest
 import cargo_csv
 import cargo_xlsx
+import row_margin
 from solve_lifecycle import SolveConflict, SolveRegistry, WORKER_LIMIT_S, canceled_outcome
 
 
@@ -432,6 +433,10 @@ class Handler(BaseHTTPRequestHandler):
             if self.path.startswith("/snapshot/"):
                 return self.send(canonical(bundle))
             page = VIEWER.read_text(encoding="utf-8")
+            margin_marker = '<script id="row-margin-data" type="application/json">'
+            projection = row_margin.build_projection(bundle.get("job"), bundle.get("run"), bundle.get("plan"), checks.digest)
+            page = page.replace(margin_marker + "{}</script>",
+                                margin_marker + canonical(projection).decode().replace("<", "\\u003c") + "</script>", 1)
             marker = '<script id="source" type="application/json">'
             start = page.index(marker) + len(marker)
             end = page.index("</script>", start)

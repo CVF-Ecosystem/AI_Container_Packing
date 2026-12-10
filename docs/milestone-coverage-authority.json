@@ -44,6 +44,10 @@
     "M2_CANCEL_TIMEOUT": {
       "path": "docs/specs/cancel-timeout-criteria.md",
       "heading": "## Cancel and timeout acceptance criteria"
+    },
+    "M2_IDENTIFIED_ROW_MARGIN": {
+      "path": "docs/specs/identified-row-margin-criteria.md",
+      "heading": "## Identified row margin acceptance criteria"
     }
   },
   "repairControls": {
