@@ -19,6 +19,16 @@
 | D5 | Transfer and recover complete offline records on another machine. |
 | D6 | Versioned internal 1.0 installation, upgrade, restore and independent two-machine acceptance. |
 
+## UX redesign milestones
+
+| ID | Required outcome |
+| --- | --- |
+| U1 | Interactive five-carton scene and inspection of the upper carton. |
+| U2 | Library and navigation across draft and saved result. |
+| U3 | Keyboard cargo entry with local validation and error recovery. |
+| U4 | Saved-result visualization, comparison and matching Excel export. |
+| U5 | Installed regression, readability and performance verification. |
+
 ## Roadmap index coverage
 
 | ID | Required outcome |

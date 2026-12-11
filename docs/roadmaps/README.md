@@ -5,6 +5,8 @@ Store project-governed roadmaps artifacts here. Link active artifacts from docs/
 
 [Lộ trình Container Lab Desktop 1.0 cho Windows](LO_TRINH_UNG_DUNG_WINDOWS.md)
 
+[Kế hoạch thiết kế lại giao diện Windows và mô hình container 3D](THIET_KE_LAI_UI_UX_WINDOWS.md)
+
 
 ```cvf-milestone-coverage-json
 {

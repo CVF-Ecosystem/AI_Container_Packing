@@ -1,6 +1,10 @@
 {
   "schemaVersion": "cvf.milestoneAuthority@1.1.0",
   "milestones": {
+    "ROADMAP_UX": {
+      "path": "docs/specs/roadmap-coverage-criteria.md",
+      "heading": "## UX redesign milestones"
+    },
     "INTAKE_VERIFY": {
       "path": "docs/specs/packing-intake-criteria.md",
       "heading": "## Intake verification criteria"
