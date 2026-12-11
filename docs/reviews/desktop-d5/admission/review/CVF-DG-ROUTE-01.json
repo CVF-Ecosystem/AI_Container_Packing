@@ -1,0 +1,46 @@
+{
+  "action": {
+    "packet": "docs/work_orders/desktop-d5.md",
+    "sha256": "9d2d2d65e198f6baa6b4a557cfcf183ab701865f8a544eed2939303868467a1a",
+    "criteria": [
+      "B01",
+      "B02",
+      "B03",
+      "B04",
+      "B05",
+      "B06"
+    ]
+  },
+  "controlId": "CVF-DG-ROUTE-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Independent Local REVIEWER assigned to Desktop D5",
+  "authority": "Owner-authorized D5 local portable lot, whole-library backup and recovery successor to independently reviewed D4, bounded by the active handoff and exact milestone criteria on pinned Core profile 1.4.0",
+  "decision": "ACCEPTED",
+  "rationale": "Trusted pre-dispatch verified the initial implementation action and its independent review route.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/desktop-d5/admission/invocation-before.txt",
+      "sha256": "b3744ca11eec6750f6ec2e056c11edeaf808fd1a168292cb0f1eb02c82e54ecd"
+    },
+    "stdout": {
+      "path": "docs/reviews/desktop-d5/admission/before-stdout.json",
+      "sha256": "5b999db0c4bb6078eb639a33a22072d7812a23ccd06612cce851853fdf1d11cc"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/desktop-d5/admission/before/pre-dispatch.json",
+      "sha256": "1beeaf630d1fb95fbc5b0b0a6d862c4730a0333860d051e1e926e05076d9c0ac"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/desktop-d5/admission/previous-workspace-activation.json",
+      "sha256": "b3e7a09bbbcff8ddd80ce92fdf8dd9362e4de17e7cd3ac7bff6971e9d21e2a44"
+    },
+    "criteria": {
+      "path": "docs/specs/desktop-d5-criteria.md",
+      "sha256": "0e146f5b343086ae0f1d3ff2966db9784063421c4cf1dc14c5b0c7b23eb6fccd"
+    },
+    "comparison": {
+      "path": "docs/reviews/desktop-d5/admission/comparison-before.json",
+      "sha256": "9bb38f4d85bfb418f3859275ea20fb2da42a7d7d7156f203be318d4af40d6218"
+    }
+  }
+}

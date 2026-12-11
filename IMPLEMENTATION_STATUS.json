@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "projectName": "AI_Container_Packing_MVP",
-  "overallStatus": "D4_REVIEWED_D1_ENV_PENDING",
+  "overallStatus": "D5_LOCAL_REVIEWED_CLEAN_RECEIVER_AND_D1_ENV_PENDING",
   "currentPhase": "REVIEW",
   "completedCapabilities": [
     "Reviewed local Job-to-plan workflow for the fixed synthetic five-carton case and its low-payload derivative, with same-machine export and reopen.",
@@ -19,7 +19,8 @@
     "Convergence recovery independently verified both observed native counterexamples and full synthetic Excel feedback flow within the shared budget.",
     "Installed D2 library independently accepted for L01-L05 on Windows, with separate named lots, clones, immutable run history, crash recovery and validated imports.",
     "Installed D3 cargo table independently accepted for C01-C06 with keyboard entry, CSV/XLSX import, precise diagnostics, D2 history preservation and a 100-unit solve.",
-    "D4 installed results workspace independently accepted for V01-V08: same-lot versions, UID-linked top/door projections, correct no-plan and timeout states, cancellation and per-run Excel export."
+    "D4 installed results workspace independently accepted for V01-V08: same-lot versions, UID-linked top/door projections, correct no-plan and timeout states, cancellation and per-run Excel export.",
+    "D5 installed local lot transfer and additive library recovery accepted for B01-B06, with real interruption/retry and Excel readback of earlier runs in a separate library on this host."
   ],
   "activeWorkOrders": [
     "docs/work_orders/desktop-d1.md"
@@ -30,7 +31,8 @@
     "Stored result JSON reopens only with its matching local snapshot in the same installation; preserve app/local-runs.",
     "Measured profiles preserve source selection where supplied; declared dimensions and synthetic observations are not independent real-world measurements.",
     "X/Y virtual reserves are supported; Z reserve is unsupported in the current stacking profile. Partial results do not prove global optimality.",
-    "D1 desktop installer and named-lot workflow are implemented and reviewed on this host, including visible taskbar entry. A standard Windows account and an isolated-network install and run remain unobserved."
+    "D1 desktop installer and named-lot workflow are implemented and reviewed on this host, including visible taskbar entry. A standard Windows account and an isolated-network install and run remain unobserved.",
+    "D5 B07 requires the exact installer and sample on a separate clean offline Windows x64 receiver; same-host installed tests cover B01-B06 only."
   ],
   "evidence": [
     "docs/reviews/activation/independent-review.md",
@@ -170,7 +172,14 @@
     "docs/reviews/desktop-d4/build.json",
     "docs/reviews/desktop-d4/independent-ui-readback.json",
     "docs/reviews/desktop-d4/lifecycle.json",
-    "docs/reviews/desktop-d4/upgrade-opened.json"
+    "docs/reviews/desktop-d4/upgrade-opened.json",
+    "docs/reviews/desktop-d5/build.json",
+    "docs/reviews/desktop-d5/independent-review.md",
+    "docs/reviews/desktop-d5/closure-evidence.md",
+    "docs/reviews/desktop-d5/ui-flow.json",
+    "docs/reviews/desktop-d5/receiver-preflight.json",
+    "docs/reviews/desktop-d5/independent-transfer.json",
+    "docs/reviews/desktop-d5/receiver/README.md"
   ],
   "updatedAt": "2026-12-11"
 }

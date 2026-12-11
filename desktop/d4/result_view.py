@@ -192,12 +192,12 @@ def dispatch(data, action, args):
     return cargo_editor.dispatch(data, action, args)
 
 
-def main():
+def main(dispatcher=dispatch):
     try:
         if len(sys.argv) != 3 or sys.argv[1] != '--rpc':
             raise ValueError('Không mở được thư viện lô hàng.')
         request = storage.read_json(sys.stdin.buffer.read((64 << 20) + 1))
-        result = dispatch(Path(sys.argv[2]), **request)
+        result = dispatcher(Path(sys.argv[2]), **request)
     except cargo_editor.EditorError as exc:
         result = exc.response()
     except storage.Conflict as exc:

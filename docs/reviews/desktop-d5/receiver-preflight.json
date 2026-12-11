@@ -1,0 +1,41 @@
+{
+  "criterion": "B07",
+  "status": "UNOBSERVED",
+  "observedAt": "2026-12-11T12:56:09.6137500+07:00",
+  "observedHost": {
+    "Caption": "Microsoft Windows 11 Home Single Language",
+    "Version": "10.0.26300",
+    "BuildNumber": "26300",
+    "OSArchitecture": "64-bit"
+  },
+  "hypervisorPresent": true,
+  "applicableWindowsOptionalFeatures": [],
+  "localDevelopmentAndGuestCommands": [
+    {
+      "Name": "python.exe",
+      "CommandType": 32
+    }
+  ],
+  "nonLoopbackAdapterStatusCounts": [
+    {
+      "status": "Up",
+      "count": 15
+    },
+    {
+      "status": "Down",
+      "count": 19
+    },
+    {
+      "status": "NotPresent",
+      "count": 7
+    }
+  ],
+  "defaultRouteCount": 1,
+  "earlierContainerLabLibraryPresent": true,
+  "separateCleanReceiverPresented": false,
+  "installOnSeparateReceiverStarted": false,
+  "transferOnSeparateReceiverStarted": false,
+  "effect": "Same-host clean-library results cannot close B07.",
+  "owner": "Independent Local reviewer and project orchestrator",
+  "nextCondition": "Provide a separate clean Windows x64 machine or qualifying guest with no development tools and networking disconnected. Verify exact installer and imported synthetic lot through the supplied receiver procedure."
+}

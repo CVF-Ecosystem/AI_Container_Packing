@@ -14,7 +14,7 @@
     "FREEZE"
   ],
   "activeHandoff": "CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md",
-  "nextAllowedMove": "Prepare D5 portable lot transfer, backup and recovery criteria for independent admission. D1 environment remains open.",
+  "nextAllowedMove": "Verify D5 B07 on a separate clean offline Windows receiver with the supplied fixture; prepare independent D6 release-readiness design. D1 environment remains open.",
   "parkedOperatorCheckpoint": null,
   "activeRole": "ORCHESTRATOR",
   "roleRoute": "SINGLE_AGENT_MULTI_ROLE_ALLOWED",

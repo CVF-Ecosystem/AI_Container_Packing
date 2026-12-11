@@ -205,6 +205,9 @@ public partial class MainWindow
         Setup(clone,"Nhân bản","CloneLot",false);
         clone.Click+=Clone;
         left.Children.Add(clone);
+        #if DESKTOP_D5
+        BuildTransfer(left);
+        #endif
         var side=new Expander {
             Header="Lịch sử và hồ sơ cũ",Margin=new Thickness(0,6,0,0)
         }

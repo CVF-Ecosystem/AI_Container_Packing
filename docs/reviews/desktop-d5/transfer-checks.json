@@ -1,0 +1,58 @@
+{
+  "installer_sha256": "74b90cd0a862c0611172812494a342df83442163fc4c8f7020ef321c72139b1a",
+  "app_sha256": "41d970154d2b59d258a5ca53afd9c6a0923093e5176ce1ef9fb3fd05950b840d",
+  "worker_sha256": "6121fa7b92924a59b4c90aaa6427300759ebbbef3f5a8fca67125c4308458738",
+  "source_sha256": "08d694e6d85e2f5e79fa572fbf8bdcd727c1ac7ee4997aefd4491accd5ea0ca4",
+  "round_trip_byte_equivalent": true,
+  "repeat_import_unchanged": true,
+  "collision_codes": {
+    "lot": "CONFLICT",
+    "run": "CONFLICT",
+    "legacy_job": "CONFLICT"
+  },
+  "whole_backup": {
+    "lots": 2,
+    "clean_round_trip_byte_equivalent": true,
+    "additive_counts": [
+      1,
+      1
+    ],
+    "unrelated_retained": true,
+    "conflicting_restore_atomic": true,
+    "failed_run_survived": "FAILED",
+    "failed_run_version": 1
+  },
+  "legacy_timeout_bundle_preserved": true,
+  "files_refused_without_mutation": {
+    "truncated": "Tệp không đọc được hoặc chưa đầy đủ. Hãy chọn lại bản đã xuất từ Container Lab.",
+    "invalid_utf8": "Tệp không đọc được hoặc chưa đầy đủ. Hãy chọn lại bản đã xuất từ Container Lab.",
+    "duplicate_key": "Trường JSON bị trùng: version",
+    "deep_tree": "Nội dung tệp không khớp cấu trúc hoặc hồ sơ đã lưu.",
+    "nonfinite": "Số không hợp lệ trong JSON: NaN",
+    "failed_outcome_with_visible_plan": "Nội dung tệp không khớp cấu trúc hoặc hồ sơ đã lưu.",
+    "version": "Tệp không đúng loại hoặc dùng phiên bản chưa được hỗ trợ.",
+    "wrong_kind": "Tệp không đúng loại hoặc dùng phiên bản chưa được hỗ trợ.",
+    "boolean_type": "Nội dung tệp không khớp cấu trúc hoặc hồ sơ đã lưu.",
+    "draft_link": "Nội dung tệp không khớp cấu trúc hoặc hồ sơ đã lưu.",
+    "run_input_link": "Nội dung tệp không khớp cấu trúc hoặc hồ sơ đã lưu.",
+    "run_job_link": "Nội dung tệp không khớp cấu trúc hoặc hồ sơ đã lưu.",
+    "plan_run_link": "Nội dung tệp không khớp cấu trúc hoặc hồ sơ đã lưu.",
+    "duplicate_run": "Nội dung tệp không khớp cấu trúc hoặc hồ sơ đã lưu.",
+    "integer_range": "Nội dung tệp không khớp cấu trúc hoặc hồ sơ đã lưu.",
+    "over_64_mib": "Tệp JSON vượt quá 64 MB."
+  },
+  "arbitrary_and_internal_output_refused": true,
+  "interruption": {
+    "child_termination_codes": {
+      "new_backup": 1,
+      "replacement_backup": 1,
+      "restore": 1
+    },
+    "existing_backup_preserved": true,
+    "new_final_file_absent": true,
+    "existing_backup_reopened": true,
+    "unselected_temporary_files_cleaned_after_test": 2,
+    "rollback_libraries_unchanged": true,
+    "backup_and_restore_retry_succeeded": true
+  }
+}

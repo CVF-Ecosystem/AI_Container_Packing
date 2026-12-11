@@ -1,0 +1,60 @@
+{
+  "exe": "C:\\Users\\DELL\\AppData\\Local\\ContainerLabDesktop-D2\\app\\a815a98dadd6f9fdf4d4\\ContainerLab.exe",
+  "appSha256": "41D970154D2B59D258A5CA53AFD9C6A0923093E5176CE1EF9FB3FD05950B840D",
+  "lot": "D4-639325643666268645",
+  "historyRow": "MainWindow+Row",
+  "workbook": "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\d5-ui\\history-639325661146008801.xlsx",
+  "withoutSolve": true,
+  "workbookSha256": "11d5caa18910180419640f4c470acd611f6c6520f3f531f44ffbbb29654bf96d",
+  "actual": {
+    "lot": "04d1de0b442849dca2a54dcd93351d3b",
+    "revision": "3",
+    "run": "PACK-416bda0402b74929aba091eca0efa9ac",
+    "plan": "36818fcb7de24a0214f6d674aacd5c5b598e7f404117cb36ab630cb648db1f58",
+    "mass": "30.000",
+    "payload": "1000.000",
+    "uids": [
+      {
+        "A": "CT-001-001",
+        "B": "000211",
+        "F": "Đã xếp",
+        "N": "0",
+        "O": "0",
+        "P": "0"
+      },
+      {
+        "A": "CT-001-002",
+        "B": "000211",
+        "F": "Đã xếp",
+        "N": "342",
+        "O": "0",
+        "P": "0"
+      },
+      {
+        "A": "CT-002-001",
+        "B": "000212",
+        "F": "Đã xếp",
+        "N": "684",
+        "O": "0",
+        "P": "0"
+      },
+      {
+        "A": "CT-002-002",
+        "B": "000212",
+        "F": "Đã xếp",
+        "N": "936",
+        "O": "0",
+        "P": "0"
+      },
+      {
+        "A": "CT-002-003",
+        "B": "000212",
+        "F": "Đã xếp",
+        "N": "1188",
+        "O": "0",
+        "P": "0"
+      }
+    ]
+  },
+  "matchedFrozenSource": true
+}

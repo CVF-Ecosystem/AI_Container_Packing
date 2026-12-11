@@ -1,0 +1,125 @@
+{
+  "installer_sha256": "74b90cd0a862c0611172812494a342df83442163fc4c8f7020ef321c72139b1a",
+  "app_sha256": "41d970154d2b59d258a5ca53afd9c6a0923093e5176ce1ef9fb3fd05950b840d",
+  "prior_records_preserved": {
+    "lots": 41,
+    "input_versions": 66,
+    "runs": 26
+  },
+  "earlier_edition_payloads_preserved": 11,
+  "earlier_release_hashes_preserved": {
+    "Container Lab Desktop D2.lnk": "321d5f6a1b22ee5cfa67940e3116d9c2bc2f92d99e4aea9378db9a95302f7b47",
+    "Container-Lab-Windows-x64-Setup.exe": "90a53846ab27f6dcc4cfb7ed175ce283b5c5325f747d3b5ae63aaaf6c4b9a5e7",
+    "Container-Lab-Desktop-D2-Setup.exe": "cf96c05464e737122a1ad4c7db9a1f260be3007df6fb6e52f0159b8719922118",
+    "D3 setup": "1acb6b42e90dccd7738250361045931409a9da2091ed985875877dcc4a3e9ef7",
+    "Container-Lab-Desktop-D4-Setup.exe": "d613965592a4580b991ad288f62a700a792452c716a1d0fde2c58c50cf43572f"
+  },
+  "sqlite_schema": 1,
+  "installed_ui_export_hashes": {
+    "export": "39059e4d89999cbb9359a7939273ae8ba0fe9059c25ff1b5be4edc64c1be1701",
+    "backup": "65b22fa6f9bab478ee638a6b6bb78a70b4df9d28d62a4a9f2599e16ff62b7a05"
+  },
+  "export_equals_selected_received_lot": true,
+  "backup_contains_selected_received_lot": true,
+  "backup_lots": 44,
+  "invalid_refusal": "Không thể hoàn tất: Tệp không đọc được hoặc chưa đầy đủ. Hãy chọn lại bản đã xuất từ Container Lab.",
+  "post_refusal_success": "Lô này đã có; không thêm bản sao. Bản đang sửa được giữ; xóa ô tìm kiếm để tìm lô vừa nhập trong danh sách.",
+  "prior_payload_manifest_checks": {
+    "0f23edf96bb1dd5bb2f7": {
+      "edition": "Container Lab Desktop D3",
+      "files_verified": 662
+    },
+    "2c444bb36572e990ce5f": {
+      "edition": "Container Lab Desktop D5",
+      "files_verified": 664
+    },
+    "4a2ab39b438153363b30": {
+      "edition": "Container Lab Desktop D4",
+      "files_verified": 663
+    },
+    "5028efd7959f7375ac70": {
+      "edition": "Container Lab Desktop D4",
+      "files_verified": 663
+    },
+    "6717d5ee4ba715b67648": {
+      "edition": "Container Lab Desktop D3",
+      "files_verified": 662
+    },
+    "7365db1c4558fe3e5d29": {
+      "edition": "Container Lab Desktop D2",
+      "files_verified": 661
+    },
+    "7807c76734f32279c05d": {
+      "edition": "Container Lab Desktop D5",
+      "files_verified": 664
+    },
+    "c3b8d65a05f3333be4e2": {
+      "edition": "Container Lab Desktop D5",
+      "files_verified": 664
+    },
+    "da60dda34c809730c55f": {
+      "edition": "Container Lab Desktop D3",
+      "files_verified": 662
+    },
+    "e305e7ca461cc6a278c2": {
+      "edition": "Container Lab Desktop D2",
+      "files_verified": 661
+    },
+    "e9eb390ff6c5239e32e7": {
+      "edition": "Container Lab Desktop D3",
+      "files_verified": 662
+    }
+  },
+  "history_workbook_from_window": {
+    "lot": "04d1de0b442849dca2a54dcd93351d3b",
+    "revision": "3",
+    "run": "PACK-416bda0402b74929aba091eca0efa9ac",
+    "plan": "36818fcb7de24a0214f6d674aacd5c5b598e7f404117cb36ab630cb648db1f58",
+    "mass": "30.000",
+    "payload": "1000.000",
+    "uids": [
+      {
+        "A": "CT-001-001",
+        "B": "000211",
+        "F": "Đã xếp",
+        "N": "0",
+        "O": "0",
+        "P": "0"
+      },
+      {
+        "A": "CT-001-002",
+        "B": "000211",
+        "F": "Đã xếp",
+        "N": "342",
+        "O": "0",
+        "P": "0"
+      },
+      {
+        "A": "CT-002-001",
+        "B": "000212",
+        "F": "Đã xếp",
+        "N": "684",
+        "O": "0",
+        "P": "0"
+      },
+      {
+        "A": "CT-002-002",
+        "B": "000212",
+        "F": "Đã xếp",
+        "N": "936",
+        "O": "0",
+        "P": "0"
+      },
+      {
+        "A": "CT-002-003",
+        "B": "000212",
+        "F": "Đã xếp",
+        "N": "1188",
+        "O": "0",
+        "P": "0"
+      }
+    ],
+    "sha256": "11d5caa18910180419640f4c470acd611f6c6520f3f531f44ffbbb29654bf96d",
+    "exact_match_to_frozen_sender": true
+  }
+}

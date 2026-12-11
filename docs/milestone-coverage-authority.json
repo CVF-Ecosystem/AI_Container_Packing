@@ -92,6 +92,10 @@
     "DESKTOP_D4": {
       "path": "docs/specs/desktop-d4-criteria.md",
       "heading": "## Desktop D4 acceptance criteria"
+    },
+    "DESKTOP_D5": {
+      "path": "docs/specs/desktop-d5-criteria.md",
+      "heading": "## Desktop D5 acceptance criteria"
     }
   },
   "repairControls": {

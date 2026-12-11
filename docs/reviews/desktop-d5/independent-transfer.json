@@ -1,0 +1,201 @@
+{
+  "build": {
+    "installer": "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\release\\desktop-d5\\Container-Lab-Desktop-D5-Setup.exe",
+    "installer_sha256": "74b90cd0a862c0611172812494a342df83442163fc4c8f7020ef321c72139b1a",
+    "app_sha256": "41d970154d2b59d258a5ca53afd9c6a0923093e5176ce1ef9fb3fd05950b840d",
+    "payload_sha256": "a815a98dadd6f9fdf4d443e588a267d742a2a6b9a8e855bb0203e790eb16e7a4"
+  },
+  "B01": {
+    "lot_id": "7a431ba819554d5f882b3ac7def2397b",
+    "created_utc": "2026-12-11T06:05:34.476+00:00",
+    "draft_version": 4,
+    "source_receiver_all_records_equal": true,
+    "input_versions": 4,
+    "failed_history": {
+      "version": 3,
+      "state": "FAILED",
+      "run_id": "PACK-62590fc294234396a0847c4930d31db8"
+    },
+    "workbook": {
+      "uids": {
+        "CT-001-001": {
+          "sku": "000201",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "dimensions": [
+            300,
+            220,
+            180
+          ],
+          "measured_dimensions": [
+            300,
+            220,
+            180
+          ],
+          "reason": null
+        },
+        "CT-001-002": {
+          "sku": "000201",
+          "position": [
+            0,
+            222,
+            0
+          ],
+          "dimensions": [
+            300,
+            220,
+            180
+          ],
+          "measured_dimensions": [
+            300,
+            220,
+            180
+          ],
+          "reason": null
+        }
+      },
+      "payload_kg": "80.000",
+      "remaining_kg": "60.000",
+      "run_id": "PACK-933fd179ebf84f4d87c6eb421532bb68",
+      "job_hash": "7d12c85838892692df2007caf404d516b4ebd6ce2018db1d0eef3134ff68d161",
+      "plan_hash": "925cb3be9115838eaf00a2a504991fce02dfc353f491c46a94ae726765255708",
+      "version": 2,
+      "sha256": "fd31af7101a417fa9cb96646d290398d2db8d3dfedd34225848366ccacf3a99d"
+    },
+    "file_sha256": "a24add6175bd92b48b93f58a536d0ece8353cc81fd30d433e0640dd86e5d37d5",
+    "guarded_import_and_readback_without_child_process": true
+  },
+  "B02": {
+    "duplicate": {
+      "id": "7a431ba819554d5f882b3ac7def2397b",
+      "inserted": 0,
+      "ok": true,
+      "skipped": 1
+    },
+    "conflicts": {
+      "same_lot_diverged": {
+        "code": "CONFLICT",
+        "error": "Cùng mã lô nhưng dữ liệu khác. Thư viện vẫn nguyên vẹn.",
+        "ok": false
+      },
+      "run_id_other_lot": {
+        "code": "CONFLICT",
+        "error": "Mã lần tính đã thuộc một lô khác trong thư viện.",
+        "ok": false
+      },
+      "legacy_job_other_lot": {
+        "code": "CONFLICT",
+        "error": "Mã hồ sơ nguồn đã thuộc một lô khác trong thư viện.",
+        "ok": false
+      }
+    },
+    "same_name_distinct_ids": true
+  },
+  "B03": {
+    "clean": {
+      "inserted": 3,
+      "ok": true,
+      "skipped": 0
+    },
+    "additive": {
+      "inserted": 1,
+      "ok": true,
+      "skipped": 2
+    },
+    "late_conflict": {
+      "code": "CONFLICT",
+      "error": "Cùng mã lô nhưng dữ liệu khác. Thư viện vẫn nguyên vẹn.",
+      "ok": false
+    },
+    "late_conflict_addable_lots_rolled_back": 1,
+    "unrelated_preserved": "2b8c89f373e34c7ebeb090cff6d849c1",
+    "whole_sha256": "8b30b835d396b32aa21c2ca8d551b339ee9dc7e8b651fd5222fcc6c054f8cc8d"
+  },
+  "B04": {
+    "malformed": {
+      "error": "Tệp không đọc được hoặc chưa đầy đủ. Hãy chọn lại bản đã xuất từ Container Lab.",
+      "ok": false
+    },
+    "truncated": {
+      "error": "Tệp không đọc được hoặc chưa đầy đủ. Hãy chọn lại bản đã xuất từ Container Lab.",
+      "ok": false
+    },
+    "duplicate_key": {
+      "error": "Trường JSON bị trùng: format",
+      "ok": false
+    },
+    "invalid_utf8": {
+      "error": "Tệp không đọc được hoặc chưa đầy đủ. Hãy chọn lại bản đã xuất từ Container Lab.",
+      "ok": false
+    },
+    "overdeep": {
+      "error": "Nội dung tệp không khớp cấu trúc hoặc hồ sơ đã lưu.",
+      "ok": false
+    },
+    "oversized": {
+      "error": "Tệp JSON vượt quá 64 MB.",
+      "ok": false
+    },
+    "unsupported": {
+      "error": "Tệp không đúng loại hoặc dùng phiên bản chưa được hỗ trợ.",
+      "ok": false
+    },
+    "wrong_type": {
+      "error": "Tệp không đúng loại hoặc dùng phiên bản chưa được hỗ trợ.",
+      "ok": false
+    },
+    "wrong_format": {
+      "error": "Tệp không đúng loại hoặc dùng phiên bản chưa được hỗ trợ.",
+      "ok": false
+    },
+    "wrong_lot_link": {
+      "error": "Nội dung tệp không khớp cấu trúc hoặc hồ sơ đã lưu.",
+      "ok": false
+    },
+    "wrong_run_version": {
+      "error": "Nội dung tệp không khớp cấu trúc hoặc hồ sơ đã lưu.",
+      "ok": false
+    },
+    "wrong_plan_source": {
+      "error": "Nội dung tệp không khớp cấu trúc hoặc hồ sơ đã lưu.",
+      "ok": false
+    },
+    "failed_supplies_plan": {
+      "error": "Nội dung tệp không khớp cấu trúc hoặc hồ sơ đã lưu.",
+      "ok": false
+    },
+    "unrecognized_existing_output": {
+      "error": "Tệp không đọc được hoặc chưa đầy đủ. Hãy chọn lại bản đã xuất từ Container Lab.",
+      "ok": false
+    }
+  },
+  "B05": {
+    "replacement": {
+      "pid": 25796,
+      "exit_code": 1,
+      "boundary": "temporary file flushed; final publication pending"
+    },
+    "new_path": {
+      "pid": 14496,
+      "exit_code": 1,
+      "boundary": "temporary file flushed; final publication pending"
+    },
+    "restore_precommit": {
+      "pid": 28032,
+      "exit_code": 1,
+      "boundary": "lot inserts executed; COMMIT pending"
+    },
+    "old_backup_reopened": true,
+    "unfinished_final_path_absent": true,
+    "restore_rollback_verified": true,
+    "backup_retry_succeeded": true,
+    "restore_retry": {
+      "inserted": 4,
+      "ok": true,
+      "skipped": 0
+    }
+  }
+}

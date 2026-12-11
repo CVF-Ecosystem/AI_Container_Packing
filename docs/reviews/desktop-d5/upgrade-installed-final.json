@@ -1,0 +1,17 @@
+{
+  "stage": "installed-final",
+  "all_prior_records_unchanged": {
+    "lots": 41,
+    "input_versions": 66,
+    "runs": 26
+  },
+  "schema": 1,
+  "earlier_programs": 11,
+  "earlier_release_files": {
+    "Container Lab Desktop D2.lnk": "321d5f6a1b22ee5cfa67940e3116d9c2bc2f92d99e4aea9378db9a95302f7b47",
+    "Container-Lab-Windows-x64-Setup.exe": "90a53846ab27f6dcc4cfb7ed175ce283b5c5325f747d3b5ae63aaaf6c4b9a5e7",
+    "Container-Lab-Desktop-D2-Setup.exe": "cf96c05464e737122a1ad4c7db9a1f260be3007df6fb6e52f0159b8719922118",
+    "D3 setup": "1acb6b42e90dccd7738250361045931409a9da2091ed985875877dcc4a3e9ef7",
+    "Container-Lab-Desktop-D4-Setup.exe": "d613965592a4580b991ad288f62a700a792452c716a1d0fde2c58c50cf43572f"
+  }
+}

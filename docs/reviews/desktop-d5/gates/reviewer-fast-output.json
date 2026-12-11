@@ -1,0 +1,106 @@
+{
+  "exitCode": 0,
+  "phase": "reviewer-fast",
+  "range": "WORKTREE_SCOPE mode=WORKTREE_SCOPE base=None head=7adc81c48f3b4ed0eb98aa41c3dccbbe3ec27402 candidates=78 deleted=0",
+  "results": [
+    {
+      "checkedControlIds": [],
+      "controlId": "CVF-DG-INST-01",
+      "findings": [],
+      "notes": [],
+      "ok": true,
+      "outcome": "PASS",
+      "reason": ""
+    },
+    {
+      "checkedControlIds": [],
+      "controlId": "CVF-DG-CONT-01",
+      "findings": [],
+      "notes": [],
+      "ok": true,
+      "outcome": "PASS",
+      "reason": ""
+    },
+    {
+      "checkedControlIds": [],
+      "controlId": "CVF-DG-RANGE-01",
+      "findings": [],
+      "notes": [
+        "WORKTREE_SCOPE mode=WORKTREE_SCOPE base=None head=7adc81c48f3b4ed0eb98aa41c3dccbbe3ec27402 candidates=78 deleted=0"
+      ],
+      "ok": true,
+      "outcome": "PASS",
+      "reason": ""
+    },
+    {
+      "checkedControlIds": [
+        "work_order_status_grammar",
+        "closeability_contract"
+      ],
+      "controlId": "CVF-DG-APPL-01",
+      "findings": [],
+      "notes": [
+        "checked: docs/work_orders/desktop-d5.md"
+      ],
+      "ok": true,
+      "outcome": "PASS",
+      "reason": ""
+    },
+    {
+      "checkedControlIds": [
+        "CVF-DG-ROUTE-01"
+      ],
+      "controlId": "CVF-DG-ROUTE-01",
+      "findings": [],
+      "notes": [
+        "checked: docs/work_orders/desktop-d5.md"
+      ],
+      "ok": true,
+      "outcome": "PASS",
+      "reason": ""
+    },
+    {
+      "checkedControlIds": [
+        "CVF-DG-ROLE-01"
+      ],
+      "controlId": "CVF-DG-ROLE-01",
+      "findings": [],
+      "notes": [
+        "docs/reviews/desktop-d5/admission/independent-review.md: no Risk, Worker or Reviewer declaration (not a role-bearing review)",
+        "docs/reviews/desktop-d5/closure-evidence.md: no Risk, Worker or Reviewer declaration (not a role-bearing review)",
+        "docs/reviews/desktop-d5/independent-review.md: no Risk, Worker or Reviewer declaration (not a role-bearing review)",
+        "docs/reviews/desktop-d5/receiver/README.md: no Risk, Worker or Reviewer declaration (not a role-bearing review)"
+      ],
+      "ok": true,
+      "outcome": "NOT_APPLICABLE_WITH_REASON",
+      "reason": "no role-bearing review artifact in scope"
+    },
+    {
+      "checkedControlIds": [
+        "CVF-DG-CLAIM-01"
+      ],
+      "controlId": "CVF-DG-CLAIM-01",
+      "findings": [],
+      "notes": [
+        "0 explicit claim line(s) and 5 document(s) scanned"
+      ],
+      "ok": true,
+      "outcome": "PASS",
+      "reason": ""
+    },
+    {
+      "checkedControlIds": [
+        "milestone_coverage"
+      ],
+      "controlId": "CVF-DG-COV-01",
+      "findings": [],
+      "notes": [
+        "checked: docs/reviews/desktop-d5/closure-evidence.md, docs/roadmaps/LO_TRINH_UNG_DUNG_WINDOWS.md, docs/work_orders/desktop-d1.md, docs/work_orders/desktop-d5.md",
+        "mechanical joins only; Local owns semantic acceptance"
+      ],
+      "ok": true,
+      "outcome": "PASS",
+      "reason": ""
+    }
+  ]
+}

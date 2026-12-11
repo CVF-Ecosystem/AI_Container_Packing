@@ -280,6 +280,9 @@ public partial class MainWindow : Window
         search.IsEnabled=!busy;
         save.IsEnabled=clone.IsEnabled=solve.IsEnabled=current!=null&&!busy;
         importD1.IsEnabled=importLegacy.IsEnabled=!busy;
+        #if DESKTOP_D5
+        SetTransferEnabled();
+        #endif
         #if DESKTOP_D3
         cargo.IsEnabled = current != null && !busy && !cargoLoading;
         chooseCargo.IsEnabled = importCargo.IsEnabled = cargoPath.IsEnabled = current != null && !busy && !cargoLoading;

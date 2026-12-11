@@ -166,3 +166,9 @@ D4 design/spec and worker scope ready for independent admission, see docs/work_o
 D4 desktop installer and result workspace submitted for review, exact build in docs/reviews/desktop-d4/build.json. Review D4 V01-V08, preserve D1 environmental remainder.
 
 D4 V01-V08 independently accepted for the installed Windows candidate; review at docs/reviews/desktop-d4/independent-review.md. Next D5 local lot transfer, backup and restore. D1 environment, D6 and broader product readiness remain open.
+
+D5 spec and action prepared for independent admission. B01-B06 local installed outcomes; B07 requires a second clean offline Windows environment.
+
+D5 Windows candidate submitted for independent review, local transfer fixture and exact SHA are in docs/reviews/desktop-d5; separate clean offline B07 and D1 remain open.
+
+D5 B01-B06 independently accepted on the exact installed Windows package; D5 overall remains open for B07 clean offline Windows receiver. Fixture and comparison instructions: docs/reviews/desktop-d5/receiver/README.md. D6 release readiness design can proceed independently of environment verification.

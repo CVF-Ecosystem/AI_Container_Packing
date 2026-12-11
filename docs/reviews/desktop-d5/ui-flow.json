@@ -1,0 +1,18 @@
+﻿{
+    "invalidRefusal":  "Không thể hoàn tất: Tệp không đọc được hoặc chưa đầy đủ. Hãy chọn lại bản đã xuất từ Container Lab.",
+    "exportSha256":  "39059E4D89999CBB9359A7939273AE8BA0FE9059C25FF1B5BE4EDC64C1BE1701",
+    "backupSha256":  "65B22FA6F9BAB478EE638A6B6BB78A70B4DF9D28D62A4A9F2599E16FF62B7A05",
+    "exe":  "C:\\Users\\DELL\\AppData\\Local\\ContainerLabDesktop-D2\\app\\a815a98dadd6f9fdf4d4\\ContainerLab.exe",
+    "appSha256":  "41D970154D2B59D258A5CA53AFD9C6A0923093E5176CE1EF9FB3FD05950B840D",
+    "fixture":  "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\d5-ui\\inbound.cllot",
+    "opened":  "D5 UI sender unique",
+    "import":  "Đã nhập một lô.",
+    "exported":  "Đã xuất lô đã lưu.",
+    "exportFile":  "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\d5-ui\\ui-639325659781862798.cllot",
+    "backup":  "Đã sao lưu 44 lô.",
+    "backupFile":  "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\d5-ui\\ui-639325659781903398.clbackup",
+    "restore":  "Đã phục hồi 1 lô; giữ nguyên 0 lô đã có.",
+    "duplicate":  "Lô này đã có; không thêm bản sao. Bản đang sửa được giữ; xóa ô tìm kiếm để tìm lô vừa nhập trong danh sách.",
+    "dirtyPreserved":  true,
+    "pickerCancelPreserved":  true
+}
