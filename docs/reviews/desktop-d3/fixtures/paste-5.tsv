@@ -1,0 +1,3 @@
+sku	lot	quantity	length_mm	width_mm	height_mm	mass_kg	max_above_kg	required
+000211	P Review A	2	300	250	200	7.5	0	true
+000212	P Review B	3	250	200	150	5	0	false

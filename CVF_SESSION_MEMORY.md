@@ -152,3 +152,11 @@ D1 taskbar observation passed. The field-test team can use release/desktop/Conta
 [Action](docs/work_orders/desktop-d2.md) · [Criteria](docs/specs/desktop-d2-library.md). Owner authorized a separate D2 candidate; independent admission passed and BUILD is active. D1 retains its original installer and outstanding environment checks.
 
 D2 installed desktop library independently accepted for L01-L05 at docs/reviews/desktop-d2/independent-review.md. D1 environmental review stays open. Next roadmap item is D3 cargo entry.
+
+## D3 cargo table preparation
+
+[Criteria](docs/specs/desktop-d3-criteria.md) · [Action](docs/work_orders/desktop-d3.md). Independent admission passed; BUILD is active. D1 environmental review remains open.
+
+D3 upgraded installed library submitted for independent review. Original D2 record reconciliation passed for 13 lots, 22 input versions and 11 runs.
+
+D3 cargo table accepted independently on the installed Windows package for C01-C06. Review and evidence: docs/reviews/desktop-d3/closure-evidence.md. Next: D4 result inspection and comparison design. D1 environmental review stays open.

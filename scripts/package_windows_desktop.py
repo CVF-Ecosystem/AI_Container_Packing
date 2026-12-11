@@ -48,14 +48,14 @@ def compile_exe(sources, output, references, extra=()):
     subprocess.run(command, cwd=ROOT, check=True)
 
 
-def write_payload(output, app, edition, source_dir):
+def write_payload(output, app, edition, source_dirs, sources):
     files = baseline_files()
     files['ContainerLab.exe'] = app.read_bytes()
     files['desktop/solver_bridge.py'] = (ROOT / 'desktop/solver_bridge.py').read_bytes()
-    edition_scripts = sorted(source_dir.glob('*.py')) if edition == 'D2' else []
+    edition_scripts = [script for folder in source_dirs for script in sorted(folder.glob('*.py'))] if edition != 'D1' else []
     for script in edition_scripts:
-        files[script.relative_to(ROOT).as_posix()] = script.read_bytes()
-    source_files = sorted(source_dir.glob('*.cs')) + edition_scripts + [
+        files['desktop/d2/' + script.name] = script.read_bytes()
+    source_files = sources + edition_scripts + [
         ROOT / 'desktop/solver_bridge.py', ROOT / 'packaging/DesktopSetup.cs', MANIFEST, Path(__file__).resolve(),
     ]
     manifest = {
@@ -75,20 +75,23 @@ def write_payload(output, app, edition, source_dir):
 
 
 def build(output, edition='D1'):
-    release = RELEASE if edition == 'D1' else ROOT / 'release/desktop-d2'
-    source_dir = ROOT / ('desktop' if edition == 'D1' else 'desktop/d2')
+    release = RELEASE if edition == 'D1' else ROOT / ('release/desktop-' + edition.lower())
+    source_dirs = [ROOT / ('desktop' if edition == 'D1' else 'desktop/d2')]
+    if edition == 'D3':
+        source_dirs.append(ROOT / 'desktop/d3')
+    sources = [source for folder in source_dirs for source in sorted(folder.glob('*.cs'))]
     if output.suffix.lower() != '.exe' or not output.resolve().is_relative_to(release.resolve()):
         raise ValueError(f'Specify an .exe output under {release}')
     output.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix='.desktop-build-', dir=output.parent) as temporary:
         staging = Path(temporary)
         app = staging / 'ContainerLab.exe'
-        compile_exe(sorted(source_dir.glob('*.cs')), app, (
+        compile_exe(sources, app, (
             'WPF/PresentationCore.dll', 'WPF/PresentationFramework.dll', 'WPF/WindowsBase.dll',
             'System.Xaml.dll', 'System.Web.Extensions.dll', 'System.Windows.Forms.dll',
-        ))
+        ), (f'/define:DESKTOP_{edition}',))
         payload = staging / 'payload.zip'
-        app_sha, payload_sha = write_payload(payload, app, edition, source_dir)
+        app_sha, payload_sha = write_payload(payload, app, edition, source_dirs, sources)
         setup = staging / 'Container-Lab-Windows-x64-Setup.exe'
         compile_exe([ROOT / 'packaging/DesktopSetup.cs'], setup, (
             'Microsoft.CSharp.dll', 'System.IO.Compression.dll', 'System.IO.Compression.FileSystem.dll',
@@ -102,8 +105,8 @@ def build(output, edition='D1'):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--edition', choices=('D1', 'D2'), default='D1')
+    parser.add_argument('--edition', choices=('D1', 'D2', 'D3'), default='D1')
     parser.add_argument('--output', type=Path)
     args = parser.parse_args()
-    default = OUTPUT if args.edition == 'D1' else ROOT / 'release/desktop-d2/Container-Lab-Desktop-D2-Setup.exe'
+    default = OUTPUT if args.edition == 'D1' else ROOT / f'release/desktop-{args.edition.lower()}/Container-Lab-Desktop-{args.edition}-Setup.exe'
     build(args.output or default, args.edition)

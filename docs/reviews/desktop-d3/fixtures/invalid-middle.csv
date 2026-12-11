@@ -1,0 +1,4 @@
+sku,lot,quantity,length_mm,width_mm,height_mm,mass_kg,max_above_kg
+TRAP-A,First,1,250,200,150,5,0
+TRAP-B,Middle,0,250,200,150,5,0
+TRAP-C,Last,1,250,200,150,5,0

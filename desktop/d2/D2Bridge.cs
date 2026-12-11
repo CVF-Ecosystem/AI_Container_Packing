@@ -25,7 +25,11 @@ internal static class D2Bridge
         string root = AppDomain.CurrentDomain.BaseDirectory;
         string data = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
             "ContainerLabDesktop-D2", "data");
+#if DESKTOP_D3
+        string script = Path.Combine(root, "desktop", "d2", "cargo_editor.py");
+#else
         string script = Path.Combine(root, "desktop", "d2", "storage.py");
+#endif
         var start = new ProcessStartInfo(Path.Combine(root, "runtime", "python", "python.exe"),
             "-E -s -B \"" + script + "\" --rpc \"" + data + "\"")
         {

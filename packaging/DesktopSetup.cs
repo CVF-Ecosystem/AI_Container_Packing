@@ -7,12 +7,16 @@ using System.Windows.Forms;
 
 internal static class DesktopSetup
 {
-#if DESKTOP_D2
+#if DESKTOP_D3 || DESKTOP_D2
     private const string Edition = "D2";
 #else
     private const string Edition = "D1";
 #endif
+#if DESKTOP_D3
+    private const string ProductName = "Container Lab Desktop";
+#else
     private const string ProductName = "Container Lab Desktop " + Edition;
+#endif
 
     [STAThread]
     private static int Main(string[] args)

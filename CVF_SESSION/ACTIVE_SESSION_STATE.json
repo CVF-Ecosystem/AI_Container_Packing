@@ -14,7 +14,7 @@
     "FREEZE"
   ],
   "activeHandoff": "CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md",
-  "nextAllowedMove": "Provide reviewed D2; next roadmap item D3 requires scoped admission. D1 awaits a standard-account, network-isolated Windows run.",
+  "nextAllowedMove": "Prepare D4 result inspection and comparison criteria for independent admission. D1 environmental review remains open.",
   "parkedOperatorCheckpoint": null,
   "activeRole": "ORCHESTRATOR",
   "roleRoute": "SINGLE_AGENT_MULTI_ROLE_ALLOWED",

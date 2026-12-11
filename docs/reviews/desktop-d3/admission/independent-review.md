@@ -1,0 +1,10 @@
+# Independent admission for Desktop D3
+
+Accepted for the exact local D3 action. The owner requested the desktop cargo table successor to reviewed D2. The new executable and stable Start shortcut use the already authorized per-user D2 library. The older D2 entry point, SQLite v1 schema and data, and exact D1 release artifacts are within the preservation boundary. The application uses the existing local solver, parser and Windows runtime. No supplemental pack, provider, external service, dependency acquisition, deployment or wider product work is required. [Action](../../../work_orders/desktop-d3.md) · [Criteria](../../../specs/desktop-d3-criteria.md)
+
+- Packet SHA-256 `b94d2fc8118a9259dcd986a2bf8c82950e988630316eebcfe2277cd56c5e5107`. Exact normalized criteria section SHA-256 `c66ec9721e7dde870dc12e767e8849df8654c3d5685bc6954d76c085d6964dc4`. Milestone `DESKTOP_D3`, C01–C06. Reviewed D2 installer SHA-256 `cf96c05464e737122a1ad4c7db9a1f260be3007df6fb6e52f0159b8719922118`.
+- The reviewer repaired the stale phase and next-move values in the canonical handoff from synchronized records and replaced the criteria file hash with the mechanically required normalized section hash. No criterion, effect, scope, approval or commit owner changed. The offline doctor recheck accepted local continuity and coverage. Trusted pre-dispatch on the corrected packet passed installed source, continuity, worktree range, applicability, routing and C01–C06 coverage, with activation of the new action still missing as expected. [Core comparison](comparison-before.json) · [Invocation](invocation-before.txt) · [Output](before-stdout.json) · [Receipt](before/pre-dispatch.json)
+
+Final product review must exercise the exact package through the native Start shortcut, including persisted keyboard entry and paste, real CSV/XLSX success and middle-row failures, the local 100-unit solve, invalid draft blocking, visible and reachable controls at 1366 × 768 and 125%, and upgrade preservation. D1 environment checks and later product work remain pending.
+
+Signed in text, /s/ independent Local REVIEWER assigned to D3, 2026-12-11.

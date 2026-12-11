@@ -1,5 +1,7 @@
 # AI Container Packing MVP
 
+**Bảng nhập kiện Desktop D3 cho Windows.** Mở **Container Lab Desktop** từ Start sau khi cài [bản D3](release/desktop-d3/Container-Lab-Desktop-D3-Setup.exe). Chọn hoặc tạo một lô, sau đó dùng **Lưu mẫu Excel**, nhập danh sách CSV/XLSX hoặc dán nhiều dòng từ Excel vào bảng. Chọn loại container, khai tải hàng cho phép rồi bấm **Tính phương án**. Nút **Lưu bản nháp** lưu dữ liệu khi chưa cần tính. D3 mở thư viện lô D2 hiện có. [Ảnh màn hình D3](docs/reviews/desktop-d3/cargo-table.png)
+
 **Thư viện lô hàng Desktop D2.** Mở **Container Lab Desktop D2** từ Start sau khi chạy [bộ cài riêng cho Windows](release/desktop-d2/Container-Lab-Desktop-D2-Setup.exe). Tạo lô, chỉnh tải cho phép, lưu bản nháp rồi bấm **Tính phương án**. Chọn một lần tính trong **Lịch sử tính** để xem lại đúng đầu vào và kết quả của lần đó. Có thể tìm theo tên, nhân bản lô và nhập hồ sơ từ bản sao dữ liệu D1 hoặc thư mục kết quả của bản ZIP cũ. [Ảnh thư viện đã chạy](docs/reviews/desktop-d2/desktop-library.png)
 
 **Ứng dụng Windows D1 đang thử nội bộ.** Chạy [bộ cài Desktop D1](release/desktop/Container-Lab-Windows-x64-Setup.exe), mở **Container Lab Desktop D1** từ Start, đặt tên lô rồi chọn **Tạo và lưu lô** và **Tính phương án mẫu**. Phiên bản này dùng ca năm kiện, lưu kết quả trên máy và cho mở lại từ danh sách lô. [Ảnh cửa sổ đã chạy](docs/reviews/desktop-d1/desktop-result.png) · [Lộ trình Desktop](docs/roadmaps/LO_TRINH_UNG_DUNG_WINDOWS.md)

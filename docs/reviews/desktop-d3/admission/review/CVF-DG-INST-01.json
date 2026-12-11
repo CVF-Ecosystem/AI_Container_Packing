@@ -1,0 +1,46 @@
+{
+  "action": {
+    "packet": "docs/work_orders/desktop-d3.md",
+    "sha256": "b94d2fc8118a9259dcd986a2bf8c82950e988630316eebcfe2277cd56c5e5107",
+    "criteria": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06"
+    ]
+  },
+  "controlId": "CVF-DG-INST-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Independent Local REVIEWER assigned to Desktop D3",
+  "authority": "Owner-authorized D3 cargo table successor and bounded upgrade of the accepted D2 library, recorded in the active handoff and reviewed against pinned Core profile 1.4.0",
+  "decision": "ACCEPTED",
+  "rationale": "Trusted invocation verified pinned Core and the installed downstream gate bundle.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/desktop-d3/admission/invocation-before.txt",
+      "sha256": "4c134ad9e53ddbde2d541a29245a016a8e82a65b6c9ad1fa27b784ba274468ec"
+    },
+    "stdout": {
+      "path": "docs/reviews/desktop-d3/admission/before-stdout.json",
+      "sha256": "dc3b7e71a9157410813d6bb31f61f4b74be66389c54e9503dc2844a69c4c01aa"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/desktop-d3/admission/before/pre-dispatch.json",
+      "sha256": "fe05cbe28e852a676f3d637c092050d7f01f722195c41da9104b796774acbe48"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/desktop-d3/admission/previous-workspace-activation.json",
+      "sha256": "a033abc61b7edfd0c5b96a43055ecd518de330265e28a7dd3b872a2ab065c9fd"
+    },
+    "criteria": {
+      "path": "docs/specs/desktop-d3-criteria.md",
+      "sha256": "9cb8e52532f75e353dc51d082705923ab5c7f09dab15c998acf6b39842104b8b"
+    },
+    "comparison": {
+      "path": "docs/reviews/desktop-d3/admission/comparison-before.json",
+      "sha256": "9bb38f4d85bfb418f3859275ea20fb2da42a7d7d7156f203be318d4af40d6218"
+    }
+  }
+}

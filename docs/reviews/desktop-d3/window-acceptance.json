@@ -1,0 +1,32 @@
+﻿{
+    "advancedControls":  {
+                             "ReserveFaces":  "777,626,175,47",
+                             "DimensionMode":  "283,626,144,47",
+                             "ApplyAdvanced":  "952,633,129,40",
+                             "BulgeFaces":  "520,626,175,47"
+                         },
+    "savedAndReopenedCells":  [
+                                  "000211",
+                                  "4",
+                                  "000212",
+                                  "3"
+                              ],
+    "lot":  "D3-20261211121802481",
+    "executable":  "C:\\Users\\DELL\\AppData\\Local\\ContainerLabDesktop-D2\\app\\da60dda34c809730c55f\\ContainerLab.exe",
+    "sha256":  "18C00971DE03B2770E43EF2DD86CA56BE8914D3CD9DD06294A5BA4595683A27F",
+    "dpi":  120,
+    "bounds":  "25,25,1366,768",
+    "controls":  {
+                     "DraftPayloadKg":  "741,105,85,40",
+                     "SolveSample":  "957,109,138,42",
+                     "CargoGrid":  "282,237,1090,405",
+                     "ContainerPreset":  "550,101,143,50"
+                 },
+    "invalidFiles":  {
+                         "invalid-middle.csv":  "Dòng 3, cột C, Số lượng: Nhập số nguyên từ 1 đến 100.",
+                         "invalid-middle.xlsx":  "Dòng 3, cột C, Số lượng: quantity phải là ô số nguyên dương."
+                     },
+    "invalidGrid":  "Dòng 1, Số lượng: Nhập số nguyên từ 1 đến 100.",
+    "retainedVersion":  "[2, 2]",
+    "summary":  "100/100 kiện đã xếp  ·  100 kg\nĐầu vào: 20DC · tải 1000 kg\nMã lần tính: PACK-b5b6094dda094ab9a4c9b6d2e8d84121"
+}

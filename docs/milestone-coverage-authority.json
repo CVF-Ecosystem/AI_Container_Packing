@@ -84,6 +84,10 @@
     "DESKTOP_D2": {
       "path": "docs/specs/desktop-d2-library.md",
       "heading": "## Desktop D2 acceptance criteria"
+    },
+    "DESKTOP_D3": {
+      "path": "docs/specs/desktop-d3-criteria.md",
+      "heading": "## Desktop D3 acceptance criteria"
     }
   },
   "repairControls": {

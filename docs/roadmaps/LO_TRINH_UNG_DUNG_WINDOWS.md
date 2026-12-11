@@ -1,6 +1,6 @@
 # Container Lab Desktop 1.0 — lộ trình ứng dụng Windows
 
-Ngày 11/12/2026 · Đề xuất để lập kế hoạch triển khai · D1 đang chờ kiểm tra môi trường; D2 đã được kiểm độc lập trên bản Windows riêng, D3–D6 còn mở.
+Ngày 11/12/2026 · Đề xuất để lập kế hoạch triển khai · D1 đang chờ kiểm tra môi trường; D2 và D3 đã được kiểm độc lập trên bản Windows đã cài. D4–D6 còn mở.
 
 **Đích bàn giao.** Nhân viên lập phương án mở Container Lab từ Start, tìm lô hàng theo tên, nhập Excel, tính cách xếp, xử lý kiện còn ngoài và gửi một hồ sơ cho đồng nghiệp. Người nhận mở được đúng kết quả trên máy Windows khác khi cả hai máy đều ngắt mạng.
 
@@ -102,11 +102,16 @@ Nguồn quy tắc lập kế hoạch là chuẩn phát triển dự án của Co
     },
     {
       "id": "D3",
-      "state": "NOT_STARTED",
-      "gap": "Aggregate roadmap outcome is not fully independently accepted in this coverage record; prior evidence remains in continuity",
+      "state": "VERIFIED",
+      "gap": "",
       "owner": "Local project owner",
       "destination": "docs/reviews/",
-      "evidence": []
+      "evidence": [
+        {
+          "path": "docs/reviews/desktop-d3/independent-review.md",
+          "sha256": "53e4f5c8cc59d15afb9753b523b712fee627909aa86db8ebab9d6a26bf97007a"
+        }
+      ]
     },
     {
       "id": "D4",

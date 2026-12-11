@@ -1,0 +1,62 @@
+{
+  "original_run": "PACK-981fe2364af64016a300e2da2d1fd3f8",
+  "original_units": 5,
+  "custom_run": "PACK-f3ae3ed64dae4a529399b560a867957d",
+  "custom_units": 100,
+  "custom_mass_kg": "100.000",
+  "custom_job_hash": "1fde876472be750829bfa1da4a4687c7e797b5334f106ce97aa0bc0d4be929d4",
+  "backend_sha256": "139288f3a99f420846c17820d3c679f85ebf3afa74551c6b020bce1032b20fcc",
+  "d2_storage_sha256": "742cbc3931535ff8b98159279bdc293f4fb9320f9d4cd570bc4ae14fb33ca3ab",
+  "python_version": "3.13.12",
+  "bad_files": [
+    {
+      "column": "E",
+      "error": "Dòng 3, cột E, Rộng (mm): Nhập số nguyên từ 1 đến 100000.",
+      "field": "width_mm",
+      "ok": false,
+      "reason": "Nhập số nguyên từ 1 đến 100000.",
+      "row": 3,
+      "source": "file"
+    },
+    {
+      "column": "E",
+      "error": "Dòng 3, cột E, Rộng (mm): Cần giá trị tĩnh thay cho công thức.",
+      "field": "width_mm",
+      "ok": false,
+      "reason": "Cần giá trị tĩnh thay cho công thức.",
+      "row": 3,
+      "source": "file"
+    }
+  ],
+  "bad_paste": {
+    "column": "E",
+    "error": "Dòng 2, cột E, Rộng (mm): Nhập số nguyên từ 1 đến 100000.",
+    "field": "width_mm",
+    "ok": false,
+    "reason": "Nhập số nguyên từ 1 đến 100000.",
+    "row": 2,
+    "source": "paste"
+  },
+  "bad_inline": {
+    "column": null,
+    "error": "Dòng 2, Kg mỗi kiện: Khối lượng mỗi kiện phải lớn hơn 0.",
+    "field": "mass_kg",
+    "ok": false,
+    "reason": "Khối lượng mỗi kiện phải lớn hơn 0.",
+    "row": 2,
+    "source": "grid"
+  },
+  "over_100": {
+    "column": null,
+    "error": "Dòng 3, Số lượng: Giảm số lượng để tổng không vượt 100 kiện.",
+    "field": "quantity",
+    "ok": false,
+    "reason": "Giảm số lượng để tổng không vượt 100 kiện.",
+    "row": 3,
+    "source": "grid"
+  },
+  "sqlite_version": 1,
+  "duplicate_identity_preserved": true,
+  "frozen_d1_preserved_until_iso_selected": true,
+  "imported_observation_metadata_preserved": true
+}

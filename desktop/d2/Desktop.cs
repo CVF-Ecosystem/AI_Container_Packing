@@ -30,7 +30,7 @@ public class DesktopApp : Application
         }
     }
 }
-public class MainWindow : Window
+public partial class MainWindow : Window
 {
     readonly TextBox newName = new TextBox(), search = new TextBox(), draftName = new TextBox(), payload = new TextBox(), importPath = new TextBox();
     readonly ListBox lots = new ListBox(), runs = new ListBox(), runDetails = new ListBox();
@@ -112,6 +112,7 @@ public class MainWindow : Window
         x.Margin=new Thickness(0,6,0,0);
         p.Children.Add(x);
     }
+    #if !DESKTOP_D3
     public MainWindow()
     {
         Title="Container Lab Desktop D2";
@@ -257,6 +258,7 @@ public class MainWindow : Window
         }
         ;
     }
+    #endif
     sealed class Row
     {
         public string Id
@@ -278,6 +280,15 @@ public class MainWindow : Window
         search.IsEnabled=!busy;
         save.IsEnabled=clone.IsEnabled=solve.IsEnabled=current!=null&&!busy;
         importD1.IsEnabled=importLegacy.IsEnabled=!busy;
+        #if DESKTOP_D3
+        cargo.IsEnabled = current != null && !busy && !cargoLoading;
+        chooseCargo.IsEnabled = importCargo.IsEnabled = cargoPath.IsEnabled = current != null && !busy && !cargoLoading;
+        payload.IsEnabled = draftName.IsEnabled = current != null && !busy && !cargoLoading;
+        clone.IsEnabled = current != null && !busy && !cargoLoading;
+        create.IsEnabled = !busy && !cargoLoading;
+        preset.IsEnabled = goal.IsEnabled = current != null && !busy && !cargoLoading;
+        save.IsEnabled = solve.IsEnabled = current != null && !busy && !cargoLoading;
+        #endif
     }
     async System.Threading.Tasks.Task<Dictionary<string,object>> Call(string action,Dictionary<string,object> args)
     {
@@ -352,6 +363,9 @@ public class MainWindow : Window
     void DisplayLot(Dictionary<string,object> lot)
     {
         current=lot;
+        #if DESKTOP_D3
+        LoadCargo(lot);
+        #endif
         loading=true;
         try
         {

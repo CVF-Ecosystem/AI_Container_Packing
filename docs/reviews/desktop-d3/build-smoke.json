@@ -1,0 +1,10 @@
+{
+  "installer": "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\release\\desktop-d3\\Container-Lab-Desktop-D3-Setup.exe",
+  "installer_sha256": "757f55337ffe119591e2cec875623a23d385e3b9bcb4c16984626cc41f51783a",
+  "app_sha256": "6f6597d691c75284751f2af3b62d8efe195965cf91fdb13eb26f5c07aaaaf2ed",
+  "payload_sha256": "e9eb390ff6c5239e32e7857a9296358c8207f3486e0ea915b9921992a6da98ae",
+  "superseded": true,
+  "compiler_messages": [
+    "desktop\\d3\\CargoEditor.cs(21,24): warning CS0414: The field 'MainWindow.cargoDirty' is assigned but its value is never used"
+  ]
+}
