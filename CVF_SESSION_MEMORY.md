@@ -8,8 +8,8 @@ not provider-specific memory and not a chat transcript.
 ## Current Truth
 
 - Contract: cvf.downstreamContinuityContract@1.0.0
-- Current mode: FREEZE
-- Active phase: FREEZE
+- Current mode: REVIEW
+- Active phase: REVIEW
 - Active handoff: CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md
 
 Update these four lines together with `CVF_SESSION/ACTIVE_SESSION_STATE.json`,
@@ -138,3 +138,17 @@ First repair has independently observed W03 count regression; first-repair-attem
 ## Required partial convergence reviewed — 2026-12-11
 
 Full-flow W03 MET and prior UNMET remain in repair history; the reviewed staged package SHA `98011e46c562c88beeaf3bce6d5adbee8eb53e3e4d6c1b3f75ccb4c5a11d1fdf` passed final controls and was promoted locally. Synthetic review is not a field pilot.
+
+## D1 desktop preparation — 2026-12-11
+
+[Acceptance criteria](docs/specs/desktop-d1-criteria.md) · [Action](docs/work_orders/desktop-d1.md). Independent admission is pending; no D1 implementation or acceptance is claimed. D2–D6 and M3 remain open.
+
+D1 Windows installer is in REVIEW. See docs/reviews/desktop-d1/desktop-flow.json and the active handoff. D04/D05 environmental acceptance remains open.
+
+D1 taskbar observation passed. The field-test team can use release/desktop/Container-Lab-D1-Verification.zip on a standard-account, isolated Windows test machine. This host produced a truthful preflight refusal in docs/reviews/desktop-d1/isolation-preflight-host.json. D2 design is docs/specs/desktop-d2-library.md.
+
+## D2 parallel candidate preparation
+
+[Action](docs/work_orders/desktop-d2.md) · [Criteria](docs/specs/desktop-d2-library.md). Owner authorized a separate D2 candidate; independent admission passed and BUILD is active. D1 retains its original installer and outstanding environment checks.
+
+D2 installed desktop library independently accepted for L01-L05 at docs/reviews/desktop-d2/independent-review.md. D1 environmental review stays open. Next roadmap item is D3 cargo entry.

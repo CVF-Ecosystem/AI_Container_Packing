@@ -1,0 +1,46 @@
+{
+  "executableSha256": "1ac0dde967b9ecd26f81c4a1efa2253f3e75d0171a7c13d8d8957de36872ab1a",
+  "sharedName": "D2 Review 114104208",
+  "firstLot": {
+    "historyCount": 3,
+    "displayedId": "85b8f2a6",
+    "draftPayload": 53
+  },
+  "distinctSameNameLot": {
+    "historyCount": 0,
+    "displayedId": "69b2d658",
+    "draftPayload": 131
+  },
+  "clone": {
+    "historyCount": 0,
+    "displayedId": "d7825048",
+    "name": "D2 Review 114104208 clone",
+    "draftPayload": 173
+  },
+  "firstRun": "5/5 kiện đã xếp  ·  54 kg\nĐầu vào: 20DC · tải 97 kg\nMã lần tính: PACK-ec9307e92d90431e9bde3e4f48b060e3",
+  "secondRun": "5/5 kiện đã xếp  ·  54 kg\nĐầu vào: 20DC · tải 120 kg\nMã lần tính: PACK-55bbc42916454d0789369a4f6fec5b33",
+  "failedRun": "Chưa có phương án hợp lệ: Tổng 54.000 kg vượt tải cho phép 53.000 kg. Chưa thể đóng đủ đơn hàng vào một container.\nĐầu vào: 20DC · tải 53 kg\nMã lần tính: PACK-63865ee703a2422ca7a6bbc017a928a9",
+  "historicalRunAfterFailureAndRestart": "5/5 kiện đã xếp  ·  54 kg\nĐầu vào: 20DC · tải 97 kg\nMã lần tính: PACK-ec9307e92d90431e9bde3e4f48b060e3",
+  "observedAt": "2026-12-11T11:41:43.7613553+07:00",
+  "stored_identities": {
+    "firstLot": {
+      "lot_id": "85b8f2a6886c47989531378845dcf5e9",
+      "draft_job_hash": "c24b91155152b8ab4b58078baebb2c435f1562ac03e7f1569143181aea78f1d9",
+      "run_ids": [
+        "PACK-ec9307e92d90431e9bde3e4f48b060e3",
+        "PACK-55bbc42916454d0789369a4f6fec5b33",
+        "PACK-63865ee703a2422ca7a6bbc017a928a9"
+      ]
+    },
+    "distinctSameNameLot": {
+      "lot_id": "69b2d658482848cbb0480c243f014faa",
+      "draft_job_hash": "0a9f5c8888524edcd14d4a1162d534ac4df353efe3fcbcb5f0b6e294b71fff22",
+      "run_ids": []
+    },
+    "clone": {
+      "lot_id": "d7825048f7a044f891ca68172dd99981",
+      "draft_job_hash": "37fa1886749c77b075d5d98953a602f8456bd9bc3531e98629b9ff1e1b67572d",
+      "run_ids": []
+    }
+  }
+}

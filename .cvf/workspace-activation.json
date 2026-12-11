@@ -13,7 +13,7 @@
   },
   "sourcePolicy": "CORE_ONLY",
   "reviewer": "Sol, independent Local REVIEWER",
-  "authority": "Operator-authorized local intake, bounded M1 wheel / native verification, one-container integration, ISO presets, editable cargo, CSV and value-only XLSX import, the single-container utilization panel, explicit single-container partial packing, local run cancellation and timeout handling, selected-row width margin, per-row dimension modes, and XLSX result export and offline Windows delivery, independently reviewed by exact action; exact local measurement provenance, atomic active Job input, mixed required cargo, lateral reserve and Windows delivery successor; exact local native required candidate repair and packaged synthetic feedback rehearsal; exact independently assessed required candidate convergence",
+  "authority": "Operator-authorized local intake, bounded M1 wheel / native verification, one-container integration, ISO presets, editable cargo, CSV and value-only XLSX import, the single-container utilization panel, explicit single-container partial packing, local run cancellation and timeout handling, selected-row width margin, per-row dimension modes, and XLSX result export and offline Windows delivery, independently reviewed by exact action; exact local measurement provenance, atomic active Job input, mixed required cargo, lateral reserve and Windows delivery successor; exact local native required candidate repair and packaged synthetic feedback rehearsal; exact independently assessed required candidate convergence; exact independently reviewed native Windows Desktop D1 action; exact independently reviewed separate D2 desktop library action",
   "actions": [
     {
       "packet": "docs/work_orders/packing-intake.md",
@@ -193,6 +193,29 @@
       "criteria": [
         "W03"
       ]
+    },
+    {
+      "packet": "docs/work_orders/desktop-d1.md",
+      "sha256": "0f50278daf91d28882105dd2d383db9b13b29564433892eede89e604137dc170",
+      "criteria": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06"
+      ]
+    },
+    {
+      "packet": "docs/work_orders/desktop-d2.md",
+      "sha256": "57332dfff75d3d0e9e630d3a76082fde3c178bdf644a50785726690e5deb41ed",
+      "criteria": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
+      ]
     }
   ],
   "supplemental": [
@@ -273,6 +296,14 @@
         {
           "path": "docs/reviews/activation/required-candidate-convergence/review/SUPPLEMENTAL_ASSESSMENT.json",
           "sha256": "18b62a2335ed5523c0131b8de3252c99d7564df3822822aaf117a850303a9d8d"
+        },
+        {
+          "path": "docs/reviews/desktop-d1/admission/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "90134ddeecd24f70dabd2b1b0d25536c9558c21530c195ccc10fe3c96e24f3be"
+        },
+        {
+          "path": "docs/reviews/desktop-d2/admission/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "a7a76d9b3f6efc1a8537ce42fcdfa61927e29dabb4da720afe81668ffac0db0a"
         }
       ]
     }
@@ -299,7 +330,9 @@
         "docs/work_orders/xlsx-offline-delivery.md",
         "docs/work_orders/measurement-atomic-cargo.md",
         "docs/work_orders/required-candidate-repair.md",
-        "docs/work_orders/required-candidate-convergence.md"
+        "docs/work_orders/required-candidate-convergence.md",
+        "docs/work_orders/desktop-d1.md",
+        "docs/work_orders/desktop-d2.md"
       ],
       "criteria": [
         "A01",
@@ -374,7 +407,13 @@
         "X03",
         "X04",
         "X05",
-        "X06"
+        "X06",
+        "D06",
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
       ],
       "actionBindings": [
         {
@@ -555,17 +594,40 @@
           "criteria": [
             "W03"
           ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d1.md",
+          "sha256": "0f50278daf91d28882105dd2d383db9b13b29564433892eede89e604137dc170",
+          "criteria": [
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d2.md",
+          "sha256": "57332dfff75d3d0e9e630d3a76082fde3c178bdf644a50785726690e5deb41ed",
+          "criteria": [
+            "L01",
+            "L02",
+            "L03",
+            "L04",
+            "L05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "The trusted runner and launcher confirmed the pinned clean Core, exact profile identity and mandatory installed source inventory under CORE_ONLY. Earlier action invocation evidence remains individually bound.",
+      "reason": "Trusted invocation validated the clean pinned Core and installed gate inventory. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/required-candidate-convergence/independent-review.md",
-        "sha256": "21379bf51a57e1c3a9e2aa750dd61dff222b93067507cd1478e68ff132084395"
+        "path": "docs/reviews/desktop-d2/admission/independent-review.md",
+        "sha256": "03e09b12e7fe9380d294ec42ec1d44a700a67731c9f7e108860a05670a0de47f"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/required-candidate-convergence/invocation-before.txt",
-        "sha256": "4976829e52ab77ee1391aedcd10d8cf9f8a5caef218287a47ffb624b12921d51"
+        "path": "docs/reviews/desktop-d2/admission/invocation-before.txt",
+        "sha256": "503908db13e8576f4400bc8174dcda1e7de6042669301a42ebd42c6a2f84e93c"
       },
       "invocationEvidence": [
         {
@@ -635,6 +697,14 @@
         {
           "path": "docs/reviews/activation/required-candidate-convergence/review/CVF-DG-INST-01.json",
           "sha256": "b063e67ddccdd31be6c65ef987ada3f0db6beb92ace97a5a9c1967be7e0c812b"
+        },
+        {
+          "path": "docs/reviews/desktop-d1/admission/review/CVF-DG-INST-01.json",
+          "sha256": "fdfde16b1d01a8dbd7d6f03b0b26cec1c743776378860fef184525e437437a39"
+        },
+        {
+          "path": "docs/reviews/desktop-d2/admission/review/CVF-DG-INST-01.json",
+          "sha256": "f4f2059401c66bf7206362912f40cfd5aff27acd60925f4d59624d116ecc0c31"
         }
       ]
     },
@@ -659,7 +729,9 @@
         "docs/work_orders/xlsx-offline-delivery.md",
         "docs/work_orders/measurement-atomic-cargo.md",
         "docs/work_orders/required-candidate-repair.md",
-        "docs/work_orders/required-candidate-convergence.md"
+        "docs/work_orders/required-candidate-convergence.md",
+        "docs/work_orders/desktop-d1.md",
+        "docs/work_orders/desktop-d2.md"
       ],
       "criteria": [
         "A01",
@@ -734,7 +806,13 @@
         "X03",
         "X04",
         "X05",
-        "X06"
+        "X06",
+        "D06",
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
       ],
       "actionBindings": [
         {
@@ -915,17 +993,40 @@
           "criteria": [
             "W03"
           ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d1.md",
+          "sha256": "0f50278daf91d28882105dd2d383db9b13b29564433892eede89e604137dc170",
+          "criteria": [
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d2.md",
+          "sha256": "57332dfff75d3d0e9e630d3a76082fde3c178bdf644a50785726690e5deb41ed",
+          "criteria": [
+            "L01",
+            "L02",
+            "L03",
+            "L04",
+            "L05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "Active phase and handoff identify the operator-authorized XLSX and offline Windows delivery scope and independent reviewer. The continuity checker passed for this exact dispatch. Earlier action invocation evidence remains individually bound.",
+      "reason": "Trusted invocation checked the reconciled WORK_ORDER records and active packet. D1 environmental review stays open. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/required-candidate-convergence/independent-review.md",
-        "sha256": "21379bf51a57e1c3a9e2aa750dd61dff222b93067507cd1478e68ff132084395"
+        "path": "docs/reviews/desktop-d2/admission/independent-review.md",
+        "sha256": "03e09b12e7fe9380d294ec42ec1d44a700a67731c9f7e108860a05670a0de47f"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/required-candidate-convergence/invocation-before.txt",
-        "sha256": "4976829e52ab77ee1391aedcd10d8cf9f8a5caef218287a47ffb624b12921d51"
+        "path": "docs/reviews/desktop-d2/admission/invocation-before.txt",
+        "sha256": "503908db13e8576f4400bc8174dcda1e7de6042669301a42ebd42c6a2f84e93c"
       },
       "invocationEvidence": [
         {
@@ -995,6 +1096,14 @@
         {
           "path": "docs/reviews/activation/required-candidate-convergence/review/CVF-DG-CONT-01.json",
           "sha256": "e0f1b59c3cf06f90627ae816ac839a3dbf030cebb08885052b4439b9ec62a89e"
+        },
+        {
+          "path": "docs/reviews/desktop-d1/admission/review/CVF-DG-CONT-01.json",
+          "sha256": "6c6a5b063670d7625741583722715d7afdb8645808c2f9bbbe6bbf08c034c631"
+        },
+        {
+          "path": "docs/reviews/desktop-d2/admission/review/CVF-DG-CONT-01.json",
+          "sha256": "af8bf415f8dc51e44379dce632e12172f8c5172e15d44a71f030f619865d4554"
         }
       ]
     },
@@ -1019,7 +1128,9 @@
         "docs/work_orders/xlsx-offline-delivery.md",
         "docs/work_orders/measurement-atomic-cargo.md",
         "docs/work_orders/required-candidate-repair.md",
-        "docs/work_orders/required-candidate-convergence.md"
+        "docs/work_orders/required-candidate-convergence.md",
+        "docs/work_orders/desktop-d1.md",
+        "docs/work_orders/desktop-d2.md"
       ],
       "criteria": [
         "A01",
@@ -1094,7 +1205,13 @@
         "X03",
         "X04",
         "X05",
-        "X06"
+        "X06",
+        "D06",
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
       ],
       "actionBindings": [
         {
@@ -1275,17 +1392,40 @@
           "criteria": [
             "W03"
           ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d1.md",
+          "sha256": "0f50278daf91d28882105dd2d383db9b13b29564433892eede89e604137dc170",
+          "criteria": [
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d2.md",
+          "sha256": "57332dfff75d3d0e9e630d3a76082fde3c178bdf644a50785726690e5deb41ed",
+          "criteria": [
+            "L01",
+            "L02",
+            "L03",
+            "L04",
+            "L05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "The trusted gate assessed the current worktree range. Reviewed mutation families are the local application, preview, portable output, and acceptance evidence and project continuity. No unrelated dirty paths were accepted. Earlier action invocation evidence remains individually bound.",
+      "reason": "Trusted invocation checked the worktree range. Scope binds new D2 files and shared package inputs while preserving already created D1 artifacts. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/required-candidate-convergence/independent-review.md",
-        "sha256": "21379bf51a57e1c3a9e2aa750dd61dff222b93067507cd1478e68ff132084395"
+        "path": "docs/reviews/desktop-d2/admission/independent-review.md",
+        "sha256": "03e09b12e7fe9380d294ec42ec1d44a700a67731c9f7e108860a05670a0de47f"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/required-candidate-convergence/invocation-before.txt",
-        "sha256": "4976829e52ab77ee1391aedcd10d8cf9f8a5caef218287a47ffb624b12921d51"
+        "path": "docs/reviews/desktop-d2/admission/invocation-before.txt",
+        "sha256": "503908db13e8576f4400bc8174dcda1e7de6042669301a42ebd42c6a2f84e93c"
       },
       "invocationEvidence": [
         {
@@ -1355,6 +1495,14 @@
         {
           "path": "docs/reviews/activation/required-candidate-convergence/review/CVF-DG-RANGE-01.json",
           "sha256": "e2aef6897dbb22b882895421d351784a151756e3cca2e695486987bf4a0c6685"
+        },
+        {
+          "path": "docs/reviews/desktop-d1/admission/review/CVF-DG-RANGE-01.json",
+          "sha256": "e1e97393d34513db8f22171b2270cecbfd8bedfc39189114369a5b8af7af8dd1"
+        },
+        {
+          "path": "docs/reviews/desktop-d2/admission/review/CVF-DG-RANGE-01.json",
+          "sha256": "1470b6852af4c35d357d93d168b2402871d748df8b9321b2ba269b538e5f0b64"
         }
       ]
     },
@@ -1379,7 +1527,9 @@
         "docs/work_orders/xlsx-offline-delivery.md",
         "docs/work_orders/measurement-atomic-cargo.md",
         "docs/work_orders/required-candidate-repair.md",
-        "docs/work_orders/required-candidate-convergence.md"
+        "docs/work_orders/required-candidate-convergence.md",
+        "docs/work_orders/desktop-d1.md",
+        "docs/work_orders/desktop-d2.md"
       ],
       "criteria": [
         "A01",
@@ -1454,7 +1604,13 @@
         "X03",
         "X04",
         "X05",
-        "X06"
+        "X06",
+        "D06",
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
       ],
       "actionBindings": [
         {
@@ -1635,17 +1791,40 @@
           "criteria": [
             "W03"
           ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d1.md",
+          "sha256": "0f50278daf91d28882105dd2d383db9b13b29564433892eede89e604137dc170",
+          "criteria": [
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d2.md",
+          "sha256": "57332dfff75d3d0e9e630d3a76082fde3c178bdf644a50785726690e5deb41ed",
+          "criteria": [
+            "L01",
+            "L02",
+            "L03",
+            "L04",
+            "L05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "The exact read-only snapshot export and offline packaging contract, work-order status and role closeability fit the finite local implementation. Trusted applicability passed for the named packet. Earlier action invocation evidence remains individually bound.",
+      "reason": "Trusted invocation checked the active READY packet and required role closeability entries. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/required-candidate-convergence/independent-review.md",
-        "sha256": "21379bf51a57e1c3a9e2aa750dd61dff222b93067507cd1478e68ff132084395"
+        "path": "docs/reviews/desktop-d2/admission/independent-review.md",
+        "sha256": "03e09b12e7fe9380d294ec42ec1d44a700a67731c9f7e108860a05670a0de47f"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/required-candidate-convergence/invocation-before.txt",
-        "sha256": "4976829e52ab77ee1391aedcd10d8cf9f8a5caef218287a47ffb624b12921d51"
+        "path": "docs/reviews/desktop-d2/admission/invocation-before.txt",
+        "sha256": "503908db13e8576f4400bc8174dcda1e7de6042669301a42ebd42c6a2f84e93c"
       },
       "invocationEvidence": [
         {
@@ -1715,6 +1894,14 @@
         {
           "path": "docs/reviews/activation/required-candidate-convergence/review/CVF-DG-APPL-01.json",
           "sha256": "3e9cbe98edd4e12e03562bbf7f498abd1b3e5f22900485b34618f92ab441f2f1"
+        },
+        {
+          "path": "docs/reviews/desktop-d1/admission/review/CVF-DG-APPL-01.json",
+          "sha256": "47ab3d997a7798f51526a29d0e9f36ee58e28ee3c3f1fa8248f131326b41a721"
+        },
+        {
+          "path": "docs/reviews/desktop-d2/admission/review/CVF-DG-APPL-01.json",
+          "sha256": "a2a0f426d3d055025ac1daa2036c6861331275064482aa9a068c57c02507a9a3"
         }
       ]
     },
@@ -1736,7 +1923,9 @@
         "docs/work_orders/xlsx-offline-delivery.md",
         "docs/work_orders/measurement-atomic-cargo.md",
         "docs/work_orders/required-candidate-repair.md",
-        "docs/work_orders/required-candidate-convergence.md"
+        "docs/work_orders/required-candidate-convergence.md",
+        "docs/work_orders/desktop-d1.md",
+        "docs/work_orders/desktop-d2.md"
       ],
       "criteria": [
         "C01",
@@ -1807,7 +1996,13 @@
         "X03",
         "X04",
         "X05",
-        "X06"
+        "X06",
+        "D06",
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
       ],
       "actionBindings": [
         {
@@ -1963,17 +2158,40 @@
           "criteria": [
             "W03"
           ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d1.md",
+          "sha256": "0f50278daf91d28882105dd2d383db9b13b29564433892eede89e604137dc170",
+          "criteria": [
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d2.md",
+          "sha256": "57332dfff75d3d0e9e630d3a76082fde3c178bdf644a50785726690e5deb41ed",
+          "criteria": [
+            "L01",
+            "L02",
+            "L03",
+            "L04",
+            "L05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "The trusted pre-dispatch runner checked INITIAL for this exact xlsx-offline-delivery packet. Prior routing outcomes remain bound to their own packets. Earlier action invocation evidence remains individually bound.",
+      "reason": "Trusted routing passed for the INITIAL action of independent milestone DESKTOP_D2. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/required-candidate-convergence/independent-review.md",
-        "sha256": "21379bf51a57e1c3a9e2aa750dd61dff222b93067507cd1478e68ff132084395"
+        "path": "docs/reviews/desktop-d2/admission/independent-review.md",
+        "sha256": "03e09b12e7fe9380d294ec42ec1d44a700a67731c9f7e108860a05670a0de47f"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/required-candidate-convergence/invocation-before.txt",
-        "sha256": "4976829e52ab77ee1391aedcd10d8cf9f8a5caef218287a47ffb624b12921d51"
+        "path": "docs/reviews/desktop-d2/admission/invocation-before.txt",
+        "sha256": "503908db13e8576f4400bc8174dcda1e7de6042669301a42ebd42c6a2f84e93c"
       },
       "invocationEvidence": [
         {
@@ -2031,6 +2249,14 @@
         {
           "path": "docs/reviews/activation/required-candidate-convergence/review/CVF-DG-ROUTE-01.json",
           "sha256": "e86a55dff01c333491d91b341992238a671e25c6c24d24c2dee23437f942ba96"
+        },
+        {
+          "path": "docs/reviews/desktop-d1/admission/review/CVF-DG-ROUTE-01.json",
+          "sha256": "86e74f0e38870c8a489757b77ab27586e12ed3280093d64cd59dd3163ef6346f"
+        },
+        {
+          "path": "docs/reviews/desktop-d2/admission/review/CVF-DG-ROUTE-01.json",
+          "sha256": "79b00eba1c8875c7b9d0fe9be3b9fd91647ac2ee271a588b0331e5db7277f9d9"
         }
       ],
       "independenceEvidence": [
@@ -2069,7 +2295,9 @@
         "docs/work_orders/xlsx-offline-delivery.md",
         "docs/work_orders/measurement-atomic-cargo.md",
         "docs/work_orders/required-candidate-repair.md",
-        "docs/work_orders/required-candidate-convergence.md"
+        "docs/work_orders/required-candidate-convergence.md",
+        "docs/work_orders/desktop-d1.md",
+        "docs/work_orders/desktop-d2.md"
       ],
       "criteria": [
         "A01",
@@ -2144,7 +2372,13 @@
         "X03",
         "X04",
         "X05",
-        "X06"
+        "X06",
+        "D06",
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
       ],
       "actionBindings": [
         {
@@ -2325,17 +2559,40 @@
           "criteria": [
             "W03"
           ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d1.md",
+          "sha256": "0f50278daf91d28882105dd2d383db9b13b29564433892eede89e604137dc170",
+          "criteria": [
+            "D01",
+            "D02",
+            "D03",
+            "D04",
+            "D05",
+            "D06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d2.md",
+          "sha256": "57332dfff75d3d0e9e630d3a76082fde3c178bdf644a50785726690e5deb41ed",
+          "criteria": [
+            "L01",
+            "L02",
+            "L03",
+            "L04",
+            "L05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "The pinned normalized source section hash and selected criterion IDs match the packet and current registry. The trusted pre-dispatch control passed the source-bound implementation coverage. Earlier action invocation evidence remains individually bound.",
+      "reason": "Trusted coverage passed for locked and complete L01 through L05 after the authority section hash correction. Earlier action invocation evidence remains individually bound.",
       "evidence": {
-        "path": "docs/reviews/activation/required-candidate-convergence/independent-review.md",
-        "sha256": "21379bf51a57e1c3a9e2aa750dd61dff222b93067507cd1478e68ff132084395"
+        "path": "docs/reviews/desktop-d2/admission/independent-review.md",
+        "sha256": "03e09b12e7fe9380d294ec42ec1d44a700a67731c9f7e108860a05670a0de47f"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/activation/required-candidate-convergence/invocation-before.txt",
-        "sha256": "4976829e52ab77ee1391aedcd10d8cf9f8a5caef218287a47ffb624b12921d51"
+        "path": "docs/reviews/desktop-d2/admission/invocation-before.txt",
+        "sha256": "503908db13e8576f4400bc8174dcda1e7de6042669301a42ebd42c6a2f84e93c"
       },
       "invocationEvidence": [
         {
@@ -2405,6 +2662,14 @@
         {
           "path": "docs/reviews/activation/required-candidate-convergence/review/CVF-DG-COV-01.json",
           "sha256": "68814016efc1c912baf6ca6c0243cc2e7d486df31f0262530111495dd17c2564"
+        },
+        {
+          "path": "docs/reviews/desktop-d1/admission/review/CVF-DG-COV-01.json",
+          "sha256": "eb066b47a79cf5f37ac007e3a0eccee0200bac5298598c95ec7c9ba5531cc78d"
+        },
+        {
+          "path": "docs/reviews/desktop-d2/admission/review/CVF-DG-COV-01.json",
+          "sha256": "a7848beef6f35118a0a28852d23844976ab1e75794e6253056a2a4d61166e467"
         }
       ]
     }

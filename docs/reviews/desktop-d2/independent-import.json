@@ -1,0 +1,21 @@
+﻿{
+    "executable":  "C:\\Users\\DELL\\AppData\\Local\\ContainerLabDesktop-D2\\app\\7365db1c4558fe3e5d29\\ContainerLab.exe",
+    "executableSha256":  "08f8ee49a4575d5ac3d834304da2092567153efc6b9ccc06d6db633a4c6d2927",
+    "sourceFileSha256":  {
+                             "zip-copy/app/local-runs/f3152064207ec3f31c41051c98750bfa57697a0a6b573a12a8474f864333b153.json":  "f3152064207ec3f31c41051c98750bfa57697a0a6b573a12a8474f864333b153",
+                             "d1-conflict/acb94cd1002c4ac9ba06c621f70a245f.json":  "13937b690fe0e0c195996dcfbbbb433a27912709374b0398976310038dcaf41e",
+                             "zip-copy/app/local-runs/inputs/ce013554058099b633e8340950fe58b723812d9aafa7e6a0d31566c32edaf863.json":  "ce013554058099b633e8340950fe58b723812d9aafa7e6a0d31566c32edaf863",
+                             "zip-copy/app/local-runs/inputs/active.json":  "8c4e053da9e7e1de8db46485315090e21b3a7336a63a6387a8a7653584480ad3",
+                             "d1-copy/broken-d1.json":  "37d4c162b4edb6e320926cf34784ec451939d851dac911c3b0232849c23f0290",
+                             "d1-copy/acb94cd1002c4ac9ba06c621f70a245f.json":  "a4f25a6a76aa2b223482a78b52a8507e6087305dd3046bf0bba52ac3b6907d2d",
+                             "zip-copy/app/local-runs/broken-zip.json":  "d08892237834cd9e97f6a105448435f14bd7f5e9c80344fbcb165c35afa9e166",
+                             "d1-copy/da220000000000000000000000000001.json":  "e22b932fa83919343aee857836f938ffba5fe2f9175e2cfba36822d8a2b39f2a",
+                             "zip-copy/app/local-runs/8247034ea71daaa2312b4b7a50363dbe7b7a2ee7434d05200a0f56f2c97d38a7.json":  "8247034ea71daaa2312b4b7a50363dbe7b7a2ee7434d05200a0f56f2c97d38a7"
+                         },
+    "d1First":  "Đã nhập: 2 · Bỏ qua: 1 · Xung đột: 0\nacb94cd1002c4ac9ba06c621f70a245f.json: imported Đã nhập hồ sơ.\nbroken-d1.json: invalid Không đọc được hồ sơ: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)\nda220000000000000000000000000001.json: imported Đã nhập hồ sơ.",
+    "d1Repeat":  "Đã nhập: 0 · Bỏ qua: 3 · Xung đột: 0\nacb94cd1002c4ac9ba06c621f70a245f.json: duplicate Hồ sơ đã có trong thư viện.\nbroken-d1.json: invalid Không đọc được hồ sơ: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)\nda220000000000000000000000000001.json: duplicate Hồ sơ đã có trong thư viện.",
+    "zipFirst":  "Đã nhập: 3 · Bỏ qua: 2 · Xung đột: 0\napp/local-runs/8247034ea71daaa2312b4b7a50363dbe7b7a2ee7434d05200a0f56f2c97d38a7.json: imported Đã nhập hồ sơ.\napp/local-runs/broken-zip.json: invalid Không đọc được hồ sơ: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)\napp/local-runs/f3152064207ec3f31c41051c98750bfa57697a0a6b573a12a8474f864333b153.json: imported Đã nhập hồ sơ.\napp/local-runs/inputs/active.json: imported Đã nhập hồ sơ.\napp/local-runs/inputs/ce013554058099b633e8340950fe58b723812d9aafa7e6a0d31566c32edaf863.json: duplicate Hồ sơ đã có trong thư viện.",
+    "zipRepeat":  "Đã nhập: 0 · Bỏ qua: 5 · Xung đột: 0\napp/local-runs/8247034ea71daaa2312b4b7a50363dbe7b7a2ee7434d05200a0f56f2c97d38a7.json: duplicate Hồ sơ đã có trong thư viện.\napp/local-runs/broken-zip.json: invalid Không đọc được hồ sơ: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)\napp/local-runs/f3152064207ec3f31c41051c98750bfa57697a0a6b573a12a8474f864333b153.json: duplicate Hồ sơ đã có trong thư viện.\napp/local-runs/inputs/active.json: duplicate Hồ sơ đã có trong thư viện.\napp/local-runs/inputs/ce013554058099b633e8340950fe58b723812d9aafa7e6a0d31566c32edaf863.json: duplicate Hồ sơ đã có trong thư viện.",
+    "conflict":  "Đã nhập: 0 · Bỏ qua: 0 · Xung đột: 1\nacb94cd1002c4ac9ba06c621f70a245f.json: conflict Cùng mã lô D1 nhưng nội dung khác. Thư viện và tệp nguồn vẫn nguyên vẹn.",
+    "observedAt":  "2026-12-11T11:36:49.4241573+07:00"
+}

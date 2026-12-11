@@ -1,0 +1,46 @@
+{
+  "action": {
+    "packet": "docs/work_orders/desktop-d1.md",
+    "sha256": "0f50278daf91d28882105dd2d383db9b13b29564433892eede89e604137dc170",
+    "criteria": [
+      "D01",
+      "D02",
+      "D03",
+      "D04",
+      "D05",
+      "D06"
+    ]
+  },
+  "controlId": "CVF-DG-CONT-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Independent Local REVIEWER assigned to Desktop D1",
+  "authority": "Operator-authorized Desktop D1 action recorded in the active handoff and independently reviewed under pinned Core profile 1.4.0",
+  "decision": "ACCEPTED",
+  "rationale": "Trusted invocation checked the current WORK_ORDER continuity records and active packet.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/desktop-d1/admission/invocation-before.txt",
+      "sha256": "7ef3fed52f647b50191cf4d606c330f7e2f9277d6b51a501db5d57e87e15939f"
+    },
+    "stdout": {
+      "path": "docs/reviews/desktop-d1/admission/before-stdout.json",
+      "sha256": "66505ab3bebc43ba8db392bc24e5f4fd632154150a5eeb987d66c803f26fd7a4"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/desktop-d1/admission/before/pre-dispatch.json",
+      "sha256": "d04ad8e8b4123adc55b17cf0b246b54ecb1271487f4d400b14a99996bad06877"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/desktop-d1/admission/previous-workspace-activation.json",
+      "sha256": "33fde8ac05d969e32dfb588dd9b9611aff25a85848ae8d00c53895a4d9ae4ed6"
+    },
+    "criteria": {
+      "path": "docs/specs/desktop-d1-criteria.md",
+      "sha256": "44101d24b54381fe71714719ad8a8c749e78a90a5c5c0b56a80b89dd10840986"
+    },
+    "comparison": {
+      "path": "docs/reviews/desktop-d1/admission/comparison-before.json",
+      "sha256": "9bb38f4d85bfb418f3859275ea20fb2da42a7d7d7156f203be318d4af40d6218"
+    }
+  }
+}

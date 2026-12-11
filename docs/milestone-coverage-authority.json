@@ -64,6 +64,26 @@
     "M2_REQUIRED_CANDIDATE_REPAIR": {
       "path": "docs/specs/required-candidate-repair-criteria.md",
       "heading": "## Required partial candidate repair criteria"
+    },
+    "ROADMAP_MVP": {
+      "path": "docs/specs/roadmap-coverage-criteria.md",
+      "heading": "## Original MVP roadmap coverage"
+    },
+    "ROADMAP_DESKTOP": {
+      "path": "docs/specs/roadmap-coverage-criteria.md",
+      "heading": "## Desktop roadmap coverage"
+    },
+    "ROADMAP_INDEX": {
+      "path": "docs/specs/roadmap-coverage-criteria.md",
+      "heading": "## Roadmap index coverage"
+    },
+    "DESKTOP_D1": {
+      "path": "docs/specs/desktop-d1-criteria.md",
+      "heading": "## Desktop D1 acceptance criteria"
+    },
+    "DESKTOP_D2": {
+      "path": "docs/specs/desktop-d2-library.md",
+      "heading": "## Desktop D2 acceptance criteria"
     }
   },
   "repairControls": {

@@ -1,0 +1,48 @@
+{
+    "criterion":  "D04 taskbar sub-check",
+    "result":  "OBSERVED_APPEARED_AND_REMOVED",
+    "observedAt":  "2026-12-11T11:08:02.0164839+07:00",
+    "method":  "Windows UI Automation, exact D1 window and matching visible Button under Explorer Shell_TrayWnd",
+    "installerSha256":  "90a53846ab27f6dcc4cfb7ed175ce283b5c5325f747d3b5ae63aaaf6c4b9a5e7",
+    "installedExeSha256":  "d31dbbe7d9b1e1d91c0663372b07bd77ad5a64418a97131723e86441369e05c5",
+    "startShortcut":  "C:\\Users\\DELL\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Container Lab Desktop D1.lnk",
+    "shortcutTarget":  "C:\\Users\\DELL\\AppData\\Local\\ContainerLabDesktop-D1\\app\\2f50b22eb0779686ecc1\\ContainerLab.exe",
+    "taskbarClass":  "Shell_TrayWnd",
+    "taskbarProcessId":  16740,
+    "window":  {
+                   "processId":  16824,
+                   "sessionId":  2,
+                   "title":  "Container Lab — Lô hàng",
+                   "handle":  2295400
+               },
+    "entriesBeforeLaunch":  [
+
+                            ],
+    "entriesWhileVisible":  [
+                                {
+                                    "name":  "Container Lab Desktop D1 - 1 running window",
+                                    "controlType":  "ControlType.Button",
+                                    "class":  "Taskbar.TaskListButtonAutomationPeer",
+                                    "automationId":  "Appid: C:\\Users\\DELL\\AppData\\Local\\ContainerLabDesktop-D1\\app\\2f50b22eb0779686ecc1\\ContainerLab.exe",
+                                    "explorerProcessId":  16740,
+                                    "isOffscreen":  false,
+                                    "bounds":  {
+                                                   "x":  1403,
+                                                   "y":  1140,
+                                                   "width":  55,
+                                                   "height":  60
+                                               }
+                                }
+                            ],
+    "entriesAfterClose":  [
+
+                          ],
+    "launchedForCheck":  true,
+    "launchedInstanceExited":  true,
+    "accountAcceptance":  "Not evaluated in this taskbar observation",
+    "isolationAcceptance":  "Not evaluated in this taskbar observation",
+    "extraProjectExternalFilesCreated":  [
+
+                                         ],
+    "observationError":  null
+}

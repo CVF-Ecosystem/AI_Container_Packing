@@ -1,0 +1,57 @@
+{
+  "installer_sha256": "90a53846ab27f6dcc4cfb7ed175ce283b5c5325f747d3b5ae63aaaf6c4b9a5e7",
+  "baseline_sha256": "98011e46c562c88beeaf3bce6d5adbee8eb53e3e4d6c1b3f75ccb4c5a11d1fdf",
+  "verified_application_files": 658,
+  "compiled_source_hashes_verified": {
+    "desktop/Desktop.cs": "9cba576cb7a119564db0a27d1fe73c46ae15051cbee4ccf21c56d74f3924d2ba",
+    "desktop/SolverBridge.cs": "e7a1a170b966534adee09a44a24de0975b80f11587da86d79e8663d0023db9a7",
+    "desktop/solver_bridge.py": "a3d86ab71bfc25c3bd77c414e3c90479f698aa6ab3052231cb2b043fdc3007a8",
+    "packaging/DesktopSetup.cs": "5ee0a7252565dbb75124ae2b8349bf6e664a4e21fb3b5446bb602f8ff2501163",
+    "packaging/desktop.manifest": "3e5a3423478751f10a9a9fe048365238beb8364f6bdc81e3d3740e8fe2b070f1",
+    "scripts/package_windows_desktop.py": "88b022daccdc29cab727a1fa3df828a060272b47327f9589f90df13f21aab265"
+  },
+  "installed_exe_sha256": "d31dbbe7d9b1e1d91c0663372b07bd77ad5a64418a97131723e86441369e05c5",
+  "capture_sha256": "a2465370a3b5cd636c63f3622dd542234448e2c5d0e0e122a63bc405289a4a01",
+  "lot": {
+    "name": "Lô sáng 20261211-083045",
+    "run_id": "PACK-c12bc8d83b214032933b251316c36cd4",
+    "sha256": "a4f25a6a76aa2b223482a78b52a8507e6087305dd3046bf0bba52ac3b6907d2d",
+    "plan_hash": "17ebb8e4b7b05094b8ebca88510e5dce8c8fa5553997e3e893fa72819233a3a2",
+    "job_hash": "79fd17878c091afa0af59f551d70d6ed88b21badadc7e012586ff699a8de1b4c",
+    "placed": [
+      "STACK-A-001",
+      "STACK-A-002",
+      "STACK-A-003",
+      "STACK-B-001",
+      "STACK-B-002"
+    ],
+    "kg": "54.000",
+    "native_time": 0.0268308,
+    "required_checks_pass": [
+      "G01",
+      "G02",
+      "G03",
+      "GOAL01",
+      "I01",
+      "I02",
+      "I03",
+      "R01",
+      "S01",
+      "S02",
+      "W01"
+    ]
+  },
+  "invalid_bridge_request": {
+    "ok": false,
+    "run_state": "ERROR",
+    "error": "Yêu cầu tính lô mẫu không hợp lệ."
+  },
+  "worker_return_evidence": {
+    "interrupted_pid": 27216,
+    "remaining_workers": 0
+  },
+  "documented_manifest_elevation": {
+    "level": "asInvoker",
+    "uiAccess": "false"
+  }
+}

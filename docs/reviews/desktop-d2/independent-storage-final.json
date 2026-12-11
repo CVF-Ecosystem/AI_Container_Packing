@@ -1,0 +1,114 @@
+{
+  "database_integrity": "ok",
+  "foreign_key_violations": 0,
+  "source_hashes_match": {
+    "d1-conflict/acb94cd1002c4ac9ba06c621f70a245f.json": "13937b690fe0e0c195996dcfbbbb433a27912709374b0398976310038dcaf41e",
+    "d1-copy/acb94cd1002c4ac9ba06c621f70a245f.json": "a4f25a6a76aa2b223482a78b52a8507e6087305dd3046bf0bba52ac3b6907d2d",
+    "d1-copy/broken-d1.json": "37d4c162b4edb6e320926cf34784ec451939d851dac911c3b0232849c23f0290",
+    "d1-copy/da220000000000000000000000000001.json": "e22b932fa83919343aee857836f938ffba5fe2f9175e2cfba36822d8a2b39f2a",
+    "zip-copy/app/local-runs/8247034ea71daaa2312b4b7a50363dbe7b7a2ee7434d05200a0f56f2c97d38a7.json": "8247034ea71daaa2312b4b7a50363dbe7b7a2ee7434d05200a0f56f2c97d38a7",
+    "zip-copy/app/local-runs/broken-zip.json": "d08892237834cd9e97f6a105448435f14bd7f5e9c80344fbcb165c35afa9e166",
+    "zip-copy/app/local-runs/f3152064207ec3f31c41051c98750bfa57697a0a6b573a12a8474f864333b153.json": "f3152064207ec3f31c41051c98750bfa57697a0a6b573a12a8474f864333b153",
+    "zip-copy/app/local-runs/inputs/active.json": "8c4e053da9e7e1de8db46485315090e21b3a7336a63a6387a8a7653584480ad3",
+    "zip-copy/app/local-runs/inputs/ce013554058099b633e8340950fe58b723812d9aafa7e6a0d31566c32edaf863.json": "ce013554058099b633e8340950fe58b723812d9aafa7e6a0d31566c32edaf863"
+  },
+  "d1_draft_id": "da220000000000000000000000000001",
+  "d1_conflict_original_name": "Lô sáng 20261211-083045",
+  "zip_standalone_job": {
+    "job_hash": "b9f3053053e9868e911ad6bc8c16b89bb283a6cc62774289be8b52d71113f8df",
+    "job_id": "CARGO-20DC-1000.000-3711a9babc5887a2298ba2d4a5ba0a344dd07822202aa515c76f6563f316d848",
+    "job_revision": 1
+  },
+  "reopened_unchanged": [
+    {
+      "job_hash": "79fd17878c091afa0af59f551d70d6ed88b21badadc7e012586ff699a8de1b4c",
+      "job_id": "SYN-V431-STACKED-POSITIVE",
+      "job_revision": 1,
+      "mass_kg": "54.000",
+      "placements": {
+        "STACK-A-001": [
+          5,
+          5,
+          0
+        ],
+        "STACK-A-002": [
+          5,
+          5,
+          300
+        ],
+        "STACK-A-003": [
+          5,
+          447,
+          0
+        ],
+        "STACK-B-001": [
+          5,
+          447,
+          300
+        ],
+        "STACK-B-002": [
+          597,
+          5,
+          0
+        ]
+      },
+      "plan_hash": "17ebb8e4b7b05094b8ebca88510e5dce8c8fa5553997e3e893fa72819233a3a2",
+      "run_id": "PACK-c12bc8d83b214032933b251316c36cd4"
+    },
+    {
+      "run_id": "PACK-0c236937d1da4e6eb6efe7d8f764d65b",
+      "job_id": "CARGO-20DC-100.000-f16f9a7c83b3603bedf4efad7f98a28768285df2d20a74bebb21516840bc62b2",
+      "job_revision": 1,
+      "job_hash": "cdca08471ef09878b926cc1b49711e007c0d93e24d89fedeffe5b552e468271a",
+      "plan_hash": "c6f6f3deb2c47229bce1509c7abd14c83ea47ebec47f92fc7ddfd68b027fc5a7",
+      "placements": {
+        "CT-001-001": [
+          0,
+          1773,
+          0
+        ],
+        "CT-002-001": [
+          0,
+          2,
+          0
+        ],
+        "CT-003-001": [
+          0,
+          644,
+          0
+        ],
+        "CT-004-001": [
+          0,
+          1216,
+          0
+        ]
+      },
+      "mass_kg": "87.000"
+    },
+    {
+      "run_id": "PACK-d480c1fed3a249539370606c176d9b45",
+      "job_id": "CARGO-20DC-100.000-16435819d309eb61254dd2f190a10d4a8ae1997e0d4b2954eda7e8b966afcb9b",
+      "job_revision": 1,
+      "job_hash": "ec9920de24c2a7578fbe02c06141c48c81cffffe25a2c54a73b815ce2a328d78",
+      "plan_hash": "f2ea1237221cf88525e92854106d2eaa764b8b8d5836e3dc071b41dcbafa6a86",
+      "placements": {
+        "CT-001-001": [
+          0,
+          2,
+          0
+        ],
+        "CT-001-002": [
+          0,
+          674,
+          0
+        ],
+        "CT-002-001": [
+          0,
+          1346,
+          0
+        ]
+      },
+      "mass_kg": "75.000"
+    }
+  ]
+}

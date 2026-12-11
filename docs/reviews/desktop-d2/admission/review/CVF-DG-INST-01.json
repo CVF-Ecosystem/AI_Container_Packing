@@ -1,0 +1,45 @@
+{
+  "action": {
+    "packet": "docs/work_orders/desktop-d2.md",
+    "sha256": "57332dfff75d3d0e9e630d3a76082fde3c178bdf644a50785726690e5deb41ed",
+    "criteria": [
+      "L01",
+      "L02",
+      "L03",
+      "L04",
+      "L05"
+    ]
+  },
+  "controlId": "CVF-DG-INST-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Independent Local REVIEWER assigned to Desktop D2",
+  "authority": "Owner-authorized separate D2 candidate, with D1 independently open, recorded in the active handoff and reviewed under pinned Core profile 1.4.0",
+  "decision": "ACCEPTED",
+  "rationale": "Trusted invocation validated the clean pinned Core and installed gate inventory.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/desktop-d2/admission/invocation-before.txt",
+      "sha256": "503908db13e8576f4400bc8174dcda1e7de6042669301a42ebd42c6a2f84e93c"
+    },
+    "stdout": {
+      "path": "docs/reviews/desktop-d2/admission/before-stdout.json",
+      "sha256": "8fd0faf82913d220cfedce0cc3b19b0eb4ab7feaddb1edbd1172c27abaed8b01"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/desktop-d2/admission/before/pre-dispatch.json",
+      "sha256": "d728ecb2a6488588a5d882d7e50a8f4d184b6d64cbccba59d66ea29ec61322c4"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/desktop-d2/admission/previous-workspace-activation.json",
+      "sha256": "be0b2502f765e38b4c13a8f04f64546aaa55cff8f540c6c0a6254db55e778a25"
+    },
+    "criteria": {
+      "path": "docs/specs/desktop-d2-library.md",
+      "sha256": "b03b0cf7d9fb0f697c9ad9ef590c83ef38633a2940631e51ba02fec2e5c2c7f7"
+    },
+    "comparison": {
+      "path": "docs/reviews/desktop-d2/admission/comparison-before.json",
+      "sha256": "9bb38f4d85bfb418f3859275ea20fb2da42a7d7d7156f203be318d4af40d6218"
+    }
+  }
+}

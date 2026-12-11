@@ -1,0 +1,40 @@
+{
+  "observedAt": "2026-12-11T11:10:15.6404193+07:00",
+  "verificationKitSha256": "B04BD14518919118268A36382719A97DDAC17FC1A29B4996512CAAA6EC3642DC",
+  "installerSha256": "90A53846AB27F6DCC4CFB7ED175CE283B5C5325F747D3B5AE63AAAF6C4B9A5E7",
+  "checkerSha256": "62F3D97CED820F50C02F8E6FAA53A837843516CF5BE4BE91610276E18D7F19E4",
+  "hostWindows": {
+    "Caption": "Microsoft Windows 11 Home Single Language",
+    "Version": "10.0.26300",
+    "BuildNumber": "26300",
+    "OSArchitecture": "64-bit"
+  },
+  "exitCode": 2,
+  "installStarted": false,
+  "installedExecutableShortcutSavedLotAndReleaseUnchanged": true,
+  "status": "BLOCKED_PREFLIGHT",
+  "d04": "UNOBSERVED",
+  "d05": "UNOBSERVED",
+  "integritySids": [
+    "S-1-16-8192"
+  ],
+  "adminSidsAndAttributes": [
+    {
+      "Sid": "S-1-5-114",
+      "Attributes": "Group used for deny only"
+    },
+    {
+      "Sid": "S-1-5-32-544",
+      "Attributes": "Group used for deny only"
+    }
+  ],
+  "isolated": false,
+  "defaultRouteCount": 1,
+  "issues": [
+    "The current token does not prove a standard interactive medium-integrity account.",
+    "Active adapters, connected non-loopback interfaces, routes, or missing inventory prevent an isolation claim.",
+    "Use a clean test account without a previous D1 installation or saved lot.",
+    "Preflight refused installation."
+  ],
+  "scope": "Negative preflight verification only. Positive install, taskbar and disconnected named-lot run unobserved."
+}

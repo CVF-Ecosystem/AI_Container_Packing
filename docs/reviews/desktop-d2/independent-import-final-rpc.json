@@ -1,0 +1,128 @@
+{
+  "installer_sha256": "cf96c05464e737122a1ad4c7db9a1f260be3007df6fb6e52f0159b8719922118",
+  "executable_sha256": "1ac0dde967b9ecd26f81c4a1efa2253f3e75d0171a7c13d8d8957de36872ab1a",
+  "storage_sha256": "742cbc3931535ff8b98159279bdc293f4fb9320f9d4cd570bc4ae14fb33ca3ab",
+  "importer_sha256": "3ad41012637752bf28ce7f9f3eb4df77958ceccc5f950efd39ffc327523f75df",
+  "reports": [
+    {
+      "conflicts": 0,
+      "files": [
+        {
+          "file": "acb94cd1002c4ac9ba06c621f70a245f.json",
+          "message": "Đã nhập hồ sơ.",
+          "status": "imported"
+        },
+        {
+          "file": "broken-d1.json",
+          "message": "Không đọc được hồ sơ: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)",
+          "status": "invalid"
+        },
+        {
+          "file": "da220000000000000000000000000001.json",
+          "message": "Đã nhập hồ sơ.",
+          "status": "imported"
+        }
+      ],
+      "imported": 2,
+      "skipped": 1
+    },
+    {
+      "conflicts": 0,
+      "files": [
+        {
+          "file": "app/local-runs/8247034ea71daaa2312b4b7a50363dbe7b7a2ee7434d05200a0f56f2c97d38a7.json",
+          "message": "Đã nhập hồ sơ.",
+          "status": "imported"
+        },
+        {
+          "file": "app/local-runs/broken-zip.json",
+          "message": "Không đọc được hồ sơ: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)",
+          "status": "invalid"
+        },
+        {
+          "file": "app/local-runs/f3152064207ec3f31c41051c98750bfa57697a0a6b573a12a8474f864333b153.json",
+          "message": "Đã nhập hồ sơ.",
+          "status": "imported"
+        },
+        {
+          "file": "app/local-runs/inputs/active.json",
+          "message": "Đã nhập hồ sơ.",
+          "status": "imported"
+        },
+        {
+          "file": "app/local-runs/inputs/ce013554058099b633e8340950fe58b723812d9aafa7e6a0d31566c32edaf863.json",
+          "message": "Hồ sơ đã có trong thư viện.",
+          "status": "duplicate"
+        }
+      ],
+      "imported": 3,
+      "skipped": 2
+    },
+    {
+      "conflicts": 0,
+      "files": [
+        {
+          "file": "acb94cd1002c4ac9ba06c621f70a245f.json",
+          "message": "Hồ sơ đã có trong thư viện.",
+          "status": "duplicate"
+        },
+        {
+          "file": "broken-d1.json",
+          "message": "Không đọc được hồ sơ: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)",
+          "status": "invalid"
+        },
+        {
+          "file": "da220000000000000000000000000001.json",
+          "message": "Hồ sơ đã có trong thư viện.",
+          "status": "duplicate"
+        }
+      ],
+      "imported": 0,
+      "skipped": 3
+    },
+    {
+      "conflicts": 0,
+      "files": [
+        {
+          "file": "app/local-runs/8247034ea71daaa2312b4b7a50363dbe7b7a2ee7434d05200a0f56f2c97d38a7.json",
+          "message": "Hồ sơ đã có trong thư viện.",
+          "status": "duplicate"
+        },
+        {
+          "file": "app/local-runs/broken-zip.json",
+          "message": "Không đọc được hồ sơ: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)",
+          "status": "invalid"
+        },
+        {
+          "file": "app/local-runs/f3152064207ec3f31c41051c98750bfa57697a0a6b573a12a8474f864333b153.json",
+          "message": "Hồ sơ đã có trong thư viện.",
+          "status": "duplicate"
+        },
+        {
+          "file": "app/local-runs/inputs/active.json",
+          "message": "Hồ sơ đã có trong thư viện.",
+          "status": "duplicate"
+        },
+        {
+          "file": "app/local-runs/inputs/ce013554058099b633e8340950fe58b723812d9aafa7e6a0d31566c32edaf863.json",
+          "message": "Hồ sơ đã có trong thư viện.",
+          "status": "duplicate"
+        }
+      ],
+      "imported": 0,
+      "skipped": 5
+    },
+    {
+      "conflicts": 1,
+      "files": [
+        {
+          "file": "acb94cd1002c4ac9ba06c621f70a245f.json",
+          "message": "Cùng mã lô D1 nhưng nội dung khác. Thư viện và tệp nguồn vẫn nguyên vẹn.",
+          "status": "conflict"
+        }
+      ],
+      "imported": 0,
+      "skipped": 0
+    }
+  ]
+}

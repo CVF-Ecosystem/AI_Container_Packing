@@ -45,3 +45,75 @@ Hồ sơ M3 đã có quy trình so sánh và kết quả diễn tập DataMock t
 Reviewer dùng các bài A01–A21 hiện có, ghi kết quả vào một bản của mẫu báo cáo. Mỗi mục ghi phiên bản, lệnh hoặc thao tác, dữ liệu, kết quả và bằng chứng. Khi chốt bản giao, cập nhật Index bằng commit sản phẩm cùng đường dẫn mã và kiểm thử thực tế. [Bài nghiệm thu và pilot](../../reference/handoff-v4.3.1/02_ACCEPTANCE_AND_PILOT.md) · [Mẫu báo cáo](../../reference/handoff-v4.3.1/templates/LOCAL_VERIFICATION_REPORT.md)
 
 Gói v4.3.1 có SHA-256 manifest `f5ed2adcba0779a486637168b37c6f19f41f291a42e673f1900d58f8d360c87d`. Dự án dùng `CORE_ONLY`, thực thi từ `PINNED_CORE` tại commit `0daaeb87f48f6599177a0a0b7b35ae61cf378623`. Chuẩn project-development-application của Core có SHA-256 `391619dd9877acd57baa95d60ee4c8b2a4bfe9dcc79211cefb522e273a18338d`. Mỗi mốc trên gắn trách nhiệm, kiểm tra theo rủi ro và kết quả cần chứng minh. [Chuẩn trong Core](../../../.Controlled-Vibe-Framework-CVF/docs/reference/downstream_gate_profile/CVF_PROJECT_DEVELOPMENT_APPLICATION_STANDARD.md) · [Manifest nguồn](../../reference/handoff-v4.3.1/PACKAGE_MANIFEST.json)
+
+## Kế hoạch tiếp nối trên Windows
+
+[Lộ trình Container Lab Desktop 1.0](LO_TRINH_UNG_DUNG_WINDOWS.md) xác định sáu mốc từ ứng dụng mở qua Start đến bản cài nội bộ đã thử trên hai máy.
+
+
+```cvf-milestone-coverage-json
+{
+  "schemaVersion": "cvf.milestoneCoverage@1.0.0",
+  "authority": {
+    "path": "docs/specs/roadmap-coverage-criteria.md",
+    "heading": "## Original MVP roadmap coverage",
+    "sha256": "db8247cb29e3c20ca091b36d72ac9d3597a23c7f900001111ddc004e53001e16"
+  },
+  "milestone": {
+    "id": "ROADMAP_MVP",
+    "consumer": "Windows container planning team",
+    "outcome": "Original MVP and separate field pilot",
+    "checkpoint": {
+      "trigger": "Evidence for each outcome is independently reviewed",
+      "owner": "Local project owner",
+      "decision": "Evaluate outcome and preserve remaining work"
+    }
+  },
+  "phase": "PLAN",
+  "action": {
+    "kind": "PLAN",
+    "selected": [],
+    "owner": "Local orchestrator",
+    "output": "Project roadmap and bounded work orders",
+    "budgetMinutes": 120,
+    "stop": "Stop at an unapproved external or scope boundary",
+    "next": "Select and admit the next bounded action"
+  },
+  "rows": [
+    {
+      "id": "M1",
+      "state": "NOT_STARTED",
+      "gap": "Aggregate roadmap outcome is not fully independently accepted in this coverage record; prior evidence remains in continuity",
+      "owner": "Local project owner",
+      "destination": "docs/reviews/",
+      "evidence": []
+    },
+    {
+      "id": "M2",
+      "state": "NOT_STARTED",
+      "gap": "Aggregate roadmap outcome is not fully independently accepted in this coverage record; prior evidence remains in continuity",
+      "owner": "Local project owner",
+      "destination": "docs/reviews/",
+      "evidence": []
+    },
+    {
+      "id": "M3",
+      "state": "NOT_STARTED",
+      "gap": "Aggregate roadmap outcome is not fully independently accepted in this coverage record; prior evidence remains in continuity",
+      "owner": "Local project owner",
+      "destination": "docs/reviews/",
+      "evidence": []
+    }
+  ],
+  "supportingWork": [],
+  "conclusions": {
+    "tranche": "PENDING",
+    "trancheSummary": "Roadmap planning and evidence reconciliation remain open",
+    "trancheEvidence": [],
+    "product": "PENDING",
+    "productSummary": "Broader product and field work remain open",
+    "acceptance": [],
+    "owner": "Local project owner"
+  }
+}
+```

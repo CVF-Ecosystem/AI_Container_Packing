@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "projectName": "AI_Container_Packing_MVP",
-  "overallStatus": "INTERNAL_MVP_READY_REVIEWED",
-  "currentPhase": "FREEZE",
+  "overallStatus": "D2_REVIEWED_D1_ENV_PENDING",
+  "currentPhase": "REVIEW",
   "completedCapabilities": [
     "Reviewed local Job-to-plan workflow for the fixed synthetic five-carton case and its low-payload derivative, with same-machine export and reopen.",
     "Independently reviewed one-container packing for four ISO presets with declared payload and the supported five cartons.",
@@ -16,15 +16,19 @@
     "Independent review accepted per-line nominal, measured-outer and conservative physical-bulge modes for the bounded editable manifest.",
     "Independent review accepted source-bound per-UID XLSX export and a local Windows x64 package on finite same-host synthetic cases.",
     "Independent finite review accepted measurement source selection, shared active Job CAS, mixed required cargo, separate XY reserve, Job save and the rebuilt Windows package.",
-    "Convergence recovery independently verified both observed native counterexamples and full synthetic Excel feedback flow within the shared budget."
+    "Convergence recovery independently verified both observed native counterexamples and full synthetic Excel feedback flow within the shared budget.",
+    "Installed D2 library independently accepted for L01-L05 on Windows, with separate named lots, clones, immutable run history, crash recovery and validated imports."
   ],
-  "activeWorkOrders": [],
+  "activeWorkOrders": [
+    "docs/work_orders/desktop-d1.md"
+  ],
   "knownLimitations": [
     "Internal readiness is developer-tested on this Windows x64 host and synthetic data; an operator walkthrough, second physical machine, OS-wide network disconnect and M3 field pilot are not yet observed.",
     "Single dry container, XYZ upright, bounded 1–100 units and four reference presets; no certified loading path, carton strength or securing claim.",
     "Stored result JSON reopens only with its matching local snapshot in the same installation; preserve app/local-runs.",
     "Measured profiles preserve source selection where supplied; declared dimensions and synthetic observations are not independent real-world measurements.",
-    "X/Y virtual reserves are supported; Z reserve is unsupported in the current stacking profile. Partial results do not prove global optimality."
+    "X/Y virtual reserves are supported; Z reserve is unsupported in the current stacking profile. Partial results do not prove global optimality.",
+    "D1 desktop installer and named-lot workflow are implemented and reviewed on this host, including visible taskbar entry. A standard Windows account and an isolated-network install and run remain unobserved."
   ],
   "evidence": [
     "docs/reviews/activation/independent-review.md",
@@ -142,7 +146,18 @@
     "docs/reviews/required-candidate-repair/independent-review.md",
     "docs/reviews/required-candidate-repair/convergence-met.json",
     "docs/reviews/required-candidate-repair/closure.md",
-    "docs/reviews/m3-feedback-rehearsal/evidence/results.json"
+    "docs/reviews/m3-feedback-rehearsal/evidence/results.json",
+    "docs/reviews/desktop-d1/build-evidence.json",
+    "docs/reviews/desktop-d1/desktop-flow.json",
+    "docs/reviews/desktop-d1/desktop-result.png",
+    "docs/reviews/desktop-d1/independent-review.md",
+    "docs/reviews/desktop-d1/taskbar-check.json",
+    "docs/reviews/desktop-d2/build.json",
+    "docs/reviews/desktop-d2/worker-flow.json",
+    "docs/reviews/desktop-d2/independent-workflow.json",
+    "docs/reviews/desktop-d2/independent-recovery.json",
+    "docs/reviews/desktop-d2/independent-review.md",
+    "docs/reviews/desktop-d2/independent-storage-final.json"
   ],
   "updatedAt": "2026-12-11"
 }
