@@ -1,0 +1,14 @@
+{
+  "D1": {
+    "rebuilt": true,
+    "sha256": "a19ca00592f01b71d749e80037c4ba8afbe31485fd9047372ee7bd6678761739"
+  },
+  "D2": {
+    "rebuilt": true,
+    "sha256": "0fa39de339b0da20542ecba9a7bc04e3d88449826ea4d77417ed51387cb6741c"
+  },
+  "D3": {
+    "rebuilt": true,
+    "sha256": "2d32cd96625971b833d76a4d3c26e678aac0a8697906d1119edce9e22d2f1882"
+  }
+}

@@ -1,0 +1,12 @@
+﻿{
+    "lot":  "D4-639325643666268645",
+    "a":  "Trạng thái: Hoàn tất  Đã xếp đủ các kiện mục tiêu.\nĐã xếp/tổng: 5/5  ·  Kiện bắt buộc ngoài: 0\nTải đã xếp: 30 kg  ·  Tải còn: 970 kg",
+    "b":  "Trạng thái: Hoàn tất  Đã xếp đủ các kiện mục tiêu.\nĐã xếp/tổng: 5/5  ·  Kiện bắt buộc ngoài: 0\nTải đã xếp: 30 kg  ·  Tải còn: 970 kg",
+    "delta":  "Mã kiện trùng được ghép theo mã lưu, không xác nhận cùng kiện vật lý.\nA → B: container 20DC → 20DC; tải 1000 → 1000 kg; đã xếp 5 → 5; tải còn 970 → 970 kg.\nCT-001-001: SKU/lô 000211/D4-A → 000211/D4-A; kích thước 340 × 250 × 200 → 300 × 250 × 200; vị trí 0 × 0 × 0 → 0 × 0 × 0; xếp True → True\nCT-001-002: SKU/lô 000211/D4-A → 000211/D4-A; kích thước 340 × 250 × 200 → 300 × 250 × 200; vị trí 342 × 0 × 0 → 302 × 0 × 0; xếp True → True\nCT-002-001: SKU/lô 000212/D4-B → 000212/D4-B; kích thước 250 × 200 × 150 → 250 × 200 × 150; vị trí 684 × 0 × 0 → 604 × 0 × 0; xếp True → True\nCT-002-002: SKU/lô 000212/D4-B → 000212/D4-B; kích thước 250 × 200 × 150 → 250 × 200 × 150; vị trí 936 × 0 × 0 → 856 × 0 × 0; xếp True → True\nCT-002-003: SKU/lô 000212/D4-B → 000212/D4-B; kích thước 250 × 200 × 150 → 250 × 200 × 150; vị trí 1188 × 0 × 0 → 1108 × 0 × 0; xếp True → True",
+    "selected":  "CT-001-002: Đã xếp",
+    "shapeSelected":  "CT-001-001: Đã xếp",
+    "zoom":  2,
+    "doorView":  true,
+    "exportA":  "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\d4-639325644265822606.xlsx",
+    "exportB":  "D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\.cvf\\runtime\\d4-639325644266098347.xlsx"
+}

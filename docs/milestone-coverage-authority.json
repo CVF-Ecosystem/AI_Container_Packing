@@ -88,6 +88,10 @@
     "DESKTOP_D3": {
       "path": "docs/specs/desktop-d3-criteria.md",
       "heading": "## Desktop D3 acceptance criteria"
+    },
+    "DESKTOP_D4": {
+      "path": "docs/specs/desktop-d4-criteria.md",
+      "heading": "## Desktop D4 acceptance criteria"
     }
   },
   "repairControls": {

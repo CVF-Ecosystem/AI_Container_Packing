@@ -485,6 +485,9 @@ public partial class MainWindow : Window
         if(current==null||busy)return;
         busy=true;
         SetEnabled();
+#if DESKTOP_D4
+        string requestId=null; bool reconcileCancellation=false;
+#endif
         try
         {
             if(draftName.Text.Trim()!=S(current,"name")||!SamePayload(payload.Text.Trim(),S(current,"payload")))
@@ -493,7 +496,14 @@ public partial class MainWindow : Window
                 return;
             }
             result.Text="Đang tính phương án…";
+#if DESKTOP_D4
+            requestId=Guid.NewGuid().ToString("N");
+            solveCancellation=CancellationTokenSource.CreateLinkedTokenSource(cancellation.Token); cancelSolve.IsEnabled=true;
+            var r=await D2Bridge.CallAsync("solve",Args("id",S(current,"id"),"expected_revision",V(current,"revision"),"request_id",requestId),solveCancellation.Token);
+            if(r==null || !String.Equals(S(r,"ok"),"True",StringComparison.OrdinalIgnoreCase)) throw new Exception(r==null?"Không nhận được phản hồi.":S(r,"error"));
+#else
             var r=await Call("solve",Args("id",S(current,"id"),"expected_revision",V(current,"revision"),"request_id",Guid.NewGuid().ToString("N")));
+#endif
             var run=D(V(r,"run"));
             DisplayLot(D(V(r,"lot")));
             await Refresh(S(current,"id"));
@@ -509,18 +519,37 @@ public partial class MainWindow : Window
                 }
                 loading=false;
                 ShowRun(run);
+#if DESKTOP_D4
+                OpenResults(S(current,"id"), S(run,"id"));
+#endif
             }
             status.Text=run!=null&&String.Equals(S(run,"ok"),"True",StringComparison.OrdinalIgnoreCase)?"Đã lưu lần tính.":"Lần tính chưa thành công. Kết quả trước vẫn được giữ.";
         }
+#if DESKTOP_D4
+        catch(OperationCanceledException)
+        {
+            if(!cancellation.IsCancellationRequested && requestId!=null) reconcileCancellation=true;
+        }
+#endif
         catch(Exception ex)
         {
             ShowError(ex);
         }
         finally
         {
-            busy=false;
-            SetEnabled();
+#if DESKTOP_D4
+            cancelSolve.IsEnabled=false;
+            if(solveCancellation!=null) { solveCancellation.Dispose(); solveCancellation=null; }
+#endif
+#if DESKTOP_D4
+            if(!reconcileCancellation) { busy=false; SetEnabled(); }
+#else
+            busy=false; SetEnabled();
+#endif
         }
+#if DESKTOP_D4
+        if(reconcileCancellation) { try { await CheckCanceledSolve(S(current,"id"),requestId); } finally { busy=false; SetEnabled(); } }
+#endif
     }
     async void SelectRun(object sender,SelectionChangedEventArgs e)
     {

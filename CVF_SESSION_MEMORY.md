@@ -160,3 +160,9 @@ D2 installed desktop library independently accepted for L01-L05 at docs/reviews/
 D3 upgraded installed library submitted for independent review. Original D2 record reconciliation passed for 13 lots, 22 input versions and 11 runs.
 
 D3 cargo table accepted independently on the installed Windows package for C01-C06. Review and evidence: docs/reviews/desktop-d3/closure-evidence.md. Next: D4 result inspection and comparison design. D1 environmental review stays open.
+
+D4 design/spec and worker scope ready for independent admission, see docs/work_orders/desktop-d4.md and docs/specs/desktop-d4-criteria.md.
+
+D4 desktop installer and result workspace submitted for review, exact build in docs/reviews/desktop-d4/build.json. Review D4 V01-V08, preserve D1 environmental remainder.
+
+D4 V01-V08 independently accepted for the installed Windows candidate; review at docs/reviews/desktop-d4/independent-review.md. Next D5 local lot transfer, backup and restore. D1 environment, D6 and broader product readiness remain open.

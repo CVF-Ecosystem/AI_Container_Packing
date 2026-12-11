@@ -77,8 +77,11 @@ def write_payload(output, app, edition, source_dirs, sources):
 def build(output, edition='D1'):
     release = RELEASE if edition == 'D1' else ROOT / ('release/desktop-' + edition.lower())
     source_dirs = [ROOT / ('desktop' if edition == 'D1' else 'desktop/d2')]
-    if edition == 'D3':
+    if edition in ('D3', 'D4'):
         source_dirs.append(ROOT / 'desktop/d3')
+    if edition == 'D4':
+        source_dirs.append(ROOT / 'desktop/d4')
+    symbols = 'DESKTOP_D3;DESKTOP_D4' if edition == 'D4' else 'DESKTOP_' + edition
     sources = [source for folder in source_dirs for source in sorted(folder.glob('*.cs'))]
     if output.suffix.lower() != '.exe' or not output.resolve().is_relative_to(release.resolve()):
         raise ValueError(f'Specify an .exe output under {release}')
@@ -89,14 +92,14 @@ def build(output, edition='D1'):
         compile_exe(sources, app, (
             'WPF/PresentationCore.dll', 'WPF/PresentationFramework.dll', 'WPF/WindowsBase.dll',
             'System.Xaml.dll', 'System.Web.Extensions.dll', 'System.Windows.Forms.dll',
-        ), (f'/define:DESKTOP_{edition}',))
+        ), (f'/define:{symbols}',))
         payload = staging / 'payload.zip'
         app_sha, payload_sha = write_payload(payload, app, edition, source_dirs, sources)
         setup = staging / 'Container-Lab-Windows-x64-Setup.exe'
         compile_exe([ROOT / 'packaging/DesktopSetup.cs'], setup, (
             'Microsoft.CSharp.dll', 'System.IO.Compression.dll', 'System.IO.Compression.FileSystem.dll',
             'System.Windows.Forms.dll',
-        ), (f'/resource:{payload},ContainerLab.Desktop.Payload', f'/define:DESKTOP_{edition}'))
+        ), (f'/resource:{payload},ContainerLab.Desktop.Payload', f'/define:{symbols}'))
         setup_sha = digest(setup.read_bytes())
         setup.replace(output)
     print(json.dumps({'installer': str(output), 'installer_sha256': setup_sha,
@@ -105,7 +108,7 @@ def build(output, edition='D1'):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--edition', choices=('D1', 'D2', 'D3'), default='D1')
+    parser.add_argument('--edition', choices=('D1', 'D2', 'D3', 'D4'), default='D1')
     parser.add_argument('--output', type=Path)
     args = parser.parse_args()
     default = OUTPUT if args.edition == 'D1' else ROOT / f'release/desktop-{args.edition.lower()}/Container-Lab-Desktop-{args.edition}-Setup.exe'

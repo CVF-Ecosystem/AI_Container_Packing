@@ -1,0 +1,11 @@
+﻿{
+    "executable":  "C:\\Users\\DELL\\AppData\\Local\\ContainerLabDesktop-D2\\app\\5028efd7959f7375ac70\\ContainerLab.exe",
+    "appSha256":  "5F746034FF651F6277B70729E454D7391F798B5ED3B831F8845F4B614C1A211A",
+    "cancel":  "Đã dừng lần tính; bản nháp và lịch sử trước được giữ.",
+    "terminatedSolverPid":  27188,
+    "before":  "{\"draft\": [2, 2], \"runs\": [[\"PACK-4b766124347345518669a586515909ae\"]]}",
+    "after":  "{\"draft\": [2, 2], \"runs\": [[\"PACK-4b766124347345518669a586515909ae\"]]}",
+    "retry":  "Trạng thái: Hết thời gian  Đã hết thời gian tìm kiếm. Phương án hiển thị đã qua kiểm tra.\nĐã xếp/tổng: 31/90  ·  Kiện bắt buộc ngoài: 0\nTải đã xếp: 1576 kg  ·  Tải còn: 624 kg",
+    "partial":  "Trạng thái: Hoàn tất  Tải còn lại của phương án này không đủ cho bất kỳ kiện mục tiêu đang ở ngoài.\nĐã xếp/tổng: 1/3  ·  Kiện bắt buộc ngoài: 0\nTải đã xếp: 6 kg  ·  Tải còn: 4 kg",
+    "failure":  "Trạng thái: Chưa thành công  Tổng 23.000 kg vượt tải cho phép 10.000 kg. Chưa thể đóng đủ đơn hàng vào một container.\nĐã xếp/tổng: Không có/3  ·  Kiện bắt buộc ngoài: Không có\nTải đã xếp: Không có kg  ·  Tải còn: Không có kg"
+}

@@ -1,0 +1,17 @@
+{
+  "partial": {
+    "name": "D4-partial-401081661800",
+    "id": "287a18a034cf4812896970fc81374491",
+    "revision": 2
+  },
+  "failure": {
+    "name": "D4-load-403103101600",
+    "id": "0ba5e6cb30c24dc9b47547d39b706f60",
+    "revision": 2
+  },
+  "deadline": {
+    "name": "D4-deadline-404978659000",
+    "id": "0433b09b128a447f9cee174107a72e7f",
+    "revision": 2
+  }
+}

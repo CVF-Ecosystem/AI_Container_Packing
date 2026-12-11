@@ -1,0 +1,15 @@
+{
+  "unchanged_prior_records": {
+    "lots": 36,
+    "input_versions": 58,
+    "runs": 18
+  },
+  "schema": 1,
+  "earlier_payloads_preserved": 7,
+  "earlier_artifacts": {
+    "Container Lab Desktop D2.lnk": "321d5f6a1b22ee5cfa67940e3116d9c2bc2f92d99e4aea9378db9a95302f7b47",
+    "Container-Lab-Windows-x64-Setup.exe": "90a53846ab27f6dcc4cfb7ed175ce283b5c5325f747d3b5ae63aaaf6c4b9a5e7",
+    "Container-Lab-Desktop-D2-Setup.exe": "cf96c05464e737122a1ad4c7db9a1f260be3007df6fb6e52f0159b8719922118",
+    "D3 setup": "1acb6b42e90dccd7738250361045931409a9da2091ed985875877dcc4a3e9ef7"
+  }
+}

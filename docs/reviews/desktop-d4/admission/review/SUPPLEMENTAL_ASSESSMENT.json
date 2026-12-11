@@ -1,0 +1,48 @@
+{
+  "action": {
+    "packet": "docs/work_orders/desktop-d4.md",
+    "sha256": "94755af955885b13591bef76551560aee39934aa6171f9018e45cc3c65623392",
+    "criteria": [
+      "V01",
+      "V02",
+      "V03",
+      "V04",
+      "V05",
+      "V06",
+      "V07",
+      "V08"
+    ]
+  },
+  "controlId": "SUPPLEMENTAL_ASSESSMENT",
+  "purpose": "INDEPENDENCE",
+  "reviewer": "Independent Local REVIEWER assigned to Desktop D4",
+  "authority": "Owner-authorized D4 result inspection and comparison successor to independently reviewed D3, bounded by the active handoff and exact milestone criteria on pinned Core profile 1.4.0",
+  "decision": "ACCEPTED",
+  "rationale": "Core-only policy leaves supplemental coverage held. D4 depends on reviewed local D3 history, the existing local solver and Windows packaging; no supplemental deliverable or D1 open environment outcome is required.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/desktop-d4/admission/invocation-before.txt",
+      "sha256": "67418d31ed318adb8a9d2f96ba94bdde358aa728ab35a3e05cc46e47d09462f2"
+    },
+    "stdout": {
+      "path": "docs/reviews/desktop-d4/admission/before-stdout.json",
+      "sha256": "eab91afef5a3064f41b2dfd685c486f7cef1f33b40eb9a32805fa1e89cc112f5"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/desktop-d4/admission/before/pre-dispatch.json",
+      "sha256": "0225cc2215e6830c8e8f3874c30ba5fd56f9764e49768148ed366544b1166b93"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/desktop-d4/admission/previous-workspace-activation.json",
+      "sha256": "7ec8aa39e9472673b5456b59b7f3073fdad92d8bff1f0d75e7144350594ae3cc"
+    },
+    "criteria": {
+      "path": "docs/specs/desktop-d4-criteria.md",
+      "sha256": "664c1fe290cc21919ed07f7d6d8c31593bcd9eac9f36a48a2682d3283b59ae90"
+    },
+    "comparison": {
+      "path": "docs/reviews/desktop-d4/admission/comparison-before.json",
+      "sha256": "9bb38f4d85bfb418f3859275ea20fb2da42a7d7d7156f203be318d4af40d6218"
+    }
+  }
+}

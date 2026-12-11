@@ -284,6 +284,9 @@ public partial class MainWindow
         Setup(solve,"Tính phương án","SolveSample",true);
         solve.Click+=SolveCargo;
         bar.Children.Add(solve);
+#if DESKTOP_D4
+        AddD4Controls(bar);
+#endif
         var bar2=Horizontal();
         top.Children.Add(bar2);
         bar2.Children.Add(T("Chế độ ",12,muted));

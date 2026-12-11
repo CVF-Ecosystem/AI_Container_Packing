@@ -1,0 +1,446 @@
+{
+  "installer_sha256": "d613965592a4580b991ad288f62a700a792452c716a1d0fde2c58c50cf43572f",
+  "payload_sha256": "5028efd7959f7375ac7071eeee7ed078c8f69985208c1874c33a443f641ae6c3",
+  "app_sha256": "5f746034ff651f6277b70729e454d7391f798b5ed3b831f8845f4b614c1a211a",
+  "runtime": "Bundled Python from the verified installed payload",
+  "entry_sha256": "39431cbb0233759a4cb1e9dcc11ba0f8bcdbe14708e1145caee9dcddeb3ca095",
+  "first_view": {
+    "container": [
+      5867,
+      2330,
+      2350
+    ],
+    "container_id": "20DC",
+    "created_utc": "2026-12-11T05:40:31.660+00:00",
+    "id": "PACK-4877c2ea7212478cabe538465b4020e3",
+    "job_hash": "b0c7b933b820453b8dfc2633715241fd019b510b7cc89b050c084e4819d86e4a",
+    "job_id": "CARGO-20DC-1000.000-8453f7e7780047882046f3b343b43d50a540bae720f8fdb48d71a5ac334ae324",
+    "job_revision": 1,
+    "lot_id": "dc05b64c002c42ee8cbdf5ed49265817",
+    "mass_kg": "41.000",
+    "payload_kg": "1000.000",
+    "placed": 3,
+    "reason": "Đã xếp đủ các kiện mục tiêu.",
+    "remaining_kg": "959.000",
+    "required_outside": 0,
+    "required_outside_uids": [],
+    "revision": 2,
+    "rows": [
+      {
+        "input_size": [
+          100,
+          90,
+          80
+        ],
+        "lot": "LOT-X",
+        "mass_kg": "8.000",
+        "measured_outer_mm": [
+          100,
+          90,
+          80
+        ],
+        "origin": [
+          234,
+          0,
+          0
+        ],
+        "placed": true,
+        "reason": null,
+        "reason_code": null,
+        "required": true,
+        "size": [
+          100,
+          90,
+          80
+        ],
+        "sku": "001",
+        "target": true,
+        "uid": "CT-001-001"
+      },
+      {
+        "input_size": [
+          110,
+          90,
+          80
+        ],
+        "lot": "LOT-Y",
+        "mass_kg": "12.000",
+        "measured_outer_mm": [
+          110,
+          90,
+          80
+        ],
+        "origin": [
+          122,
+          0,
+          0
+        ],
+        "placed": true,
+        "reason": null,
+        "reason_code": null,
+        "required": true,
+        "size": [
+          110,
+          90,
+          80
+        ],
+        "sku": "002",
+        "target": true,
+        "uid": "CT-002-001"
+      },
+      {
+        "input_size": [
+          120,
+          90,
+          80
+        ],
+        "lot": "LOT-Z",
+        "mass_kg": "21.000",
+        "measured_outer_mm": [
+          120,
+          90,
+          80
+        ],
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "placed": true,
+        "reason": null,
+        "reason_code": null,
+        "required": true,
+        "size": [
+          120,
+          90,
+          80
+        ],
+        "sku": "003",
+        "target": true,
+        "uid": "CT-003-001"
+      }
+    ],
+    "state": "COMPLETED",
+    "total": 3,
+    "validated": true
+  },
+  "second_view": {
+    "container": [
+      5867,
+      2330,
+      2350
+    ],
+    "container_id": "20DC",
+    "created_utc": "2026-12-11T05:40:42.660+00:00",
+    "id": "PACK-3b262f2e643b4be6b48f79b725d87914",
+    "job_hash": "8a93a76abcf7badce6371bebeea4b80e3ee999d04f98536a2f9e29479d71f8c6",
+    "job_id": "CARGO-20DC-20.000-5f88b56294421b54a57a201e2ab9d407720057f410d9e9b863944665f34581e4",
+    "job_revision": 2,
+    "lot_id": "dc05b64c002c42ee8cbdf5ed49265817",
+    "mass_kg": "20.000",
+    "payload_kg": "20.000",
+    "placed": 2,
+    "reason": "Tải còn lại của phương án này không đủ cho bất kỳ kiện mục tiêu đang ở ngoài.",
+    "remaining_kg": "0.000",
+    "required_outside": 0,
+    "required_outside_uids": [],
+    "revision": 3,
+    "rows": [
+      {
+        "input_size": [
+          125,
+          90,
+          80
+        ],
+        "lot": "LOT-X",
+        "mass_kg": "8.000",
+        "measured_outer_mm": [
+          125,
+          90,
+          80
+        ],
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "placed": true,
+        "reason": null,
+        "reason_code": null,
+        "required": true,
+        "size": [
+          125,
+          90,
+          80
+        ],
+        "sku": "001",
+        "target": true,
+        "uid": "CT-001-001"
+      },
+      {
+        "input_size": [
+          110,
+          90,
+          80
+        ],
+        "lot": "LOT-Y",
+        "mass_kg": "12.000",
+        "measured_outer_mm": [
+          110,
+          90,
+          80
+        ],
+        "origin": [
+          127,
+          0,
+          0
+        ],
+        "placed": true,
+        "reason": null,
+        "reason_code": null,
+        "required": false,
+        "size": [
+          110,
+          90,
+          80
+        ],
+        "sku": "002",
+        "target": true,
+        "uid": "CT-002-001"
+      },
+      {
+        "input_size": [
+          120,
+          90,
+          80
+        ],
+        "lot": "LOT-Z",
+        "mass_kg": "21.000",
+        "measured_outer_mm": [
+          120,
+          90,
+          80
+        ],
+        "origin": null,
+        "placed": false,
+        "reason": "Riêng kiện này đã vượt tải cho phép của container.",
+        "reason_code": "ITEM_OVER_PAYLOAD",
+        "required": false,
+        "size": null,
+        "sku": "003",
+        "target": true,
+        "uid": "CT-003-001"
+      }
+    ],
+    "state": "COMPLETED",
+    "total": 3,
+    "validated": true
+  },
+  "partial_view": {
+    "container": [
+      5867,
+      2330,
+      2350
+    ],
+    "container_id": "20DC",
+    "created_utc": "2026-12-11T05:40:55.019+00:00",
+    "id": "PACK-d1df2b3c7c70477eb3e8932c4de49b5e",
+    "job_hash": "b424b447583193c5a1e59ca0fe9d5e86a20571c236fc01a8584bc1cb6d2a9271",
+    "job_id": "CARGO-20DC-15.000-5f88b56294421b54a57a201e2ab9d407720057f410d9e9b863944665f34581e4",
+    "job_revision": 2,
+    "lot_id": "dc05b64c002c42ee8cbdf5ed49265817",
+    "mass_kg": "8.000",
+    "payload_kg": "15.000",
+    "placed": 1,
+    "reason": "Tải còn lại của phương án này không đủ cho bất kỳ kiện mục tiêu đang ở ngoài.",
+    "remaining_kg": "7.000",
+    "required_outside": 0,
+    "required_outside_uids": [],
+    "revision": 4,
+    "rows": [
+      {
+        "input_size": [
+          125,
+          90,
+          80
+        ],
+        "lot": "LOT-X",
+        "mass_kg": "8.000",
+        "measured_outer_mm": [
+          125,
+          90,
+          80
+        ],
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "placed": true,
+        "reason": null,
+        "reason_code": null,
+        "required": true,
+        "size": [
+          125,
+          90,
+          80
+        ],
+        "sku": "001",
+        "target": true,
+        "uid": "CT-001-001"
+      },
+      {
+        "input_size": [
+          110,
+          90,
+          80
+        ],
+        "lot": "LOT-Y",
+        "mass_kg": "12.000",
+        "measured_outer_mm": [
+          110,
+          90,
+          80
+        ],
+        "origin": null,
+        "placed": false,
+        "reason": "Chưa xác định vì sao kiện này chưa được xếp.",
+        "reason_code": "UNKNOWN",
+        "required": false,
+        "size": null,
+        "sku": "002",
+        "target": true,
+        "uid": "CT-002-001"
+      },
+      {
+        "input_size": [
+          120,
+          90,
+          80
+        ],
+        "lot": "LOT-Z",
+        "mass_kg": "21.000",
+        "measured_outer_mm": [
+          120,
+          90,
+          80
+        ],
+        "origin": null,
+        "placed": false,
+        "reason": "Riêng kiện này đã vượt tải cho phép của container.",
+        "reason_code": "ITEM_OVER_PAYLOAD",
+        "required": false,
+        "size": null,
+        "sku": "003",
+        "target": true,
+        "uid": "CT-003-001"
+      }
+    ],
+    "state": "COMPLETED",
+    "total": 3,
+    "validated": true
+  },
+  "no_plan_view": {
+    "container": [
+      5867,
+      2330,
+      2350
+    ],
+    "container_id": "20DC",
+    "created_utc": "2026-12-11T05:41:01.462+00:00",
+    "id": "PACK-c180b5c27b23476eb710076e48784740",
+    "job_hash": "a736a43df6f5027f41bdd0d9a9729e697eeab25f34df230a4a9f2b3065459b87",
+    "job_id": "CARGO-20DC-7.000-5f88b56294421b54a57a201e2ab9d407720057f410d9e9b863944665f34581e4",
+    "job_revision": 2,
+    "lot_id": "dc05b64c002c42ee8cbdf5ed49265817",
+    "mass_kg": null,
+    "payload_kg": "7.000",
+    "placed": null,
+    "reason": "Không thể xếp đủ kiện bắt buộc trong giới hạn kích thước và tải đã khai báo.",
+    "remaining_kg": null,
+    "required_outside": null,
+    "required_outside_uids": null,
+    "revision": 5,
+    "rows": [
+      {
+        "input_size": [
+          125,
+          90,
+          80
+        ],
+        "lot": "LOT-X",
+        "mass_kg": "8.000",
+        "measured_outer_mm": [
+          125,
+          90,
+          80
+        ],
+        "origin": null,
+        "placed": null,
+        "reason": "Riêng kiện này đã vượt tải cho phép của container.",
+        "reason_code": "ITEM_OVER_PAYLOAD",
+        "required": true,
+        "size": null,
+        "sku": "001",
+        "target": true,
+        "uid": "CT-001-001"
+      },
+      {
+        "input_size": [
+          110,
+          90,
+          80
+        ],
+        "lot": "LOT-Y",
+        "mass_kg": "12.000",
+        "measured_outer_mm": [
+          110,
+          90,
+          80
+        ],
+        "origin": null,
+        "placed": null,
+        "reason": "Riêng kiện này đã vượt tải cho phép của container.",
+        "reason_code": "ITEM_OVER_PAYLOAD",
+        "required": false,
+        "size": null,
+        "sku": "002",
+        "target": true,
+        "uid": "CT-002-001"
+      },
+      {
+        "input_size": [
+          120,
+          90,
+          80
+        ],
+        "lot": "LOT-Z",
+        "mass_kg": "21.000",
+        "measured_outer_mm": [
+          120,
+          90,
+          80
+        ],
+        "origin": null,
+        "placed": null,
+        "reason": "Riêng kiện này đã vượt tải cho phép của container.",
+        "reason_code": "ITEM_OVER_PAYLOAD",
+        "required": false,
+        "size": null,
+        "sku": "003",
+        "target": true,
+        "uid": "CT-003-001"
+      }
+    ],
+    "state": "FAILED",
+    "total": 3,
+    "validated": false
+  },
+  "xlsx_sha256": [
+    "720345f703be10b3c2089ecbf8509a6bc4481bd3a681d25fbf432c2f27393ce5",
+    "333bd36a3e33d2b63ffbdfa1f2e80769cf411c7def72a4acf28904145889eca8"
+  ],
+  "cross_lot_refused": true,
+  "cross_version_mismatch_refused": true,
+  "no_plan_export_refused": true
+}

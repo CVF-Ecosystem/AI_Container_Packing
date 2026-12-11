@@ -1,0 +1,70 @@
+{
+  "lot": "D4-639325643666268645",
+  "exported_comparison_sides": {
+    "a": {
+      "lot_id": "04d1de0b442849dca2a54dcd93351d3b",
+      "run_id": "PACK-416bda0402b74929aba091eca0efa9ac",
+      "input_version": 3,
+      "sha256": "4baa9347e06cee94a7caf448f2e646b1ceab99b2b675522ab69701a5df344eac",
+      "selected_uid": "CT-001-001",
+      "sku": "000211",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "dimensions": [
+        340,
+        250,
+        200
+      ],
+      "measured_dimensions": [
+        340,
+        250,
+        200
+      ],
+      "reason": null
+    },
+    "b": {
+      "lot_id": "04d1de0b442849dca2a54dcd93351d3b",
+      "run_id": "PACK-f3545119e27e42bc9f01339b11768f58",
+      "input_version": 2,
+      "sha256": "e66560bb03567932bc805a4ff3f618f816c90945bf8a9aa07b248512b5ddbc2a",
+      "selected_uid": "CT-001-001",
+      "sku": "000211",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "dimensions": [
+        300,
+        250,
+        200
+      ],
+      "measured_dimensions": [
+        300,
+        250,
+        200
+      ],
+      "reason": null
+    }
+  },
+  "installed_executable_sha256": "5f746034ff651f6277b70729e454d7391f798b5ed3b831f8845f4b614c1a211a",
+  "canceled_solver_pid": 27188,
+  "canceled_lot_data_before_after_equal": true,
+  "omitted_uid_selection": "CT-003-001: Ngo\u00e0i \u00b7 Ri\u00eang ki\u1ec7n n\u00e0y \u0111\u00e3 v\u01b0\u1ee3t t\u1ea3i cho ph\u00e9p c\u1ee7a container.",
+  "one_side_only": {
+    "run_id": "PACK-8ca6bc6363514f409f0b055436bffa3d",
+    "input_version": 4,
+    "uid": "CT-002-004"
+  },
+  "reviewed_observations": {
+    "normal.json": "d5cfbb0cfc9c01bc171ef5aaff8876d62c86a0c81ce31ab515f6194de4dae30b",
+    "comparison.json": "23ece354f4280295646b53450ccfad374c826104f16c1fdc6e811789741165c0",
+    "window-process.json": "2eaae52aad604ab1550b825d19e02c0f6f1978511a10e09bf9de686aeaa3c74c",
+    "lifecycle.json": "652073b4f6b5f1679ccbf65165e5fe37f73a4a4a86614475211a49996ec16b38",
+    "omitted.json": "326beb489e5330dd803a4aa7eab72f57ec4ae37c2d82a82c9d6a233b78b2408a",
+    "added.json": "b715ace405e7b9798ef4b542fbbb9598ef970ec675a5d5acf79db67b7b9d1326"
+  }
+}

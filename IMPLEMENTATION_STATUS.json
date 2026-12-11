@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
   "projectName": "AI_Container_Packing_MVP",
-  "overallStatus": "D3_REVIEWED_D1_ENV_PENDING",
+  "overallStatus": "D4_REVIEWED_D1_ENV_PENDING",
   "currentPhase": "REVIEW",
   "completedCapabilities": [
     "Reviewed local Job-to-plan workflow for the fixed synthetic five-carton case and its low-payload derivative, with same-machine export and reopen.",
     "Independently reviewed one-container packing for four ISO presets with declared payload and the supported five cartons.",
-    "Independent technical review accepted the bounded editable manifest of 1–100 units using XYZ in one ISO preset with explicit payload.",
+    "Independent technical review accepted the bounded editable manifest of 1â€“100 units using XYZ in one ISO preset with explicit payload.",
     "Independent review accepted local UTF-8 cargo CSV template and atomic import for the bounded editable one-container workflow.",
     "Independent review accepted a bounded value-only XLSX cargo template and atomic import, with CSV parity on finite cases.",
     "Independent review accepted selected-snapshot BODY volume and declared payload utilization display for finite cases.",
@@ -18,14 +18,15 @@
     "Independent finite review accepted measurement source selection, shared active Job CAS, mixed required cargo, separate XY reserve, Job save and the rebuilt Windows package.",
     "Convergence recovery independently verified both observed native counterexamples and full synthetic Excel feedback flow within the shared budget.",
     "Installed D2 library independently accepted for L01-L05 on Windows, with separate named lots, clones, immutable run history, crash recovery and validated imports.",
-    "Installed D3 cargo table independently accepted for C01-C06 with keyboard entry, CSV/XLSX import, precise diagnostics, D2 history preservation and a 100-unit solve."
+    "Installed D3 cargo table independently accepted for C01-C06 with keyboard entry, CSV/XLSX import, precise diagnostics, D2 history preservation and a 100-unit solve.",
+    "D4 installed results workspace independently accepted for V01-V08: same-lot versions, UID-linked top/door projections, correct no-plan and timeout states, cancellation and per-run Excel export."
   ],
   "activeWorkOrders": [
     "docs/work_orders/desktop-d1.md"
   ],
   "knownLimitations": [
     "Internal readiness is developer-tested on this Windows x64 host and synthetic data; an operator walkthrough, second physical machine, OS-wide network disconnect and M3 field pilot are not yet observed.",
-    "Single dry container, XYZ upright, bounded 1–100 units and four reference presets; no certified loading path, carton strength or securing claim.",
+    "Single dry container, XYZ upright, bounded 1â€“100 units and four reference presets; no certified loading path, carton strength or securing claim.",
     "Stored result JSON reopens only with its matching local snapshot in the same installation; preserve app/local-runs.",
     "Measured profiles preserve source selection where supplied; declared dimensions and synthetic observations are not independent real-world measurements.",
     "X/Y virtual reserves are supported; Z reserve is unsupported in the current stacking profile. Partial results do not prove global optimality.",
@@ -163,7 +164,13 @@
     "docs/reviews/desktop-d3/independent-review.md",
     "docs/reviews/desktop-d3/window-acceptance.json",
     "docs/reviews/desktop-d3/upgrade-after.json",
-    "docs/reviews/desktop-d3/build.json"
+    "docs/reviews/desktop-d3/build.json",
+    "docs/reviews/desktop-d4/closure-evidence.md",
+    "docs/reviews/desktop-d4/independent-review.md",
+    "docs/reviews/desktop-d4/build.json",
+    "docs/reviews/desktop-d4/independent-ui-readback.json",
+    "docs/reviews/desktop-d4/lifecycle.json",
+    "docs/reviews/desktop-d4/upgrade-opened.json"
   ],
   "updatedAt": "2026-12-11"
 }
