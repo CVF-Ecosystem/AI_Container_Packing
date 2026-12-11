@@ -1,0 +1,18 @@
+{
+  "checked_workbook_rows_sha256": "5edaf2edc80331f7af2b462f94c4cac93270866af5e208e1542b4f6900f12970",
+  "fixture_sha256": "94d57f0a6ac8d28f21d6c09ffd44fa22581a06e37b3092cab42dd6c32f70a5ae",
+  "timed_solve_run": "PACK-3aabbf20a69a4d188bff373533bd855a",
+  "edition": "D11",
+  "app_sha256": "f5f4b3b68917483fade5d700883b4c89e58f1df897841188dc917563a8b6a1cf",
+  "library": "baf413a6f4274ce1be768fd4638ad592",
+  "lot": "a8e69f0075fd4493b5ce3031d3ade27d",
+  "run": "PACK-53256bc9eb30485ab71c8ff9fe96687f",
+  "job_hash": "d4290a92dc55134dda41e961605f079168f6b9343cc8cfb062d9dfa6cad64351",
+  "plan_hash": "596601bc51182691b1b48de4c45daaeb79ebdec8d025b85e60442a260e984444",
+  "probe_uid": "CT-001-002",
+  "above_floor": 84,
+  "placed": 99,
+  "total": 100,
+  "solve_s": 2.078,
+  "inspect_s": 0.639
+}

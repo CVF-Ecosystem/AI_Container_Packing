@@ -1,0 +1,48 @@
+{
+  "action": {
+    "packet": "docs/work_orders/desktop-d11-readiness.md",
+    "sha256": "b15d34cf1433fd69279eaf5f8bf5d6bd87eb401e7419389ab7130206bde62937",
+    "criteria": [
+      "R01",
+      "R02",
+      "R03",
+      "R04"
+    ]
+  },
+  "controlId": "CVF-DG-COV-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Independent Local REVIEWER assigned to D11 Windows installed readiness",
+  "authority": "Owner-authorized local U5 Windows installed readiness, exact D11 packet and R01-R04, pinned Core profile 1.4.0, preserved D6 through D10 baselines",
+  "decision": "ACCEPTED",
+  "rationale": "Trusted pre-dispatch verified complete D11 local criteria and the selected R01-R04.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/desktop-d11-readiness/admission/invocation-before.txt",
+      "sha256": "302a92c69c75361801547eda87772166403f6b4d5261b426879b073fda83ee0c"
+    },
+    "stdout": {
+      "path": "docs/reviews/desktop-d11-readiness/admission/before-stdout.json",
+      "sha256": "940f8a14e0799a7276334ee15bfa96616856eaf45303df6e85d8606a50c65757"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/desktop-d11-readiness/admission/before/pre-dispatch.json",
+      "sha256": "3566c7f03017c2300e25f66f23ed978f415d6b043dcd33c190c09a682bf34e25"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/desktop-d11-readiness/admission/previous-workspace-activation.json",
+      "sha256": "5f5b2d13e56e3d6d58c9064361e85e3f131e576c87e51dcd61d2439133d40cfd"
+    },
+    "criteria": {
+      "path": "docs/specs/desktop-ux-followup-criteria.md",
+      "sha256": "492d9fe7d0aca7ffe531bfb1bf5555c990fa04e034012644cad264cc2aa85504"
+    },
+    "comparison": {
+      "path": "docs/reviews/desktop-d11-readiness/admission/comparison-before.json",
+      "sha256": "9bb38f4d85bfb418f3859275ea20fb2da42a7d7d7156f203be318d4af40d6218"
+    },
+    "independentReview": {
+      "path": "docs/reviews/desktop-d11-readiness/admission/independent-review.md",
+      "sha256": "8b25c6cadedeec9615bab3f9646315f0905c5cf4fe456a39b001e7b1a43b629a"
+    }
+  }
+}

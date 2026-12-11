@@ -1,0 +1,65 @@
+{
+  "application_sha256": "0d3945fbbd86a132502dc449fc89acebe4e7dc4e1711826b20594459a2757556",
+  "fixture_sha256": "08d694e6d85e2f5e79fa572fbf8bdcd727c1ac7ee4997aefd4491accd5ea0ca4",
+  "saved_revision": 5,
+  "draft_payload_kg": "987.000",
+  "archived_versions_and_runs_preserved": true,
+  "transferred_lot_sha256": "ea798d1cfd75b7290894675a82d2966f580476190733442de919cc7114da5c86",
+  "backup_sha256": "19f6e03fc1ac50229c14af025d5cfa467d070762b6f883dc1764e230762fce42",
+  "receiver_lot_names": [
+    "D4-639325643666268645",
+    "D8 reviewer retained receiver",
+    "D8 reviewer synthetic first"
+  ],
+  "workbook_sha256": "c1193663878e727445b00286a4d5dfc601c43cdb257a27d70320331a32c600e8",
+  "workbook_facts": {
+    "lot": "04d1de0b442849dca2a54dcd93351d3b",
+    "revision": "3",
+    "run": "PACK-416bda0402b74929aba091eca0efa9ac",
+    "plan": "36818fcb7de24a0214f6d674aacd5c5b598e7f404117cb36ab630cb648db1f58",
+    "mass": "30.000",
+    "payload": "1000.000",
+    "uids": [
+      {
+        "A": "CT-001-001",
+        "B": "000211",
+        "F": "Đã xếp",
+        "N": "0",
+        "O": "0",
+        "P": "0"
+      },
+      {
+        "A": "CT-001-002",
+        "B": "000211",
+        "F": "Đã xếp",
+        "N": "342",
+        "O": "0",
+        "P": "0"
+      },
+      {
+        "A": "CT-002-001",
+        "B": "000212",
+        "F": "Đã xếp",
+        "N": "684",
+        "O": "0",
+        "P": "0"
+      },
+      {
+        "A": "CT-002-002",
+        "B": "000212",
+        "F": "Đã xếp",
+        "N": "936",
+        "O": "0",
+        "P": "0"
+      },
+      {
+        "A": "CT-002-003",
+        "B": "000212",
+        "F": "Đã xếp",
+        "N": "1188",
+        "O": "0",
+        "P": "0"
+      }
+    ]
+  }
+}

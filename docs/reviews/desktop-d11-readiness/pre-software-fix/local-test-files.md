@@ -1,0 +1,5 @@
+# D11 local Windows files and test isolation
+
+The exact installer leaves the versioned app directory `%LOCALAPPDATA%/ContainerLabDesktop-D11/app/5d6a37e933eda10ed615/` and the per-user Start link `%APPDATA%/Microsoft/Windows/Start Menu/Programs/Container Lab - Kiem tra.lnk`. `installed-package.json` and the installed `PACKAGE-MANIFEST.json` identify the application files. Earlier D6–D10 app links and data hashes matched before and after. The first scoped installation and these files remain on the development host.
+
+The worker's Windows cancellation and comparison checks left disposable synthetic library directories `%LOCALAPPDATA%/ContainerLabDesktop-D11/test-libraries/e8f9bb5243e147dab070ab2180b18775/` and `%LOCALAPPDATA%/ContainerLabDesktop-D11/test-libraries/9a813d58320345feb919445a3f20657b/`. Each contains `data/library.sqlite3` and a per-payload `data/runtime/5d6a37e933eda10ed615/` cache. The installed Python file list is tracked by its environment's package records. Separate temporary outputs for the backend regression stay within the project and are deleted on exit.

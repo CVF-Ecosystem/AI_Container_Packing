@@ -7,12 +7,36 @@ using System.Windows.Forms;
 
 internal static class DesktopSetup
 {
-#if DESKTOP_D3 || DESKTOP_D2
+#if DESKTOP_D11_RC2
+    private const string Edition = "D11-RC2";
+#elif DESKTOP_D11
+    private const string Edition = "D11";
+#elif DESKTOP_D10
+    private const string Edition = "D10";
+#elif DESKTOP_D9
+    private const string Edition = "D9";
+#elif DESKTOP_D8
+    private const string Edition = "D8";
+#elif DESKTOP_D7
+    private const string Edition = "D7";
+#elif DESKTOP_D3 || DESKTOP_D2
     private const string Edition = "D2";
 #else
     private const string Edition = "D1";
 #endif
-#if DESKTOP_D3
+#if DESKTOP_D11_RC2
+    private const string ProductName = "Container Lab - Kiểm tra RC2";
+#elif DESKTOP_D11
+    private const string ProductName = "Container Lab - Kiểm tra";
+#elif DESKTOP_D10
+    private const string ProductName = "Container Lab - So sánh";
+#elif DESKTOP_D9
+    private const string ProductName = "Container Lab - Nhập hàng";
+#elif DESKTOP_D8
+    private const string ProductName = "Container Lab - Thư viện";
+#elif DESKTOP_D7
+    private const string ProductName = "Container Lab - Phương án xếp";
+#elif DESKTOP_D3
     private const string ProductName = "Container Lab Desktop";
 #else
     private const string ProductName = "Container Lab Desktop " + Edition;
@@ -116,7 +140,22 @@ internal static class DesktopSetup
                     }
                 }
             }
-            CreateShortcut(Path.Combine(programs, ProductName + ".lnk"), app, destination);
+#if DESKTOP_D11_RC2
+            const string shortcutName = "Container Lab - Kiem tra RC2";
+#elif DESKTOP_D11
+            const string shortcutName = "Container Lab - Kiem tra";
+#elif DESKTOP_D10
+            const string shortcutName = "Container Lab - So sanh";
+#elif DESKTOP_D9
+            const string shortcutName = "Container Lab - Nhap hang";
+#elif DESKTOP_D8
+            const string shortcutName = "Container Lab - Thu vien";
+#elif DESKTOP_D7
+            const string shortcutName = "Container Lab - Phuong an xep";
+#else
+            const string shortcutName = ProductName;
+#endif
+            CreateShortcut(Path.Combine(programs, shortcutName + ".lnk"), app, destination);
         }
     }
 

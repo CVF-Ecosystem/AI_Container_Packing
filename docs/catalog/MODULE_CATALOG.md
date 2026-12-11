@@ -1,4 +1,4 @@
-﻿# Module Catalog
+# Module Catalog
 
 Machine-readable source: `docs/catalog/MODULE_REGISTRY.json`
 
@@ -6,15 +6,20 @@ Status: GOVERNED
 
 ## Metrics
 
-- Total modules: 9
+- Total modules: 14
 - Enforced: 0
-- Partial: 9
+- Partial: 14
 - Contract-only: 0
 - Stub: 0
 - Deprecated: 0
 
 | id | status | path | evidence | description |
 |---|---|---|---|---|
+| desktop-d10-run-comparison | PARTIAL | `desktop/d10/ComparisonWorkspace.cs` | docs/reviews/desktop-d10-comparison/independent-review.md | Installed local A/B comparison preserves source identity, synchronized selection, rendering modes and per-run workbook export. |
+| desktop-d11-result-readability | PARTIAL | `desktop/d11/ResultReadability.cs` | docs/reviews/desktop-d11-readiness/compact-rc2/independent-review.md | Installed rc.2 compact first opening independently accepted at 120 and 144 DPI, including keyboard, wide and high contrast checks. Separate physical 1366x768 at 150 percent remains open. |
+| desktop-d7-result-workspace | PARTIAL | `desktop/d7/D7ResultWorkspace.cs` | docs/reviews/desktop-d7-result/independent-review.md | Installed development-host evidence covers source-bound result inspection, stacked UID selection, replay and XLSX export. Wider Windows environment and field claims remain separate. |
+| desktop-d8-library-workspace | PARTIAL | `desktop/d8/LibraryWorkspace.cs` | docs/reviews/desktop-d8-library/independent-review.md | Installed synthetic evidence covers library search, same-window navigation, draft preservation and additive history recovery. |
+| desktop-d9-cargo-entry | PARTIAL | `desktop/d9/CargoEntryUI.cs` | docs/reviews/desktop-d9-cargo/independent-review.md | Installed keyboard, CSV/XLSX validation and unchanged historical XLSX are independently verified in the bounded development host cases. |
 | m1-local-packing | PARTIAL | `app/container_app.py` | docs/reviews/dimension-profile/independent-review.md | Solves bounded one-bin manifests with per-line nominal, measured-outer or conservative declared dimensions; virtual reserves remain zero. |
 | m1-replay | PARTIAL | `preview/viewer.html` | docs/reviews/single-container-partial/independent-review.md | Presents selected-snapshot placement, unplaced units and utilization; exports and reopens same-installation snapshots without asserting route safety. |
 | m2-active-job-cas | PARTIAL | `app/active_job.py` | docs/reviews/measurement-atomic-cargo/independent-review.md | Serializes canonical local active Job updates using exact identity and revision conflict detection. |

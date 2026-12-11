@@ -1,0 +1,83 @@
+{
+  "app_sha256": "66fbad4475e89c53ae4dfc46f2b07d78b042348578574a6541edb92b106d1ed4",
+  "test_library": "5ed40440ef1b4d79a84e71f08c159287",
+  "run": "PACK-dbca16c9281340e28328ada7c12d9909",
+  "cases": [
+    {
+      "mode": "compact",
+      "dpi": 120,
+      "client_px": [
+        1113,
+        559
+      ],
+      "client_dip": [
+        890.4,
+        447.2
+      ],
+      "launch_to_result_grid_seconds": 0.9616113,
+      "summary": "Lần tính: Hoàn tất · Kết quả: Đã xếp đủ · Đã xếp/tổng: 5/5 · Bắt buộc còn ngoài: 0\n10-12-2026 22:50:05 · Container 20DC · Tải đã xếp: 54.000 kg / 1000.000 kg\nĐã xếp đủ các kiện mục tiêu.",
+      "cartoned_pixels_in_scene": 3714,
+      "screenshot": "worker-compact-opening.png",
+      "playback": "▶ Phát",
+      "source": "Phương án của phiên bản đã lưu 1 · Bản nháp hiện tại khớp phiên bản đã lưu.  Nguồn: PACK-dbca16c9281340e28328ada7c12d9909",
+      "forward_tab": [
+        "D7Previous",
+        "D7Next",
+        "D7Reset",
+        "D7Speed",
+        "",
+        "D7Yaw",
+        "D7Pitch",
+        "D7Zoom",
+        "D7FitCargo",
+        "D7FitContainer",
+        "CameraHome",
+        "CameraDoor",
+        "CameraTop",
+        "D7Cut",
+        "D7Restore",
+        "ResultSearch"
+      ],
+      "reverse_tab": [
+        "D7Restore",
+        "D7Cut",
+        "CameraTop",
+        "CameraDoor",
+        "CameraHome",
+        "D7FitContainer",
+        "D7FitCargo",
+        "D7Zoom",
+        "D7Pitch",
+        "D7Yaw",
+        "",
+        "D7Speed",
+        "D7Reset",
+        "D7Next",
+        "D7Previous",
+        "D7Play"
+      ],
+      "detail": "STACK-B-002 · SKU CARTON-STACK-DEMO · Đã xếp\nKích thước đầu vào (mm): 580 × 430 × 300 · Kích thước xếp (mm): 580 × 430 × 300\nKhối lượng: 12.000 kg · Bắt buộc: Có\nTọa độ (mm): 5 × 5 × 300 · Đáy: 300 mm · Được đỡ bởi: STACK-A-001 · Hướng: XYZ",
+      "projected": "Hình chiếu bằng (X/Y)",
+      "workbook": "worker-20DC-00f8044e.xlsx",
+      "workbook_sha256": "759bcf9fd0701d5d01b5387e298c11ce689df8a48e1117be93181847293a2400"
+    },
+    {
+      "mode": "wide",
+      "dpi": 120,
+      "client_px": [
+        1920,
+        1111
+      ],
+      "client_dip": [
+        1536.0,
+        888.8
+      ],
+      "launch_to_result_grid_seconds": 0.9161762,
+      "summary": "Lần tính: Hoàn tất · Kết quả: Đã xếp đủ · Đã xếp/tổng: 5/5 · Bắt buộc còn ngoài: 0\n10-12-2026 22:50:05 · Container 20DC · Tải đã xếp: 54.000 kg / 1000.000 kg\nĐã xếp đủ các kiện mục tiêu.",
+      "cartoned_pixels_in_scene": 6390,
+      "screenshot": "worker-wide-opening.png",
+      "playback": "▶ Phát",
+      "source": "Phương án của phiên bản đã lưu 1 · Bản nháp hiện tại khớp phiên bản đã lưu.  Nguồn: PACK-dbca16c9281340e28328ada7c12d9909"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# D11 compact opening successor
+
+The opening screenshot for the 5/5 stacked lot shows only part of the container outline at 910.67 × 441.33 DIP. Scrolling the result exposes the cargo. The previously verified scroll offset is already zero on load. The controls and fixed-height scene together exceed the available vertical space. This distinct visual failure was identified on the one-monitor alternative requested by the owner.
+
+Within D11 R02, deliver a separate Windows 1.5.0-rc.2 under the existing D11 product and review directories. Preserve the signed rc.1 installer and installed executable, its normal Start entry and library. Isolate successor Start and sample data. Use a compact composition that respects the available height, keeps status and the playback warning readable, and shows actual cartons on first open. Retain the existing wide inspector, camera, filters, selection, comparison, export and navigation. Execute only local synthetic checks.
+
+Worker supplies source, package identity, installed replay evidence and a test fixture for the reviewer. Independent reviewer must size the window before entering the result, observe the opening at 144 DPI and compact 125%, check visible carton pixels before scrolling and verify camera, keyboard, comparison return, wide and high contrast behavior. Preserve earlier independent verdicts for their exact candidate. Track original physical 1366 × 768 / 150% separately. No publication, deployment, commit or provider call.

@@ -1,0 +1,34 @@
+{
+  "library_id": "f4988a2c0ad44f2380c8cbfd52509fc8",
+  "app_sha256": "c10365928b0b44e70a8d809b48af71dbdcf40f15cc556e4a524d5bc0596bff2f",
+  "installer_sha256": "0dd6ad70f47eee2dd25f9519cab2cc26759c52a2d180ee74d400d40b9921934b",
+  "lot": "Lot Test Cargo",
+  "labels": [
+    " Container ",
+    "Loại container",
+    " Tải kg ",
+    "Tải trên kg",
+    "Bắt buộc"
+  ],
+  "first_two_skus": [
+    "000211",
+    "000212"
+  ],
+  "initial_saved_revision": 2,
+  "invalid_files": {
+    "invalid-middle.xlsx": {
+      "filename": "Tệp đã chọn: invalid-middle.xlsx",
+      "diagnostic": "Dòng 3, cột C, Số lượng: quantity phải là ô số nguyên dương.",
+      "focus": "BrowseCargo"
+    },
+    "invalid-middle.csv": {
+      "filename": "Tệp đã chọn: invalid-middle.csv",
+      "diagnostic": "Dòng 3, cột C, Số lượng: Nhập số nguyên từ 1 đến 100.",
+      "focus": "BrowseCargo"
+    }
+  },
+  "corrected_filename": "Tệp đã chọn: valid-100.xlsx",
+  "corrected_revision": 3,
+  "saved_result": "Đã xếp đủ · Đã xếp/tổng: 100/100 · Kiện bắt buộc còn ngoài: 0 · Tải đã xếp: 100.000 kg\nĐã xếp đủ các kiện mục tiêu.",
+  "result_source": "Phương án của phiên bản đã lưu 3 · Bản nháp hiện tại khớp phiên bản đã lưu.  Nguồn: PACK-59104ee98cd947009f5fc9d37c1109c6"
+}

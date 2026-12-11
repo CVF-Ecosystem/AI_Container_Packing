@@ -42,7 +42,37 @@ public partial class MainWindow
     {
         var choices=new List<KeyValuePair<string,string>>();
         foreach(Row row in runs.Items) choices.Add(new KeyValuePair<string,string>(row.Id,row.Label));
+#if DESKTOP_D7
+        var previous=Content;
+#if DESKTOP_D8
+        bool draftDirty=DraftIsDirty();
+#else
+        bool draftDirty=cargoDirty || draftName.Text.Trim()!=S(current,"name") ||
+            !SamePayload(payload.Text.Trim(),S(current,"payload"));
+#endif
+        var workspace=new D7ResultWorkspace(lotId,S(current,"name"),runId,choices,S(current,"draft_revision"),draftDirty);
+#if DESKTOP_D10
+        ComparisonWorkspace comparison=null;
+        EventHandler cleanup=null;
+        cleanup=delegate { if(comparison!=null)comparison.Dispose(); workspace.Dispose(); Closed-=cleanup; };
+        Closed+=cleanup;
+        workspace.Back += delegate { cleanup(this,EventArgs.Empty); Content=previous; };
+        workspace.CompareRequested += delegate {
+            comparison=new ComparisonWorkspace(lotId, S(current,"name"), runId, choices);
+            comparison.Back += delegate { comparison.Dispose(); comparison=null; Content=workspace;
+#if DESKTOP_D11
+                workspace.RestoreComparisonFocus();
+#endif
+            };
+            Content=comparison;
+        };
+#else
+        workspace.Back += delegate { workspace.Dispose(); Content=previous; };
+#endif
+        Content=workspace;
+#else
         var window=new ResultWindow(lotId,S(current,"name"),runId,choices); window.Owner=this; window.Show();
+#endif
     }
 }
 

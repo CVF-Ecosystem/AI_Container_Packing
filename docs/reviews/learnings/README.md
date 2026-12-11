@@ -34,7 +34,7 @@ Machine intake stays at docs/learning_intake/<findingId>.intake.json via the pin
 
 ## Record Index
 
-No reusable finding recorded yet. Replace this sentence with linked source records when available.
+- [Visible output of an installed Windows application](windows-visible-output.md) covers a blank WPF foreground window that passed accessibility and offscreen rendering checks.
 
 ## Claim Boundary
 

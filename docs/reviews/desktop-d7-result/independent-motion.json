@@ -1,0 +1,34 @@
+{
+  "app_sha256": "b040b940ef12c95c6ace94862bc2df17188aae77924d1e6c3b9b3117f6497001",
+  "fixture_sha256": "ba6a61ab0be08f42f1b86d8acab7cf64f882afbcb892cc604df972f06e8a10cd",
+  "library_id": "1a59d037b3ff449dad3be3639495ce08",
+  "clicked_detail": "STACK-B-002 · Đã xếp\nĐáy: 300 mm · Được đỡ bởi: STACK-A-001 · Hướng: XYZ",
+  "clicked_face_window_pixels": [
+    410,
+    215
+  ],
+  "warnings": [
+    "Thứ tự và chuyển động chỉ để minh họa; đường đưa hàng chưa được kiểm tra, không chứng nhận an toàn bốc xếp."
+  ],
+  "speed": "0,5×",
+  "moving_first": {
+    "progress": "Bước 0/5 · Đang hiện: 1 · Tổng đã xếp: 5/5",
+    "body_pixels": 717,
+    "body_image_hash": "1876C8BBF6943D0702532A6E9C7E4CC915DB27E4BCA20BDC97FFD0AE73B41A29"
+  },
+  "moving_second": {
+    "progress": "Bước 0/5 · Đang hiện: 1 · Tổng đã xếp: 5/5",
+    "body_pixels": 714,
+    "body_image_hash": "60CB703A55C22CD85BB804D98F82060E5996EA62C6342BE5E2B39A399583B70D"
+  },
+  "paused": {
+    "progress": "Bước 0/5 · Đang hiện: 1 · Tổng đã xếp: 5/5",
+    "body_pixels": 717,
+    "body_image_hash": "DD01E92202EE81DCAE8819D80C83BF7B27FA61561308A5AA47D6F7D4EB9F2CEB"
+  },
+  "paused_later": {
+    "progress": "Bước 0/5 · Đang hiện: 1 · Tổng đã xếp: 5/5",
+    "body_pixels": 717,
+    "body_image_hash": "DD01E92202EE81DCAE8819D80C83BF7B27FA61561308A5AA47D6F7D4EB9F2CEB"
+  }
+}

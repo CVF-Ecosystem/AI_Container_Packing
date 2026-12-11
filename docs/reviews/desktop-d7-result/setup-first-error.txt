@@ -1,0 +1,7 @@
+System.IO.FileNotFoundException: Unable to save shortcut "C:\Users\DELL\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Container Lab - Phuong án x?p.lnk".
+   at System.Dynamic.ComRuntimeHelpers.CheckThrowException(Int32 hresult, ExcepInfo& excepInfo, UInt32 argErr, String message)
+   at CallSite.Target(Closure , CallSite , ComObject )
+   at System.Dynamic.UpdateDelegates.UpdateAndExecute1[T0,TRet](CallSite site, T0 arg0)
+   at System.Dynamic.UpdateDelegates.UpdateAndExecuteVoid1[T0](CallSite site, T0 arg0)
+   at DesktopSetup.Install()
+   at DesktopSetup.Main(String[] args)

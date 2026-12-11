@@ -1,0 +1,74 @@
+{
+  "app_sha256": "c10365928b0b44e70a8d809b48af71dbdcf40f15cc556e4a524d5bc0596bff2f",
+  "historical_runs": {
+    "PACK-8ca6bc6363514f409f0b055436bffa3d": {
+      "view_sha256": "569d112baf7e3ea60848cada0818bb67cdc84ad08ee22684422cada088f2d925",
+      "excel_parts_sha256": {
+        "[Content_Types].xml": "de7b6ad03ba57780707e68a38d9b57cb5c95f8cde27469d3aed927a03aa5b93e",
+        "_rels/.rels": "f2f3948a1b6f661f2a5169a86b7029166acd4b79d7abfd37fa2b646fe302bfd6",
+        "xl/_rels/workbook.xml.rels": "2372344717cc04fdf4983d6b5a2a815515cb851c5fcca40de351ff35dfdd63a2",
+        "xl/styles.xml": "e033b5ad27439144b7967eafbca8a558bc5ae4c65d08f610de48f804c1fa8241",
+        "xl/workbook.xml": "59b173ce6ee83112fa9ac22f6179cb8d3ebf87b566f00f21f93a23df0feb0452",
+        "xl/worksheets/sheet1.xml": "8a7deaf7634ee2690aa24fc21e80c55a2dc3754964ba8e94d87c148f660e22b1",
+        "xl/worksheets/sheet2.xml": "95207f18e8d79bdd2acd60b91c25188b1d4f5e46d406f3ea79f0a1f6f264b1ad"
+      }
+    },
+    "PACK-416bda0402b74929aba091eca0efa9ac": {
+      "view_sha256": "cfdf3d66ff5531bf4f23b0a64d34da02142b85d6b7bb0ee488061e8d7f4208cd",
+      "excel_parts_sha256": {
+        "[Content_Types].xml": "de7b6ad03ba57780707e68a38d9b57cb5c95f8cde27469d3aed927a03aa5b93e",
+        "_rels/.rels": "f2f3948a1b6f661f2a5169a86b7029166acd4b79d7abfd37fa2b646fe302bfd6",
+        "xl/_rels/workbook.xml.rels": "2372344717cc04fdf4983d6b5a2a815515cb851c5fcca40de351ff35dfdd63a2",
+        "xl/styles.xml": "e033b5ad27439144b7967eafbca8a558bc5ae4c65d08f610de48f804c1fa8241",
+        "xl/workbook.xml": "59b173ce6ee83112fa9ac22f6179cb8d3ebf87b566f00f21f93a23df0feb0452",
+        "xl/worksheets/sheet1.xml": "6996bc76f69f67b36fdfb546b7e03ebc7f3b591e4ca7c9dd8989bf100aa37a26",
+        "xl/worksheets/sheet2.xml": "d90c2a8952fe0d006c46a501141403218e31a141310a2811121e407ff10f3eda"
+      }
+    },
+    "PACK-f3545119e27e42bc9f01339b11768f58": {
+      "view_sha256": "0378a175fb33508dd3b201587f1d6e810e955bd89ebb781e2cb873cf95a7cd7c",
+      "excel_parts_sha256": {
+        "[Content_Types].xml": "de7b6ad03ba57780707e68a38d9b57cb5c95f8cde27469d3aed927a03aa5b93e",
+        "_rels/.rels": "f2f3948a1b6f661f2a5169a86b7029166acd4b79d7abfd37fa2b646fe302bfd6",
+        "xl/_rels/workbook.xml.rels": "2372344717cc04fdf4983d6b5a2a815515cb851c5fcca40de351ff35dfdd63a2",
+        "xl/styles.xml": "e033b5ad27439144b7967eafbca8a558bc5ae4c65d08f610de48f804c1fa8241",
+        "xl/workbook.xml": "59b173ce6ee83112fa9ac22f6179cb8d3ebf87b566f00f21f93a23df0feb0452",
+        "xl/worksheets/sheet1.xml": "5819b74f63519fc41820491c048cb8be335f570714d42642061e781e448687c7",
+        "xl/worksheets/sheet2.xml": "878f59a5cae6172c08bb53b3c84330f1994b4bbf2e26aa1329ea5aa492204537"
+      }
+    }
+  },
+  "invalid_file_diagnostics": {
+    "xlsx": {
+      "column": "C",
+      "error": "Dòng 3, cột C, Số lượng: quantity phải là ô số nguyên dương.",
+      "field": "quantity",
+      "ok": false,
+      "reason": "quantity phải là ô số nguyên dương.",
+      "row": 3,
+      "source": "file"
+    },
+    "csv": {
+      "column": "C",
+      "error": "Dòng 3, cột C, Số lượng: Nhập số nguyên từ 1 đến 100.",
+      "field": "quantity",
+      "ok": false,
+      "reason": "Nhập số nguyên từ 1 đến 100.",
+      "row": 3,
+      "source": "file"
+    }
+  },
+  "grid_error": {
+    "column": null,
+    "error": "Dòng 1, Kg mỗi kiện: Khối lượng mỗi kiện phải lớn hơn 0.",
+    "field": "mass_kg",
+    "ok": false,
+    "reason": "Khối lượng mỗi kiện phải lớn hơn 0.",
+    "row": 1,
+    "source": "grid"
+  },
+  "stale_code": "CONFLICT",
+  "original_revision": 4,
+  "saved_revision": 5,
+  "corrected_quantity": 100
+}

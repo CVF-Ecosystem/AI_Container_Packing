@@ -1,0 +1,13 @@
+# D11 exact Windows candidate and installed-readiness return
+
+Risk: R2
+Worker: Local D11 implementation, packaging and verification workers
+Reviewer: Independent Local REVIEWER for Windows D11 installed readiness
+
+The development host installed Windows x64 `1.5.0-rc.1`. Setup SHA-256 `03f762a7652e8415c84b0f79c62d607257027916c771799224565e6cb51d4d4a` and installed app SHA-256 `d3078eb0c8db3d932e3623533dace373ed43c3de9c479d78666cf10f4c780c46`. The normal `Container Lab - Kiem tra` Start link points to the distinct D11 payload. Exact readback matched 665 embedded/installed files, 23 build source hashes and 15 frozen previous artifacts. D6 through D10 installed executable, shortcut and available active library database and WAL hashes matched before/after. [Installed identity](installed-package.json) · [Earlier editions before](prior-editions-before.json) · [Earlier editions after](prior-editions-after.json)
+
+The D11 result workspace has an adaptive view arrangement, search and filters for the selected result, and additional selected carton data. It uses the same saved source for replay, comparison and XLSX. Separate exact-package evidence is required for actual physical display profiles, high contrast, performance, cancellation, recovery, native timeout and retained earlier workbook behavior. Development-host results do not close D6 R06, D5 B07, D1 environment or M3. No commit or external release was performed.
+
+The worker replayed actual native Cancel through the exact D11 Start window. It reaped the observed process and kept old draft/history. The same installed release exercised same-window wide/narrow comparison, including unavailable state and both separate native Excel dialogs. Both workbook files match separate archived source records. The inherited harness uses `independent-window.json` and `independent-readback.json` as names, while these D11 files are worker-produced; independent D11 review is separately recorded. [Cancel](installed-cancel.json) · [Comparison window](independent-window.json) · [Workbook readback](independent-readback.json).
+
+The final exact installed runtime passed fixture transfer, additive restore and malformed archive refusal, preserving 3 lots, 6 versions and 3 archived runs. Six transferred/recovered XLSX readbacks matched historical source. Genuine native TIMEOUT supplied one validated 31/90 result and one unavailable result, with Excel accepted only for the validated result. The fresh non-timeout no-plan branch also refused export. [Recovery and lifecycle](regression/installed-regression.json) · [Local file custody](local-test-files.md).

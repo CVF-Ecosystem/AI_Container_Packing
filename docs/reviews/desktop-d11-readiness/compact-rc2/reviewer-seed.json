@@ -1,0 +1,45 @@
+{
+  "edition": "D11-RC2",
+  "app_sha256": "66fbad4475e89c53ae4dfc46f2b07d78b042348578574a6541edb92b106d1ed4",
+  "library": "72a21bd2b3e04ad3980618e806a38c4b",
+  "run": "PACK-dbca16c9281340e28328ada7c12d9909",
+  "placed": 5,
+  "total": 5,
+  "snapshot": {
+    "run_id": "PACK-dbca16c9281340e28328ada7c12d9909",
+    "plan_sha256": "b5fad904a89aa1d242c4d484ec10550b27f256d99f00aa13fbcaf1b005a58355",
+    "job_sha256": "a3d7ba1eef88707f7347ed775ed5b4ef037374f41528c1eb1478fd90f36d71ee",
+    "top": {
+      "input_size": [
+        580,
+        430,
+        300
+      ],
+      "lot": "LOT-STACK-B",
+      "mass_kg": "12.000",
+      "measured_outer_mm": null,
+      "orientation": "XYZ",
+      "origin": [
+        5,
+        5,
+        300
+      ],
+      "placed": true,
+      "reason": null,
+      "reason_code": null,
+      "required": true,
+      "size": [
+        580,
+        430,
+        300
+      ],
+      "sku": "CARTON-STACK-DEMO",
+      "supporters": [
+        "STACK-A-001"
+      ],
+      "target": true,
+      "uid": "STACK-B-002"
+    },
+    "workbook_sha256": "a0e2c669f4242f31d50f1fbacbd2ea749c3a3758baa2f696036407041aebe235"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "project_head": "f3478328b6ea8c1e7d136786936a317a69aa6db2",
+  "prior_release_and_review_files_sha256": {
+    "release/desktop-d6/Container-Lab-Desktop-1.0.0-rc.1-Offline-Verification.zip": "fa94ab4796b3f0cd1f737cf89066558e788f3ca784b4364cc6913aedd4247eb2",
+    "release/desktop-d6/Container-Lab-Desktop-1.0.0-rc.1-Windows-x64-Setup.exe": "5a3f5343b1d8fdfc52ed307cd688a80564f22959ab8bd23bb4b7a368f2bcc8ef",
+    "release/desktop-d7/Container-Lab-Desktop-1.1.0-rc.1-Windows-x64-Setup.exe": "1d1c0379fd53e8f289b717b13bc45017535ddfc8250c31dd75dba49b59fbda62",
+    "release/desktop-d7/DOC-TRUOC-KHI-MO.md": "56a1cda35b780da22b0548f1292c55162ea03f2be7102c14e53d5bd4af5b361c",
+    "release/desktop-d7/Mau-20DC/20DC.json": "ba6a61ab0be08f42f1b86d8acab7cf64f882afbcb892cc604df972f06e8a10cd",
+    "release/desktop-d8/Container-Lab-Desktop-1.2.0-rc.1-Windows-x64-Setup.exe": "afa4a57d8a4e5830cc5c7580cdb194d286c4d280f0fe3e762f5ebfe288fc2db3",
+    "release/desktop-d8/DOC-TRUOC-KHI-MO.md": "92a12dfc797568c4fb701d4305d20fed44d8cba3d1b7aa939724aa9e1c852b3b",
+    "release/desktop-d9/Container-Lab-Desktop-1.3.0-rc.1-Windows-x64-Setup.exe": "0dd6ad70f47eee2dd25f9519cab2cc26759c52a2d180ee74d400d40b9921934b",
+    "docs/reviews/desktop-d9-cargo/build.json": "c96ff37c0a71cad5260bc3d719b381a461652525acd9f67c129c14ad1bf59f5e",
+    "docs/reviews/desktop-d9-cargo/installed-package.json": "19adb65656c8e09ca6da80ca716a19dbc265c4c589346329a049b297ccc5666f",
+    "docs/reviews/desktop-d9-cargo/independent-review.md": "6d6f29586d89646399ee640c825e0596606a37c5cf2f6d96ea3f4101da20dd5f"
+  },
+  "commit_authorized": false
+}

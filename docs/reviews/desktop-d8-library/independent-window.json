@@ -1,0 +1,30 @@
+{
+  "candidate_sha256": "0d3945fbbd86a132502dc449fc89acebe4e7dc4e1711826b20594459a2757556",
+  "source_library": "ea8f5d5b43224c05a19ff47e707a3431",
+  "receiver_library": "f0ea6f09c9ab4d10b3f47d508e62c8c2",
+  "archived_lot": "D4-639325643666268645",
+  "archived_run": "PACK-416bda0402b74929aba091eca0efa9ac",
+  "start_heading": "Thư viện lô",
+  "empty_state": "Chưa có lô nào. Nhập tên và chọn Tạo lô để bắt đầu.",
+  "no_match_state": "Không tìm thấy lô phù hợp. Hãy xóa hoặc đổi từ tìm kiếm.",
+  "refresh_preserves_selected_lot": true,
+  "opened_saved_result": "Phương án của phiên bản đã lưu 3 · Bản nháp đã thay đổi so với lần tính này.  Nguồn: PACK-416bda0402b74929aba091eca0efa9ac",
+  "cancel_kept_draft": true,
+  "rejected_save_message": "Tải cho phép: Nhập tải cho phép theo kg, dùng dấu chấm và tối đa ba chữ số thập phân.",
+  "rejected_save_kept_draft": true,
+  "navigation_availability_during_reload": {
+    "draft_payload_enabled": false,
+    "open_lot_enabled": false,
+    "lot_list_enabled": false
+  },
+  "navigation_resumed_after_reload": true,
+  "saved_payload": "987",
+  "discard_kept_saved_987": true,
+  "support": "Container Lab Desktop · phiên bản 1.2.0-rc.1",
+  "recovery": "Đã phục hồi 2 lô; giữ nguyên 0 lô đã có.",
+  "recovered_run": "Phương án của phiên bản đã lưu 3 · Bản nháp đã thay đổi so với lần tính này.  Nguồn: PACK-416bda0402b74929aba091eca0efa9ac",
+  "transfer": "independent-3d1b885c668d4e7e925faaedd1e66dae.cllot",
+  "backup": "independent-3d1b885c668d4e7e925faaedd1e66dae.clbackup",
+  "workbook": "independent-3d1b885c668d4e7e925faaedd1e66dae.xlsx",
+  "receiver_marker_retained": true
+}

@@ -1,0 +1,24 @@
+{
+  "stage": "before",
+  "recordedUtc": "2026-12-11T10:42:45.0562752Z",
+  "hashes": {
+    "D6": {
+      "start": "be45b4cee6b05e3ba73dc8532c68067320d440a76bcf7e1ab6809899bcacfa3d",
+      "app": "a502eb325f5275acd2f8d168666c9540ffa881724fe847f6419430570b3f4fc3",
+      "installer": "5a3f5343b1d8fdfc52ed307cd688a80564f22959ab8bd23bb4b7a368f2bcc8ef",
+      "appDirectory": "09fafdb133b539f78857",
+      "library": "1eade8d49466f0b8632770cae0ce6db4facf7c225e371e3120f980815445c12e",
+      "library-wal": null,
+      "library-shm": null
+    },
+    "D7": {
+      "start": "852ef12660e268f608f61cfc3aba01ca83512f5864b752bf2b71c8680552fc7d",
+      "app": "b040b940ef12c95c6ace94862bc2df17188aae77924d1e6c3b9b3117f6497001",
+      "installer": "1d1c0379fd53e8f289b717b13bc45017535ddfc8250c31dd75dba49b59fbda62",
+      "appDirectory": "9289d973856100c4d478",
+      "library": null,
+      "library-wal": null,
+      "library-shm": null
+    }
+  }
+}

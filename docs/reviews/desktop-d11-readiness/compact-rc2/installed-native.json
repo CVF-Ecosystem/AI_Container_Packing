@@ -1,0 +1,471 @@
+{
+  "app_sha256": "66fbad4475e89c53ae4dfc46f2b07d78b042348578574a6541edb92b106d1ed4",
+  "shortcut": "Container Lab - Kiem tra RC2",
+  "fixture": "PACK-dbca16c9281340e28328ada7c12d9909",
+  "library": "72a21bd2b3e04ad3980618e806a38c4b",
+  "profiles": [
+    {
+      "id": "compact-120dpi",
+      "before_open": {
+        "dpi": 120,
+        "client_px": [
+          1113,
+          559
+        ],
+        "client_dip": [
+          890.4,
+          447.2
+        ],
+        "outer": [
+          48,
+          50,
+          1179,
+          656
+        ],
+        "state": "Normal",
+        "display_px": [
+          1920,
+          1200
+        ],
+        "work_area_px": [
+          1920,
+          1140
+        ]
+      },
+      "after_open": {
+        "dpi": 120,
+        "client_px": [
+          1113,
+          559
+        ],
+        "client_dip": [
+          890.4,
+          447.2
+        ],
+        "outer": [
+          48,
+          50,
+          1179,
+          656
+        ]
+      },
+      "summary": "Lần tính: Hoàn tất · Kết quả: Đã xếp đủ · Đã xếp/tổng: 5/5 · Bắt buộc còn ngoài: 0\n10-12-2026 22:50:05 · Container 20DC · Tải đã xếp: 54.000 kg / 1000.000 kg\nĐã xếp đủ các kiện mục tiêu.",
+      "source": "Phương án của phiên bản đã lưu 1 · Bản nháp hiện tại khớp phiên bản đã lưu.  Nguồn: PACK-dbca16c9281340e28328ada7c12d9909",
+      "first_open": {
+        "image": "compact-120dpi-first-open.png",
+        "bitmap_px": [
+          1131,
+          606
+        ],
+        "sampled_standard_cargo_pixels": 150
+      },
+      "first_scroll_percent": 0.0,
+      "first_view_controls": [
+        {
+          "id": "D7Back",
+          "name": "← Quay lại nhập hàng",
+          "on_screen": true
+        },
+        {
+          "id": "D7Compare",
+          "name": "So sánh lần tính",
+          "on_screen": true
+        },
+        {
+          "id": "D7Export",
+          "name": "Xuất Excel",
+          "on_screen": true
+        },
+        {
+          "id": "D7Play",
+          "name": "▶ Phát",
+          "on_screen": true
+        },
+        {
+          "id": "D7Next",
+          "name": "Bước tiếp ▶",
+          "on_screen": true
+        }
+      ],
+      "first_view_warning": "Thứ tự và chuyển động chỉ để minh họa; đường đưa hàng chưa được kiểm tra, không chứng nhận an toàn bốc xếp.",
+      "previous_step": "Bước 4/5 · Đang hiện: 4 · Tổng đã xếp: 5/5",
+      "next_step": "Bước 5/5 · Đang hiện: 5 · Tổng đã xếp: 5/5",
+      "search_px": 33.0,
+      "layout": "stacked",
+      "detail": "STACK-B-002 · SKU CARTON-STACK-DEMO · Đã xếp\nKích thước đầu vào (mm): 580 × 430 × 300 · Kích thước xếp (mm): 580 × 430 × 300\nKhối lượng: 12.000 kg · Bắt buộc: Có\nTọa độ (mm): 5 × 5 × 300 · Đáy: 300 mm · Được đỡ bởi: STACK-A-001 · Hướng: XYZ",
+      "projection": "Hình chiếu bằng (X/Y)",
+      "projected": {
+        "image": "compact-120dpi-projection.png",
+        "bitmap_px": [
+          1131,
+          606
+        ],
+        "sampled_standard_cargo_pixels": 0
+      },
+      "compare_source": "A · 10-12-2026 22:50:05 · Phiên bản 1\nMã lần tính: PACK-dbca16c9281340e28328ada7c12d9909\nLần tính: Hoàn tất\nKết quả: Đã xếp đủ · Đã xếp đủ các kiện mục tiêu.\nContainer: 20DC · Tải cho phép: 1000.000 kg\nĐã xếp/tổng: 5/5",
+      "comparison": {
+        "image": "compact-120dpi-comparison.png",
+        "bitmap_px": [
+          1131,
+          606
+        ],
+        "sampled_standard_cargo_pixels": 360
+      },
+      "focus_restored": "D7Compare",
+      "system_scale": "125% (Recommended)",
+      "high_contrast": false,
+      "status": "PASS"
+    },
+    {
+      "id": "compact-144dpi",
+      "before_open": {
+        "dpi": 144,
+        "client_px": [
+          1366,
+          662
+        ],
+        "client_dip": [
+          910.67,
+          441.33
+        ],
+        "outer": [
+          48,
+          50,
+          1436,
+          768
+        ],
+        "state": "Normal",
+        "display_px": [
+          1920,
+          1200
+        ],
+        "work_area_px": [
+          1920,
+          1128
+        ]
+      },
+      "after_open": {
+        "dpi": 144,
+        "client_px": [
+          1366,
+          662
+        ],
+        "client_dip": [
+          910.67,
+          441.33
+        ],
+        "outer": [
+          48,
+          50,
+          1436,
+          768
+        ]
+      },
+      "summary": "Lần tính: Hoàn tất · Kết quả: Đã xếp đủ · Đã xếp/tổng: 5/5 · Bắt buộc còn ngoài: 0\n10-12-2026 22:50:05 · Container 20DC · Tải đã xếp: 54.000 kg / 1000.000 kg\nĐã xếp đủ các kiện mục tiêu.",
+      "source": "Phương án của phiên bản đã lưu 1 · Bản nháp hiện tại khớp phiên bản đã lưu.  Nguồn: PACK-dbca16c9281340e28328ada7c12d9909",
+      "first_open": {
+        "image": "compact-144dpi-first-open.png",
+        "bitmap_px": [
+          1388,
+          718
+        ],
+        "sampled_standard_cargo_pixels": 206
+      },
+      "first_scroll_percent": 0.0,
+      "first_view_controls": [
+        {
+          "id": "D7Back",
+          "name": "← Quay lại nhập hàng",
+          "on_screen": true
+        },
+        {
+          "id": "D7Compare",
+          "name": "So sánh lần tính",
+          "on_screen": true
+        },
+        {
+          "id": "D7Export",
+          "name": "Xuất Excel",
+          "on_screen": true
+        },
+        {
+          "id": "D7Play",
+          "name": "▶ Phát",
+          "on_screen": true
+        },
+        {
+          "id": "D7Next",
+          "name": "Bước tiếp ▶",
+          "on_screen": true
+        }
+      ],
+      "first_view_warning": "Thứ tự và chuyển động chỉ để minh họa; đường đưa hàng chưa được kiểm tra, không chứng nhận an toàn bốc xếp.",
+      "previous_step": "Bước 4/5 · Đang hiện: 4 · Tổng đã xếp: 5/5",
+      "next_step": "Bước 5/5 · Đang hiện: 5 · Tổng đã xếp: 5/5",
+      "search_px": 40.0,
+      "layout": "stacked",
+      "detail": "STACK-B-002 · SKU CARTON-STACK-DEMO · Đã xếp\nKích thước đầu vào (mm): 580 × 430 × 300 · Kích thước xếp (mm): 580 × 430 × 300\nKhối lượng: 12.000 kg · Bắt buộc: Có\nTọa độ (mm): 5 × 5 × 300 · Đáy: 300 mm · Được đỡ bởi: STACK-A-001 · Hướng: XYZ",
+      "projection": "Hình chiếu bằng (X/Y)",
+      "projected": {
+        "image": "compact-144dpi-projection.png",
+        "bitmap_px": [
+          1388,
+          718
+        ],
+        "sampled_standard_cargo_pixels": 0
+      },
+      "compare_source": "A · 10-12-2026 22:50:05 · Phiên bản 1\nMã lần tính: PACK-dbca16c9281340e28328ada7c12d9909\nLần tính: Hoàn tất\nKết quả: Đã xếp đủ · Đã xếp đủ các kiện mục tiêu.\nContainer: 20DC · Tải cho phép: 1000.000 kg\nĐã xếp/tổng: 5/5",
+      "comparison": {
+        "image": "compact-144dpi-comparison.png",
+        "bitmap_px": [
+          1388,
+          718
+        ],
+        "sampled_standard_cargo_pixels": 540
+      },
+      "focus_restored": "D7Compare",
+      "system_scale": "150%",
+      "high_contrast": false,
+      "status": "PASS"
+    },
+    {
+      "id": "wide-120dpi",
+      "before_open": {
+        "dpi": 120,
+        "client_px": [
+          1920,
+          1111
+        ],
+        "client_dip": [
+          1536.0,
+          888.8
+        ],
+        "outer": [
+          -9,
+          -9,
+          1929,
+          1149
+        ],
+        "state": "Maximized",
+        "display_px": [
+          1920,
+          1200
+        ],
+        "work_area_px": [
+          1920,
+          1140
+        ]
+      },
+      "after_open": {
+        "dpi": 120,
+        "client_px": [
+          1920,
+          1111
+        ],
+        "client_dip": [
+          1536.0,
+          888.8
+        ],
+        "outer": [
+          -9,
+          -9,
+          1929,
+          1149
+        ]
+      },
+      "summary": "Lần tính: Hoàn tất · Kết quả: Đã xếp đủ · Đã xếp/tổng: 5/5 · Bắt buộc còn ngoài: 0\n10-12-2026 22:50:05 · Container 20DC · Tải đã xếp: 54.000 kg / 1000.000 kg\nĐã xếp đủ các kiện mục tiêu.",
+      "source": "Phương án của phiên bản đã lưu 1 · Bản nháp hiện tại khớp phiên bản đã lưu.  Nguồn: PACK-dbca16c9281340e28328ada7c12d9909",
+      "first_open": {
+        "image": "wide-120dpi-first-open.png",
+        "bitmap_px": [
+          1920,
+          1140
+        ],
+        "sampled_standard_cargo_pixels": 253
+      },
+      "first_scroll_percent": -1.0,
+      "first_view_controls": [
+        {
+          "id": "D7Back",
+          "name": "← Quay lại nhập hàng",
+          "on_screen": true
+        },
+        {
+          "id": "D7Compare",
+          "name": "So sánh lần tính",
+          "on_screen": true
+        },
+        {
+          "id": "D7Export",
+          "name": "Xuất Excel",
+          "on_screen": true
+        },
+        {
+          "id": "D7Play",
+          "name": "▶ Phát",
+          "on_screen": true
+        },
+        {
+          "id": "D7Next",
+          "name": "Bước tiếp ▶",
+          "on_screen": true
+        }
+      ],
+      "first_view_warning": "Thứ tự và chuyển động chỉ để minh họa; đường đưa hàng chưa được kiểm tra, không chứng nhận an toàn bốc xếp.",
+      "previous_step": "Bước 4/5 · Đang hiện: 4 · Tổng đã xếp: 5/5",
+      "next_step": "Bước 5/5 · Đang hiện: 5 · Tổng đã xếp: 5/5",
+      "search_px": 1268.0,
+      "layout": "split",
+      "detail": "STACK-B-002 · SKU CARTON-STACK-DEMO · Đã xếp\nKích thước đầu vào (mm): 580 × 430 × 300 · Kích thước xếp (mm): 580 × 430 × 300\nKhối lượng: 12.000 kg · Bắt buộc: Có\nTọa độ (mm): 5 × 5 × 300 · Đáy: 300 mm · Được đỡ bởi: STACK-A-001 · Hướng: XYZ",
+      "projection": "Hình chiếu bằng (X/Y)",
+      "projected": {
+        "image": "wide-120dpi-projection.png",
+        "bitmap_px": [
+          1920,
+          1140
+        ],
+        "sampled_standard_cargo_pixels": 1032
+      },
+      "compare_source": "A · 10-12-2026 22:50:05 · Phiên bản 1\nMã lần tính: PACK-dbca16c9281340e28328ada7c12d9909\nLần tính: Hoàn tất\nKết quả: Đã xếp đủ · Đã xếp đủ các kiện mục tiêu.\nContainer: 20DC · Tải cho phép: 1000.000 kg\nĐã xếp/tổng: 5/5",
+      "comparison": {
+        "image": "wide-120dpi-comparison.png",
+        "bitmap_px": [
+          1920,
+          1140
+        ],
+        "sampled_standard_cargo_pixels": 360
+      },
+      "focus_restored": "D7Compare",
+      "system_scale": "125% (Recommended)",
+      "high_contrast": false,
+      "status": "PASS"
+    },
+    {
+      "id": "contrast-compact-120dpi",
+      "before_open": {
+        "dpi": 120,
+        "client_px": [
+          1113,
+          559
+        ],
+        "client_dip": [
+          890.4,
+          447.2
+        ],
+        "outer": [
+          48,
+          50,
+          1179,
+          656
+        ],
+        "state": "Normal",
+        "display_px": [
+          1920,
+          1200
+        ],
+        "work_area_px": [
+          1920,
+          1140
+        ]
+      },
+      "after_open": {
+        "dpi": 120,
+        "client_px": [
+          1113,
+          559
+        ],
+        "client_dip": [
+          890.4,
+          447.2
+        ],
+        "outer": [
+          48,
+          50,
+          1179,
+          656
+        ]
+      },
+      "summary": "Lần tính: Hoàn tất · Kết quả: Đã xếp đủ · Đã xếp/tổng: 5/5 · Bắt buộc còn ngoài: 0\n10-12-2026 22:50:05 · Container 20DC · Tải đã xếp: 54.000 kg / 1000.000 kg\nĐã xếp đủ các kiện mục tiêu.",
+      "source": "Phương án của phiên bản đã lưu 1 · Bản nháp hiện tại khớp phiên bản đã lưu.  Nguồn: PACK-dbca16c9281340e28328ada7c12d9909",
+      "first_open": {
+        "image": "contrast-compact-120dpi-first-open.png",
+        "bitmap_px": [
+          1131,
+          606
+        ],
+        "sampled_standard_cargo_pixels": 0
+      },
+      "first_scroll_percent": 0.0,
+      "first_view_controls": [
+        {
+          "id": "D7Back",
+          "name": "← Quay lại nhập hàng",
+          "on_screen": true
+        },
+        {
+          "id": "D7Compare",
+          "name": "So sánh lần tính",
+          "on_screen": true
+        },
+        {
+          "id": "D7Export",
+          "name": "Xuất Excel",
+          "on_screen": true
+        },
+        {
+          "id": "D7Play",
+          "name": "▶ Phát",
+          "on_screen": true
+        },
+        {
+          "id": "D7Next",
+          "name": "Bước tiếp ▶",
+          "on_screen": true
+        }
+      ],
+      "first_view_warning": "Thứ tự và chuyển động chỉ để minh họa; đường đưa hàng chưa được kiểm tra, không chứng nhận an toàn bốc xếp.",
+      "previous_step": "Bước 4/5 · Đang hiện: 4 · Tổng đã xếp: 5/5",
+      "next_step": "Bước 5/5 · Đang hiện: 5 · Tổng đã xếp: 5/5",
+      "search_px": 33.0,
+      "layout": "stacked",
+      "detail": "STACK-B-002 · SKU CARTON-STACK-DEMO · Đã xếp\nKích thước đầu vào (mm): 580 × 430 × 300 · Kích thước xếp (mm): 580 × 430 × 300\nKhối lượng: 12.000 kg · Bắt buộc: Có\nTọa độ (mm): 5 × 5 × 300 · Đáy: 300 mm · Được đỡ bởi: STACK-A-001 · Hướng: XYZ",
+      "projection": "Hình chiếu bằng (X/Y)",
+      "projected": {
+        "image": "contrast-compact-120dpi-projection.png",
+        "bitmap_px": [
+          1131,
+          606
+        ],
+        "sampled_standard_cargo_pixels": 0
+      },
+      "compare_source": "A · 10-12-2026 22:50:05 · Phiên bản 1\nMã lần tính: PACK-dbca16c9281340e28328ada7c12d9909\nLần tính: Hoàn tất\nKết quả: Đã xếp đủ · Đã xếp đủ các kiện mục tiêu.\nContainer: 20DC · Tải cho phép: 1000.000 kg\nĐã xếp/tổng: 5/5",
+      "comparison": {
+        "image": "contrast-compact-120dpi-comparison.png",
+        "bitmap_px": [
+          1131,
+          606
+        ],
+        "sampled_standard_cargo_pixels": 0
+      },
+      "focus_restored": "D7Compare",
+      "system_scale": "125% (Recommended)",
+      "high_contrast": true,
+      "status": "PASS"
+    }
+  ],
+  "original": {
+    "scale": "125% (Recommended)",
+    "display_px": [
+      1920,
+      1200
+    ],
+    "contrast_flags": 126,
+    "contrast_theme": "High Contrast Black"
+  },
+  "restored_contrast": [
+    126,
+    "High Contrast Black"
+  ],
+  "restored_scale": "125% (Recommended)",
+  "restore_failures": []
+}

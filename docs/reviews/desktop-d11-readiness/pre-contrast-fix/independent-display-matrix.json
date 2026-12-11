@@ -1,0 +1,71 @@
+{
+  "app_sha256": "381ef89665d7e961aab034b0355398ff877b0c8e38a3959282325c3a1ebbffd7",
+  "fixture": "PACK-dbca16c9281340e28328ada7c12d9909",
+  "library_id": "01868bc23200499a9938e9dfb6c2c45d",
+  "original": {
+    "display": {
+      "width": 1920,
+      "height": 1200,
+      "frequency": 60,
+      "bits": 32
+    },
+    "scale": "125% (Recommended)",
+    "contrast_flags": 126,
+    "contrast_scheme": "High Contrast Black"
+  },
+  "cases": [
+    {
+      "requested": "1366x768 at 100%, high contrast = False, compact = False",
+      "status": "OPEN",
+      "reason": "Reverse Tab did not reach the result scene from the inspector"
+    },
+    {
+      "requested": "1366x768 at 125%, high contrast = False, compact = False",
+      "status": "OPEN",
+      "reason": "Reverse Tab did not reach the result scene from the inspector"
+    },
+    {
+      "requested": "1366x768 at 150%, high contrast = False, compact = False",
+      "status": "OPEN",
+      "reason": "Actual window DPI 120 differs from 144; no sign-out will be performed"
+    },
+    {
+      "requested": "1920x1080 at 100%, high contrast = False, compact = False",
+      "status": "OPEN",
+      "reason": "Reverse Tab did not reach the result scene from the inspector"
+    },
+    {
+      "requested": "1920x1080 at 125%, high contrast = False, compact = False",
+      "status": "OPEN",
+      "reason": "Reverse Tab did not reach the result scene from the inspector"
+    },
+    {
+      "requested": "1920x1080 at 150%, high contrast = False, compact = False",
+      "status": "OPEN",
+      "reason": "Reverse Tab did not reach the result scene from the inspector"
+    },
+    {
+      "requested": "1920x1080 at 125%, high contrast = False, compact = True",
+      "status": "OPEN",
+      "reason": "Reverse Tab did not reach the result scene from the inspector"
+    },
+    {
+      "requested": "1366x768 at 125%, high contrast = True, compact = False",
+      "status": "OPEN",
+      "reason": "Reverse Tab did not reach the result scene from the inspector"
+    }
+  ],
+  "restored": {
+    "display": {
+      "width": 1920,
+      "height": 1200,
+      "frequency": 60,
+      "bits": 32
+    },
+    "scale": "125% (Recommended)",
+    "contrast_flags": 126,
+    "contrast_scheme": "High Contrast Black",
+    "matches_original": true
+  },
+  "restore_errors": []
+}

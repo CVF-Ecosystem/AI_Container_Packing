@@ -1,10 +1,30 @@
 # Kế hoạch thiết kế lại Container Lab Desktop
 
-Ngày 11/12/2026. Phạm vi đề xuất là ứng dụng Windows chạy ngoại tuyến. Mốc xuất phát là bản nội bộ 1.0.0-rc.1. Tài liệu này mô tả công việc sắp làm.
+Ngày 11/12/2026. Lộ trình đi từ bản Windows nội bộ 1.0.0-rc.1 đến bản 1.5.0-rc.2. Các đề xuất ban đầu và cách kiểm được giữ bên dưới để đối chiếu.
+
+**Đã nghiệm thu 5/5 mục UI/UX Windows.** Chủ dự án đã duyệt phép thử cửa sổ ở 150% cho mục kiểm bản cài. [Quyết định nghiệm thu](../reviews/desktop-d11-readiness/compact-rc2/nghiem-thu-ui-ux.md)
+
+**Bản bàn giao trên máy phát triển:** [Bộ cài RC2, hướng dẫn và hai lô mẫu](../../release/desktop-d11/Container-Lab-1.5.0-rc.2-Windows-x64.zip). Hai mẫu đã nhập được từ gói giải nén vào thư viện trống. RC2 đạt 5/6 cấu hình vật lý, cùng cửa sổ hẹp và tương phản cao. Tại 1366 × 768 Windows trả về 120 DPI. Cửa sổ tương đương ở đúng 144 DPI đã đạt; tiêu chí vật lý gốc còn mở. [Số đo RC2](../reviews/desktop-d11-readiness/compact-rc2/independent-display-matrix.json) · [Biên bản bàn giao](../reviews/desktop-d11-readiness/compact-rc2/local-handover-review.md)
+
+## Kết quả trên bản Windows
+
+| Phần việc | Kết quả đã quan sát |
+| --- | --- |
+| Xem phương án | Chọn được kiện tầng trên bằng hình hoặc bảng, đọc đúng cao độ đáy 300 mm và kiện đỡ. Có thể phát lại, xoay bằng chuột, chuyển sang hình chiếu từ cửa hoặc từ trên. [Kiểm phương án](../reviews/desktop-d7-result/independent-review.md) · [Kiểm camera](../reviews/desktop-d10-comparison/installed-camera.json) |
+| Thư viện | Tìm và mở lô bằng bàn phím, quay về đúng bản nháp và lần tính. Khi đổi lô, ứng dụng cho lưu, bỏ thay đổi hoặc quay lại. [Kiểm thư viện](../reviews/desktop-d8-library/independent-review.md) |
+| Nhập hàng | Nhập CSV, Excel hoặc dán bảng. Trong ca sai số lượng ở C3, dữ liệu cũ được giữ nguyên. Sau khi sửa, bản đã lưu tính được 100/100 kiện. [Kiểm nhập hàng](../reviews/desktop-d9-cargo/independent-review.md) |
+| So sánh | Hai lần tính cùng lô dùng chung hướng nhìn. Có thể thấy kiện chỉ xuất hiện ở một bên, kiện còn ngoài và lần tính chưa có phương án. Từng tệp Excel khớp mã kiện và vị trí của đúng lần tính. [Kiểm so sánh](../reviews/desktop-d10-comparison/independent-review.md) |
+| Bản cài 1.5 | Ở ca 100 kiện, trong đó 99 kiện xếp được, cửa sổ sẵn sàng cho chọn kiện sau 1,263 giây. Bản sửa đã hiện hình và bảng trong cửa sổ Windows thông thường. [Ảnh thực tế](../reviews/desktop-d11-readiness/D11-dense-0.png) · [Số đo](../reviews/desktop-d11-readiness/performance.md) |
+
+**Bản sửa 1.5.0-rc.2.** Ở cửa sổ thấp, hình kiện nằm ngay dưới nút phát và dòng lưu ý. Nhóm đặt kích thước cửa sổ trước khi mở phương án rồi chụp ảnh trước thao tác cuộn. Cả hai mức phóng Windows 125% và 150% đều hiện cụm kiện ngay khi mở. [Ảnh cửa sổ ở 150%](../reviews/desktop-d11-readiness/compact-rc2/compact-144dpi-first-open.png) · [Số đo từ bản đã cài](../reviews/desktop-d11-readiness/compact-rc2/installed-native.json)
+
+Bản RC2 mở phương án 100 kiện đến khi chọn được kiện trong 0,943 giây ở góc nhìn 3D và 0,965 giây ở hình chiếu bằng trên máy phát triển. Hai tệp Excel xuất từ màn hình so sánh khớp hai lần tính đã lưu. Khi dừng bộ giải, bản nháp và lịch sử vẫn nguyên vẹn. [Kiểm tra bổ sung trên RC2](../reviews/desktop-d11-readiness/compact-rc2/supplemental-review.md)
+
+**Phạm vi kiểm bản 1.5.0-rc.1.** Cửa sổ thực đã qua kiểm ở 1366×768 với tỷ lệ 100% và 125%, và 1920×1080 với tỷ lệ 100%, 125% và 150%. Ca tương phản cao và cửa sổ hẹp 890,4×447,2 đơn vị bố cục cũng đã chạy được. Riêng ở 1366×768 khi yêu cầu 150%, Windows của máy thử trả về 120 DPI, tương ứng 125%. Nhóm giữ ca 144 DPI mở cho một màn hình Windows hỗ trợ tổ hợp này. Việc kiểm bộ cài trên máy Windows sạch, ngắt mạng vẫn thuộc lộ trình Windows trước đó. [Kết quả từng cấu hình](../reviews/desktop-d11-readiness/independent-display-matrix.json) · [Biên bản bản cài](../reviews/desktop-d11-readiness/independent-review.md)
 
 ## Vấn đề cần giải quyết
 
-Ảnh hiện tại cho thấy 5/5 kiện đã xếp nhưng hình chiếu bằng chỉ lộ bốn hình chữ nhật. Kiện STACK-B-002 nằm trên STACK-A-001 ở cao độ 300 mm. Người xem phải dò bảng tọa độ mới nhận ra tầng thứ hai. Cửa sổ kết quả nổi trên màn hình nhập liệu, trong khi bộ chọn so sánh, mã lần tính và bảng chi tiết cùng tranh chỗ với hình. Trong mã hiện tại, ResultWindow mở cửa sổ riêng và vẽ các mặt chiếu bằng Canvas.
+Ảnh lúc bắt đầu lộ trình cho thấy 5/5 kiện đã xếp nhưng hình chiếu bằng chỉ lộ bốn hình chữ nhật. Kiện STACK-B-002 nằm trên STACK-A-001 ở cao độ 300 mm. Người xem phải dò bảng tọa độ mới nhận ra tầng thứ hai. Cửa sổ kết quả nổi trên màn hình nhập liệu, trong khi bộ chọn so sánh, mã lần tính và bảng chi tiết cùng tranh chỗ với hình. Trong mã hiện tại, ResultWindow mở cửa sổ riêng và vẽ các mặt chiếu bằng Canvas.
 
 ## Tham khảo trước khi dựng nguyên mẫu
 
@@ -26,6 +46,8 @@ Thử hai cách đóng khung ban đầu trên cùng lô 20DC. Góc toàn contain
 
 ## Chọn ý tưởng và đóng góp lại cho gói CVF
 
+Trong lần kiểm bản 1.5, dữ liệu và điều khiển của cửa sổ vẫn phản hồi khi phần hình lên trắng. Sau khi so sánh cùng bản cài ở hai chế độ vẽ, nhóm đã sửa lỗi trong ứng dụng và lưu bài học về cách kiểm ảnh cửa sổ thật. Đề xuất đã được ghi trong dự án để người duy trì gói xem xét. [Bài học và ảnh đối chứng](../reviews/learnings/windows-visible-output.md)
+
 Gói UI/UX của CVF là nguồn tham khảo tùy chọn. Nhóm chọn hoặc kết hợp ý tưởng theo thao tác người dùng cần hoàn thành và kết quả quan sát trên Container Lab. Ví dụ, với hai kiện chồng nhau, thử kết hợp thao tác chọn mã từ danh sách của EasyCargo, đường viền và nhãn theo ngữ cảnh lấy cảm hứng từ Goodloading, cùng góc nhìn hoặc mặt cắt tham khảo từ SketchUp. Ghi lại người xem chỉ đúng kiện trên cùng hay không, có đọc đúng cao độ không và phải đổi góc bao nhiêu lần.
 
 Sau khi kiểm nguyên mẫu, người điều phối đối chiếu phát hiện với nội dung gói hiện có. Nếu có điểm mới dùng được cho ứng dụng khác, ghi tình huống, cách đã thử, kết quả và giới hạn vào [hồ sơ bài học của dự án](../reviews/learnings/README.md), kèm đề xuất cụ thể cho người duy trì gói. Ví dụ có thể đề xuất cách giữ liên kết giữa dòng đang chọn và vật thể bị che trong cảnh 3D. Đây hiện là giả thuyết để thử. Ghi riêng quyết định tiếp nhận và phiên bản gói có thay đổi khi có phản hồi.
@@ -46,17 +68,21 @@ Sau khi kiểm nguyên mẫu, người điều phối đối chiếu phát hiệ
 
 ## Thứ tự thực hiện
 
-Ước lượng dưới đây tính theo ngày công phát triển và kiểm tra, cần cập nhật sau nguyên mẫu. Nhóm phát triển dùng dữ liệu mẫu tới hết bước 5.
+Theo quyết định ngày 11/12/2026, nhóm thực hiện theo thứ tự dưới đây. Dữ liệu và bản cài của các lần kiểm trước là mốc đối chiếu. [Đánh giá đã được chủ dự án đồng ý](../reviews/DANH_GIA_GOP_Y_CLAUDE_UI_UX_WINDOWS.md)
 
-| Bước | Đầu ra, người phụ trách | Điều kiện chuyển bước |
+| Thứ tự | Việc người dùng làm được | Nhóm phát triển kiểm bằng cách nào |
 | --- | --- | --- |
-| 1 · Nguyên mẫu kết quả (2–3 ngày công) | Người thiết kế giao diện dựng bố cục và người phát triển 3D tạo cảnh tương tác bằng WPF Viewport3D, dùng đúng hồ sơ 5 kiện trong ảnh. | Mở mặc định thấy bốn kiện ở sàn và một kiện ở tầng trên. Bấm kiện trên cùng đọc được STACK-B-002, đáy 300 mm. Xoay, lọc độ cao và đặt lại góc nhìn dùng được trên máy chạy offline. |
-| 2 · Thư viện và điều hướng (2–3 ngày công) | Người phát triển giao diện tách danh sách lô khỏi vùng làm việc, làm rõ tên lô, trạng thái bản nháp và thao tác chính. Đưa sao lưu, phục hồi và trợ giúp vào các vị trí có nhãn. | Mở lại lô cũ, qua lại giữa nhập hàng và kết quả, tìm lại đúng lô và lần tính. Khi rời bản nháp đang sửa, ứng dụng cho phép lưu hoặc quay lại. |
-| 3 · Nhập và sửa kiện (2–3 ngày công) | Người phát triển giao diện gom thông số container thành một nhóm, bảng hàng có đơn vị ở đầu cột. Đặt lỗi ngay tại dòng, ô và trường cần sửa. | Tạo lô, nhập CSV hoặc dán bảng, tìm và sửa dòng sai, đánh dấu kiện bắt buộc, lưu rồi tính được bằng bàn phím. Dữ liệu đã nhập còn nguyên sau một lần nhập lỗi. |
-| 4 · Tích hợp kết quả, lịch sử và xuất (3–5 ngày công) | Người phát triển 3D nối cảnh với kết quả đã lưu, đồng bộ danh sách và bảng chi tiết, bổ sung so sánh và xuất Excel. | Kiểm dữ liệu cũ, kiện chồng, kiện có kích thước sau xoay, xếp một phần, kiện bắt buộc còn ngoài và lần tính chưa có phương án đạt. Đối chiếu mã, tọa độ và kích thước với Excel. Kết quả không đạt hiển thị rõ trạng thái và khóa xuất. |
-| 5 · Kiểm bản cài (2–3 ngày công) | Người kiểm độc lập dùng bản đóng gói, mở thư viện D6 có sẵn, phục hồi bản sao và chạy lại các ca trên. | Ở 1366×768 và 1920×1080, thử tỷ lệ hiển thị 100% và 125%, đọc được trạng thái và dùng được nút chính. Với 100 kiện, đo thời gian mở, chọn và xoay trên máy kiểm, ghi cấu hình và lỗi hình. Thử chuyển sang hình chiếu 2D nếu máy không dựng được 3D. Lưu ảnh và kết quả đối chiếu. |
+| 1 · Xem phương án đã lưu (U1 và phần đầu U4) | Mở kết quả trong cửa sổ chính, chọn kiện trên hình hoặc trong danh sách, đọc cao độ và kiện đỡ, xem lại từng bước, xuất đúng lần tính. | Dùng hồ sơ 20DC có STACK-B-002 ở cao độ 300 mm. Mở riêng hồ sơ D6 có năm kiện ở sàn để kiểm lịch sử và Excel. Kiểm xếp một phần, hết giờ, đã dừng và chưa có phương án đạt. Giữ cảnh báo đường đưa hàng cạnh nút phát. |
+| 2 · Thư viện và điều hướng (U2) | Tìm lô, mở bản nháp, quay lại phương án đã lưu; truy cập sao lưu, phục hồi và trợ giúp. | Thử thư viện rỗng, tìm không ra, đổi trang khi còn sửa dở và mở lại lô cũ. |
+| 3 · Nhập hàng (U3) | Tạo lô, nhập CSV/XLSX hoặc dán bảng, sửa đúng ô lỗi, lưu và tính chỉ bằng bàn phím. | Dùng tệp có lỗi ở giữa, đối chiếu dữ liệu trước và sau, rồi sửa và tính lại. |
+| 4 · So sánh (phần còn lại U4) | Chọn hai lần tính, thấy khác biệt theo mã kiện và xuất riêng từng bên. | Đối chiếu nguồn, mã kiện, trạng thái, kích thước và tọa độ với Excel từng lần. |
+| 5 · Kiểm bản cài (U5) | Dùng được màn hình kết quả trên laptop và thư viện cũ. | Kiểm bố cục, bàn phím, chế độ hiển thị dự phòng, phục hồi thư viện và thao tác với 100 kiện. Ghi cấu hình máy, mức phóng Windows, thời gian mở đến khi chọn được kiện và độ trễ khi đổi góc. |
 
-Người điều phối rà kết quả sau từng bước. Ưu tiên sửa ngay nếu mô hình vẽ sai kiện, chọn nhầm lần tính hoặc che trạng thái kiện bắt buộc. Tổng dự kiến **11–17 ngày công**. Phần ứng dụng tái sử dụng bộ tính, thư viện lô và bộ xuất Excel hiện có. Việc thay đổi thuật toán xếp hoặc mô phỏng đường đưa hàng qua cửa cần quyết định phạm vi riêng.
+Đội phát triển so sánh hai góc nhìn ngay ở bước 1. Ước lượng lại sau phép thử trên bản Windows. Dự toán sơ bộ 20–30 ngày công cho lộ trình chính; nếu làm thêm gói sửa nhanh riêng thì 21–32 ngày công. Bản D6 vẫn cần được kiểm trên máy Windows sạch ngoại tuyến thứ hai.
+
+Hồ sơ [cách kiểm](../specs/desktop-d7-result-criteria.md) và [phạm vi thực hiện đầu tiên](../work_orders/desktop-d7-result.md) theo dõi riêng bước 1. Nhóm giữ phần so sánh và các bước còn lại trong lộ trình này.
+
+Bản 1.2.0-rc.1 đã qua kiểm tra độc lập phần Thư viện lô và điều hướng trên máy Windows phát triển. Người kiểm đã mở lô bằng bàn phím, thử ba lựa chọn khi có thay đổi chưa lưu và phục hồi một thư viện có sẵn dữ liệu. [Biên bản kiểm tra](../reviews/desktop-d8-library/independent-review.md)
 
 ## Ý kiến đánh giá độc lập trước khi triển khai
 
@@ -78,7 +104,7 @@ Việc kiểm trên máy Windows sạch thứ hai theo [lộ trình Windows](LO_
   "authority": {
     "path": "docs/specs/roadmap-coverage-criteria.md",
     "heading": "## UX redesign milestones",
-    "sha256": "672352b12ea9db7c59e38784f4dbad4be2a0e8d44d3f636d957e40fab43dbaa9"
+    "sha256": "04bc9250afb24dea453ea10b3980c0ec67a1d929daf26dd93bb34d6af34ea58e"
   },
   "milestone": {
     "id": "ROADMAP_UX",
@@ -90,66 +116,122 @@ Việc kiểm trên máy Windows sạch thứ hai theo [lộ trình Windows](LO_
       "decision": "Evaluate outcome and preserve remaining work"
     }
   },
-  "phase": "PLAN",
+  "phase": "REVIEW",
   "action": {
-    "kind": "PLAN",
-    "selected": [],
+    "kind": "REVIEW",
+    "selected": [
+      "U5"
+    ],
     "owner": "Local orchestrator",
-    "output": "Project roadmap and bounded work orders",
+    "output": "docs/reviews/desktop-d11-readiness/compact-rc2/nghiem-thu-ui-ux.md",
     "budgetMinutes": 120,
     "stop": "Stop at an unapproved external or scope boundary",
-    "next": "Select and admit the next bounded action"
+    "next": "Retain physical display compatibility and separate clean Windows and field actions."
   },
   "rows": [
     {
       "id": "U1",
-      "state": "NOT_STARTED",
-      "gap": "Interactive five-carton scene and inspection of the upper carton.",
+      "state": "VERIFIED",
+      "gap": "",
       "owner": "Local development team",
       "destination": "docs/reviews/",
-      "evidence": []
+      "evidence": [
+        {
+          "path": "docs/reviews/desktop-d7-result/independent-review.md",
+          "sha256": "9807b7aa651c77d57b260a68188440c80b49ac01c81f7b24ff65f6f0acb714a3"
+        }
+      ]
     },
     {
       "id": "U2",
-      "state": "NOT_STARTED",
-      "gap": "Library and navigation across draft and saved result.",
+      "state": "VERIFIED",
+      "gap": "",
       "owner": "Local development team",
       "destination": "docs/reviews/",
-      "evidence": []
+      "evidence": [
+        {
+          "path": "docs/reviews/desktop-d8-library/independent-review.md",
+          "sha256": "acd89298e9af7f6d8897cf230cf065eec94385dad8b65490c56ca567eb816a35"
+        }
+      ]
     },
     {
       "id": "U3",
-      "state": "NOT_STARTED",
-      "gap": "Keyboard cargo entry with local validation and error recovery.",
+      "state": "VERIFIED",
+      "gap": "",
       "owner": "Local development team",
       "destination": "docs/reviews/",
-      "evidence": []
+      "evidence": [
+        {
+          "path": "docs/reviews/desktop-d9-cargo/independent-review.md",
+          "sha256": "6d6f29586d89646399ee640c825e0596606a37c5cf2f6d96ea3f4101da20dd5f"
+        }
+      ]
     },
     {
       "id": "U4",
-      "state": "NOT_STARTED",
-      "gap": "Saved-result visualization, comparison and matching Excel export.",
+      "state": "VERIFIED",
+      "gap": "",
       "owner": "Local development team",
       "destination": "docs/reviews/",
-      "evidence": []
+      "evidence": [
+        {
+          "path": "docs/reviews/desktop-d7-result/independent-review.md",
+          "sha256": "9807b7aa651c77d57b260a68188440c80b49ac01c81f7b24ff65f6f0acb714a3"
+        },
+        {
+          "path": "docs/reviews/desktop-d10-comparison/independent-review.md",
+          "sha256": "28d484359cec580fb9ad5f6cce9293390c6e20cd1b772dc247258ecc6ae58873"
+        }
+      ]
     },
     {
       "id": "U5",
-      "state": "NOT_STARTED",
-      "gap": "Installed regression, readability and performance verification.",
-      "owner": "Local development team",
-      "destination": "docs/reviews/",
-      "evidence": []
+      "state": "VERIFIED",
+      "gap": "",
+      "owner": "Project orchestrator and independent Windows reviewer",
+      "destination": "docs/reviews/desktop-d11-readiness/",
+      "evidence": [
+        {
+          "path": "docs/reviews/desktop-d11-readiness/independent-review.md",
+          "sha256": "1c5c70be1d5d05ac18b1e571335cc5383df56b0c0afeb32c5e6a70cb756fbff6"
+        },
+        {
+          "path": "docs/reviews/desktop-d11-readiness/compact-rc2/independent-review.md",
+          "sha256": "17b4c2a26c6cfb40fbba679c08bef12d3effb9a0186e29bf03fbba91d1543a1c"
+        },
+        {
+          "path": "docs/reviews/desktop-d11-readiness/compact-rc2/supplemental-review.md",
+          "sha256": "458d325ba93f53be72ccd3f0d3e5ce81b30d8b6d5bfe7298ffe48837577e6a77"
+        },
+        {
+          "path": "docs/reviews/desktop-d11-readiness/compact-rc2/nghiem-thu-ui-ux.md",
+          "sha256": "0bf7ae3ddbbd7a048414046a1bad8065c7fc9c2407cc102927d7cbb6685f37d1"
+        },
+        {
+          "path": "docs/reviews/desktop-d11-readiness/compact-rc2/installed-native.json",
+          "sha256": "7dab3b64f07db119871c4bacde8db9da3e3396e60d3503aeccc84c573fb5ce07"
+        }
+      ]
     }
   ],
   "supportingWork": [],
   "conclusions": {
     "tranche": "PENDING",
-    "trancheSummary": "Roadmap planning and evidence reconciliation remain open",
+    "trancheSummary": "Local UX handover accepted; no repository closure commit authorized.",
     "trancheEvidence": [],
-    "product": "PENDING",
-    "productSummary": "Broader product and field work remain open",
-    "acceptance": [],
+    "product": "COMPLETE",
+    "productSummary": "Local Windows UX roadmap U1-U5 accepted against the owner-approved 150% window criterion. Physical compatibility, clean/offline Windows and field validation remain separately tracked.",
+    "acceptance": [
+      {
+        "path": "docs/reviews/desktop-d11-readiness/compact-rc2/nghiem-thu-ui-ux.md",
+        "sha256": "0bf7ae3ddbbd7a048414046a1bad8065c7fc9c2407cc102927d7cbb6685f37d1"
+      },
+      {
+        "path": "docs/reviews/desktop-d11-readiness/compact-rc2/local-handover-review.md",
+        "sha256": "aa3f778ca10ce6ba72d05f15bc32257daf0b6957c3dbbcbfab741eff3465ed3a"
+      }
+    ],
     "owner": "Local project owner"
   }
 }

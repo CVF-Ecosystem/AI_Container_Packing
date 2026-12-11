@@ -174,3 +174,69 @@ D5 Windows candidate submitted for independent review, local transfer fixture an
 D5 B01-B06 independently accepted on the exact installed Windows package; D5 overall remains open for B07 clean offline Windows receiver. Fixture and comparison instructions: docs/reviews/desktop-d5/receiver/README.md. D6 release readiness design can proceed independently of environment verification.
 
 D6 1.0.0-rc.1 local Windows candidate R01-R05 independently accepted. Signed result and exact-install proof: docs/reviews/desktop-d6/independent-review.md. Next: separate clean offline Windows verification of R06, D5 B07 and D1 environment. Development team owns the synthetic kits; field pilot follows internal release.
+
+## D7 Windows saved-result action
+
+The owner approved starting the redesign with the saved-result workflow. [D7 criteria](docs/specs/desktop-d7-result-criteria.md) and [exact action](docs/work_orders/desktop-d7-result.md) are ready for independent admission. D1/D5/D6 clean offline checks and M3 remain open.
+
+Independent admission accepted S01–S06 and trusted pre-dispatch passed for the exact packet. BUILD is active for the local D7 candidate. [Admission](docs/reviews/desktop-d7-result/admission/independent-review.md).
+
+D7 1.1.0-rc.1 saved-result S01–S06 bounded installed acceptance: docs/reviews/desktop-d7-result/independent-review.md. 1366x768 physical matrix and later UX steps remain open. First follow-up criteria are in docs/specs/desktop-ux-followup-criteria.md.
+
+## D8 library and navigation
+
+[U2 criteria](docs/specs/desktop-ux-followup-criteria.md#u2-library-and-navigation-acceptance-criteria) and [D8 action](docs/work_orders/desktop-d8-library.md) are ready for independent admission. The action preserves the exact earlier D6 and D7 packages and data. D7 local review remains accepted and U3, comparison, U5, D6 R06, D5 B07, D1 environment and M3 stay open.
+
+Independent admission and trusted pre-dispatch passed for D8 L01–L03. BUILD activates the exact local candidate and isolated synthetic checks. [Admission](docs/reviews/desktop-d8-library/admission/independent-review.md).
+
+D8 exact 1.2.0-rc.1 local candidate returned for independent REVIEW. [Worker return](docs/reviews/desktop-d8-library/worker-return.md). Earlier package and environmental criteria remain separate.
+
+D8 1.2.0-rc.1 library and navigation L01–L03 independently accepted on the development Windows installation. See docs/reviews/desktop-d8-library/independent-review.md. The next bounded action is U3 cargo entry; comparison, wider display and prior environment checks remain open.
+
+## D9 cargo entry
+
+[Cargo entry criteria](docs/specs/desktop-ux-followup-criteria.md#u3-cargo-entry-acceptance-criteria) and [D9 action](docs/work_orders/desktop-d9-cargo.md) are ready for independent admission. D8 remains a reviewed local candidate. Later comparison and readiness verification remain open.
+
+D9 C01–C03 action independently admitted and trusted pre-dispatch passed. BUILD is active. [Admission](docs/reviews/desktop-d9-cargo/admission/independent-review.md).
+
+Exact installed D9 1.3.0-rc.1 returned for independent C01–C03 review. [Worker return](docs/reviews/desktop-d9-cargo/worker-return.md).
+
+D9 C01–C03 were independently accepted on the development Windows installation. [D9 result](docs/reviews/desktop-d9-cargo/independent-review.md).
+
+## D10 saved-run comparison
+
+[A01–A03](docs/specs/desktop-ux-followup-criteria.md#u4-comparison-remainder-acceptance-criteria) and [exact D10 scope](docs/work_orders/desktop-d10-comparison.md) are ready for independent admission. U5 and older environment evidence remain separate.
+
+D10 A01–A03 independently admitted and trusted pre-dispatch passed. BUILD active. [Admission](docs/reviews/desktop-d10-comparison/admission/independent-review.md).
+
+D10 exact installed 1.4.0-rc.1 candidate returned for independent A01–A03 review. [Worker return](docs/reviews/desktop-d10-comparison/worker-return.md).
+
+D10 A01–A03 independently accepted on the development Windows installation. [Exact D10 result](docs/reviews/desktop-d10-comparison/independent-review.md).
+
+## D11 installed-readiness action
+
+[Installed criteria](docs/specs/desktop-ux-followup-criteria.md#u5-installed-readiness-acceptance-criteria) and [D11 scope](docs/work_orders/desktop-d11-readiness.md) are ready for independent admission. Preserve D10 and distinguish all physical display, historical Windows and field findings.
+
+D11 R01–R04 independently admitted and trusted pre-dispatch passed. BUILD active. [Exact admission](docs/reviews/desktop-d11-readiness/admission/independent-review.md).
+
+D11 exact installed Windows 1.5.0-rc.1 returned for independent review. [Worker return](docs/reviews/desktop-d11-readiness/worker-return.md).
+
+[Windows visible-output learning](docs/reviews/learnings/windows-visible-output.md) records the exact observed rendering and high-contrast defects and the local replay. The reusable finding is recorded locally. Parent review or adoption is unobserved.
+
+## D11 local candidate disposition
+
+[Independent exact installed review](docs/reviews/desktop-d11-readiness/independent-review.md) accepts R01/R03/R04. R02 passed five physical modes, high contrast and compact 890.4 × 447.2 DIP, with 1366 × 768 at 150% open. D6 R06, D5 B07, D1 environment and M3 remain separately owned. No freeze or commit.
+
+Owner-requested one-monitor alternative completed on installed 1.5.0-rc.1. Real 144 DPI, measured 1366 x 662 client pixels (910.67 x 441.33 DIP), keyboard/search/filter/projection/comparison-return checks passed. System display restored to 1920 x 1200 / 125%. Physical 1366 x 768 / 150% remains unobserved under the original R02 criteria. [Window evidence](docs/reviews/desktop-d11-readiness/window-1366x768-150.json)
+
+D11 rc.2 compact first-open visibility repair independently admitted. Independently review installed D11 1.5.0-rc.2 compact first-open cargo visibility, keyboard and compatibility; retain separate physical and historical remainders.
+
+D11 rc.2 independently accepted for compact first-open visibility on the installed Windows development host. At real 120 and 144 DPI, wide and compact high contrast, the five-carton fixture showed cargo on first opening. The one-click sample launcher opened the isolated 20DC lot. Review: docs/reviews/desktop-d11-readiness/compact-rc2/independent-review.md. Hand over the verified D11 rc.2 compact result and local sample. Keep original physical 1366x768/150%, D6 R06, D5 B07, D1 environment and M3 separately owned.
+
+Installed rc.2 dense 100-carton interaction, compact and wide comparison/export, native solver cancellation, timeout with and without a validated candidate, and recovery were replayed on the development host. See docs/reviews/desktop-d11-readiness/compact-rc2/supplemental-review.md. Original physical profile and separate historical/field checks remain open.
+
+Docker offline replay passed RC2 to RC2 and legacy D5 to D6 portable transfer, additive restore and three historical workbooks using the packaged Python sources in Linux. See docs/reviews/desktop-d11-readiness/compact-rc2/docker-offline.md. Windows setup execution and the separate clean receiver remain open.
+
+RC2 local delivery accepted; exact package and two sample imports verified. Final physical matrix on rc2: five native profiles, compact and contrast passed; physical 1366x768/150% returned 120 DPI. Original settings restored. Await owner disposition on formal U5 criterion. See docs/reviews/desktop-d11-readiness/compact-rc2/local-handover-review.md and handover-package.json in that directory.
+
+Local Windows UX roadmap accepted (U1-U5). Track physical 1366x768/150% compatibility, clean/offline D1/D5/D6 and M3 field work independently. docs/reviews/desktop-d11-readiness/compact-rc2/nghiem-thu-ui-ux.md

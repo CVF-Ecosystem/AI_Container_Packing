@@ -1,0 +1,47 @@
+{
+  "action": {
+    "packet": "docs/work_orders/desktop-d10-comparison.md",
+    "sha256": "9d287a0503238abf21cffe4acd0ec1124099769d5c97b77a6b27111604d8ec1c",
+    "criteria": [
+      "A01",
+      "A02",
+      "A03"
+    ]
+  },
+  "controlId": "CVF-DG-COV-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Independent Local REVIEWER assigned to D10 Windows result comparison",
+  "authority": "Owner-authorized local U4 Windows result comparison, exact D10 packet and A01-A03, pinned Core profile 1.4.0, preserved D6 through D9 baselines",
+  "decision": "ACCEPTED",
+  "rationale": "Trusted pre-dispatch verified complete D10 local criteria and the selected A01-A03.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/desktop-d10-comparison/admission/invocation-before.txt",
+      "sha256": "12adfaaf91cbf1e1a092ffa7f1034f86f57cb7bcf8ba4435353d9b0f1946d485"
+    },
+    "stdout": {
+      "path": "docs/reviews/desktop-d10-comparison/admission/before-stdout.json",
+      "sha256": "b6f20fa4d8ae5da7951adca6a79f7f9ec55f228274d3ef33b77921b4805256a7"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/desktop-d10-comparison/admission/before/pre-dispatch.json",
+      "sha256": "427bf709a7806d556f1ca06354d7bc54d580260d979e4a33e3e96a6e9a1bf252"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/desktop-d10-comparison/admission/previous-workspace-activation.json",
+      "sha256": "e2ad7794db1477688ee398c12724fd3780c2eca48f513583d2c72f80c0847d75"
+    },
+    "criteria": {
+      "path": "docs/specs/desktop-ux-followup-criteria.md",
+      "sha256": "492d9fe7d0aca7ffe531bfb1bf5555c990fa04e034012644cad264cc2aa85504"
+    },
+    "comparison": {
+      "path": "docs/reviews/desktop-d10-comparison/admission/comparison-before.json",
+      "sha256": "9bb38f4d85bfb418f3859275ea20fb2da42a7d7d7156f203be318d4af40d6218"
+    },
+    "independentReview": {
+      "path": "docs/reviews/desktop-d10-comparison/admission/independent-review.md",
+      "sha256": "11e2c07e9539b88510d3b48a738b6a3451261745b287332e530037c9051abab5"
+    }
+  }
+}

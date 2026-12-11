@@ -1,0 +1,29 @@
+{
+  "application_sha256": "b040b940ef12c95c6ace94862bc2df17188aae77924d1e6c3b9b3117f6497001",
+  "version": "1.1.0-rc.1",
+  "scope": "Installed D7 Start window with a separate synthetic library",
+  "library_relative_to_localappdata": "ContainerLabDesktop-D7/test-libraries/13c96f238abc489ca9a6b6339d555134",
+  "live_solver_pid": 12324,
+  "solver_exited": true,
+  "status": "Đã dừng lần tính; bản nháp và lịch sử trước được giữ.",
+  "prior": {
+    "lot_id": "048fd832180347f1a4277d4f0265bff8",
+    "name": "D7 native cancel synthetic",
+    "revision": 3,
+    "draft_revision": 3,
+    "history_run_ids": [
+      "PACK-838a2220609243ca944aecbbabafbf76"
+    ],
+    "history_sha256": "7bc04a5bdbf8894d5405b94ecdc70c95e956fad4c2143892899ba7b5ed711baf"
+  },
+  "after": {
+    "lot_id": "048fd832180347f1a4277d4f0265bff8",
+    "name": "D7 native cancel synthetic",
+    "revision": 3,
+    "draft_revision": 3,
+    "history_run_ids": [
+      "PACK-838a2220609243ca944aecbbabafbf76"
+    ],
+    "history_sha256": "7bc04a5bdbf8894d5405b94ecdc70c95e956fad4c2143892899ba7b5ed711baf"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "installer": "release/desktop-d7/Container-Lab-Desktop-1.1.0-rc.1-Windows-x64-Setup.exe",
+  "installer_sha256": "1d1c0379fd53e8f289b717b13bc45017535ddfc8250c31dd75dba49b59fbda62",
+  "app_sha256": "b040b940ef12c95c6ace94862bc2df17188aae77924d1e6c3b9b3117f6497001",
+  "payload_sha256": "9289d973856100c4d47815a05c86c167e6b768cf02c032835b2aa9bf772e97f7",
+  "version": "1.1.0-rc.1"
+}

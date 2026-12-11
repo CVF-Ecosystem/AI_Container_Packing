@@ -1,0 +1,42 @@
+{
+  "D2": {
+    "shortcut": "be45b4cee6b05e3ba73dc8532c68067320d440a76bcf7e1ab6809899bcacfa3d",
+    "application": "a502eb325f5275acd2f8d168666c9540ffa881724fe847f6419430570b3f4fc3",
+    "installer": "5a3f5343b1d8fdfc52ed307cd688a80564f22959ab8bd23bb4b7a368f2bcc8ef",
+    "normal_library": "1eade8d49466f0b8632770cae0ce6db4facf7c225e371e3120f980815445c12e",
+    "normal_library_wal": null,
+    "target_payload": "09fafdb133b539f78857"
+  },
+  "D7": {
+    "shortcut": "852ef12660e268f608f61cfc3aba01ca83512f5864b752bf2b71c8680552fc7d",
+    "application": "b040b940ef12c95c6ace94862bc2df17188aae77924d1e6c3b9b3117f6497001",
+    "installer": "1d1c0379fd53e8f289b717b13bc45017535ddfc8250c31dd75dba49b59fbda62",
+    "normal_library": null,
+    "normal_library_wal": null,
+    "target_payload": "9289d973856100c4d478"
+  },
+  "D8": {
+    "shortcut": "156a39a6cb6928c3601316b39d4e03d0e0c4fa793260a3b13d5be690b79cdf21",
+    "application": "0d3945fbbd86a132502dc449fc89acebe4e7dc4e1711826b20594459a2757556",
+    "installer": "afa4a57d8a4e5830cc5c7580cdb194d286c4d280f0fe3e762f5ebfe288fc2db3",
+    "normal_library": null,
+    "normal_library_wal": null,
+    "target_payload": "e3e16edefd3d16e84fac"
+  },
+  "D9": {
+    "shortcut": "8abc493ed8590a756beddc11a3ec266b8e90797c5a9d9db079f06a2a591339bc",
+    "application": "c10365928b0b44e70a8d809b48af71dbdcf40f15cc556e4a524d5bc0596bff2f",
+    "installer": "0dd6ad70f47eee2dd25f9519cab2cc26759c52a2d180ee74d400d40b9921934b",
+    "normal_library": null,
+    "normal_library_wal": null,
+    "target_payload": "7328205d60fcf55598bb"
+  },
+  "D10": {
+    "shortcut": "7e277c4ea8b8676849b7f48e162414fc480707032723e3012dc1b3793ade3169",
+    "application": "6fe9c212e671383e48c091cb272f1be756bc057446063e0b14d80b8b3f48b095",
+    "installer": "5bb954d78fddb1df5846311fae85709252bde456d78a380c909668a2bb1fefe6",
+    "normal_library": null,
+    "normal_library_wal": null,
+    "target_payload": "8bd3088138175e8c1b20"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "stage": "after",
+  "timestampUtc": "2026-12-11T10:33:51.7258616Z",
+  "hashes": {
+    "shortcut": "be45b4cee6b05e3ba73dc8532c68067320d440a76bcf7e1ab6809899bcacfa3d",
+    "application": "a502eb325f5275acd2f8d168666c9540ffa881724fe847f6419430570b3f4fc3",
+    "installer": "5a3f5343b1d8fdfc52ed307cd688a80564f22959ab8bd23bb4b7a368f2bcc8ef",
+    "library": "1eade8d49466f0b8632770cae0ce6db4facf7c225e371e3120f980815445c12e",
+    "targetDirectory": "09fafdb133b539f78857",
+    "version": "1.0.0-rc.1"
+  },
+  "d6Unchanged": true
+}

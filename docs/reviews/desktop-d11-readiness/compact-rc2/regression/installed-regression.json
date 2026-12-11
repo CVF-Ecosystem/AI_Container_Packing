@@ -1,0 +1,764 @@
+{
+  "scope": "Installed Windows D11 embedded runtime; UI comparison/cancel separate evidence",
+  "package": {
+    "installer": "release/desktop-d11/Container-Lab-Desktop-1.5.0-rc.2-Windows-x64-Setup.exe",
+    "installer_sha256": "a08b8c64c8bbe6f6289cf5a5c0b6bbca4b96b33e247fafd791d6c5ef715da7a9",
+    "app_sha256": "66fbad4475e89c53ae4dfc46f2b07d78b042348578574a6541edb92b106d1ed4",
+    "payload_sha256": "841186e9773511fc438ea2456cd9290b1defe523c5d4262f815f5ead4d032a8a",
+    "version": "1.5.0-rc.2"
+  },
+  "scratch_removed": true,
+  "recovery": {
+    "source_fixture_sha256": "08d694e6d85e2f5e79fa572fbf8bdcd727c1ac7ee4997aefd4491accd5ea0ca4",
+    "transfer_sha256": "08d694e6d85e2f5e79fa572fbf8bdcd727c1ac7ee4997aefd4491accd5ea0ca4",
+    "backup_sha256": "59e4a63d8b52aa20dfa9affa826c21977ce29fadc371e2afe55d592bade87535",
+    "sent_and_received_exact_records": true,
+    "duplicate_transfer": {
+      "id": "04d1de0b442849dca2a54dcd93351d3b",
+      "inserted": 0,
+      "ok": true,
+      "skipped": 1
+    },
+    "restored": {
+      "inserted": 1,
+      "ok": true,
+      "skipped": 1
+    },
+    "duplicate_restore": {
+      "inserted": 0,
+      "ok": true,
+      "skipped": 2
+    },
+    "malformed_restore_refused_without_record_changes": true,
+    "additive_preserved_receiver_lot": "9949e2602f0449238b1d626140511092",
+    "new_source_lot": "ced8462380f44c33854a1b14eaa6c808",
+    "reconciled_sqlite": {
+      "lots": {
+        "rows": 3,
+        "sha256": "3da865555cef10c21434ec56ab979ec2ab4a5bdac8e6d5f1e03552b23bc9b636"
+      },
+      "input_versions": {
+        "rows": 6,
+        "sha256": "7ccdee8fd5e14fde38373282edd1a90c2ef0f58cbb1672abf0194bd2e501361e"
+      },
+      "runs": {
+        "rows": 3,
+        "sha256": "12b884fd3bb7fa6c24172db4bf77c2da8a8b7167b5e819c630223c45c4b37df7"
+      }
+    },
+    "transferred_workbooks": [
+      {
+        "file": "transferred-historical-r2.xlsx",
+        "sha256": "231b58d7065e8110893d77f2d576984f89a27a194131bf413f52853ecf640e77",
+        "source": {
+          "lot": "04d1de0b442849dca2a54dcd93351d3b",
+          "revision": "2",
+          "run": "PACK-f3545119e27e42bc9f01339b11768f58",
+          "plan": "224a09e03971fe3f6ee0b3c5d6df7e149b359afa597cbc0ce3abd337db4d1688",
+          "mass": "30.000",
+          "payload": "1000.000",
+          "uids": [
+            {
+              "A": "CT-001-001",
+              "B": "000211",
+              "F": "Đã xếp",
+              "N": "0",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-001-002",
+              "B": "000211",
+              "F": "Đã xếp",
+              "N": "302",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-001",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "604",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-002",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "856",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-003",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "1108",
+              "O": "0",
+              "P": "0"
+            }
+          ]
+        }
+      },
+      {
+        "file": "transferred-historical-r3.xlsx",
+        "sha256": "6474483ef4b0f0d10bfeb4684b903c16098af4d2fabe20341ba110f10e811862",
+        "source": {
+          "lot": "04d1de0b442849dca2a54dcd93351d3b",
+          "revision": "3",
+          "run": "PACK-416bda0402b74929aba091eca0efa9ac",
+          "plan": "36818fcb7de24a0214f6d674aacd5c5b598e7f404117cb36ab630cb648db1f58",
+          "mass": "30.000",
+          "payload": "1000.000",
+          "uids": [
+            {
+              "A": "CT-001-001",
+              "B": "000211",
+              "F": "Đã xếp",
+              "N": "0",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-001-002",
+              "B": "000211",
+              "F": "Đã xếp",
+              "N": "342",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-001",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "684",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-002",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "936",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-003",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "1188",
+              "O": "0",
+              "P": "0"
+            }
+          ]
+        }
+      },
+      {
+        "file": "transferred-historical-r4.xlsx",
+        "sha256": "077630f10973b47f5bf93099129aedac8140ee9fc606fc66e4e208242818a5f9",
+        "source": {
+          "lot": "04d1de0b442849dca2a54dcd93351d3b",
+          "revision": "4",
+          "run": "PACK-8ca6bc6363514f409f0b055436bffa3d",
+          "plan": "316e7c5120ee7f8581e27a116a0bfe65b0cdebbcb8fa0941fa8562f4c8f5e55f",
+          "mass": "35.000",
+          "payload": "1000.000",
+          "uids": [
+            {
+              "A": "CT-001-001",
+              "B": "000211",
+              "F": "Đã xếp",
+              "N": "0",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-001-002",
+              "B": "000211",
+              "F": "Đã xếp",
+              "N": "342",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-001",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "684",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-002",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "936",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-003",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "1188",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-004",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "1440",
+              "O": "0",
+              "P": "0"
+            }
+          ]
+        }
+      }
+    ],
+    "restored_workbooks": [
+      {
+        "file": "recovered-historical-r2.xlsx",
+        "sha256": "7886a68c04cbb66e52274282151732b3deee1c80b6c82b750f7dc2d27e16155b",
+        "source": {
+          "lot": "04d1de0b442849dca2a54dcd93351d3b",
+          "revision": "2",
+          "run": "PACK-f3545119e27e42bc9f01339b11768f58",
+          "plan": "224a09e03971fe3f6ee0b3c5d6df7e149b359afa597cbc0ce3abd337db4d1688",
+          "mass": "30.000",
+          "payload": "1000.000",
+          "uids": [
+            {
+              "A": "CT-001-001",
+              "B": "000211",
+              "F": "Đã xếp",
+              "N": "0",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-001-002",
+              "B": "000211",
+              "F": "Đã xếp",
+              "N": "302",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-001",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "604",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-002",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "856",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-003",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "1108",
+              "O": "0",
+              "P": "0"
+            }
+          ]
+        }
+      },
+      {
+        "file": "recovered-historical-r3.xlsx",
+        "sha256": "004b1a143d9c6f261a1cc59febb5d567a76cc4fc9679ae2d71257d26cdf7d00e",
+        "source": {
+          "lot": "04d1de0b442849dca2a54dcd93351d3b",
+          "revision": "3",
+          "run": "PACK-416bda0402b74929aba091eca0efa9ac",
+          "plan": "36818fcb7de24a0214f6d674aacd5c5b598e7f404117cb36ab630cb648db1f58",
+          "mass": "30.000",
+          "payload": "1000.000",
+          "uids": [
+            {
+              "A": "CT-001-001",
+              "B": "000211",
+              "F": "Đã xếp",
+              "N": "0",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-001-002",
+              "B": "000211",
+              "F": "Đã xếp",
+              "N": "342",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-001",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "684",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-002",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "936",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-003",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "1188",
+              "O": "0",
+              "P": "0"
+            }
+          ]
+        }
+      },
+      {
+        "file": "recovered-historical-r4.xlsx",
+        "sha256": "b6dd38b92421d8fdf1de17f0385e15f499aa557739fe08cf39a098b8cd3b0892",
+        "source": {
+          "lot": "04d1de0b442849dca2a54dcd93351d3b",
+          "revision": "4",
+          "run": "PACK-8ca6bc6363514f409f0b055436bffa3d",
+          "plan": "316e7c5120ee7f8581e27a116a0bfe65b0cdebbcb8fa0941fa8562f4c8f5e55f",
+          "mass": "35.000",
+          "payload": "1000.000",
+          "uids": [
+            {
+              "A": "CT-001-001",
+              "B": "000211",
+              "F": "Đã xếp",
+              "N": "0",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-001-002",
+              "B": "000211",
+              "F": "Đã xếp",
+              "N": "342",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-001",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "684",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-002",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "936",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-003",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "1188",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-004",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "1440",
+              "O": "0",
+              "P": "0"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "archived_stack": {
+    "run_id": "PACK-dbca16c9281340e28328ada7c12d9909",
+    "plan_sha256": "b5fad904a89aa1d242c4d484ec10550b27f256d99f00aa13fbcaf1b005a58355",
+    "job_sha256": "a3d7ba1eef88707f7347ed775ed5b4ef037374f41528c1eb1478fd90f36d71ee",
+    "top": {
+      "input_size": [
+        580,
+        430,
+        300
+      ],
+      "lot": "LOT-STACK-B",
+      "mass_kg": "12.000",
+      "measured_outer_mm": null,
+      "orientation": "XYZ",
+      "origin": [
+        5,
+        5,
+        300
+      ],
+      "placed": true,
+      "reason": null,
+      "reason_code": null,
+      "required": true,
+      "size": [
+        580,
+        430,
+        300
+      ],
+      "sku": "CARTON-STACK-DEMO",
+      "supporters": [
+        "STACK-A-001"
+      ],
+      "target": true,
+      "uid": "STACK-B-002"
+    },
+    "workbook_sha256": "dfd2467a39acf6566dbc8b81c4058da91ad560d060fb7830b3a8017e35b2fb26"
+  },
+  "native_lifecycle": {
+    "capacity_partial": {
+      "run_id": "PACK-0f12a9a879e94097815416fdf0d19724",
+      "input_version": 2,
+      "job_sha256": "32bc6a84a4ac586e8744b9bdf364a94f672b3d49d93b65a3b5dcfbc327893630",
+      "state": "COMPLETED",
+      "ok": true,
+      "reason": null,
+      "native_attempts": [
+        {
+          "limit_s": 15,
+          "seconds": 0.0114464
+        },
+        {
+          "limit_s": 14,
+          "seconds": 0.0021091
+        }
+      ],
+      "target_unit_count": 4,
+      "placed": 2,
+      "placed_mass_kg": "20.000",
+      "remaining_payload_kg": "0.000",
+      "volume_fraction": "0.0005565800595823934365140830553",
+      "required_outside": [],
+      "omissions": {
+        "CT-002-002": "UNKNOWN",
+        "CT-003-001": "ITEM_OVER_PAYLOAD"
+      },
+      "plan_sha256": "4d6e808c82a74074f6ab15f016669740e36269627755f1b151ee421069f0d124"
+    },
+    "full_pair": [
+      {
+        "run_id": "PACK-7c9984ba451848b98175b39427db6543",
+        "input_version": 2,
+        "job_sha256": "5b9e63a0ef7dfce6991184dfc5326648354d16a0f5b4cf9bf7c4bb14dd265125",
+        "state": "COMPLETED",
+        "ok": true,
+        "reason": null,
+        "native_attempts": [
+          {
+            "limit_s": 15,
+            "seconds": 0.0321188
+          },
+          {
+            "limit_s": 14,
+            "seconds": 0.0286597
+          }
+        ],
+        "target_unit_count": 4,
+        "placed": 4,
+        "placed_mass_kg": "55.000",
+        "remaining_payload_kg": "35.000",
+        "volume_fraction": "0.0008174380517132914789071488273",
+        "required_outside": [],
+        "omissions": {},
+        "plan_sha256": "985457f657740adcdc7e4c8335297dacf4c36eae9e86db90f223697b3a493c1b"
+      },
+      {
+        "run_id": "PACK-ec63ee7dc2654296a017587429ec791d",
+        "input_version": 3,
+        "job_sha256": "329dc76cf520672012deede67a066118744eb3d1351be3ea62b70c05a470cd51",
+        "state": "COMPLETED",
+        "ok": true,
+        "reason": null,
+        "native_attempts": [
+          {
+            "limit_s": 15,
+            "seconds": 0.0392797
+          },
+          {
+            "limit_s": 14,
+            "seconds": 0.0174332
+          }
+        ],
+        "target_unit_count": 5,
+        "placed": 5,
+        "placed_mass_kg": "65.000",
+        "remaining_payload_kg": "25.000",
+        "volume_fraction": "0.001072008058831010356077851916",
+        "required_outside": [],
+        "omissions": {},
+        "plan_sha256": "97a6563d8bb4406011412a43e7e1358bb767f0cf01f6542b58802318f7042850"
+      }
+    ],
+    "no_validated_plan": {
+      "run_id": "PACK-2dbbc9af409b48bda89416cad4a20c78",
+      "input_version": 2,
+      "job_sha256": "9470407e114db28108f42b4f83db7c07b9c067aa993171b6b9a8de6cbdd8b5f8",
+      "state": "COMPLETED",
+      "ok": false,
+      "reason": "Bộ giải đã dừng. Chưa tìm được phương án đóng đủ đạt kiểm tra.",
+      "native_attempts": [
+        {
+          "limit_s": 15,
+          "seconds": 0.0004654
+        },
+        {
+          "limit_s": 14,
+          "seconds": 0.0008997
+        }
+      ],
+      "target_unit_count": 2
+    },
+    "deadline-candidate": {
+      "run_id": "PACK-1b58f32c0f2043dfbd82cb8fb671c6da",
+      "input_version": 1,
+      "job_sha256": "9ee89bcf96b1a21c6e2c2774bd04f013fd3962cda7e58fa0b2f3c4ce830c90e8",
+      "state": "TIMEOUT",
+      "ok": true,
+      "reason": null,
+      "native_attempts": [
+        {
+          "limit_s": 15,
+          "seconds": 15.0131496
+        }
+      ],
+      "target_unit_count": 90,
+      "placed": 31,
+      "placed_mass_kg": "1576.000",
+      "remaining_payload_kg": "624.000",
+      "volume_fraction": "0.6449007201719508646267333029",
+      "required_outside": [],
+      "omissions": {
+        "CT-001-002": "UNKNOWN",
+        "CT-001-003": "UNKNOWN",
+        "CT-002-001": "UNKNOWN",
+        "CT-002-002": "UNKNOWN",
+        "CT-002-003": "UNKNOWN",
+        "CT-003-001": "UNKNOWN",
+        "CT-003-002": "UNKNOWN",
+        "CT-003-003": "UNKNOWN",
+        "CT-004-001": "UNKNOWN",
+        "CT-004-002": "UNKNOWN",
+        "CT-004-003": "UNKNOWN",
+        "CT-005-001": "UNKNOWN",
+        "CT-005-002": "UNKNOWN",
+        "CT-005-003": "UNKNOWN",
+        "CT-006-001": "UNKNOWN",
+        "CT-006-002": "UNKNOWN",
+        "CT-006-003": "UNKNOWN",
+        "CT-007-001": "UNKNOWN",
+        "CT-007-002": "UNKNOWN",
+        "CT-007-003": "UNKNOWN",
+        "CT-010-001": "UNKNOWN",
+        "CT-010-002": "UNKNOWN",
+        "CT-010-003": "UNKNOWN",
+        "CT-011-003": "UNKNOWN",
+        "CT-012-001": "UNKNOWN",
+        "CT-012-002": "UNKNOWN",
+        "CT-012-003": "UNKNOWN",
+        "CT-013-001": "UNKNOWN",
+        "CT-013-002": "UNKNOWN",
+        "CT-013-003": "UNKNOWN",
+        "CT-014-002": "UNKNOWN",
+        "CT-014-003": "UNKNOWN",
+        "CT-015-001": "UNKNOWN",
+        "CT-015-002": "UNKNOWN",
+        "CT-015-003": "UNKNOWN",
+        "CT-018-001": "UNKNOWN",
+        "CT-018-002": "UNKNOWN",
+        "CT-018-003": "UNKNOWN",
+        "CT-019-001": "UNKNOWN",
+        "CT-019-002": "UNKNOWN",
+        "CT-019-003": "UNKNOWN",
+        "CT-021-001": "UNKNOWN",
+        "CT-021-002": "UNKNOWN",
+        "CT-021-003": "UNKNOWN",
+        "CT-022-003": "UNKNOWN",
+        "CT-024-001": "UNKNOWN",
+        "CT-024-002": "UNKNOWN",
+        "CT-024-003": "UNKNOWN",
+        "CT-025-001": "UNKNOWN",
+        "CT-025-002": "UNKNOWN",
+        "CT-025-003": "UNKNOWN",
+        "CT-028-001": "UNKNOWN",
+        "CT-028-002": "UNKNOWN",
+        "CT-028-003": "UNKNOWN",
+        "CT-029-002": "UNKNOWN",
+        "CT-029-003": "UNKNOWN",
+        "CT-030-001": "UNKNOWN",
+        "CT-030-002": "UNKNOWN",
+        "CT-030-003": "UNKNOWN"
+      },
+      "plan_sha256": "9b91d1977773c35af9c556c17ae9d38eaa00dbc01f0bc2eb4f7864a86c2caf2f",
+      "duration_s": 16.531,
+      "fixture": "docs/reviews/cancel-timeout/native-timeout-plan.json",
+      "fixture_sha256": "e7ea5c6a0d27cb03e026cebdb89916bc820ea0c9a259c09fd645761c5d062305"
+    },
+    "deadline-rejected": {
+      "run_id": "PACK-b112469ea6e54476b32c13d14797be9f",
+      "input_version": 1,
+      "job_sha256": "49786a229d51f89306b00e2f3d1c32ac4a8a8f56781c3311a78380b9d1f2eb46",
+      "state": "TIMEOUT",
+      "ok": false,
+      "reason": "Đã hết thời gian tìm kiếm. Chưa tìm được phương án xếp một phần đã qua kiểm tra.",
+      "native_attempts": [
+        {
+          "limit_s": 15,
+          "seconds": 15.006942
+        }
+      ],
+      "target_unit_count": 90,
+      "duration_s": 16.453,
+      "fixture": "docs/reviews/cancel-timeout/native-timeout-rejected.json",
+      "fixture_sha256": "fa655d865e6a4ab7aa15690df1896d2d7d896d1f3445cf678e630f928a04db34"
+    },
+    "exact_UID_difference": {
+      "before_only": [],
+      "after_only": [
+        "CT-002-003"
+      ]
+    },
+    "views_and_workbooks": {
+      "partial": {
+        "lot_id": "df76922060204f09b5f7a770abde3906",
+        "run_id": "PACK-0f12a9a879e94097815416fdf0d19724",
+        "input_version": 2,
+        "reason": "Tải còn lại của phương án này không đủ cho bất kỳ kiện mục tiêu đang ở ngoài.",
+        "workbook_sha256": "0ff38c1ca5f0471234868ccccadeebb1dd9fc409f5049187b477458e918ac658",
+        "workbook_file": "partial.xlsx",
+        "first_uid": {
+          "sku": "000101",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "dimensions": [
+            300,
+            220,
+            180
+          ],
+          "measured_dimensions": [
+            300,
+            220,
+            180
+          ],
+          "reason": null
+        }
+      },
+      "before": {
+        "lot_id": "75f543e7deb14927bdff1a325c96e1e6",
+        "run_id": "PACK-7c9984ba451848b98175b39427db6543",
+        "input_version": 2,
+        "reason": "Đã xếp đủ các kiện mục tiêu.",
+        "workbook_sha256": "a8cf7d442758477a31478abb2d32ddf04a0be57012ff23792d195550568377cd",
+        "workbook_file": "before.xlsx",
+        "first_uid": {
+          "sku": "000101",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "dimensions": [
+            300,
+            220,
+            180
+          ],
+          "measured_dimensions": [
+            300,
+            220,
+            180
+          ],
+          "reason": null
+        }
+      },
+      "after": {
+        "lot_id": "75f543e7deb14927bdff1a325c96e1e6",
+        "run_id": "PACK-ec63ee7dc2654296a017587429ec791d",
+        "input_version": 3,
+        "reason": "Đã xếp đủ các kiện mục tiêu.",
+        "workbook_sha256": "481887254d7f5d5cab7ea00328b4c7307fcb64f4e05ed39b47d2e2c59dc7df1a",
+        "workbook_file": "after.xlsx",
+        "first_uid": {
+          "sku": "000101",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "dimensions": [
+            355,
+            220,
+            180
+          ],
+          "measured_dimensions": [
+            355,
+            220,
+            180
+          ],
+          "reason": null
+        }
+      },
+      "no_plan": {
+        "run_id": "PACK-2dbbc9af409b48bda89416cad4a20c78",
+        "reason": "Bộ giải đã dừng. Chưa tìm được phương án đóng đủ đạt kiểm tra.",
+        "export_refused": true
+      },
+      "deadline-candidate": {
+        "lot_id": "448e5123306d57d09f7ba91ae94f6220",
+        "run_id": "PACK-1b58f32c0f2043dfbd82cb8fb671c6da",
+        "input_version": 1,
+        "reason": "Đã hết thời gian tìm kiếm. Phương án hiển thị đã qua kiểm tra.",
+        "workbook_sha256": "f77419cea34036cbc7646fbe860d53160ca74ae205907a9699831009f35ac3ce",
+        "workbook_file": "deadline-candidate.xlsx",
+        "first_uid": {
+          "sku": "T-00",
+          "position": [
+            4817,
+            1689,
+            0
+          ],
+          "dimensions": [
+            1043,
+            615,
+            1548
+          ],
+          "measured_dimensions": [
+            1043,
+            615,
+            1548
+          ],
+          "reason": null
+        }
+      },
+      "deadline-rejected": {
+        "run_id": "PACK-b112469ea6e54476b32c13d14797be9f",
+        "reason": "Đã hết thời gian tìm kiếm. Lần tính này chưa tìm được phương án đạt kiểm tra.",
+        "export_refused": true
+      }
+    }
+  }
+}

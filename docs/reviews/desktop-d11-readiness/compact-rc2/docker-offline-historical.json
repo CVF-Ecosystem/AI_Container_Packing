@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "system": "Linux",
+  "python": "3.12.16",
+  "network_interfaces": [
+    "lo"
+  ],
+  "packages": {
+    "RC2": {
+      "sha256": "a08b8c64c8bbe6f6289cf5a5c0b6bbca4b96b33e247fafd791d6c5ef715da7a9",
+      "files": 664
+    },
+    "desktop-d5": {
+      "sha256": "74b90cd0a862c0611172812494a342df83442163fc4c8f7020ef321c72139b1a",
+      "files": 663
+    },
+    "desktop-d6": {
+      "sha256": "5a3f5343b1d8fdfc52ed307cd688a80564f22959ab8bd23bb4b7a368f2bcc8ef",
+      "files": 664
+    }
+  },
+  "source_edition": "desktop-d5",
+  "receiver_edition": "desktop-d6",
+  "fresh_libraries": 2,
+  "final_lots": 3,
+  "duplicate_import_skipped": true,
+  "additive_restore": true,
+  "malformed_restore_refused": true,
+  "repeated_restore_skipped": 2,
+  "verified_excel": [
+    {
+      "run": "PACK-f3545119e27e42bc9f01339b11768f58",
+      "revision": "2",
+      "rows": 5
+    },
+    {
+      "run": "PACK-416bda0402b74929aba091eca0efa9ac",
+      "revision": "3",
+      "rows": 5
+    },
+    {
+      "run": "PACK-8ca6bc6363514f409f0b055436bffa3d",
+      "revision": "4",
+      "rows": 6
+    }
+  ]
+}

@@ -72,8 +72,12 @@ public partial class MainWindow
                 transferStatus.Text = oneLot
                     ? (inserted > 0 ? "Đã nhập một lô." : "Lô này đã có; không thêm bản sao.")
                     : "Đã phục hồi " + inserted + " lô; giữ nguyên " + skipped + " lô đã có.";
+#if DESKTOP_D8
+                bool dirty = DraftIsDirty();
+#else
                 bool dirty = current != null && (cargoDirty || draftName.Text.Trim() != S(current, "name") ||
                     !SamePayload(payload.Text.Trim(), S(current, "payload")));
+#endif
                 if (oneLot && !dirty)
                 {
                     string importedId = S(answer, "id");

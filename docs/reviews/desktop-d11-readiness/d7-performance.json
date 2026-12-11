@@ -1,0 +1,26 @@
+{
+  "projected_fallback": false,
+  "app_sha256": "b040b940ef12c95c6ace94862bc2df17188aae77924d1e6c3b9b3117f6497001",
+  "run": "PACK-53256bc9eb30485ab71c8ff9fe96687f",
+  "summary": "Xếp một phần · Đã xếp/tổng: 99/100 · Kiện bắt buộc còn ngoài: 0 · Tải đã xếp: 99.000 kg\nTải còn lại của phương án này không đủ cho bất kỳ kiện mục tiêu đang ở ngoài.",
+  "selected": "CT-001-002 · Đã xếp\nĐáy: 300 mm · Được đỡ bởi: CT-001-001 · Hướng: XYZ",
+  "view_ready_s": 2.712,
+  "selection_ms": 229.0,
+  "yaw_ack_ms": 188.3,
+  "playback_states": [
+    "Bước 0/99 · Đang hiện: 0 · Tổng đã xếp: 99/100",
+    "Bước 0/99 · Đang hiện: 1 · Tổng đã xếp: 99/100",
+    "Bước 1/99 · Đang hiện: 2 · Tổng đã xếp: 99/100"
+  ],
+  "dense_samples": 11.0,
+  "dense_distinct_transitions": 0.0,
+  "dense_sample_s": 1.9449395,
+  "dense_max_colored_samples": 0.0,
+  "dpi": 120,
+  "client_dip": [
+    1536.0,
+    889.0
+  ],
+  "high_contrast": false,
+  "wpf_test_process_render_tier": 2
+}

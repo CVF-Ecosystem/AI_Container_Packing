@@ -1,6 +1,26 @@
 {
   "schemaVersion": "cvf.milestoneAuthority@1.1.0",
   "milestones": {
+    "DESKTOP_D11_READINESS": {
+      "path": "docs/specs/desktop-ux-followup-criteria.md",
+      "heading": "## U5 installed readiness acceptance criteria"
+    },
+    "DESKTOP_D10_COMPARISON": {
+      "path": "docs/specs/desktop-ux-followup-criteria.md",
+      "heading": "## U4 comparison remainder acceptance criteria"
+    },
+    "DESKTOP_D9_CARGO": {
+      "path": "docs/specs/desktop-ux-followup-criteria.md",
+      "heading": "## U3 cargo entry acceptance criteria"
+    },
+    "DESKTOP_D8_LIBRARY": {
+      "path": "docs/specs/desktop-ux-followup-criteria.md",
+      "heading": "## U2 library and navigation acceptance criteria"
+    },
+    "DESKTOP_D7_RESULT": {
+      "path": "docs/specs/desktop-d7-result-criteria.md",
+      "heading": "## Desktop D7 saved-result acceptance criteria"
+    },
     "ROADMAP_UX": {
       "path": "docs/specs/roadmap-coverage-criteria.md",
       "heading": "## UX redesign milestones"

@@ -1,0 +1,48 @@
+{
+  "one_omitted_all_optional": {
+    "app_sha256": "f5f4b3b68917483fade5d700883b4c89e58f1df897841188dc917563a8b6a1cf",
+    "run": "PACK-53256bc9eb30485ab71c8ff9fe96687f",
+    "rows_by_filter": [
+      {
+        "filter": "Tất cả",
+        "rows": 100
+      },
+      {
+        "filter": "Đã xếp",
+        "rows": 99
+      },
+      {
+        "filter": "Còn ngoài",
+        "rows": 1
+      },
+      {
+        "filter": "Bắt buộc",
+        "rows": 0
+      }
+    ],
+    "same_source": true
+  },
+  "all_five_placed_and_required": {
+    "app_sha256": "f5f4b3b68917483fade5d700883b4c89e58f1df897841188dc917563a8b6a1cf",
+    "run": "PACK-dbca16c9281340e28328ada7c12d9909",
+    "rows_by_filter": [
+      {
+        "filter": "Tất cả",
+        "rows": 5
+      },
+      {
+        "filter": "Đã xếp",
+        "rows": 5
+      },
+      {
+        "filter": "Còn ngoài",
+        "rows": 0
+      },
+      {
+        "filter": "Bắt buộc",
+        "rows": 5
+      }
+    ],
+    "same_source": true
+  }
+}

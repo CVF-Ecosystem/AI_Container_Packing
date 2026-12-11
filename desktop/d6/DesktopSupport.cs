@@ -16,7 +16,22 @@ internal static class DesktopSupport
     static readonly Encoding utf8 = new UTF8Encoding(false);
     internal static string LibraryRoot()
     {
-        string root = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "ContainerLabDesktop-D2");
+#if DESKTOP_D11_RC2
+        const string folder = "ContainerLabDesktop-D11-RC2";
+#elif DESKTOP_D11
+        const string folder = "ContainerLabDesktop-D11";
+#elif DESKTOP_D10
+        const string folder = "ContainerLabDesktop-D10";
+#elif DESKTOP_D9
+        const string folder = "ContainerLabDesktop-D9";
+#elif DESKTOP_D8
+        const string folder = "ContainerLabDesktop-D8";
+#elif DESKTOP_D7
+        const string folder = "ContainerLabDesktop-D7";
+#else
+        const string folder = "ContainerLabDesktop-D2";
+#endif
+        string root = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), folder);
         string id = Environment.GetEnvironmentVariable("CONTAINER_LAB_TEST_LIBRARY_ID");
         if (String.IsNullOrEmpty(id)) return root;
         Guid parsed;

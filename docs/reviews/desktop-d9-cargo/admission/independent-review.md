@@ -1,0 +1,9 @@
+# Independent admission for Windows D9 cargo entry
+
+Accepted for bounded synthetic local implementation of U3 C01–C03. The [exact packet](../../../work_orders/desktop-d9-cargo.md) inherits the independently accepted local D8 library and D7 result/export workflows. D9 uses a separate Start entry, application payload and per-user data root. The selected action preserves the shared validation, solver, SQLite history and immutable export boundaries. Earlier application packages, evidence and installed libraries remain protected by the [action baseline](../action-baseline.json). Undo is explicitly deferred under the optional criterion. This accepts scope, with acceptance of the implemented behavior pending the installed verification.
+
+Exact packet SHA-256 `cca914b3a65f0810e8d9e121a06d7a1191694d3b2358b4ae9d4ebdd7c33f7e29`. Normalized [cargo criteria section](../../../specs/desktop-ux-followup-criteria.md#u3-cargo-entry-acceptance-criteria) SHA-256 `ddebbf0b72b9ae784cde76eab7e5f4b2ab237b3eb4acbb78a8b47f9746e149fc`. Trusted pre-dispatch passed six controls, with only the expected `ACT_ACTION_MISSING` before enrollment. [Core comparison](comparison-before.json) · [Invocation](invocation-before.txt) · [Before receipt](before/pre-dispatch.json)
+
+Installed verification must exercise keyboard access to cargo inputs, native file choice and filename disclosure, a middle-row spreadsheet error and focus recovery, rejection without partial rows or revision changes, corrected save and native solve, and opening and exporting a previous saved run with source provenance unchanged. U4, U5, the historical clean offline Windows checks and field work remain separately owned. This admission grants no network, provider, external release, actual cargo or commit authority.
+
+Signed in text, /s/ Independent Local REVIEWER assigned to Windows D9 cargo entry, 2026-12-11.

@@ -17,14 +17,32 @@ public class DesktopApp : Application
         catch (ArgumentException) { MessageBox.Show("Thiết lập thư viện kiểm thử không hợp lệ. Ứng dụng chưa mở."); return; }
 #endif
         bool first;
+#if DESKTOP_D11_RC2
+        single = new Mutex(true, "Local\\ContainerLabDesktopD11RC2", out first);
+#elif DESKTOP_D11
+        single = new Mutex(true, "Local\\ContainerLabDesktopD11", out first);
+#elif DESKTOP_D10
+        single = new Mutex(true, "Local\\ContainerLabDesktopD10", out first);
+#elif DESKTOP_D9
+        single = new Mutex(true, "Local\\ContainerLabDesktopD9", out first);
+#elif DESKTOP_D8
+        single = new Mutex(true, "Local\\ContainerLabDesktopD8", out first);
+#elif DESKTOP_D7
+        single = new Mutex(true, "Local\\ContainerLabDesktopD7", out first);
+#else
         single = new Mutex(true, "Local\\ContainerLabDesktopD2", out first);
+#endif
         if (!first)
         {
-            MessageBox.Show("Container Lab D2 đang mở.");
+            MessageBox.Show("Container Lab đang mở.");
             return;
         }
         try
         {
+#if DESKTOP_D11
+            // Keep the WPF client visible when the hardware compositor produces a blank surface.
+            RenderOptions.ProcessRenderMode = System.Windows.Interop.RenderMode.SoftwareOnly;
+#endif
             new DesktopApp().Run(new MainWindow());
         }
         finally
@@ -295,6 +313,9 @@ public partial class MainWindow : Window
         create.IsEnabled = !busy && !cargoLoading;
         preset.IsEnabled = goal.IsEnabled = current != null && !busy && !cargoLoading;
         save.IsEnabled = solve.IsEnabled = current != null && !busy && !cargoLoading;
+        #if DESKTOP_D8
+        lots.IsEnabled = openLibraryLot.IsEnabled = !busy && !cargoLoading;
+        #endif
         #endif
     }
     async System.Threading.Tasks.Task<Dictionary<string,object>> Call(string action,Dictionary<string,object> args)
@@ -360,6 +381,10 @@ public partial class MainWindow : Window
                 if (id == selected) selection = row;
             }
             if (selection != null) lots.SelectedItem = selection;
+#if DESKTOP_D8
+            loading = false;
+            await UpdateLibraryEmptyState(query, lots.Items.Count, generation);
+#endif
         }
         catch (Exception e)
         {
@@ -390,7 +415,11 @@ public partial class MainWindow : Window
                 var r=D(o);
                 if(r==null)continue;
                 var id=S(r,"id");
+#if DESKTOP_D10
+                runs.Items.Add(new Row {Id=id,Label=DateText(S(r,"created_utc"))+"  ·  Phiên bản "+S(r,"revision")+"  ·  "+(id.Length>8?id.Substring(0,8):id)});
+#else
                 runs.Items.Add(new Row {Id=id,Label=DateText(S(r,"created_utc"))+"  ·  "+(String.Equals(S(r,"ok"),"True",StringComparison.OrdinalIgnoreCase)?"Thành công":"Chưa thành công")+"  ·  "+(id.Length>8?id.Substring(0,8):id)});
+#endif
             }
             draftState.Text=lot==null?"":"Bản nháp: "+S(lot,"preset")+" · phiên bản "+S(lot,"draft_revision");
             result.Text="Chọn một lần tính để xem lại.";
@@ -404,6 +433,9 @@ public partial class MainWindow : Window
     async void Create(object sender,RoutedEventArgs e)
     {
         if(busy)return;
+#if DESKTOP_D8
+        if(!await ConfirmDraftNavigation()) return;
+#endif
         busy=true;
         SetEnabled();
         try
@@ -412,6 +444,9 @@ public partial class MainWindow : Window
             DisplayLot(D(V(r,"lot")));
             await Refresh(S(current,"id"));
             status.Text="Đã tạo lô và lưu trên máy.";
+#if DESKTOP_D8
+            ShowEditor();
+#endif
         }
         catch(Exception ex)
         {
@@ -423,6 +458,9 @@ public partial class MainWindow : Window
             SetEnabled();
         }
     }
+#if DESKTOP_D8
+    void Select(object sender,SelectionChangedEventArgs e) { }
+#else
     async void Select(object sender,SelectionChangedEventArgs e)
     {
         if(loading||busy)return;
@@ -446,6 +484,7 @@ public partial class MainWindow : Window
             SetEnabled();
         }
     }
+#endif
     async void Save(object sender,RoutedEventArgs e)
     {
         if(current==null||busy)return;
@@ -471,6 +510,9 @@ public partial class MainWindow : Window
     async void Clone(object sender,RoutedEventArgs e)
     {
         if(current==null||busy)return;
+#if DESKTOP_D8
+        if(!await ConfirmDraftNavigation()) return;
+#endif
         busy=true;
         SetEnabled();
         try

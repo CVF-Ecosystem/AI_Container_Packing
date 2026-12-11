@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "projectName": "AI_Container_Packing_MVP",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "claimBoundary": "Source-backed bounded one-container workflows; no field acceptance, guaranteed optimization or proof of safe loading.",
   "modules": [
     {
@@ -98,6 +98,61 @@
       "evidence": "docs/reviews/measurement-atomic-cargo/independent-review.md",
       "dependencies": [
         "m1-local-packing"
+      ]
+    },
+    {
+      "id": "desktop-d7-result-workspace",
+      "name": "Windows saved-result workspace",
+      "path": "desktop/d7/D7ResultWorkspace.cs",
+      "status": "PARTIAL",
+      "description": "Installed development-host evidence covers source-bound result inspection, stacked UID selection, replay and XLSX export. Wider Windows environment and field claims remain separate.",
+      "evidence": "docs/reviews/desktop-d7-result/independent-review.md",
+      "dependencies": [
+        "m1-replay"
+      ]
+    },
+    {
+      "id": "desktop-d8-library-workspace",
+      "name": "Windows library and navigation",
+      "path": "desktop/d8/LibraryWorkspace.cs",
+      "status": "PARTIAL",
+      "description": "Installed synthetic evidence covers library search, same-window navigation, draft preservation and additive history recovery.",
+      "evidence": "docs/reviews/desktop-d8-library/independent-review.md",
+      "dependencies": [
+        "desktop-d7-result-workspace"
+      ]
+    },
+    {
+      "id": "desktop-d9-cargo-entry",
+      "name": "Windows cargo entry",
+      "path": "desktop/d9/CargoEntryUI.cs",
+      "status": "PARTIAL",
+      "description": "Installed keyboard, CSV/XLSX validation and unchanged historical XLSX are independently verified in the bounded development host cases.",
+      "evidence": "docs/reviews/desktop-d9-cargo/independent-review.md",
+      "dependencies": [
+        "desktop-d8-library-workspace"
+      ]
+    },
+    {
+      "id": "desktop-d10-run-comparison",
+      "name": "Windows saved-run comparison",
+      "path": "desktop/d10/ComparisonWorkspace.cs",
+      "status": "PARTIAL",
+      "description": "Installed local A/B comparison preserves source identity, synchronized selection, rendering modes and per-run workbook export.",
+      "evidence": "docs/reviews/desktop-d10-comparison/independent-review.md",
+      "dependencies": [
+        "desktop-d9-cargo-entry"
+      ]
+    },
+    {
+      "id": "desktop-d11-result-readability",
+      "name": "Windows result readability and installed verification",
+      "path": "desktop/d11/ResultReadability.cs",
+      "status": "PARTIAL",
+      "description": "Installed rc.2 compact first opening independently accepted at 120 and 144 DPI, including keyboard, wide and high contrast checks. Separate physical 1366x768 at 150 percent remains open.",
+      "evidence": "docs/reviews/desktop-d11-readiness/compact-rc2/independent-review.md",
+      "dependencies": [
+        "desktop-d10-run-comparison"
       ]
     }
   ]

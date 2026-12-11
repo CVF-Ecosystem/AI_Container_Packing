@@ -1,0 +1,5 @@
+# D10 comparison outcome wording correction
+
+The installed development-host candidate `bab723c01aa0550017601de0f91a6d53a09c06eb51b9312796f0774e8411861e` showed a validated 2/5 plan with a main status of **Hoàn tất**. The label reported the fact that the computation had finished, while the reader had to infer the partial cargo result. The same observation confirmed a distinct no-plan state with no numeric placement and disabled Excel.
+
+The reviewer made a localized correction to the existing summary at `desktop/d10/ComparisonWorkspace.cs`. **Lần tính** reports the process state and **Kết quả** reports full, partial or no validated plan from the saved projection. Counts, reason, source identity and export condition retain their existing meaning. The prior independent UI and spreadsheet observations are retained under `pre-outcome-fix/`. All unchanged-objective, design, paths, authority, effects and commit-owner decisions are YES; evidence determined this correction without a new work order. The exact successor still requires the installed UI, native case and Excel checks before final acceptance.

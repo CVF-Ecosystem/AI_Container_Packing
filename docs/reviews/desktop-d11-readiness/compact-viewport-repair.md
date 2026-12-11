@@ -1,0 +1,9 @@
+# D11 compact first-open result correction
+
+Risk: R2
+Worker: Local compact result repair and packaging worker
+Reviewer: Independent Local REVIEWER for the exact installed successor
+
+The earlier independently reviewed `1.5.0-rc.1` is preserved. Its [compact first-open image](matrix-1920x1080-125-compact-initial.png) shows the container outline and a 5/5 summary but no cartons within the first viewport. The [144 DPI window-equivalent observation](window-1366x768-150.json) identifies just 441.33 DIP of usable client height. Source investigation found a fixed 350 DIP scene after the wrapped playback, camera and height controls. The earlier repair resets a narrow page to scroll offset zero and prevents focus scrolling past the playback controls. That prior correction cannot fit the fixed-height scene or its cargo above the viewport edge. This finding has a distinct direct layout cause from client rendering failure and contrast palette/offset issues, with actual earlier observations retained.
+
+Existing D11 R02 authority permits bounded saved-result readability and package testing. Objective, saved geometry/data, previous work order, effects and commit authority are unchanged. The exact `1.5.0-rc.2` development candidate has separate per-user state, singleton and Start entry. It changes only compact initial presentation to prioritize a visible scene, mode status and primary playback. Secondary viewing controls remain reachable and the list/detail workflow stays source-bound. Exercise areas around 890×447 client DIP at 120 DPI and 910.67×441.33 client DIP at 144 DPI. The evidence must show actual cartons in the first viewport before any scroll, preserve selection/focus, and confirm repeat result/export source. The physical 1366×768 at 150% obligation remains separate from a constrained window on a larger monitor. No release, commit, product data, network or provider action.

@@ -1,0 +1,14 @@
+{
+  "build": {
+    "installer": "release/desktop-d11/Container-Lab-Desktop-1.5.0-rc.1-Windows-x64-Setup.exe",
+    "installer_sha256": "e9e7a8d8b74185cbeb4363390803fcad3d37151fa25812a0ffd14856d60a2334",
+    "app_sha256": "381ef89665d7e961aab034b0355398ff877b0c8e38a3959282325c3a1ebbffd7",
+    "payload_sha256": "97158bef71bf74a54258a8c08fba80da4314302f705c9919a38ae900fb4c37a7",
+    "version": "1.5.0-rc.1"
+  },
+  "installation_dir_relative": "ContainerLabDesktop-D11/app/97158bef71bf74a54258",
+  "shortcut_relative": "Container Lab - Kiem tra.lnk",
+  "files_verified": 665,
+  "source_files_verified": 23,
+  "frozen_prior_files_verified": 15
+}

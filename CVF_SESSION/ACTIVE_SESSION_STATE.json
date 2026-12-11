@@ -14,7 +14,7 @@
     "FREEZE"
   ],
   "activeHandoff": "CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md",
-  "nextAllowedMove": "Verify D6 R06, D5 B07 and D1 environment on a separate qualifying clean offline Windows x64 installation with the supplied synthetic kits.",
+  "nextAllowedMove": "Local Windows UX roadmap accepted (U1-U5). Track physical 1366x768/150% compatibility, clean/offline D1/D5/D6 and M3 field work independently.",
   "parkedOperatorCheckpoint": null,
   "activeRole": "ORCHESTRATOR",
   "roleRoute": "SINGLE_AGENT_MULTI_ROLE_ALLOWED",

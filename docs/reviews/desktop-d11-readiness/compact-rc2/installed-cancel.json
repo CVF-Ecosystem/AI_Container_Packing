@@ -1,0 +1,30 @@
+{
+  "application_sha256": "66fbad4475e89c53ae4dfc46f2b07d78b042348578574a6541edb92b106d1ed4",
+  "version": "1.5.0-rc.2",
+  "scope": "Installed D11 Start window with a separate synthetic library",
+  "shortcut": "Container Lab - Kiem tra RC2",
+  "library_relative_to_localappdata": "ContainerLabDesktop-D11-RC2/test-libraries/a8b172f52e35448ca0262813080213f4",
+  "live_solver_pid": 8944,
+  "solver_exited": true,
+  "status": "Đã dừng lần tính; bản nháp và lịch sử trước được giữ.",
+  "prior": {
+    "lot_id": "a08b5ba6ae704d62bfb3e723b3c27673",
+    "name": "D11 solver cancellation synthetic",
+    "revision": 3,
+    "draft_revision": 3,
+    "history_run_ids": [
+      "PACK-e5db5af8b9a349a0b4110e131a18a498"
+    ],
+    "history_sha256": "37c612e18d6a805774320689c1bec1505fd7a4c19dd27a68f4c0712d3407caec"
+  },
+  "after": {
+    "lot_id": "a08b5ba6ae704d62bfb3e723b3c27673",
+    "name": "D11 solver cancellation synthetic",
+    "revision": 3,
+    "draft_revision": 3,
+    "history_run_ids": [
+      "PACK-e5db5af8b9a349a0b4110e131a18a498"
+    ],
+    "history_sha256": "37c612e18d6a805774320689c1bec1505fd7a4c19dd27a68f4c0712d3407caec"
+  }
+}

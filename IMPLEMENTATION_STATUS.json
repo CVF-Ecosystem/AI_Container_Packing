@@ -1,9 +1,17 @@
 {
   "schemaVersion": "1.0",
   "projectName": "AI_Container_Packing_MVP",
-  "overallStatus": "D6_LOCAL_RC_REVIEWED_SECOND_WINDOWS_INSTALLATION_PENDING",
+  "overallStatus": "D11_WINDOWS_UX_ROADMAP_ACCEPTED_PHYSICAL_COMPATIBILITY_TRACKED_SEPARATELY",
   "currentPhase": "REVIEW",
   "completedCapabilities": [
+    "Installed rc.2 dense 100-carton interaction, compact and wide comparison/export, native solver cancellation, timeout with and without a validated candidate, and recovery were replayed on the development host. See docs/reviews/desktop-d11-readiness/compact-rc2/supplemental-review.md.",
+    "Installed 1.5.0-rc.2 independently passed compact first opening at 120/144 DPI, wide and high-contrast checks. Source-linked Excel matched all five placements. Evidence in docs/reviews/desktop-d11-readiness/compact-rc2/independent-review.md.",
+    "Installed D11 saved result passed the one-monitor window alternative at 144 DPI with exactly 1366 by 662 usable client pixels. See docs/reviews/desktop-d11-readiness/window-1366x768-150.json.",
+    "D11 exact 1.5.0-rc.1 installed candidate independently accepted for R01/R03/R04 on the development host. Five physical display profiles, high contrast and a compact 890.4 by 447.2 DIP client were observed. Actual 1366 by 768 at 150 percent remains open.",
+    "D10 installed same-lot comparison A01-A03 independently accepted on the development host for wide/narrow comparison, synchronized selection/view, truthful outcomes, direct camera control and separate XLSX parity.",
+    "D9 installed cargo entry C01-C03 independently accepted on the development host for keyboard, native solve, atomic CSV/XLSX validation and historical workbook stability.",
+    "D8 installed library and navigation L01-L03 independently accepted on the development Windows host. Search, same-window navigation, save/discard/cancel, transfer, additive recovery and historical workbook parity verified.",
+    "Independent review accepted D7 installed saved-result S01–S06 in the bounded development-host verification. Stacked UID inspection, deterministic replay, normal Start and XLSX export are proven on the exact 1.1.0-rc.1 candidate.",
     "Reviewed local Job-to-plan workflow for the fixed synthetic five-carton case and its low-payload derivative, with same-machine export and reopen.",
     "Independently reviewed one-container packing for four ISO presets with declared payload and the supported five cartons.",
     "Independent technical review accepted the bounded editable manifest of 1â€“100 units using XYZ in one ISO preset with explicit payload.",
@@ -24,9 +32,11 @@
     "D6 local Windows x64 candidate 1.0.0-rc.1 installed and independently reviewed on the development host. Versioned installer, preserved D5 records, native solve, workbook reopen, backup recovery and local support guide/diagnostics."
   ],
   "activeWorkOrders": [
-    "docs/work_orders/desktop-d1.md"
+    "docs/work_orders/desktop-d1.md",
+    "docs/work_orders/desktop-d11-readiness.md"
   ],
   "knownLimitations": [
+    "D11 physical 1366x768 at 150% remains unobserved because the display did not retain 144 DPI. Five other physical profiles, compact window and high contrast were verified on the stated conditions.",
     "Internal readiness is developer-tested on this Windows x64 host and synthetic data; an operator walkthrough, second physical machine, OS-wide network disconnect and M3 field pilot are not yet observed.",
     "Single dry container, XYZ upright, bounded 1â€“100 units and four reference presets; no certified loading path, carton strength or securing claim.",
     "Stored result JSON reopens only with its matching local snapshot in the same installation; preserve app/local-runs.",
@@ -37,6 +47,27 @@
     "D6 R06 requires a second distinct qualifying Windows x64 installation, with an offline clean standard account and no development tools. The team owns the replay in docs/reviews/desktop-d6/second-host/."
   ],
   "evidence": [
+    "docs/reviews/desktop-d11-readiness/independent-review.md",
+    "docs/reviews/desktop-d11-readiness/independent-display-matrix.json",
+    "docs/reviews/desktop-d10-comparison/independent-review.md",
+    "docs/reviews/desktop-d9-cargo/independent-review.md",
+    "docs/reviews/desktop-d8-library/independent-review.md",
+    "docs/reviews/desktop-d8-library/worker-return.md",
+    "docs/reviews/desktop-d8-library/build.json",
+    "docs/reviews/desktop-d8-library/independent-window.json",
+    "docs/reviews/desktop-d8-library/independent-readback.json",
+    "docs/reviews/desktop-d8-library/local-test-files.md",
+    "docs/reviews/desktop-d8-library/reviewer-local-correction.md",
+    "docs/reviews/desktop-d8-library/recovery/installed-recovery.json",
+    "docs/reviews/desktop-d7-result/independent-review.md",
+    "docs/reviews/desktop-d7-result/independent-motion.json",
+    "docs/reviews/desktop-d7-result/local-test-files.md",
+    "docs/reviews/desktop-d7-result/worker-return.md",
+    "docs/reviews/desktop-d7-result/build.json",
+    "docs/reviews/desktop-d7-result/installed-lifecycle.json",
+    "docs/reviews/desktop-d7-result/installed-cancel.json",
+    "docs/reviews/desktop-d7-result/independent-window.json",
+    "docs/reviews/desktop-d7-result/independent-workbooks.json",
     "docs/reviews/activation/independent-review.md",
     "docs/reviews/activation/after/pre-dispatch.json",
     "docs/reviews/packing-intake-verification.md",

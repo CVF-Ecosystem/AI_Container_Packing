@@ -1,0 +1,9 @@
+# Independent admission for Windows D10 saved-run comparison
+
+Accepted for bounded local U4 A01–A03 under the owner-approved [exact action](../../../work_orders/desktop-d10-comparison.md). The candidate preserves prior editions and uses separate D10 installation, Start entry and library roots. It inherits the existing immutable same-lot result, source validation and workbook writer. Scope permits shared camera/selection and direct wide/narrow comparison, staged angle controls and existing projected fallback. It carries no claim about actual loading routes, final broad display or performance readiness, or prior clean offline Windows checks. D6–D9 are protected by the [action baseline](../action-baseline.json). No provider, network, external release or commit authority is granted.
+
+Exact packet SHA-256 `9d287a0503238abf21cffe4acd0ec1124099769d5c97b77a6b27111604d8ec1c`. Normalized [comparison criteria section](../../../specs/desktop-ux-followup-criteria.md#u4-comparison-remainder-acceptance-criteria) SHA-256 `264b8cd5f8bf9de3a1b4761137137bb184281ef4c49444443b73e14c8edfebb7`. Trusted pre-dispatch passed six controls with `ACT_ACTION_MISSING` as the expected only pre-enrollment finding. [Core comparison](comparison-before.json) · [Invocation](invocation-before.txt) · [Before receipt](before/pre-dispatch.json)
+
+Independent review must exercise distinct archived runs, one-sided UID, omitted UID versus an unavailable plan, resizing and shared controls with same snapshot, preserved readable path limitation, and two independently source-matched XLSX artifacts. The D6 archive supplies distinct 5/5 and 6/6 completed runs. Additional local synthetic result states can come from the normal installed solve path in an isolated library. This admits scope; implemented behavior remains pending returned package evidence.
+
+Signed in text, /s/ Independent Local REVIEWER assigned to Windows D10 saved-run comparison, 2026-12-11.

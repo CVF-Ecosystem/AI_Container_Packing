@@ -1,0 +1,9 @@
+# Independent admission for D11 Windows installed readiness
+
+Accepted for bounded local U5 R01–R04 under the owner-approved [exact action](../../../work_orders/desktop-d11-readiness.md). D11 inherits the accepted native workflows and preserves D6–D10 identities, including per-user application data. Finite scope permits a separate D11 package, saved-result readability, isolated synthetic replays, and reversible testing of the operating system display modes, standard scaling presets and high contrast. Applicable exact-package regressions and performance thresholds are fixed before test. No API, network change, external release, actual cargo or commit is authorized.
+
+Exact packet SHA-256 `b15d34cf1433fd69279eaf5f8bf5d6bd87eb401e7419389ab7130206bde62937`. Normalized [readiness criteria](../../../specs/desktop-ux-followup-criteria.md#u5-installed-readiness-acceptance-criteria) SHA-256 `5359cf6609a296c36b2e9cc6658fb38ef811c69c46ec4856b2f22b8988d99c9c`. The trusted pre-enrollment runner gave six passes and only the expected `ACT_ACTION_MISSING`. [Core comparison](comparison-before.json) · [Invocation](invocation-before.txt) · [Before receipt](before/pre-dispatch.json)
+
+Read-only environment preflight confirmed the actual `1920×1200` 60 Hz system mode, `125% (Recommended)` Windows scale, and enumerated `1366×768` and `1920×1080` at 60 Hz. The current host has development tools and a connected network; its observations do not replace D1 environment, D5 B07, or D6 R06 on a qualifying clean separate/offline Windows receiver. Although actual system display checks are allowed, a window resize or DPI virtualization cannot stand in for a required physical mode. Restore the original environment after any test change and retain evidence of unobserved mandatory cases before making a readiness claim.
+
+Signed in text, /s/ Independent Local REVIEWER assigned to D11 Windows installed readiness, 2026-12-11.

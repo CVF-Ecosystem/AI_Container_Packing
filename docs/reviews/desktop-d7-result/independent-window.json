@@ -1,0 +1,51 @@
+{
+  "app_sha256": "b040b940ef12c95c6ace94862bc2df17188aae77924d1e6c3b9b3117f6497001",
+  "fixture_sha256": "ba6a61ab0be08f42f1b86d8acab7cf64f882afbcb892cc604df972f06e8a10cd",
+  "library_id": "1a59d037b3ff449dad3be3639495ce08",
+  "import": "Đã nhập: 1 · Bỏ qua: 0 · Xung đột: 0\n20DC.json: imported Đã nhập hồ sơ.",
+  "saved_notice_after_edit": "Phương án của phiên bản đã lưu 1 · Bản nháp đã thay đổi so với lần tính này.  Nguồn: PACK-dbca16c9281340e28328ada7c12d9909",
+  "keyboard_detail": "STACK-B-002 · Đã xếp\nĐáy: 300 mm · Được đỡ bởi: STACK-A-001 · Hướng: XYZ",
+  "full_before_cut": {
+    "progress": "Bước 5/5 · Đang hiện: 5 · Tổng đã xếp: 5/5",
+    "body_pixels": 83006,
+    "body_image_hash": "DFF84DD04F16FFC239565B5B914A6A236A4EDFB61F55AE587B150E5FAEFC5691"
+  },
+  "cut": {
+    "progress": "Bước 5/5 · Đang hiện: 4 · Tổng đã xếp: 5/5",
+    "body_pixels": 75681,
+    "body_image_hash": "6E60C12D25A73829FCA8D91FAB303CF77358BC21765D393C9956FD0FEBA7FC05"
+  },
+  "reset": {
+    "progress": "Bước 0/5 · Đang hiện: 0 · Tổng đã xếp: 5/5",
+    "body_pixels": 0,
+    "body_image_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  "first_step": {
+    "progress": "Bước 1/5 · Đang hiện: 1 · Tổng đã xếp: 5/5",
+    "body_pixels": 72642,
+    "body_image_hash": "F2F675F6205A8FE2FE6D008D81343F85A74B07B7962317D677564F978F6E3DD5"
+  },
+  "replay_export": "independent-stack-during-replay-1a59d037b3ff449dad3be3639495ce08.xlsx",
+  "notice_after_restart": "Phương án của phiên bản đã lưu 1 · Bản nháp hiện tại khớp phiên bản đã lưu.  Nguồn: PACK-dbca16c9281340e28328ada7c12d9909",
+  "final_reopened": {
+    "progress": "Bước 5/5 · Đang hiện: 5 · Tổng đã xếp: 5/5",
+    "body_pixels": 4055,
+    "body_image_hash": "CA6A698A2636AC969CE1CD06B0B6467C2BEDCEB624F251E2A3D947B9CB1E5981"
+  },
+  "reopened_export": "independent-stack-reopened-1a59d037b3ff449dad3be3639495ce08.xlsx",
+  "environment": {
+    "screen": [
+      1920,
+      1200
+    ],
+    "workArea": [
+      1920,
+      1140
+    ],
+    "window": [
+      1350.0,
+      688.0
+    ],
+    "dpi": 120
+  }
+}

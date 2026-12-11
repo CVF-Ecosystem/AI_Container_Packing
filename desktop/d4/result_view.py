@@ -65,6 +65,40 @@ def report_reason(run, plan, rows, remaining):
     return 'Đã tìm được phương án xếp một phần. Xem lý do đã xác định theo từng kiện.'
 
 
+def support_uids(top, placements):
+    x, y, z = top['body_origin_mm']
+    if z == 0:
+        return []
+    width, depth, _ = top['body_size_mm']
+    supports = []
+    for lower in placements:
+        lx, ly, lz = lower['body_origin_mm']
+        lw, ld, lh = lower['body_size_mm']
+        if lz + lh == z and lx < x + width and x < lx + lw and ly < y + depth and y < ly + ld:
+            supports.append(lower['uid'])
+    return sorted(supports)
+
+
+def replay_manifest(plan):
+    ordered = sorted(plan['placements'], key=lambda p: (p['body_origin_mm'][2], p['uid']))
+    steps = []
+    for number, placement in enumerate(ordered, 1):
+        end = placement['body_origin_mm']
+        start = [-placement['body_size_mm'][0] - 100, end[1], end[2]]
+        segment = {'from_mm': start, 'to_mm': end, 'duration_ms': 1200}
+        steps.append({**segment, 'step': number, 'uid': placement['uid'],
+                      'orientation': placement['orientation'], 'segments': [segment],
+                      'motion_kind': 'AXIS_ALIGNED_TRANSLATIONS', 'path_status': 'NOT_CHECKED'})
+    return {'kind': 'ReplayManifest', 'schema_version': '0.2.0',
+            'source': {**plan['source'], 'plan_hash': plan['plan_hash']},
+            'sequence_id': 'desktop-z-uid-v1-' + plan['plan_hash'],
+            'sequence_kind': 'PRESENTATION_ORDER', 'sequence_policy_version': 'desktop-z-uid-v1',
+            'scene_transform_id': 'door_front_y_up_v1', 'evidence_kind': 'DERIVED_FROM_SOLVER_PLAN',
+            'path_check': {'status': 'NOT_CHECKED', 'method': 'none',
+                           'limitations': ['UNVERIFIED_LOADING_PATH', 'OPERATIONAL_SAFETY_NOT_CERTIFIED']},
+            'steps': steps}
+
+
 def inspect_result(data, id, run_id):
     run, checked, source = selected_run(data, id, run_id)
     job = run['job']
@@ -94,6 +128,8 @@ def inspect_result(data, id, run_id):
             'input_size': product.cargo_manifest.body_size_mm(item),
             'measured_outer_mm': item.get('measured_outer_mm'),
             'origin': placement['body_origin_mm'] if placement else None,
+            'orientation': placement['orientation'] if placement else None,
+            'supporters': support_uids(placement, placed.values()) if placement else [],
             'size': placement['body_size_mm'] if placement else None,
             'mass_kg': item['gross_mass_kg'],
         })
@@ -101,6 +137,9 @@ def inspect_result(data, id, run_id):
     return {'view': {
         'id': run['id'], 'lot_id': id, 'revision': run['revision'], 'created_utc': run['created_utc'],
         **source, 'state': run['state'], 'reason': report_reason(run, plan, rows, remaining),
+        'replay': replay_manifest(plan) if plan else None,
+        'plan_hash': plan['plan_hash'] if plan else None,
+        'path_status': 'NOT_CHECKED' if plan else None,
         'validated': plan is not None, 'container': container['interior_mm'],
         'container_id': container['container_id'], 'payload_kg': format(payload, '.3f'),
         'placed': len(placed.keys() & target) if plan else None, 'total': len(target),

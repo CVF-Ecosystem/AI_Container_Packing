@@ -1,0 +1,751 @@
+{
+  "entry_sha256": "5a669810650c6a486059eba51226e1635b60d190243eca1b3f7ba95ac94a3c82",
+  "first_view": {
+    "container": [
+      5867,
+      2330,
+      2350
+    ],
+    "container_id": "20DC",
+    "created_utc": "2026-12-11T10:16:08.111+00:00",
+    "id": "PACK-0e748c4fd8f54bfdbde695aafe268f1a",
+    "job_hash": "b0c7b933b820453b8dfc2633715241fd019b510b7cc89b050c084e4819d86e4a",
+    "job_id": "CARGO-20DC-1000.000-8453f7e7780047882046f3b343b43d50a540bae720f8fdb48d71a5ac334ae324",
+    "job_revision": 1,
+    "lot_id": "dd49b3d718524d6f8d178ce68db7f034",
+    "mass_kg": "41.000",
+    "path_status": "NOT_CHECKED",
+    "payload_kg": "1000.000",
+    "placed": 3,
+    "plan_hash": "1b7d25eb43e608cbe0388903feadc195ef27896581b2ac88e6358a144768e9fc",
+    "reason": "\u0110\u00e3 x\u1ebfp \u0111\u1ee7 c\u00e1c ki\u1ec7n m\u1ee5c ti\u00eau.",
+    "remaining_kg": "959.000",
+    "replay": {
+      "evidence_kind": "DERIVED_FROM_SOLVER_PLAN",
+      "kind": "ReplayManifest",
+      "path_check": {
+        "limitations": [
+          "UNVERIFIED_LOADING_PATH",
+          "OPERATIONAL_SAFETY_NOT_CERTIFIED"
+        ],
+        "method": "none",
+        "status": "NOT_CHECKED"
+      },
+      "scene_transform_id": "door_front_y_up_v1",
+      "schema_version": "0.2.0",
+      "sequence_id": "desktop-z-uid-v1-1b7d25eb43e608cbe0388903feadc195ef27896581b2ac88e6358a144768e9fc",
+      "sequence_kind": "PRESENTATION_ORDER",
+      "sequence_policy_version": "desktop-z-uid-v1",
+      "source": {
+        "job_hash": "b0c7b933b820453b8dfc2633715241fd019b510b7cc89b050c084e4819d86e4a",
+        "job_id": "CARGO-20DC-1000.000-8453f7e7780047882046f3b343b43d50a540bae720f8fdb48d71a5ac334ae324",
+        "job_revision": 1,
+        "plan_hash": "1b7d25eb43e608cbe0388903feadc195ef27896581b2ac88e6358a144768e9fc",
+        "run_id": "PACK-0e748c4fd8f54bfdbde695aafe268f1a"
+      },
+      "steps": [
+        {
+          "duration_ms": 1200,
+          "from_mm": [
+            -200,
+            0,
+            0
+          ],
+          "motion_kind": "AXIS_ALIGNED_TRANSLATIONS",
+          "orientation": "XYZ",
+          "path_status": "NOT_CHECKED",
+          "segments": [
+            {
+              "duration_ms": 1200,
+              "from_mm": [
+                -200,
+                0,
+                0
+              ],
+              "to_mm": [
+                234,
+                0,
+                0
+              ]
+            }
+          ],
+          "step": 1,
+          "to_mm": [
+            234,
+            0,
+            0
+          ],
+          "uid": "CT-001-001"
+        },
+        {
+          "duration_ms": 1200,
+          "from_mm": [
+            -210,
+            0,
+            0
+          ],
+          "motion_kind": "AXIS_ALIGNED_TRANSLATIONS",
+          "orientation": "XYZ",
+          "path_status": "NOT_CHECKED",
+          "segments": [
+            {
+              "duration_ms": 1200,
+              "from_mm": [
+                -210,
+                0,
+                0
+              ],
+              "to_mm": [
+                122,
+                0,
+                0
+              ]
+            }
+          ],
+          "step": 2,
+          "to_mm": [
+            122,
+            0,
+            0
+          ],
+          "uid": "CT-002-001"
+        },
+        {
+          "duration_ms": 1200,
+          "from_mm": [
+            -220,
+            0,
+            0
+          ],
+          "motion_kind": "AXIS_ALIGNED_TRANSLATIONS",
+          "orientation": "XYZ",
+          "path_status": "NOT_CHECKED",
+          "segments": [
+            {
+              "duration_ms": 1200,
+              "from_mm": [
+                -220,
+                0,
+                0
+              ],
+              "to_mm": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "step": 3,
+          "to_mm": [
+            0,
+            0,
+            0
+          ],
+          "uid": "CT-003-001"
+        }
+      ]
+    },
+    "required_outside": 0,
+    "required_outside_uids": [],
+    "revision": 2,
+    "rows": [
+      {
+        "input_size": [
+          100,
+          90,
+          80
+        ],
+        "lot": "LOT-X",
+        "mass_kg": "8.000",
+        "measured_outer_mm": [
+          100,
+          90,
+          80
+        ],
+        "orientation": "XYZ",
+        "origin": [
+          234,
+          0,
+          0
+        ],
+        "placed": true,
+        "reason": null,
+        "reason_code": null,
+        "required": true,
+        "size": [
+          100,
+          90,
+          80
+        ],
+        "sku": "001",
+        "supporters": [],
+        "target": true,
+        "uid": "CT-001-001"
+      },
+      {
+        "input_size": [
+          110,
+          90,
+          80
+        ],
+        "lot": "LOT-Y",
+        "mass_kg": "12.000",
+        "measured_outer_mm": [
+          110,
+          90,
+          80
+        ],
+        "orientation": "XYZ",
+        "origin": [
+          122,
+          0,
+          0
+        ],
+        "placed": true,
+        "reason": null,
+        "reason_code": null,
+        "required": true,
+        "size": [
+          110,
+          90,
+          80
+        ],
+        "sku": "002",
+        "supporters": [],
+        "target": true,
+        "uid": "CT-002-001"
+      },
+      {
+        "input_size": [
+          120,
+          90,
+          80
+        ],
+        "lot": "LOT-Z",
+        "mass_kg": "21.000",
+        "measured_outer_mm": [
+          120,
+          90,
+          80
+        ],
+        "orientation": "XYZ",
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "placed": true,
+        "reason": null,
+        "reason_code": null,
+        "required": true,
+        "size": [
+          120,
+          90,
+          80
+        ],
+        "sku": "003",
+        "supporters": [],
+        "target": true,
+        "uid": "CT-003-001"
+      }
+    ],
+    "state": "COMPLETED",
+    "total": 3,
+    "validated": true
+  },
+  "second_view": {
+    "container": [
+      5867,
+      2330,
+      2350
+    ],
+    "container_id": "20DC",
+    "created_utc": "2026-12-11T10:16:09.893+00:00",
+    "id": "PACK-464cd304cdcd497f94eb036f5a50d969",
+    "job_hash": "8a93a76abcf7badce6371bebeea4b80e3ee999d04f98536a2f9e29479d71f8c6",
+    "job_id": "CARGO-20DC-20.000-5f88b56294421b54a57a201e2ab9d407720057f410d9e9b863944665f34581e4",
+    "job_revision": 2,
+    "lot_id": "dd49b3d718524d6f8d178ce68db7f034",
+    "mass_kg": "20.000",
+    "path_status": "NOT_CHECKED",
+    "payload_kg": "20.000",
+    "placed": 2,
+    "plan_hash": "8e3775c86f3001724de39c692256e12a93c2451aea3ed5857069211bb4def65c",
+    "reason": "T\u1ea3i c\u00f2n l\u1ea1i c\u1ee7a ph\u01b0\u01a1ng \u00e1n n\u00e0y kh\u00f4ng \u0111\u1ee7 cho b\u1ea5t k\u1ef3 ki\u1ec7n m\u1ee5c ti\u00eau \u0111ang \u1edf ngo\u00e0i.",
+    "remaining_kg": "0.000",
+    "replay": {
+      "evidence_kind": "DERIVED_FROM_SOLVER_PLAN",
+      "kind": "ReplayManifest",
+      "path_check": {
+        "limitations": [
+          "UNVERIFIED_LOADING_PATH",
+          "OPERATIONAL_SAFETY_NOT_CERTIFIED"
+        ],
+        "method": "none",
+        "status": "NOT_CHECKED"
+      },
+      "scene_transform_id": "door_front_y_up_v1",
+      "schema_version": "0.2.0",
+      "sequence_id": "desktop-z-uid-v1-8e3775c86f3001724de39c692256e12a93c2451aea3ed5857069211bb4def65c",
+      "sequence_kind": "PRESENTATION_ORDER",
+      "sequence_policy_version": "desktop-z-uid-v1",
+      "source": {
+        "job_hash": "8a93a76abcf7badce6371bebeea4b80e3ee999d04f98536a2f9e29479d71f8c6",
+        "job_id": "CARGO-20DC-20.000-5f88b56294421b54a57a201e2ab9d407720057f410d9e9b863944665f34581e4",
+        "job_revision": 2,
+        "plan_hash": "8e3775c86f3001724de39c692256e12a93c2451aea3ed5857069211bb4def65c",
+        "run_id": "PACK-464cd304cdcd497f94eb036f5a50d969"
+      },
+      "steps": [
+        {
+          "duration_ms": 1200,
+          "from_mm": [
+            -225,
+            0,
+            0
+          ],
+          "motion_kind": "AXIS_ALIGNED_TRANSLATIONS",
+          "orientation": "XYZ",
+          "path_status": "NOT_CHECKED",
+          "segments": [
+            {
+              "duration_ms": 1200,
+              "from_mm": [
+                -225,
+                0,
+                0
+              ],
+              "to_mm": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "step": 1,
+          "to_mm": [
+            0,
+            0,
+            0
+          ],
+          "uid": "CT-001-001"
+        },
+        {
+          "duration_ms": 1200,
+          "from_mm": [
+            -210,
+            0,
+            0
+          ],
+          "motion_kind": "AXIS_ALIGNED_TRANSLATIONS",
+          "orientation": "XYZ",
+          "path_status": "NOT_CHECKED",
+          "segments": [
+            {
+              "duration_ms": 1200,
+              "from_mm": [
+                -210,
+                0,
+                0
+              ],
+              "to_mm": [
+                127,
+                0,
+                0
+              ]
+            }
+          ],
+          "step": 2,
+          "to_mm": [
+            127,
+            0,
+            0
+          ],
+          "uid": "CT-002-001"
+        }
+      ]
+    },
+    "required_outside": 0,
+    "required_outside_uids": [],
+    "revision": 3,
+    "rows": [
+      {
+        "input_size": [
+          125,
+          90,
+          80
+        ],
+        "lot": "LOT-X",
+        "mass_kg": "8.000",
+        "measured_outer_mm": [
+          125,
+          90,
+          80
+        ],
+        "orientation": "XYZ",
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "placed": true,
+        "reason": null,
+        "reason_code": null,
+        "required": true,
+        "size": [
+          125,
+          90,
+          80
+        ],
+        "sku": "001",
+        "supporters": [],
+        "target": true,
+        "uid": "CT-001-001"
+      },
+      {
+        "input_size": [
+          110,
+          90,
+          80
+        ],
+        "lot": "LOT-Y",
+        "mass_kg": "12.000",
+        "measured_outer_mm": [
+          110,
+          90,
+          80
+        ],
+        "orientation": "XYZ",
+        "origin": [
+          127,
+          0,
+          0
+        ],
+        "placed": true,
+        "reason": null,
+        "reason_code": null,
+        "required": false,
+        "size": [
+          110,
+          90,
+          80
+        ],
+        "sku": "002",
+        "supporters": [],
+        "target": true,
+        "uid": "CT-002-001"
+      },
+      {
+        "input_size": [
+          120,
+          90,
+          80
+        ],
+        "lot": "LOT-Z",
+        "mass_kg": "21.000",
+        "measured_outer_mm": [
+          120,
+          90,
+          80
+        ],
+        "orientation": null,
+        "origin": null,
+        "placed": false,
+        "reason": "Ri\u00eang ki\u1ec7n n\u00e0y \u0111\u00e3 v\u01b0\u1ee3t t\u1ea3i cho ph\u00e9p c\u1ee7a container.",
+        "reason_code": "ITEM_OVER_PAYLOAD",
+        "required": false,
+        "size": null,
+        "sku": "003",
+        "supporters": [],
+        "target": true,
+        "uid": "CT-003-001"
+      }
+    ],
+    "state": "COMPLETED",
+    "total": 3,
+    "validated": true
+  },
+  "partial_view": {
+    "container": [
+      5867,
+      2330,
+      2350
+    ],
+    "container_id": "20DC",
+    "created_utc": "2026-12-11T10:16:11.832+00:00",
+    "id": "PACK-84b0c8bdf1b1409ab26dae83b09a81c3",
+    "job_hash": "b424b447583193c5a1e59ca0fe9d5e86a20571c236fc01a8584bc1cb6d2a9271",
+    "job_id": "CARGO-20DC-15.000-5f88b56294421b54a57a201e2ab9d407720057f410d9e9b863944665f34581e4",
+    "job_revision": 2,
+    "lot_id": "dd49b3d718524d6f8d178ce68db7f034",
+    "mass_kg": "8.000",
+    "path_status": "NOT_CHECKED",
+    "payload_kg": "15.000",
+    "placed": 1,
+    "plan_hash": "8a150b354a8536034f0baa1310d5f62db5d61ed93273009f6fd133a82c8afdfb",
+    "reason": "T\u1ea3i c\u00f2n l\u1ea1i c\u1ee7a ph\u01b0\u01a1ng \u00e1n n\u00e0y kh\u00f4ng \u0111\u1ee7 cho b\u1ea5t k\u1ef3 ki\u1ec7n m\u1ee5c ti\u00eau \u0111ang \u1edf ngo\u00e0i.",
+    "remaining_kg": "7.000",
+    "replay": {
+      "evidence_kind": "DERIVED_FROM_SOLVER_PLAN",
+      "kind": "ReplayManifest",
+      "path_check": {
+        "limitations": [
+          "UNVERIFIED_LOADING_PATH",
+          "OPERATIONAL_SAFETY_NOT_CERTIFIED"
+        ],
+        "method": "none",
+        "status": "NOT_CHECKED"
+      },
+      "scene_transform_id": "door_front_y_up_v1",
+      "schema_version": "0.2.0",
+      "sequence_id": "desktop-z-uid-v1-8a150b354a8536034f0baa1310d5f62db5d61ed93273009f6fd133a82c8afdfb",
+      "sequence_kind": "PRESENTATION_ORDER",
+      "sequence_policy_version": "desktop-z-uid-v1",
+      "source": {
+        "job_hash": "b424b447583193c5a1e59ca0fe9d5e86a20571c236fc01a8584bc1cb6d2a9271",
+        "job_id": "CARGO-20DC-15.000-5f88b56294421b54a57a201e2ab9d407720057f410d9e9b863944665f34581e4",
+        "job_revision": 2,
+        "plan_hash": "8a150b354a8536034f0baa1310d5f62db5d61ed93273009f6fd133a82c8afdfb",
+        "run_id": "PACK-84b0c8bdf1b1409ab26dae83b09a81c3"
+      },
+      "steps": [
+        {
+          "duration_ms": 1200,
+          "from_mm": [
+            -225,
+            0,
+            0
+          ],
+          "motion_kind": "AXIS_ALIGNED_TRANSLATIONS",
+          "orientation": "XYZ",
+          "path_status": "NOT_CHECKED",
+          "segments": [
+            {
+              "duration_ms": 1200,
+              "from_mm": [
+                -225,
+                0,
+                0
+              ],
+              "to_mm": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "step": 1,
+          "to_mm": [
+            0,
+            0,
+            0
+          ],
+          "uid": "CT-001-001"
+        }
+      ]
+    },
+    "required_outside": 0,
+    "required_outside_uids": [],
+    "revision": 4,
+    "rows": [
+      {
+        "input_size": [
+          125,
+          90,
+          80
+        ],
+        "lot": "LOT-X",
+        "mass_kg": "8.000",
+        "measured_outer_mm": [
+          125,
+          90,
+          80
+        ],
+        "orientation": "XYZ",
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "placed": true,
+        "reason": null,
+        "reason_code": null,
+        "required": true,
+        "size": [
+          125,
+          90,
+          80
+        ],
+        "sku": "001",
+        "supporters": [],
+        "target": true,
+        "uid": "CT-001-001"
+      },
+      {
+        "input_size": [
+          110,
+          90,
+          80
+        ],
+        "lot": "LOT-Y",
+        "mass_kg": "12.000",
+        "measured_outer_mm": [
+          110,
+          90,
+          80
+        ],
+        "orientation": null,
+        "origin": null,
+        "placed": false,
+        "reason": "Ch\u01b0a x\u00e1c \u0111\u1ecbnh v\u00ec sao ki\u1ec7n n\u00e0y ch\u01b0a \u0111\u01b0\u1ee3c x\u1ebfp.",
+        "reason_code": "UNKNOWN",
+        "required": false,
+        "size": null,
+        "sku": "002",
+        "supporters": [],
+        "target": true,
+        "uid": "CT-002-001"
+      },
+      {
+        "input_size": [
+          120,
+          90,
+          80
+        ],
+        "lot": "LOT-Z",
+        "mass_kg": "21.000",
+        "measured_outer_mm": [
+          120,
+          90,
+          80
+        ],
+        "orientation": null,
+        "origin": null,
+        "placed": false,
+        "reason": "Ri\u00eang ki\u1ec7n n\u00e0y \u0111\u00e3 v\u01b0\u1ee3t t\u1ea3i cho ph\u00e9p c\u1ee7a container.",
+        "reason_code": "ITEM_OVER_PAYLOAD",
+        "required": false,
+        "size": null,
+        "sku": "003",
+        "supporters": [],
+        "target": true,
+        "uid": "CT-003-001"
+      }
+    ],
+    "state": "COMPLETED",
+    "total": 3,
+    "validated": true
+  },
+  "no_plan_view": {
+    "container": [
+      5867,
+      2330,
+      2350
+    ],
+    "container_id": "20DC",
+    "created_utc": "2026-12-11T10:16:13.038+00:00",
+    "id": "PACK-f851b9c969ca45ffa01dbf00207b6262",
+    "job_hash": "a736a43df6f5027f41bdd0d9a9729e697eeab25f34df230a4a9f2b3065459b87",
+    "job_id": "CARGO-20DC-7.000-5f88b56294421b54a57a201e2ab9d407720057f410d9e9b863944665f34581e4",
+    "job_revision": 2,
+    "lot_id": "dd49b3d718524d6f8d178ce68db7f034",
+    "mass_kg": null,
+    "path_status": null,
+    "payload_kg": "7.000",
+    "placed": null,
+    "plan_hash": null,
+    "reason": "Kh\u00f4ng th\u1ec3 x\u1ebfp \u0111\u1ee7 ki\u1ec7n b\u1eaft bu\u1ed9c trong gi\u1edbi h\u1ea1n k\u00edch th\u01b0\u1edbc v\u00e0 t\u1ea3i \u0111\u00e3 khai b\u00e1o.",
+    "remaining_kg": null,
+    "replay": null,
+    "required_outside": null,
+    "required_outside_uids": null,
+    "revision": 5,
+    "rows": [
+      {
+        "input_size": [
+          125,
+          90,
+          80
+        ],
+        "lot": "LOT-X",
+        "mass_kg": "8.000",
+        "measured_outer_mm": [
+          125,
+          90,
+          80
+        ],
+        "orientation": null,
+        "origin": null,
+        "placed": null,
+        "reason": "Ri\u00eang ki\u1ec7n n\u00e0y \u0111\u00e3 v\u01b0\u1ee3t t\u1ea3i cho ph\u00e9p c\u1ee7a container.",
+        "reason_code": "ITEM_OVER_PAYLOAD",
+        "required": true,
+        "size": null,
+        "sku": "001",
+        "supporters": [],
+        "target": true,
+        "uid": "CT-001-001"
+      },
+      {
+        "input_size": [
+          110,
+          90,
+          80
+        ],
+        "lot": "LOT-Y",
+        "mass_kg": "12.000",
+        "measured_outer_mm": [
+          110,
+          90,
+          80
+        ],
+        "orientation": null,
+        "origin": null,
+        "placed": null,
+        "reason": "Ri\u00eang ki\u1ec7n n\u00e0y \u0111\u00e3 v\u01b0\u1ee3t t\u1ea3i cho ph\u00e9p c\u1ee7a container.",
+        "reason_code": "ITEM_OVER_PAYLOAD",
+        "required": false,
+        "size": null,
+        "sku": "002",
+        "supporters": [],
+        "target": true,
+        "uid": "CT-002-001"
+      },
+      {
+        "input_size": [
+          120,
+          90,
+          80
+        ],
+        "lot": "LOT-Z",
+        "mass_kg": "21.000",
+        "measured_outer_mm": [
+          120,
+          90,
+          80
+        ],
+        "orientation": null,
+        "origin": null,
+        "placed": null,
+        "reason": "Ri\u00eang ki\u1ec7n n\u00e0y \u0111\u00e3 v\u01b0\u1ee3t t\u1ea3i cho ph\u00e9p c\u1ee7a container.",
+        "reason_code": "ITEM_OVER_PAYLOAD",
+        "required": false,
+        "size": null,
+        "sku": "003",
+        "supporters": [],
+        "target": true,
+        "uid": "CT-003-001"
+      }
+    ],
+    "state": "FAILED",
+    "total": 3,
+    "validated": false
+  },
+  "xlsx_sha256": [
+    "b258a1a9bead7c872793da1c4b082f57fb4b176ad2b5c724b7cd1fc6d14aa79e",
+    "982baec4b9aaba27860e7fad5d29045871989d809c29947ce14201b30e27fde3"
+  ],
+  "cross_lot_refused": true,
+  "cross_version_mismatch_refused": true,
+  "no_plan_export_refused": true
+}

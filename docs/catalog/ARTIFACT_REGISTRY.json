@@ -1,7 +1,7 @@
-﻿{
+{
     "schemaVersion":  "1.0",
     "projectName":  "AI_Container_Packing_MVP",
-    "updatedAt":  "2026-12-10",
+    "updatedAt":  "2026-12-11",
     "claimBoundary":  "Registers generated bootstrap authority surfaces only; it does not claim runtime module capability.",
     "artifacts":  [
                       {
@@ -129,6 +129,48 @@
                           "path":  "docs/reviews/learnings",
                           "status":  "ACTIVE",
                           "description":  "Shared project learning, value-filtered parent intake and returned adoption."
+                      },
+                      {
+                          "id": "family-desktop-d7",
+                          "family": "governed_artifact_family",
+                          "path": "docs/reviews/desktop-d7-result",
+                          "status": "ACTIVE",
+                          "description": "Windows saved-result work and evidence."
+                      },
+                      {
+                          "id": "family-desktop-d8",
+                          "family": "governed_artifact_family",
+                          "path": "docs/reviews/desktop-d8-library",
+                          "status": "ACTIVE",
+                          "description": "Windows library and navigation work and evidence."
+                      },
+                      {
+                          "id": "family-desktop-d9",
+                          "family": "governed_artifact_family",
+                          "path": "docs/reviews/desktop-d9-cargo",
+                          "status": "ACTIVE",
+                          "description": "Windows cargo entry work and evidence."
+                      },
+                      {
+                          "id": "family-desktop-d10",
+                          "family": "governed_artifact_family",
+                          "path": "docs/reviews/desktop-d10-comparison",
+                          "status": "ACTIVE",
+                          "description": "Windows comparison work and evidence."
+                      },
+                      {
+                          "id": "family-desktop-d11",
+                          "family": "governed_artifact_family",
+                          "path": "docs/reviews/desktop-d11-readiness",
+                          "status": "ACTIVE",
+                          "description": "Windows installed readiness and 1.5.0-rc.2 compact first-opening evidence."
+                      },
+                      {
+                          "id": "family-learning-intake",
+                          "family": "governed_artifact_family",
+                          "path": "docs/learning_intake",
+                          "status": "ACTIVE",
+                          "description": "Locally generated project learning exchange records."
                       }
                   ]
 }

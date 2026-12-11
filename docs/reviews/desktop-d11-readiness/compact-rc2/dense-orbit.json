@@ -1,0 +1,26 @@
+{
+  "projected_fallback": false,
+  "app_sha256": "66fbad4475e89c53ae4dfc46f2b07d78b042348578574a6541edb92b106d1ed4",
+  "run": "PACK-53256bc9eb30485ab71c8ff9fe96687f",
+  "summary": "Lần tính: Hoàn tất · Kết quả: Xếp một phần · Đã xếp/tổng: 99/100 · Bắt buộc còn ngoài: 0\n11-12-2026 18:43:49 · Container 20DC · Tải đã xếp: 99.000 kg / 100.000 kg\nTải còn lại của phương án này không đủ cho bất kỳ kiện mục tiêu đang ở ngoài.",
+  "selected": "CT-001-002 · SKU STACK · Đã xếp\nKích thước đầu vào (mm): 650 × 550 × 300 · Kích thước xếp (mm): 650 × 550 × 300\nKhối lượng: 1.000 kg · Bắt buộc: Không\nTọa độ (mm): 0 × 0 × 300 · Đáy: 300 mm · Được đỡ bởi: CT-001-001 · Hướng: XYZ",
+  "view_ready_s": 0.943,
+  "selection_ms": 46.2,
+  "yaw_ack_ms": 29.5,
+  "playback_states": [
+    "Bước 0/99 · Đang hiện: 0 · Tổng đã xếp: 99/100",
+    "Bước 0/99 · Đang hiện: 1 · Tổng đã xếp: 99/100",
+    "Bước 1/99 · Đang hiện: 2 · Tổng đã xếp: 99/100"
+  ],
+  "dense_samples": 34.0,
+  "dense_distinct_transitions": 33.0,
+  "dense_sample_s": 1.8464622,
+  "dense_max_colored_samples": 20358.0,
+  "dpi": 120,
+  "client_dip": [
+    1536.0,
+    889.0
+  ],
+  "high_contrast": false,
+  "wpf_test_process_render_tier": 2
+}

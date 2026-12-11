@@ -27,7 +27,7 @@
 | U2 | Library and navigation across draft and saved result. |
 | U3 | Keyboard cargo entry with local validation and error recovery. |
 | U4 | Saved-result visualization, comparison and matching Excel export. |
-| U5 | Installed regression, readability and performance verification. |
+| U5 | Installed regression, readability and performance verification. For the local Windows UX roadmap, accept the equivalent 1366 by 662 client at measured 144 DPI. Track physical 1366 by 768 at 150 percent separately (owner-approved RC2 disposition). |
 
 ## Roadmap index coverage
 

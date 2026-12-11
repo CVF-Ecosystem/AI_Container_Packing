@@ -1,0 +1,26 @@
+{
+  "app_sha256": "d3078eb0c8db3d932e3623533dace373ed43c3de9c479d78666cf10f4c780c46",
+  "fixture": "PACK-dbca16c9281340e28328ada7c12d9909",
+  "library_id": "2103ac87f3994c93bd6709bc27460b18",
+  "original": {
+    "display": {
+      "width": 1920,
+      "height": 1200,
+      "frequency": 60,
+      "bits": 32
+    },
+    "scale": "125% (Recommended)",
+    "contrast_flags": 126,
+    "contrast_scheme": "High Contrast Black"
+  },
+  "cases": [
+    {
+      "requested": "1366x768 at 150%, high contrast = False",
+      "status": "OPEN",
+      "reason": "Actual window DPI 120 differs from 144; no sign-out will be performed"
+    }
+  ],
+  "restore_errors": [
+    "Timed out: Windows display scale control"
+  ]
+}

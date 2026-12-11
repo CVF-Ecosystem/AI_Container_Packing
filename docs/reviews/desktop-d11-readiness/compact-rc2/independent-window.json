@@ -1,0 +1,31 @@
+{
+  "app_sha256": "66fbad4475e89c53ae4dfc46f2b07d78b042348578574a6541edb92b106d1ed4",
+  "installer_sha256": "a08b8c64c8bbe6f6289cf5a5c0b6bbca4b96b33e247fafd791d6c5ef715da7a9",
+  "test_library": "ab2317f34fda46cfa00f4f005ddcf9f5",
+  "exports": {
+    "A": {
+      "run": "PACK-8ca6bc6363514f409f0b055436bffa3d",
+      "file": "independent-ab2317f34fda46cfa00f4f005ddcf9f5-A.xlsx"
+    },
+    "B": {
+      "run": "PACK-416bda0402b74929aba091eca0efa9ac",
+      "file": "independent-ab2317f34fda46cfa00f4f005ddcf9f5-B.xlsx"
+    }
+  },
+  "wide_a": "A · 11-12-2026 12:43:44 · Phiên bản 4\nMã lần tính: PACK-8ca6bc6363514f409f0b055436bffa3d\nLần tính: Hoàn tất\nKết quả: Đã xếp đủ · Đã xếp đủ các kiện mục tiêu.\nContainer: 20DC · Tải cho phép: 1000.000 kg\nĐã xếp/tổng: 6/6",
+  "wide_b": "B · 11-12-2026 12:39:57 · Phiên bản 3\nMã lần tính: PACK-416bda0402b74929aba091eca0efa9ac\nLần tính: Hoàn tất\nKết quả: Đã xếp đủ · Đã xếp đủ các kiện mục tiêu.\nContainer: 20DC · Tải cho phép: 1000.000 kg\nĐã xếp/tổng: 5/5",
+  "wide_physical_width": 1720.0,
+  "uid_difference": "Ghép theo mã kiện đã lưu, không xác nhận cùng kiện vật lý.\nCT-002-004: trạng thái Đã xếp → Không có kiện trong lần này",
+  "wide_zoom": 1.5,
+  "selected_only_a": "Đang chọn CT-002-004 · không có ở B\nGhép theo mã kiện đã lưu, không xác nhận cùng kiện vật lý.\nCT-002-004: trạng thái Đã xếp → Không có kiện trong lần này",
+  "narrow_physical_width": 1000.0,
+  "absent_uid_after_switch": "Đang chọn CT-002-004 · không có ở B\nGhép theo mã kiện đã lưu, không xác nhận cùng kiện vật lý.\nCT-002-004: trạng thái Đã xếp → Không có kiện trong lần này",
+  "first_export_sha256_after": "2e9914588f687773ade16195954c7ffaf6ee1ca1b1b130dbc8351a105c76d51a",
+  "summary_after_switch": "B · 11-12-2026 12:39:57 · Phiên bản 3\nMã lần tính: PACK-416bda0402b74929aba091eca0efa9ac\nLần tính: Hoàn tất\nKết quả: Đã xếp đủ · Đã xếp đủ các kiện mục tiêu.\nContainer: 20DC · Tải cho phép: 1000.000 kg\nĐã xếp/tổng: 5/5\nĐã xuất từ lần PACK-416bda0402b74929aba091eca0efa9ac: D:\\UNG DUNG AI\\TOOL AI 2026\\CVF-Workspace\\AI_Container_Packing_MVP\\docs\\reviews\\desktop-d11-readiness\\compact-rc2\\independent-ab2317f34fda46cfa00f4f005ddcf9f5-B.xlsx",
+  "shared_uid_after_switch": "Đang chọn CT-001-001",
+  "full_case_summary": "A · 11-12-2026 21:43:59 · Phiên bản 2\nMã lần tính: PACK-44515287e36346e48acf98bca98e7f04\nLần tính: Hoàn tất\nKết quả: Đã xếp đủ · Đã xếp đủ các kiện mục tiêu.\nContainer: 20DC · Tải cho phép: 90.000 kg\nĐã xếp/tổng: 4/4",
+  "partial_case_summary": "B · 11-12-2026 21:44:05 · Phiên bản 3\nMã lần tính: PACK-16cf5bf519a24228894e0621f4aca972\nLần tính: Hoàn tất\nKết quả: Xếp một phần · Tải còn lại của phương án này không đủ cho bất kỳ kiện mục tiêu đang ở ngoài.\nContainer: 20DC · Tải cho phép: 20.000 kg\nĐã xếp/tổng: 2/5",
+  "unplaced_diff": "Ghép theo mã kiện đã lưu, không xác nhận cùng kiện vật lý.\ntải cho phép (kg) 90.000 → 20.000\nCT-002-001: tọa độ (mm) 302 × 0 × 0 → 0 × 626 × 0; bắt buộc có → không\nCT-002-002: trạng thái Đã xếp → Còn ngoài; tọa độ (mm) 554 × 0 × 0 → —; kích thước đã xếp (mm) 250 × 200 × 120 → —; hướng xếp XYZ → —; bắt buộc có → không\nCT-002-003: trạng thái Không có kiện trong lần này → Còn ngoài\nCT-003-001: trạng thái Đã xếp → Còn ngoài; tọa độ (mm) 806 × 0 × 0 → —; kích thước đã xếp (mm) 170 × 140 × 100 → —; hướng xếp XYZ → —; bắt buộc có → không",
+  "no_plan_summary": "B · 11-12-2026 21:44:10 · Phiên bản 4\nMã lần tính: PACK-b272bc2e371a4267918e57022b87ea04\nLần tính: Chưa thành công\nKết quả: Chưa có phương án đạt kiểm tra · Không thể xếp đủ kiện bắt buộc trong giới hạn kích thước và tải đã khai báo.\nContainer: 20DC · Tải cho phép: 5.000 kg\nLô có 5 kiện trong mục tiêu.",
+  "no_plan_diff": "Ghép theo mã kiện đã lưu, không xác nhận cùng kiện vật lý.\ntải cho phép (kg) 90.000 → 5.000\nCT-001-001: trạng thái Đã xếp → Chưa có phương án; tọa độ (mm) 0 × 0 × 0 → —; kích thước đã xếp (mm) 300 × 220 × 180 → —; hướng xếp XYZ → —\nCT-002-001: trạng thái Đã xếp → Chưa có phương án; tọa độ (mm) 302 × 0 × 0 → —; kích thước đã xếp (mm) 250 × 200 × 120 → —; hướng xếp XYZ → —; bắt buộc có → không\nCT-002-002: trạng thái Đã xếp → Chưa có phương án; tọa độ (mm) 554 × 0 × 0 → —; kích thước đã xếp (mm) 250 × 200 × 120 → —; hướng xếp XYZ → —; bắt buộc có → không\nCT-002-003: trạng thái Không có kiện trong lần này → Chưa có phương án\nCT-003-001: trạng thái Đã xếp → Chưa có phương án; tọa độ (mm) 806 × 0 × 0 → —; kích thước đã xếp (mm) 170 × 140 × 100 → —; hướng xếp XYZ → —; bắt buộc có → không"
+}

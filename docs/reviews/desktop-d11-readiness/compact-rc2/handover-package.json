@@ -1,0 +1,15 @@
+{
+  "package": "Container-Lab-1.5.0-rc.2-Windows-x64.zip",
+  "sha256": "3bf012af123ec277c0990b224311f70302ecddf21d9adc8613618ca808e572f4",
+  "files": [
+    "Container-Lab-Desktop-1.5.0-rc.2-Windows-x64-Setup.exe",
+    "Mau-20DC.cllot",
+    "Mau-so-sanh.cllot",
+    "BAT-DAU.txt"
+  ],
+  "installer_sha256": "a08b8c64c8bbe6f6289cf5a5c0b6bbca4b96b33e247fafd791d6c5ef715da7a9",
+  "fresh_imports": 2,
+  "run": "PACK-dbca16c9281340e28328ada7c12d9909",
+  "placed": 5,
+  "total": 5
+}

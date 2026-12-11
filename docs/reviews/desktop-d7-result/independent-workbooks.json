@@ -1,0 +1,171 @@
+{
+  "installed_app_sha256": "b040b940ef12c95c6ace94862bc2df17188aae77924d1e6c3b9b3117f6497001",
+  "stacked_fixture_sha256": "ba6a61ab0be08f42f1b86d8acab7cf64f882afbcb892cc604df972f06e8a10cd",
+  "stacked_workbooks": [
+    {
+      "workbook": "independent-stack-during-replay-1a59d037b3ff449dad3be3639495ce08.xlsx",
+      "sha256": "fb49bc3f131702125a0ec7e8b52d2e3285db176d97e8b004e35c0b6334ad3eff",
+      "summary": {
+        "Mã lô trong thư viện Desktop": "0402eb24879b5c589d62d877574e8fc3",
+        "Phiên bản đầu vào trong thư viện": "1",
+        "Mã Job": "ISO-20DC-DEMO-1000.000",
+        "Phiên bản Job": "2",
+        "Job SHA-256": "a3d7ba1eef88707f7347ed775ed5b4ef037374f41528c1eb1478fd90f36d71ee",
+        "Mã lần chạy": "PACK-dbca16c9281340e28328ada7c12d9909",
+        "Plan SHA-256": "b5fad904a89aa1d242c4d484ec10550b27f256d99f00aa13fbcaf1b005a58355",
+        "Kiện mục tiêu đã xếp / tổng": "5/5",
+        "Kiểm tra phương án": "VALIDATED_DECLARED_CHECKS"
+      },
+      "rows": {
+        "STACK-A-001": {
+          "body_origin_mm": [
+            5,
+            5,
+            0
+          ],
+          "body_size_mm": [
+            580,
+            430,
+            300
+          ],
+          "orientation": "XYZ"
+        },
+        "STACK-A-002": {
+          "body_origin_mm": [
+            597,
+            5,
+            0
+          ],
+          "body_size_mm": [
+            580,
+            430,
+            300
+          ],
+          "orientation": "XYZ"
+        },
+        "STACK-A-003": {
+          "body_origin_mm": [
+            1189,
+            5,
+            0
+          ],
+          "body_size_mm": [
+            580,
+            430,
+            300
+          ],
+          "orientation": "XYZ"
+        },
+        "STACK-B-001": {
+          "body_origin_mm": [
+            1781,
+            5,
+            0
+          ],
+          "body_size_mm": [
+            580,
+            430,
+            300
+          ],
+          "orientation": "XYZ"
+        },
+        "STACK-B-002": {
+          "body_origin_mm": [
+            5,
+            5,
+            300
+          ],
+          "body_size_mm": [
+            580,
+            430,
+            300
+          ],
+          "orientation": "XYZ"
+        }
+      }
+    },
+    {
+      "workbook": "independent-stack-reopened-1a59d037b3ff449dad3be3639495ce08.xlsx",
+      "sha256": "08ee2c2bf900138927040763d42de1504b1002b40f0e77b3f007fd273ed8d775",
+      "summary": {
+        "Mã lô trong thư viện Desktop": "0402eb24879b5c589d62d877574e8fc3",
+        "Phiên bản đầu vào trong thư viện": "1",
+        "Mã Job": "ISO-20DC-DEMO-1000.000",
+        "Phiên bản Job": "2",
+        "Job SHA-256": "a3d7ba1eef88707f7347ed775ed5b4ef037374f41528c1eb1478fd90f36d71ee",
+        "Mã lần chạy": "PACK-dbca16c9281340e28328ada7c12d9909",
+        "Plan SHA-256": "b5fad904a89aa1d242c4d484ec10550b27f256d99f00aa13fbcaf1b005a58355",
+        "Kiện mục tiêu đã xếp / tổng": "5/5",
+        "Kiểm tra phương án": "VALIDATED_DECLARED_CHECKS"
+      },
+      "rows": {
+        "STACK-A-001": {
+          "body_origin_mm": [
+            5,
+            5,
+            0
+          ],
+          "body_size_mm": [
+            580,
+            430,
+            300
+          ],
+          "orientation": "XYZ"
+        },
+        "STACK-A-002": {
+          "body_origin_mm": [
+            597,
+            5,
+            0
+          ],
+          "body_size_mm": [
+            580,
+            430,
+            300
+          ],
+          "orientation": "XYZ"
+        },
+        "STACK-A-003": {
+          "body_origin_mm": [
+            1189,
+            5,
+            0
+          ],
+          "body_size_mm": [
+            580,
+            430,
+            300
+          ],
+          "orientation": "XYZ"
+        },
+        "STACK-B-001": {
+          "body_origin_mm": [
+            1781,
+            5,
+            0
+          ],
+          "body_size_mm": [
+            580,
+            430,
+            300
+          ],
+          "orientation": "XYZ"
+        },
+        "STACK-B-002": {
+          "body_origin_mm": [
+            5,
+            5,
+            300
+          ],
+          "body_size_mm": [
+            580,
+            430,
+            300
+          ],
+          "orientation": "XYZ"
+        }
+      }
+    }
+  ],
+  "d6_continuity_workbook": null
+}

@@ -1,0 +1,37 @@
+{
+  "app_sha256": "f5f4b3b68917483fade5d700883b4c89e58f1df897841188dc917563a8b6a1cf",
+  "fixture": "PACK-dbca16c9281340e28328ada7c12d9909",
+  "library_id": "518b11b1d14b428facf28c1b1cda1076",
+  "original": {
+    "display": {
+      "width": 1920,
+      "height": 1200,
+      "frequency": 60,
+      "bits": 32
+    },
+    "scale": "125% (Recommended)",
+    "contrast_flags": 126,
+    "contrast_scheme": "High Contrast Black"
+  },
+  "cases": [
+    {
+      "requested": "1920x1080 at 150%, high contrast = False, compact = False",
+      "status": "OPEN",
+      "reason": "Requested work area 1366 x 696; measured work area 1920 x 1008, maximized client 1920 x 974"
+    }
+  ],
+  "work_area_restored": true,
+  "restored": {
+    "display": {
+      "width": 1920,
+      "height": 1200,
+      "frequency": 60,
+      "bits": 32
+    },
+    "scale": "125% (Recommended)",
+    "contrast_flags": 126,
+    "contrast_scheme": "High Contrast Black",
+    "matches_original": true
+  },
+  "restore_errors": []
+}

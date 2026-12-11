@@ -1,0 +1,17 @@
+{
+  "build": {
+    "installer": "release/desktop-d8/Container-Lab-Desktop-1.2.0-rc.1-Windows-x64-Setup.exe",
+    "installer_sha256": "22ef459b32052281a0bce52b0153cb3b6e520b8acb924c774f4619b0eb057995",
+    "app_sha256": "58d700ef07b400a6c97a9c9b9d731c4048f92a3fe5620b0cf4bdcf4d09b5e6f7",
+    "payload_sha256": "b2071f578ffae9a9be6dd7782a7b21780e4c5fba23db1fe280d93f78dcff3ea7",
+    "version": "1.2.0-rc.1"
+  },
+  "installation_dir_relative": "ContainerLabDesktop-D8\\app\\b2071f578ffae9a9be6d",
+  "shortcut_relative": "Container Lab - Thu vien.lnk",
+  "files_verified": 665,
+  "source_files_verified": 19,
+  "frozen_installer_sha256": {
+    "d6": "5a3f5343b1d8fdfc52ed307cd688a80564f22959ab8bd23bb4b7a368f2bcc8ef",
+    "d7": "1d1c0379fd53e8f289b717b13bc45017535ddfc8250c31dd75dba49b59fbda62"
+  }
+}

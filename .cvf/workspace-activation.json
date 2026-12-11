@@ -13,7 +13,7 @@
   },
   "sourcePolicy": "CORE_ONLY",
   "reviewer": "Sol, independent Local REVIEWER",
-  "authority": "Operator-authorized local intake, bounded M1 wheel / native verification, one-container integration, ISO presets, editable cargo, CSV and value-only XLSX import, the single-container utilization panel, explicit single-container partial packing, local run cancellation and timeout handling, selected-row width margin, per-row dimension modes, and XLSX result export and offline Windows delivery, independently reviewed by exact action; exact local measurement provenance, atomic active Job input, mixed required cargo, lateral reserve and Windows delivery successor; exact local native required candidate repair and packaged synthetic feedback rehearsal; exact independently assessed required candidate convergence; exact independently reviewed native Windows Desktop D1 action; exact independently reviewed separate D2 desktop library action; exact independently reviewed D3 cargo table action; exact independently reviewed D4 result inspection and comparison action; exact independently reviewed D5 local lot transfer, backup and recovery action; exact independently reviewed local Windows Desktop D6 versioned candidate action",
+  "authority": "Operator-authorized local intake, bounded M1 wheel / native verification, one-container integration, ISO presets, editable cargo, CSV and value-only XLSX import, the single-container utilization panel, explicit single-container partial packing, local run cancellation and timeout handling, selected-row width margin, per-row dimension modes, and XLSX result export and offline Windows delivery, independently reviewed by exact action; exact local measurement provenance, atomic active Job input, mixed required cargo, lateral reserve and Windows delivery successor; exact local native required candidate repair and packaged synthetic feedback rehearsal; exact independently assessed required candidate convergence; exact independently reviewed native Windows Desktop D1 action; exact independently reviewed separate D2 desktop library action; exact independently reviewed D3 cargo table action; exact independently reviewed D4 result inspection and comparison action; exact independently reviewed D5 local lot transfer, backup and recovery action; exact independently reviewed local Windows Desktop D6 versioned candidate action; exact independently reviewed local Windows Desktop D7 result inspection action; independently reviewed D8 Windows library and navigation action L01-L03; independently reviewed D9 Windows cargo entry action C01-C03; independently reviewed D10 Windows result comparison action A01-A03; independently reviewed D11 Windows installed readiness action R01-R04",
   "actions": [
     {
       "packet": "docs/work_orders/packing-intake.md",
@@ -265,6 +265,55 @@
         "R04",
         "R05"
       ]
+    },
+    {
+      "packet": "docs/work_orders/desktop-d7-result.md",
+      "sha256": "72adb33cfac0f3d339ab79abeae87c48683bf25192892a2e8fc2cc1f34cad14e",
+      "criteria": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ]
+    },
+    {
+      "packet": "docs/work_orders/desktop-d8-library.md",
+      "sha256": "dae1af22463296ae53f4eefb2e3c82b492b42f1640d01b4f7649a516ed83de36",
+      "criteria": [
+        "L01",
+        "L02",
+        "L03"
+      ]
+    },
+    {
+      "packet": "docs/work_orders/desktop-d9-cargo.md",
+      "sha256": "cca914b3a65f0810e8d9e121a06d7a1191694d3b2358b4ae9d4ebdd7c33f7e29",
+      "criteria": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "packet": "docs/work_orders/desktop-d10-comparison.md",
+      "sha256": "9d287a0503238abf21cffe4acd0ec1124099769d5c97b77a6b27111604d8ec1c",
+      "criteria": [
+        "A01",
+        "A02",
+        "A03"
+      ]
+    },
+    {
+      "packet": "docs/work_orders/desktop-d11-readiness.md",
+      "sha256": "b15d34cf1433fd69279eaf5f8bf5d6bd87eb401e7419389ab7130206bde62937",
+      "criteria": [
+        "R01",
+        "R02",
+        "R03",
+        "R04"
+      ]
     }
   ],
   "supplemental": [
@@ -369,6 +418,26 @@
         {
           "path": "docs/reviews/desktop-d6/admission/review/SUPPLEMENTAL_ASSESSMENT.json",
           "sha256": "ef2642063f5ca04a33dc2b982789aca09a037f7c262d9df125d5389915dab827"
+        },
+        {
+          "path": "docs/reviews/desktop-d7-result/admission/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "f8c3d5a325fe3f2596b634143815f259d4c190968575e03691b44bb1689223ab"
+        },
+        {
+          "path": "docs/reviews/desktop-d8-library/admission/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "fc23568667906e68d20b2d8a6bb67226607a6224377c81bd5dd2867330017496"
+        },
+        {
+          "path": "docs/reviews/desktop-d9-cargo/admission/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "0ec84e6977d0980d85052de815cf98e681118253c6a3c5f60c61b5fc367251f2"
+        },
+        {
+          "path": "docs/reviews/desktop-d10-comparison/admission/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "9d20d44e682a5117fa0e7369434d7cfeea51a882902d1e2796d02afab917becb"
+        },
+        {
+          "path": "docs/reviews/desktop-d11-readiness/admission/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "371c25e7978a1b477c55aef405b7b05737f1239f47e61834302796cee4d4ad3d"
         }
       ]
     }
@@ -401,11 +470,17 @@
         "docs/work_orders/desktop-d3.md",
         "docs/work_orders/desktop-d4.md",
         "docs/work_orders/desktop-d5.md",
-        "docs/work_orders/desktop-d6.md"
+        "docs/work_orders/desktop-d6.md",
+        "docs/work_orders/desktop-d7-result.md",
+        "docs/work_orders/desktop-d8-library.md",
+        "docs/work_orders/desktop-d9-cargo.md",
+        "docs/work_orders/desktop-d10-comparison.md",
+        "docs/work_orders/desktop-d11-readiness.md"
       ],
       "criteria": [
         "A01",
         "A02",
+        "A03",
         "B01",
         "B02",
         "B03",
@@ -467,6 +542,7 @@
         "S03",
         "S04",
         "S05",
+        "S06",
         "T01",
         "T02",
         "T03",
@@ -747,6 +823,55 @@
             "R04",
             "R05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d7-result.md",
+          "sha256": "72adb33cfac0f3d339ab79abeae87c48683bf25192892a2e8fc2cc1f34cad14e",
+          "criteria": [
+            "S01",
+            "S02",
+            "S03",
+            "S04",
+            "S05",
+            "S06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d8-library.md",
+          "sha256": "dae1af22463296ae53f4eefb2e3c82b492b42f1640d01b4f7649a516ed83de36",
+          "criteria": [
+            "L01",
+            "L02",
+            "L03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d9-cargo.md",
+          "sha256": "cca914b3a65f0810e8d9e121a06d7a1191694d3b2358b4ae9d4ebdd7c33f7e29",
+          "criteria": [
+            "C01",
+            "C02",
+            "C03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d10-comparison.md",
+          "sha256": "9d287a0503238abf21cffe4acd0ec1124099769d5c97b77a6b27111604d8ec1c",
+          "criteria": [
+            "A01",
+            "A02",
+            "A03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d11-readiness.md",
+          "sha256": "b15d34cf1433fd69279eaf5f8bf5d6bd87eb401e7419389ab7130206bde62937",
+          "criteria": [
+            "R01",
+            "R02",
+            "R03",
+            "R04"
+          ]
         }
       ],
       "disposition": "APPLIED",
@@ -756,8 +881,8 @@
         "sha256": "0e6bed3f905c2920012473e927764aa3f3f3f3672778e5f283a29d7d83907391"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/desktop-d6/admission/invocation-before.txt",
-        "sha256": "07af89aa39cf324820a74ca80029fc037b6fb953a39828dbb5c290a93b3baa25"
+        "path": "docs/reviews/desktop-d11-readiness/admission/invocation-before.txt",
+        "sha256": "302a92c69c75361801547eda87772166403f6b4d5261b426879b073fda83ee0c"
       },
       "invocationEvidence": [
         {
@@ -851,6 +976,26 @@
         {
           "path": "docs/reviews/desktop-d6/admission/review/CVF-DG-INST-01.json",
           "sha256": "768defcc5d7bd5072bb1f46b532352766f92e213023fb759fe5258e46251eda0"
+        },
+        {
+          "path": "docs/reviews/desktop-d7-result/admission/review/CVF-DG-INST-01.json",
+          "sha256": "3cd5d4f5f7e5a1887e3c23d4654c32846c08e50219fa6d1f6b9fc75372b86cec"
+        },
+        {
+          "path": "docs/reviews/desktop-d8-library/admission/review/CVF-DG-INST-01.json",
+          "sha256": "c73023f893d515b6f6630525200f1bd799b2efd095fff332932d821df7dcd5bd"
+        },
+        {
+          "path": "docs/reviews/desktop-d9-cargo/admission/review/CVF-DG-INST-01.json",
+          "sha256": "d592fde92835f1d92d17f8edac2a1f6f344a57ac9f2a27be714224e1d1572471"
+        },
+        {
+          "path": "docs/reviews/desktop-d10-comparison/admission/review/CVF-DG-INST-01.json",
+          "sha256": "e7ded1da3c5daf5acbd71ab14f504baa0348e6d2002594e95b65d774cf4fb9c7"
+        },
+        {
+          "path": "docs/reviews/desktop-d11-readiness/admission/review/CVF-DG-INST-01.json",
+          "sha256": "c4ccc3943c44f9c013622d9bb06d9f20117c29c72093e3912001d60c6351bc78"
         }
       ]
     },
@@ -881,11 +1026,17 @@
         "docs/work_orders/desktop-d3.md",
         "docs/work_orders/desktop-d4.md",
         "docs/work_orders/desktop-d5.md",
-        "docs/work_orders/desktop-d6.md"
+        "docs/work_orders/desktop-d6.md",
+        "docs/work_orders/desktop-d7-result.md",
+        "docs/work_orders/desktop-d8-library.md",
+        "docs/work_orders/desktop-d9-cargo.md",
+        "docs/work_orders/desktop-d10-comparison.md",
+        "docs/work_orders/desktop-d11-readiness.md"
       ],
       "criteria": [
         "A01",
         "A02",
+        "A03",
         "B01",
         "B02",
         "B03",
@@ -947,6 +1098,7 @@
         "S03",
         "S04",
         "S05",
+        "S06",
         "T01",
         "T02",
         "T03",
@@ -1227,6 +1379,55 @@
             "R04",
             "R05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d7-result.md",
+          "sha256": "72adb33cfac0f3d339ab79abeae87c48683bf25192892a2e8fc2cc1f34cad14e",
+          "criteria": [
+            "S01",
+            "S02",
+            "S03",
+            "S04",
+            "S05",
+            "S06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d8-library.md",
+          "sha256": "dae1af22463296ae53f4eefb2e3c82b492b42f1640d01b4f7649a516ed83de36",
+          "criteria": [
+            "L01",
+            "L02",
+            "L03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d9-cargo.md",
+          "sha256": "cca914b3a65f0810e8d9e121a06d7a1191694d3b2358b4ae9d4ebdd7c33f7e29",
+          "criteria": [
+            "C01",
+            "C02",
+            "C03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d10-comparison.md",
+          "sha256": "9d287a0503238abf21cffe4acd0ec1124099769d5c97b77a6b27111604d8ec1c",
+          "criteria": [
+            "A01",
+            "A02",
+            "A03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d11-readiness.md",
+          "sha256": "b15d34cf1433fd69279eaf5f8bf5d6bd87eb401e7419389ab7130206bde62937",
+          "criteria": [
+            "R01",
+            "R02",
+            "R03",
+            "R04"
+          ]
         }
       ],
       "disposition": "APPLIED",
@@ -1236,8 +1437,8 @@
         "sha256": "0e6bed3f905c2920012473e927764aa3f3f3f3672778e5f283a29d7d83907391"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/desktop-d6/admission/invocation-before.txt",
-        "sha256": "07af89aa39cf324820a74ca80029fc037b6fb953a39828dbb5c290a93b3baa25"
+        "path": "docs/reviews/desktop-d11-readiness/admission/invocation-before.txt",
+        "sha256": "302a92c69c75361801547eda87772166403f6b4d5261b426879b073fda83ee0c"
       },
       "invocationEvidence": [
         {
@@ -1331,6 +1532,26 @@
         {
           "path": "docs/reviews/desktop-d6/admission/review/CVF-DG-CONT-01.json",
           "sha256": "acff1f9f57a31b7e590e50e18f7c2da4734f2a61f902b87ebc2d84e70a7477ec"
+        },
+        {
+          "path": "docs/reviews/desktop-d7-result/admission/review/CVF-DG-CONT-01.json",
+          "sha256": "9a9ea1608415a994ee8256554dc923ca1203aedc404217994312fe7d47dec532"
+        },
+        {
+          "path": "docs/reviews/desktop-d8-library/admission/review/CVF-DG-CONT-01.json",
+          "sha256": "deeb8a41363ca8490728600acc4321035239f83ff68164b0251493507b4c6a4e"
+        },
+        {
+          "path": "docs/reviews/desktop-d9-cargo/admission/review/CVF-DG-CONT-01.json",
+          "sha256": "868d9ef9bc8459175c2f0950c8f0524fb974c122ed3340701649b3397c0d80f0"
+        },
+        {
+          "path": "docs/reviews/desktop-d10-comparison/admission/review/CVF-DG-CONT-01.json",
+          "sha256": "7c50304a8d03b85dd502e8ac29a035b244e4c6f556f4c1f8ea548a1721ee8693"
+        },
+        {
+          "path": "docs/reviews/desktop-d11-readiness/admission/review/CVF-DG-CONT-01.json",
+          "sha256": "014304062037a27b3adae31bfb826fd18b7d67100773e51a4146a70d8e344d82"
         }
       ]
     },
@@ -1361,11 +1582,17 @@
         "docs/work_orders/desktop-d3.md",
         "docs/work_orders/desktop-d4.md",
         "docs/work_orders/desktop-d5.md",
-        "docs/work_orders/desktop-d6.md"
+        "docs/work_orders/desktop-d6.md",
+        "docs/work_orders/desktop-d7-result.md",
+        "docs/work_orders/desktop-d8-library.md",
+        "docs/work_orders/desktop-d9-cargo.md",
+        "docs/work_orders/desktop-d10-comparison.md",
+        "docs/work_orders/desktop-d11-readiness.md"
       ],
       "criteria": [
         "A01",
         "A02",
+        "A03",
         "B01",
         "B02",
         "B03",
@@ -1427,6 +1654,7 @@
         "S03",
         "S04",
         "S05",
+        "S06",
         "T01",
         "T02",
         "T03",
@@ -1707,6 +1935,55 @@
             "R04",
             "R05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d7-result.md",
+          "sha256": "72adb33cfac0f3d339ab79abeae87c48683bf25192892a2e8fc2cc1f34cad14e",
+          "criteria": [
+            "S01",
+            "S02",
+            "S03",
+            "S04",
+            "S05",
+            "S06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d8-library.md",
+          "sha256": "dae1af22463296ae53f4eefb2e3c82b492b42f1640d01b4f7649a516ed83de36",
+          "criteria": [
+            "L01",
+            "L02",
+            "L03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d9-cargo.md",
+          "sha256": "cca914b3a65f0810e8d9e121a06d7a1191694d3b2358b4ae9d4ebdd7c33f7e29",
+          "criteria": [
+            "C01",
+            "C02",
+            "C03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d10-comparison.md",
+          "sha256": "9d287a0503238abf21cffe4acd0ec1124099769d5c97b77a6b27111604d8ec1c",
+          "criteria": [
+            "A01",
+            "A02",
+            "A03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d11-readiness.md",
+          "sha256": "b15d34cf1433fd69279eaf5f8bf5d6bd87eb401e7419389ab7130206bde62937",
+          "criteria": [
+            "R01",
+            "R02",
+            "R03",
+            "R04"
+          ]
         }
       ],
       "disposition": "APPLIED",
@@ -1716,8 +1993,8 @@
         "sha256": "0e6bed3f905c2920012473e927764aa3f3f3f3672778e5f283a29d7d83907391"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/desktop-d6/admission/invocation-before.txt",
-        "sha256": "07af89aa39cf324820a74ca80029fc037b6fb953a39828dbb5c290a93b3baa25"
+        "path": "docs/reviews/desktop-d11-readiness/admission/invocation-before.txt",
+        "sha256": "302a92c69c75361801547eda87772166403f6b4d5261b426879b073fda83ee0c"
       },
       "invocationEvidence": [
         {
@@ -1811,6 +2088,26 @@
         {
           "path": "docs/reviews/desktop-d6/admission/review/CVF-DG-RANGE-01.json",
           "sha256": "86f82a2289419bc606594ac770f0dd0272dd380887a4ad6e7e98e87d95703939"
+        },
+        {
+          "path": "docs/reviews/desktop-d7-result/admission/review/CVF-DG-RANGE-01.json",
+          "sha256": "3c2f74715a61a1cdf8ca0281b5b3c72f3ff3193542c7b2b2c98a3964c5e42f6e"
+        },
+        {
+          "path": "docs/reviews/desktop-d8-library/admission/review/CVF-DG-RANGE-01.json",
+          "sha256": "899e66bfad017d8363bb159d6ebf46d2581baed06a6483b4548b0e03e83babab"
+        },
+        {
+          "path": "docs/reviews/desktop-d9-cargo/admission/review/CVF-DG-RANGE-01.json",
+          "sha256": "13e9478a69939ae7ccad846e94f7db28d0b57f3f5cfc57df1f3a478f597781a4"
+        },
+        {
+          "path": "docs/reviews/desktop-d10-comparison/admission/review/CVF-DG-RANGE-01.json",
+          "sha256": "801cecb6aec6474d96bdffb2db61c2f7bcbba0e81eb83a73a82966c7ec4d7eab"
+        },
+        {
+          "path": "docs/reviews/desktop-d11-readiness/admission/review/CVF-DG-RANGE-01.json",
+          "sha256": "c3b311d33e24f8a9dff104247710a76d559ee74a05f0b311ed0f6cfed75832a7"
         }
       ]
     },
@@ -1841,11 +2138,17 @@
         "docs/work_orders/desktop-d3.md",
         "docs/work_orders/desktop-d4.md",
         "docs/work_orders/desktop-d5.md",
-        "docs/work_orders/desktop-d6.md"
+        "docs/work_orders/desktop-d6.md",
+        "docs/work_orders/desktop-d7-result.md",
+        "docs/work_orders/desktop-d8-library.md",
+        "docs/work_orders/desktop-d9-cargo.md",
+        "docs/work_orders/desktop-d10-comparison.md",
+        "docs/work_orders/desktop-d11-readiness.md"
       ],
       "criteria": [
         "A01",
         "A02",
+        "A03",
         "B01",
         "B02",
         "B03",
@@ -1907,6 +2210,7 @@
         "S03",
         "S04",
         "S05",
+        "S06",
         "T01",
         "T02",
         "T03",
@@ -2187,6 +2491,55 @@
             "R04",
             "R05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d7-result.md",
+          "sha256": "72adb33cfac0f3d339ab79abeae87c48683bf25192892a2e8fc2cc1f34cad14e",
+          "criteria": [
+            "S01",
+            "S02",
+            "S03",
+            "S04",
+            "S05",
+            "S06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d8-library.md",
+          "sha256": "dae1af22463296ae53f4eefb2e3c82b492b42f1640d01b4f7649a516ed83de36",
+          "criteria": [
+            "L01",
+            "L02",
+            "L03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d9-cargo.md",
+          "sha256": "cca914b3a65f0810e8d9e121a06d7a1191694d3b2358b4ae9d4ebdd7c33f7e29",
+          "criteria": [
+            "C01",
+            "C02",
+            "C03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d10-comparison.md",
+          "sha256": "9d287a0503238abf21cffe4acd0ec1124099769d5c97b77a6b27111604d8ec1c",
+          "criteria": [
+            "A01",
+            "A02",
+            "A03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d11-readiness.md",
+          "sha256": "b15d34cf1433fd69279eaf5f8bf5d6bd87eb401e7419389ab7130206bde62937",
+          "criteria": [
+            "R01",
+            "R02",
+            "R03",
+            "R04"
+          ]
         }
       ],
       "disposition": "APPLIED",
@@ -2196,8 +2549,8 @@
         "sha256": "0e6bed3f905c2920012473e927764aa3f3f3f3672778e5f283a29d7d83907391"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/desktop-d6/admission/invocation-before.txt",
-        "sha256": "07af89aa39cf324820a74ca80029fc037b6fb953a39828dbb5c290a93b3baa25"
+        "path": "docs/reviews/desktop-d11-readiness/admission/invocation-before.txt",
+        "sha256": "302a92c69c75361801547eda87772166403f6b4d5261b426879b073fda83ee0c"
       },
       "invocationEvidence": [
         {
@@ -2291,6 +2644,26 @@
         {
           "path": "docs/reviews/desktop-d6/admission/review/CVF-DG-APPL-01.json",
           "sha256": "d175324b4061dbf87d9cfb1b1917cc0b4c81fab756f749be362ef5fa0090bd57"
+        },
+        {
+          "path": "docs/reviews/desktop-d7-result/admission/review/CVF-DG-APPL-01.json",
+          "sha256": "d5cb76b40b41f1c18a792b5142396282ed13236e0ca5adc15e5b7a5e039abbee"
+        },
+        {
+          "path": "docs/reviews/desktop-d8-library/admission/review/CVF-DG-APPL-01.json",
+          "sha256": "2348c7b9b52091e822f934c44d4e4603f2c809c8967b3c0ac4c0f0b58b09fc3a"
+        },
+        {
+          "path": "docs/reviews/desktop-d9-cargo/admission/review/CVF-DG-APPL-01.json",
+          "sha256": "b5b8f9acb7eaf44a3291a57fa40ac1996b38629fc1cf8fb46042ee7a65dc0cfa"
+        },
+        {
+          "path": "docs/reviews/desktop-d10-comparison/admission/review/CVF-DG-APPL-01.json",
+          "sha256": "4bc2de313091a7d467f662d6de7c63e11158a54c0beb74dbda30104ffa7e5e43"
+        },
+        {
+          "path": "docs/reviews/desktop-d11-readiness/admission/review/CVF-DG-APPL-01.json",
+          "sha256": "e13221c17571eeb5b025e0ec718fd4327a1bfd68bdb22df8bfa435eb0ba34c13"
         }
       ]
     },
@@ -2318,9 +2691,17 @@
         "docs/work_orders/desktop-d3.md",
         "docs/work_orders/desktop-d4.md",
         "docs/work_orders/desktop-d5.md",
-        "docs/work_orders/desktop-d6.md"
+        "docs/work_orders/desktop-d6.md",
+        "docs/work_orders/desktop-d7-result.md",
+        "docs/work_orders/desktop-d8-library.md",
+        "docs/work_orders/desktop-d9-cargo.md",
+        "docs/work_orders/desktop-d10-comparison.md",
+        "docs/work_orders/desktop-d11-readiness.md"
       ],
       "criteria": [
+        "A01",
+        "A02",
+        "A03",
         "B01",
         "B02",
         "B03",
@@ -2382,6 +2763,7 @@
         "S03",
         "S04",
         "S05",
+        "S06",
         "T01",
         "T02",
         "T03",
@@ -2637,6 +3019,55 @@
             "R04",
             "R05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d7-result.md",
+          "sha256": "72adb33cfac0f3d339ab79abeae87c48683bf25192892a2e8fc2cc1f34cad14e",
+          "criteria": [
+            "S01",
+            "S02",
+            "S03",
+            "S04",
+            "S05",
+            "S06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d8-library.md",
+          "sha256": "dae1af22463296ae53f4eefb2e3c82b492b42f1640d01b4f7649a516ed83de36",
+          "criteria": [
+            "L01",
+            "L02",
+            "L03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d9-cargo.md",
+          "sha256": "cca914b3a65f0810e8d9e121a06d7a1191694d3b2358b4ae9d4ebdd7c33f7e29",
+          "criteria": [
+            "C01",
+            "C02",
+            "C03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d10-comparison.md",
+          "sha256": "9d287a0503238abf21cffe4acd0ec1124099769d5c97b77a6b27111604d8ec1c",
+          "criteria": [
+            "A01",
+            "A02",
+            "A03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d11-readiness.md",
+          "sha256": "b15d34cf1433fd69279eaf5f8bf5d6bd87eb401e7419389ab7130206bde62937",
+          "criteria": [
+            "R01",
+            "R02",
+            "R03",
+            "R04"
+          ]
         }
       ],
       "disposition": "APPLIED",
@@ -2646,8 +3077,8 @@
         "sha256": "0e6bed3f905c2920012473e927764aa3f3f3f3672778e5f283a29d7d83907391"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/desktop-d6/admission/invocation-before.txt",
-        "sha256": "07af89aa39cf324820a74ca80029fc037b6fb953a39828dbb5c290a93b3baa25"
+        "path": "docs/reviews/desktop-d11-readiness/admission/invocation-before.txt",
+        "sha256": "302a92c69c75361801547eda87772166403f6b4d5261b426879b073fda83ee0c"
       },
       "invocationEvidence": [
         {
@@ -2729,6 +3160,26 @@
         {
           "path": "docs/reviews/desktop-d6/admission/review/CVF-DG-ROUTE-01.json",
           "sha256": "1114edf52bb81ff016ff3bdc190854458e14ad9945a094aeeacd82e8e376618a"
+        },
+        {
+          "path": "docs/reviews/desktop-d7-result/admission/review/CVF-DG-ROUTE-01.json",
+          "sha256": "ed3c0c30022af43330d65cd0f0eed7b29049b1bf0fad3eea34637723ccd785ce"
+        },
+        {
+          "path": "docs/reviews/desktop-d8-library/admission/review/CVF-DG-ROUTE-01.json",
+          "sha256": "bad70df700e47b18eeac68c867b145d8132f790576bf49d3b17c8d9095e5ceb9"
+        },
+        {
+          "path": "docs/reviews/desktop-d9-cargo/admission/review/CVF-DG-ROUTE-01.json",
+          "sha256": "078ca64431aad25d70469cf2c0159aa93d721b849ebac937c94aafea478a4887"
+        },
+        {
+          "path": "docs/reviews/desktop-d10-comparison/admission/review/CVF-DG-ROUTE-01.json",
+          "sha256": "60afa86b48c3843589b6f4318dfe22528a2b610d3f22ef40eaab1fee20a629b2"
+        },
+        {
+          "path": "docs/reviews/desktop-d11-readiness/admission/review/CVF-DG-ROUTE-01.json",
+          "sha256": "935210e9590f11907dd515d6612815a1ad556268a408b075be29baa7a0949beb"
         }
       ],
       "independenceEvidence": [
@@ -2773,11 +3224,17 @@
         "docs/work_orders/desktop-d3.md",
         "docs/work_orders/desktop-d4.md",
         "docs/work_orders/desktop-d5.md",
-        "docs/work_orders/desktop-d6.md"
+        "docs/work_orders/desktop-d6.md",
+        "docs/work_orders/desktop-d7-result.md",
+        "docs/work_orders/desktop-d8-library.md",
+        "docs/work_orders/desktop-d9-cargo.md",
+        "docs/work_orders/desktop-d10-comparison.md",
+        "docs/work_orders/desktop-d11-readiness.md"
       ],
       "criteria": [
         "A01",
         "A02",
+        "A03",
         "B01",
         "B02",
         "B03",
@@ -2839,6 +3296,7 @@
         "S03",
         "S04",
         "S05",
+        "S06",
         "T01",
         "T02",
         "T03",
@@ -3119,6 +3577,55 @@
             "R04",
             "R05"
           ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d7-result.md",
+          "sha256": "72adb33cfac0f3d339ab79abeae87c48683bf25192892a2e8fc2cc1f34cad14e",
+          "criteria": [
+            "S01",
+            "S02",
+            "S03",
+            "S04",
+            "S05",
+            "S06"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d8-library.md",
+          "sha256": "dae1af22463296ae53f4eefb2e3c82b492b42f1640d01b4f7649a516ed83de36",
+          "criteria": [
+            "L01",
+            "L02",
+            "L03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d9-cargo.md",
+          "sha256": "cca914b3a65f0810e8d9e121a06d7a1191694d3b2358b4ae9d4ebdd7c33f7e29",
+          "criteria": [
+            "C01",
+            "C02",
+            "C03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d10-comparison.md",
+          "sha256": "9d287a0503238abf21cffe4acd0ec1124099769d5c97b77a6b27111604d8ec1c",
+          "criteria": [
+            "A01",
+            "A02",
+            "A03"
+          ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d11-readiness.md",
+          "sha256": "b15d34cf1433fd69279eaf5f8bf5d6bd87eb401e7419389ab7130206bde62937",
+          "criteria": [
+            "R01",
+            "R02",
+            "R03",
+            "R04"
+          ]
         }
       ],
       "disposition": "APPLIED",
@@ -3128,8 +3635,8 @@
         "sha256": "0e6bed3f905c2920012473e927764aa3f3f3f3672778e5f283a29d7d83907391"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/desktop-d6/admission/invocation-before.txt",
-        "sha256": "07af89aa39cf324820a74ca80029fc037b6fb953a39828dbb5c290a93b3baa25"
+        "path": "docs/reviews/desktop-d11-readiness/admission/invocation-before.txt",
+        "sha256": "302a92c69c75361801547eda87772166403f6b4d5261b426879b073fda83ee0c"
       },
       "invocationEvidence": [
         {
@@ -3223,6 +3730,26 @@
         {
           "path": "docs/reviews/desktop-d6/admission/review/CVF-DG-COV-01.json",
           "sha256": "fa511ea4c4076370c5264ecccdd21026daba7bdd92e72418688e79238b655e48"
+        },
+        {
+          "path": "docs/reviews/desktop-d7-result/admission/review/CVF-DG-COV-01.json",
+          "sha256": "84ef127e72298db006fbd7075cf78d4012db76634fd7e3777897a16caf385520"
+        },
+        {
+          "path": "docs/reviews/desktop-d8-library/admission/review/CVF-DG-COV-01.json",
+          "sha256": "988da10c9e16a4b7867e4d3b5371f9e684995b7e9b07b30071404668bc0de4e0"
+        },
+        {
+          "path": "docs/reviews/desktop-d9-cargo/admission/review/CVF-DG-COV-01.json",
+          "sha256": "c53cd33a0448e753528ee556c63db302d5f5182f9a8e97469e6e418c4fe97020"
+        },
+        {
+          "path": "docs/reviews/desktop-d10-comparison/admission/review/CVF-DG-COV-01.json",
+          "sha256": "82214848fa4d734170d4abecebed713529ec5efb022844f1bb16cfb67e3ca66b"
+        },
+        {
+          "path": "docs/reviews/desktop-d11-readiness/admission/review/CVF-DG-COV-01.json",
+          "sha256": "c755072d2758031e3495d87672147fcd0a5d408aca65a469461c37378aab8373"
         }
       ]
     }

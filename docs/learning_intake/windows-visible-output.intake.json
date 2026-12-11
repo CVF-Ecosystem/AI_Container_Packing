@@ -1,0 +1,46 @@
+{
+  "acceptance": "NOT_ACCEPTED_GENERATION_ONLY",
+  "candidateControl": "Capture the actual installed client on the same saved case; distinguish visual, accessibility and model tests.",
+  "chainJoins": [
+    {
+      "earliestControlPoint": "Installed prototype check before accepting product readiness.",
+      "gap": "Tree assertions alone cannot detect blank composition or a theme-color mismatch.",
+      "join": "Native result service and accessibility state to user-visible desktop image"
+    }
+  ],
+  "claimLimits": "One Windows host and an offline synthetic result. No provider behavior or universal graphics recommendation.",
+  "contentSha256": "8d64b545b4f72f0509c4ea94943160c163f533ab9ae99230a88341f9ad0ecc0b",
+  "dedupCandidates": [
+    "docs/reference/agent_system_skills/packages/cvf-engineering-frontend-ui/SKILL.md"
+  ],
+  "defectClass": "RUNTIME_SIGNAL_GAP",
+  "expected": "The same selected saved run is readable in the ordinary installed foreground window.",
+  "findingId": "windows-visible-output",
+  "learningLane": "RUNTIME_BEHAVIOR_LEARNING",
+  "negativeEvidence": [
+    {
+      "description": "Default installed WPF application assembly showed only a white client under the native title bar.",
+      "locator": "docs/reviews/desktop-d11-readiness/window-default.png"
+    },
+    {
+      "description": "Controlled counterpart rendered the library after a process-only draw-mode change.",
+      "locator": "docs/reviews/desktop-d11-readiness/window-software.png"
+    }
+  ],
+  "observed": "The accessibility tree and an offscreen rendered scene responded correctly while the installed default WPF client remained blank on the Windows development host.",
+  "parentDisposition": "PENDING_PARENT_ADMISSION",
+  "parentLinks": {
+    "admissionRecord": null,
+    "checker": null,
+    "goldenProof": null,
+    "workOrder": null
+  },
+  "parentOwner": "docs/reference/CVF_FINDING_TO_GOVERNANCE_LEARNING_TRIGGER_STANDARD.md",
+  "profileId": "cvf.downstreamGateProfile@1.4.0",
+  "proposedDisposition": "RUNTIME_LEARNING_CANDIDATE",
+  "schemaVersion": "cvf.downstreamFindingIntake@1.0.0",
+  "sourceClaimStatus": "UNVERIFIED_UNTIL_PROJECT_EVIDENCE_IS_SEPARATELY_ADMITTED",
+  "sourceProject": "AI_Container_Packing_MVP",
+  "sourceSha": "f3478328b6ea8c1e7d136786936a317a69aa6db2",
+  "title": "Verify visible desktop composition separately from UI Automation and offscreen raster"
+}

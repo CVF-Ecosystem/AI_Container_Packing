@@ -1,0 +1,31 @@
+{
+  "app": "d3078eb0c8db3d932e3623533dace373ed43c3de9c479d78666cf10f4c780c46",
+  "capture": "GDI CopyFromScreen of foreground native window crop",
+  "windows": [
+    {
+      "window": "Settings",
+      "node": "SystemSettings_Display_Scaling_ItemSizeOverride_ComboBox",
+      "node_name": "Scale",
+      "image": "foreground-settings.png",
+      "width": 1920,
+      "height": 1140
+    },
+    {
+      "window": "Container Lab Desktop",
+      "node": "LibraryHeading",
+      "node_name": "Thư viện lô",
+      "image": "foreground-library.png",
+      "width": 1350,
+      "height": 688
+    },
+    {
+      "window": "Container Lab Desktop",
+      "node": "CargoGrid",
+      "node_name": "",
+      "image": "foreground-editor.png",
+      "width": 1350,
+      "height": 688
+    }
+  ],
+  "restored_scale": "125% (Recommended)"
+}

@@ -1,0 +1,47 @@
+{
+  "action": {
+    "packet": "docs/work_orders/desktop-d9-cargo.md",
+    "sha256": "cca914b3a65f0810e8d9e121a06d7a1191694d3b2358b4ae9d4ebdd7c33f7e29",
+    "criteria": [
+      "C01",
+      "C02",
+      "C03"
+    ]
+  },
+  "controlId": "CVF-DG-ROUTE-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Independent Local REVIEWER assigned to D9 Windows cargo entry",
+  "authority": "Owner-authorized local U3 Windows cargo entry, exact D9 packet and C01-C03, pinned Core profile 1.4.0, preserved D6 through D8 baselines",
+  "decision": "ACCEPTED",
+  "rationale": "Trusted pre-dispatch verified the assigned implementation and separate reviewer.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/desktop-d9-cargo/admission/invocation-before.txt",
+      "sha256": "a4d7d97cbd258c557229cb478572e9b7fb966b86496a9cc4197f655a34420078"
+    },
+    "stdout": {
+      "path": "docs/reviews/desktop-d9-cargo/admission/before-stdout.json",
+      "sha256": "8190e84cd2a3f23a87a2f4ec0e3cc24171f09617c0be4fab94756ff44b0e482a"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/desktop-d9-cargo/admission/before/pre-dispatch.json",
+      "sha256": "a244c4d0fbb5fac063cdff9b9682b0ce038c8ea34b5243aa731ecafaf15c9420"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/desktop-d9-cargo/admission/previous-workspace-activation.json",
+      "sha256": "7a4e91015cecee432daf173eb198911712d7f8ffcff8fb34eafdb2809041a4bc"
+    },
+    "criteria": {
+      "path": "docs/specs/desktop-ux-followup-criteria.md",
+      "sha256": "492d9fe7d0aca7ffe531bfb1bf5555c990fa04e034012644cad264cc2aa85504"
+    },
+    "comparison": {
+      "path": "docs/reviews/desktop-d9-cargo/admission/comparison-before.json",
+      "sha256": "9bb38f4d85bfb418f3859275ea20fb2da42a7d7d7156f203be318d4af40d6218"
+    },
+    "independentReview": {
+      "path": "docs/reviews/desktop-d9-cargo/admission/independent-review.md",
+      "sha256": "60babbf83502e3e4f442167ee75e4b37fcfe3bf45aa9c1edd3aa427a4d8c6911"
+    }
+  }
+}

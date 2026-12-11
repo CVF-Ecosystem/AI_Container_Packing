@@ -1,0 +1,7 @@
+{
+  "installer": "release/desktop-d10/Container-Lab-Desktop-1.4.0-rc.1-Windows-x64-Setup.exe",
+  "installer_sha256": "09d1717c613ea663fe4e75e14199b9dbf584989b724ecf5c18e89d966714061a",
+  "app_sha256": "bab723c01aa0550017601de0f91a6d53a09c06eb51b9312796f0774e8411861e",
+  "payload_sha256": "22c454181bc8ef49229c68453cb1b109956bbba327c2ba83c0fb4a1c9c2e78b6",
+  "version": "1.4.0-rc.1"
+}

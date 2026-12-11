@@ -1,0 +1,11 @@
+{
+  "app_sha256": "bab723c01aa0550017601de0f91a6d53a09c06eb51b9312796f0774e8411861e",
+  "run": "PACK-dbca16c9281340e28328ada7c12d9909",
+  "selection": "STACK-B-002 · Đã xếp\nĐáy: 300 mm · Được đỡ bởi: STACK-A-001 · Hướng: XYZ",
+  "projection_top": "Hình chiếu bằng (X/Y)",
+  "projection_door": "Hình chiếu từ cửa (Y/Z)",
+  "yaw_before": 35.0,
+  "yaw_after": 59.0,
+  "retained_selection": "STACK-B-002 · Đã xếp\nĐáy: 300 mm · Được đỡ bởi: STACK-A-001 · Hướng: XYZ",
+  "source": "Phương án của phiên bản đã lưu 1 · Bản nháp hiện tại khớp phiên bản đã lưu.  Nguồn: PACK-dbca16c9281340e28328ada7c12d9909"
+}

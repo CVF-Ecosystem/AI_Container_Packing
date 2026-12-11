@@ -1,0 +1,50 @@
+{
+  "app_sha256": "6fe9c212e671383e48c091cb272f1be756bc057446063e0b14d80b8b3f48b095",
+  "installer_sha256": "5bb954d78fddb1df5846311fae85709252bde456d78a380c909668a2bb1fefe6",
+  "scope": "Installed native result runtime; comparison window separately verified",
+  "scratch_removed": true,
+  "lot_id": "e988a20cb2e948b8ae5cb3b6ee664ce2",
+  "full": {
+    "run": "PACK-57cf3084eb8d4345aadd81b25c51a8ca",
+    "revision": 2,
+    "available": true,
+    "state": "COMPLETED",
+    "plan_sha256": "4467e4405aec591d6286d604a1840bb4bc3bcca82a909cf9715a133227e81acf",
+    "job_sha256": "c293adf9f0e85fe9838d7fed6874dc63d30e451beecf3dd86333e3e0c090826f",
+    "placed": 4,
+    "total": 4,
+    "reason": "Đã xếp đủ các kiện mục tiêu.",
+    "unplaced": [],
+    "workbook": "full.xlsx",
+    "workbook_sha256": "8c1648e8477d2cb42c27cdbaaef560bdd23868731174f4b9e572ade20a12d1c3"
+  },
+  "partial": {
+    "run": "PACK-d2f425dc59a24539a9b4d802a38ba9a6",
+    "revision": 3,
+    "available": true,
+    "state": "COMPLETED",
+    "plan_sha256": "fa93e6786ea98f8b41079ccf0f77a760bfae084d67ff9d4c929eb34f86f32883",
+    "job_sha256": "4b32b368348e656bfc07f6556934c94a4fa5b93cd252dfd8ea89fb141ea8b22a",
+    "placed": 2,
+    "total": 5,
+    "reason": "Tải còn lại của phương án này không đủ cho bất kỳ kiện mục tiêu đang ở ngoài.",
+    "unplaced": [
+      "CT-002-002",
+      "CT-002-003",
+      "CT-003-001"
+    ],
+    "workbook": "partial.xlsx",
+    "workbook_sha256": "020b0b3985e05eb1543742844b778fab3bcb8fcb008f3585b8d0694c62207c69"
+  },
+  "no-plan": {
+    "run": "PACK-480d43bcf5e849a1a405142b4f4940e0",
+    "revision": 4,
+    "available": false,
+    "state": "FAILED",
+    "reason": "Không thể xếp đủ kiện bắt buộc trong giới hạn kích thước và tải đã khai báo.",
+    "export_refused": true
+  },
+  "partial_only_uid": "CT-002-003",
+  "earlier_record_unchanged": true,
+  "cross_lot_requests_refused": true
+}

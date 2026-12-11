@@ -1,0 +1,371 @@
+{
+  "fixture_sha256": "ba6a61ab0be08f42f1b86d8acab7cf64f882afbcb892cc604df972f06e8a10cd",
+  "view": {
+    "container": [
+      5867,
+      2330,
+      2350
+    ],
+    "container_id": "20DC",
+    "created_utc": "2026-12-10T15:50:05.215+00:00",
+    "id": "PACK-dbca16c9281340e28328ada7c12d9909",
+    "job_hash": "a3d7ba1eef88707f7347ed775ed5b4ef037374f41528c1eb1478fd90f36d71ee",
+    "job_id": "ISO-20DC-DEMO-1000.000",
+    "job_revision": 2,
+    "lot_id": "0402eb24879b5c589d62d877574e8fc3",
+    "mass_kg": "54.000",
+    "path_status": "NOT_CHECKED",
+    "payload_kg": "1000.000",
+    "placed": 5,
+    "plan_hash": "b5fad904a89aa1d242c4d484ec10550b27f256d99f00aa13fbcaf1b005a58355",
+    "reason": "Đã xếp đủ các kiện mục tiêu.",
+    "remaining_kg": "946.000",
+    "replay": {
+      "evidence_kind": "DERIVED_FROM_SOLVER_PLAN",
+      "kind": "ReplayManifest",
+      "path_check": {
+        "limitations": [
+          "UNVERIFIED_LOADING_PATH",
+          "OPERATIONAL_SAFETY_NOT_CERTIFIED"
+        ],
+        "method": "none",
+        "status": "NOT_CHECKED"
+      },
+      "scene_transform_id": "door_front_y_up_v1",
+      "schema_version": "0.2.0",
+      "sequence_id": "desktop-z-uid-v1-b5fad904a89aa1d242c4d484ec10550b27f256d99f00aa13fbcaf1b005a58355",
+      "sequence_kind": "PRESENTATION_ORDER",
+      "sequence_policy_version": "desktop-z-uid-v1",
+      "source": {
+        "job_hash": "a3d7ba1eef88707f7347ed775ed5b4ef037374f41528c1eb1478fd90f36d71ee",
+        "job_id": "ISO-20DC-DEMO-1000.000",
+        "job_revision": 2,
+        "plan_hash": "b5fad904a89aa1d242c4d484ec10550b27f256d99f00aa13fbcaf1b005a58355",
+        "run_id": "PACK-dbca16c9281340e28328ada7c12d9909"
+      },
+      "steps": [
+        {
+          "duration_ms": 1200,
+          "from_mm": [
+            -680,
+            5,
+            0
+          ],
+          "motion_kind": "AXIS_ALIGNED_TRANSLATIONS",
+          "orientation": "XYZ",
+          "path_status": "NOT_CHECKED",
+          "segments": [
+            {
+              "duration_ms": 1200,
+              "from_mm": [
+                -680,
+                5,
+                0
+              ],
+              "to_mm": [
+                5,
+                5,
+                0
+              ]
+            }
+          ],
+          "step": 1,
+          "to_mm": [
+            5,
+            5,
+            0
+          ],
+          "uid": "STACK-A-001"
+        },
+        {
+          "duration_ms": 1200,
+          "from_mm": [
+            -680,
+            5,
+            0
+          ],
+          "motion_kind": "AXIS_ALIGNED_TRANSLATIONS",
+          "orientation": "XYZ",
+          "path_status": "NOT_CHECKED",
+          "segments": [
+            {
+              "duration_ms": 1200,
+              "from_mm": [
+                -680,
+                5,
+                0
+              ],
+              "to_mm": [
+                597,
+                5,
+                0
+              ]
+            }
+          ],
+          "step": 2,
+          "to_mm": [
+            597,
+            5,
+            0
+          ],
+          "uid": "STACK-A-002"
+        },
+        {
+          "duration_ms": 1200,
+          "from_mm": [
+            -680,
+            5,
+            0
+          ],
+          "motion_kind": "AXIS_ALIGNED_TRANSLATIONS",
+          "orientation": "XYZ",
+          "path_status": "NOT_CHECKED",
+          "segments": [
+            {
+              "duration_ms": 1200,
+              "from_mm": [
+                -680,
+                5,
+                0
+              ],
+              "to_mm": [
+                1189,
+                5,
+                0
+              ]
+            }
+          ],
+          "step": 3,
+          "to_mm": [
+            1189,
+            5,
+            0
+          ],
+          "uid": "STACK-A-003"
+        },
+        {
+          "duration_ms": 1200,
+          "from_mm": [
+            -680,
+            5,
+            0
+          ],
+          "motion_kind": "AXIS_ALIGNED_TRANSLATIONS",
+          "orientation": "XYZ",
+          "path_status": "NOT_CHECKED",
+          "segments": [
+            {
+              "duration_ms": 1200,
+              "from_mm": [
+                -680,
+                5,
+                0
+              ],
+              "to_mm": [
+                1781,
+                5,
+                0
+              ]
+            }
+          ],
+          "step": 4,
+          "to_mm": [
+            1781,
+            5,
+            0
+          ],
+          "uid": "STACK-B-001"
+        },
+        {
+          "duration_ms": 1200,
+          "from_mm": [
+            -680,
+            5,
+            300
+          ],
+          "motion_kind": "AXIS_ALIGNED_TRANSLATIONS",
+          "orientation": "XYZ",
+          "path_status": "NOT_CHECKED",
+          "segments": [
+            {
+              "duration_ms": 1200,
+              "from_mm": [
+                -680,
+                5,
+                300
+              ],
+              "to_mm": [
+                5,
+                5,
+                300
+              ]
+            }
+          ],
+          "step": 5,
+          "to_mm": [
+            5,
+            5,
+            300
+          ],
+          "uid": "STACK-B-002"
+        }
+      ]
+    },
+    "required_outside": 0,
+    "required_outside_uids": [],
+    "revision": 1,
+    "rows": [
+      {
+        "input_size": [
+          580,
+          430,
+          300
+        ],
+        "lot": "LOT-STACK-A",
+        "mass_kg": "10.000",
+        "measured_outer_mm": null,
+        "orientation": "XYZ",
+        "origin": [
+          5,
+          5,
+          0
+        ],
+        "placed": true,
+        "reason": null,
+        "reason_code": null,
+        "required": true,
+        "size": [
+          580,
+          430,
+          300
+        ],
+        "sku": "CARTON-STACK-DEMO",
+        "supporters": [],
+        "target": true,
+        "uid": "STACK-A-001"
+      },
+      {
+        "input_size": [
+          580,
+          430,
+          300
+        ],
+        "lot": "LOT-STACK-A",
+        "mass_kg": "10.000",
+        "measured_outer_mm": null,
+        "orientation": "XYZ",
+        "origin": [
+          597,
+          5,
+          0
+        ],
+        "placed": true,
+        "reason": null,
+        "reason_code": null,
+        "required": true,
+        "size": [
+          580,
+          430,
+          300
+        ],
+        "sku": "CARTON-STACK-DEMO",
+        "supporters": [],
+        "target": true,
+        "uid": "STACK-A-002"
+      },
+      {
+        "input_size": [
+          580,
+          430,
+          300
+        ],
+        "lot": "LOT-STACK-A",
+        "mass_kg": "10.000",
+        "measured_outer_mm": null,
+        "orientation": "XYZ",
+        "origin": [
+          1189,
+          5,
+          0
+        ],
+        "placed": true,
+        "reason": null,
+        "reason_code": null,
+        "required": true,
+        "size": [
+          580,
+          430,
+          300
+        ],
+        "sku": "CARTON-STACK-DEMO",
+        "supporters": [],
+        "target": true,
+        "uid": "STACK-A-003"
+      },
+      {
+        "input_size": [
+          580,
+          430,
+          300
+        ],
+        "lot": "LOT-STACK-B",
+        "mass_kg": "12.000",
+        "measured_outer_mm": null,
+        "orientation": "XYZ",
+        "origin": [
+          1781,
+          5,
+          0
+        ],
+        "placed": true,
+        "reason": null,
+        "reason_code": null,
+        "required": true,
+        "size": [
+          580,
+          430,
+          300
+        ],
+        "sku": "CARTON-STACK-DEMO",
+        "supporters": [],
+        "target": true,
+        "uid": "STACK-B-001"
+      },
+      {
+        "input_size": [
+          580,
+          430,
+          300
+        ],
+        "lot": "LOT-STACK-B",
+        "mass_kg": "12.000",
+        "measured_outer_mm": null,
+        "orientation": "XYZ",
+        "origin": [
+          5,
+          5,
+          300
+        ],
+        "placed": true,
+        "reason": null,
+        "reason_code": null,
+        "required": true,
+        "size": [
+          580,
+          430,
+          300
+        ],
+        "sku": "CARTON-STACK-DEMO",
+        "supporters": [
+          "STACK-A-001"
+        ],
+        "target": true,
+        "uid": "STACK-B-002"
+      }
+    ],
+    "state": "COMPLETED",
+    "total": 5,
+    "validated": true
+  },
+  "workbook_sha256": "db76112cee1709f171addb631fcdd9d02eec4bdafd01312ede7d8ad606d0104c"
+}

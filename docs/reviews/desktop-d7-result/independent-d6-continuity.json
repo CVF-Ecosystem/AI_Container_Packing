@@ -1,0 +1,60 @@
+{
+  "application_sha256": "b040b940ef12c95c6ace94862bc2df17188aae77924d1e6c3b9b3117f6497001",
+  "source_transfer_sha256": "08d694e6d85e2f5e79fa572fbf8bdcd727c1ac7ee4997aefd4491accd5ea0ca4",
+  "prior_workbook_matches": true,
+  "workbook": {
+    "workbook": "independent-d6-reopened-in-d7.xlsx",
+    "sha256": "20b92dcd32d83f9f2b90c41e31d74e637cb2a8ae61efcd7e6e5997b99f7471c3",
+    "facts": {
+      "lot": "04d1de0b442849dca2a54dcd93351d3b",
+      "revision": "3",
+      "run": "PACK-416bda0402b74929aba091eca0efa9ac",
+      "plan": "36818fcb7de24a0214f6d674aacd5c5b598e7f404117cb36ab630cb648db1f58",
+      "mass": "30.000",
+      "payload": "1000.000",
+      "uids": [
+        {
+          "A": "CT-001-001",
+          "B": "000211",
+          "F": "Đã xếp",
+          "N": "0",
+          "O": "0",
+          "P": "0"
+        },
+        {
+          "A": "CT-001-002",
+          "B": "000211",
+          "F": "Đã xếp",
+          "N": "342",
+          "O": "0",
+          "P": "0"
+        },
+        {
+          "A": "CT-002-001",
+          "B": "000212",
+          "F": "Đã xếp",
+          "N": "684",
+          "O": "0",
+          "P": "0"
+        },
+        {
+          "A": "CT-002-002",
+          "B": "000212",
+          "F": "Đã xếp",
+          "N": "936",
+          "O": "0",
+          "P": "0"
+        },
+        {
+          "A": "CT-002-003",
+          "B": "000212",
+          "F": "Đã xếp",
+          "N": "1188",
+          "O": "0",
+          "P": "0"
+        }
+      ]
+    }
+  },
+  "isolated_temporary_library_removed": true
+}

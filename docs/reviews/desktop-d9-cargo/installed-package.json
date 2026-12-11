@@ -1,0 +1,14 @@
+{
+  "build": {
+    "installer": "release/desktop-d9/Container-Lab-Desktop-1.3.0-rc.1-Windows-x64-Setup.exe",
+    "installer_sha256": "0dd6ad70f47eee2dd25f9519cab2cc26759c52a2d180ee74d400d40b9921934b",
+    "app_sha256": "c10365928b0b44e70a8d809b48af71dbdcf40f15cc556e4a524d5bc0596bff2f",
+    "payload_sha256": "7328205d60fcf55598bb1f6f2215bb2817d14fd12983e4456e30f465ddcac1fd",
+    "version": "1.3.0-rc.1"
+  },
+  "installation_dir_relative": "ContainerLabDesktop-D9/app/7328205d60fcf55598bb",
+  "shortcut_relative": "Container Lab - Nhap hang.lnk",
+  "files_verified": 665,
+  "source_files_verified": 20,
+  "frozen_prior_files_verified": 10
+}

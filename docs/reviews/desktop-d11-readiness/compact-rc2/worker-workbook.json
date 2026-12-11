@@ -1,0 +1,18 @@
+{
+  "app_sha256": "66fbad4475e89c53ae4dfc46f2b07d78b042348578574a6541edb92b106d1ed4",
+  "workbook": "worker-20DC-00f8044e.xlsx",
+  "native_sha256": "759bcf9fd0701d5d01b5387e298c11ce689df8a48e1117be93181847293a2400",
+  "rpc_sha256": "308466916420f9cb76975612a92a60a05fb63d714c694609c344ab7999264794",
+  "run": "PACK-dbca16c9281340e28328ada7c12d9909",
+  "plan_hash": "b5fad904a89aa1d242c4d484ec10550b27f256d99f00aa13fbcaf1b005a58355",
+  "verified_positions": 5,
+  "byte_identical_workbook_parts": [
+    "[Content_Types].xml",
+    "_rels/.rels",
+    "xl/_rels/workbook.xml.rels",
+    "xl/styles.xml",
+    "xl/workbook.xml",
+    "xl/worksheets/sheet1.xml",
+    "xl/worksheets/sheet2.xml"
+  ]
+}

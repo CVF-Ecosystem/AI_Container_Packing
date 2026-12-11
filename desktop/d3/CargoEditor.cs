@@ -161,8 +161,14 @@ public partial class MainWindow
         );
         root.ColumnDefinitions.Add(new ColumnDefinition());
         Content=root;
+#if DESKTOP_D8
+        d8Root=root;
+#endif
         BuildLibrary(root);
         BuildEditor(root);
+#if DESKTOP_D8
+        ShowLibrary();
+#endif
         Closed+=delegate {
             cancellation.Cancel();
         }
@@ -184,7 +190,11 @@ public partial class MainWindow
         }
         ;
         root.Children.Add(leftScroll);
+#if DESKTOP_D8
+        BuildD8LibraryHeader(left);
+#else
         left.Children.Add(T("CONTAINER LAB",17,teal));
+#endif
 #if DESKTOP_D6
         var help = new Button();
         Setup(help,"Trợ giúp và phiên bản","HelpAbout",false);
@@ -200,7 +210,11 @@ public partial class MainWindow
         Input(search,"SearchLots");
         left.Children.Add(search);
         search.TextChanged+=async delegate {
+#if DESKTOP_D8
+            if(!loading)await Refresh(SelectedLibraryId());
+#else
             if(!loading)await Refresh(current==null?null:S(current,"id"));
+#endif
         }
         ;
         Id(lots,"LotList");
@@ -208,6 +222,9 @@ public partial class MainWindow
         lots.Height=150;
         lots.SelectionChanged+=Select;
         left.Children.Add(lots);
+#if DESKTOP_D8
+        BuildD8LibraryActions(left);
+#endif
         Setup(clone,"Nhân bản","CloneLot",false);
         clone.Click+=Clone;
         left.Children.Add(clone);
@@ -249,6 +266,9 @@ public partial class MainWindow
     void BuildEditor(Grid root)
     {
         var main=new Grid();
+#if DESKTOP_D8
+        d8Editor=main;
+#endif
         Grid.SetColumn(main,1);
         root.Children.Add(main);
         main.RowDefinitions.Add(new RowDefinition {
@@ -265,6 +285,10 @@ public partial class MainWindow
         );
         var top=new StackPanel();
         main.Children.Add(top);
+#if DESKTOP_D8
+        var back=new Button(); Setup(back,"← Thư viện lô","BackToLibrary",false);
+        back.Click+=delegate { ShowLibrary(); }; top.Children.Add(back);
+#endif
         Id(title,"CurrentLot");
         title.FontSize=17;
         title.Foreground=ink;
@@ -312,6 +336,13 @@ public partial class MainWindow
         bar2.Children.Add(goal);
         bar2.Children.Add(T("  Tệp ",12,muted));
         Input(cargoPath,"CargoImportPath");
+#if DESKTOP_D9
+        AutomationProperties.SetName(preset,"Loại container");
+        AutomationProperties.SetName(payload,"Tải cho phép, kilôgam");
+        AutomationProperties.SetName(goal,"Chế độ xếp hàng");
+        AutomationProperties.SetName(cargoPath,"Đường dẫn tệp hàng hóa");
+        cargoPath.TextChanged+=delegate { UpdateSelectedCargoFile(); };
+#endif
         cargoPath.Width=200;
         bar2.Children.Add(cargoPath);
         Setup(chooseCargo,"Chọn tệp","BrowseCargo",false);
@@ -324,6 +355,11 @@ public partial class MainWindow
         Setup(template,"Lưu mẫu Excel","SaveCargoTemplate",false);
         template.Click+=SaveTemplate;
         bar2.Children.Add(template);
+#if DESKTOP_D9
+        top.Children.Add(selectedCargoFile);
+        Id(selectedCargoFile,"CargoSelectedFile");
+        UpdateSelectedCargoFile();
+#endif
         top.Children.Add(new TextBlock {
             Text="Danh sách hàng · dán nhiều dòng từ Excel để thay bảng", FontSize=14, FontWeight=FontWeights.SemiBold, Foreground=ink, Margin=new Thickness(0,5,0,2)
         }
@@ -371,6 +407,9 @@ public partial class MainWindow
         }
         );
         cargo.BeginningEdit+=delegate(object sender, DataGridBeginningEditEventArgs e) {
+#if DESKTOP_D8
+            MarkCargoDirty();
+#endif
             var row=e.Row.Item as CargoRow;
             if(row!=null) {
                 row.field=null;
@@ -534,6 +573,9 @@ public partial class MainWindow
     void DisplayCargoError(Dictionary<string,object> r) {
         string msg=S(r,"error");
         cargoMessage.Text=msg;
+#if DESKTOP_D9
+        FocusCargoError(r);
+#endif
         int n;
         if(Int32.TryParse(S(r,"row"),out n)&&n>0&&n<=cargoRows.Count&&S(r,"source")=="grid") {
             var row=cargoRows[n-1];

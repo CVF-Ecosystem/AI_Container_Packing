@@ -1,0 +1,47 @@
+{
+  "action": {
+    "packet": "docs/work_orders/desktop-d8-library.md",
+    "sha256": "dae1af22463296ae53f4eefb2e3c82b492b42f1640d01b4f7649a516ed83de36",
+    "criteria": [
+      "L01",
+      "L02",
+      "L03"
+    ]
+  },
+  "controlId": "CVF-DG-CONT-01",
+  "purpose": "INVOCATION",
+  "reviewer": "Independent Local REVIEWER assigned to D8 Windows library and navigation",
+  "authority": "Owner-authorized local U2 Windows library and navigation, exact D8 packet and L01-L03, pinned Core profile 1.4.0, preserved D6 and D7 baselines",
+  "decision": "ACCEPTED",
+  "rationale": "Trusted pre-dispatch verified synchronized continuity for the exact D8 packet.",
+  "evidence": {
+    "command": {
+      "path": "docs/reviews/desktop-d8-library/admission/invocation-before.txt",
+      "sha256": "54ce29a2937edb1f3250a63414ac17c94dd2bf7ad851806917589fdd5cd1b65e"
+    },
+    "stdout": {
+      "path": "docs/reviews/desktop-d8-library/admission/before-stdout.json",
+      "sha256": "b98d611c83b814bf8a64646d87a854316a59fcddd90e01790d1e490bf6d5471f"
+    },
+    "runnerReceipt": {
+      "path": "docs/reviews/desktop-d8-library/admission/before/pre-dispatch.json",
+      "sha256": "3a1e9e2af170e800e906da4536efa8c8d2359359648131289436d2353909f54b"
+    },
+    "previousActivationReceipt": {
+      "path": "docs/reviews/desktop-d8-library/admission/previous-workspace-activation.json",
+      "sha256": "71204a72a492f157f7c2bc7a42eac43693b099b57f15334da2de4b6a41214c83"
+    },
+    "criteria": {
+      "path": "docs/specs/desktop-ux-followup-criteria.md",
+      "sha256": "492d9fe7d0aca7ffe531bfb1bf5555c990fa04e034012644cad264cc2aa85504"
+    },
+    "comparison": {
+      "path": "docs/reviews/desktop-d8-library/admission/comparison-before.json",
+      "sha256": "9bb38f4d85bfb418f3859275ea20fb2da42a7d7d7156f203be318d4af40d6218"
+    },
+    "independentReview": {
+      "path": "docs/reviews/desktop-d8-library/admission/independent-review.md",
+      "sha256": "bfe341232f4277555d19a864e059f2d213a85fd8c6739c07202163cbcc2e1dfb"
+    }
+  }
+}

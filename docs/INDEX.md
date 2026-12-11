@@ -1,4 +1,4 @@
-﻿# Project Documentation Index
+# Project Documentation Index
 
 Machine-readable source: `docs/catalog/ARTIFACT_REGISTRY.json`
 
@@ -20,6 +20,12 @@ Machine-readable source: `docs/catalog/ARTIFACT_REGISTRY.json`
 ## Governed Artifact Families
 
 - Decisions.: `docs/decisions/`
+- Windows comparison work and evidence.: `docs/reviews/desktop-d10-comparison/`
+- Windows installed readiness and 1.5.0-rc.2 compact first-opening evidence.: `docs/reviews/desktop-d11-readiness/`
+- Windows saved-result work and evidence.: `docs/reviews/desktop-d7-result/`
+- Windows library and navigation work and evidence.: `docs/reviews/desktop-d8-library/`
+- Windows cargo entry work and evidence.: `docs/reviews/desktop-d9-cargo/`
+- Locally generated project learning exchange records.: `docs/learning_intake/`
 - Shared project learning, value-filtered parent intake and returned adoption.: `docs/reviews/learnings/`
 - Reviews and evidence.: `docs/reviews/`
 - Roadmaps.: `docs/roadmaps/`

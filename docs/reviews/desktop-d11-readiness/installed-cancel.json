@@ -1,0 +1,29 @@
+{
+  "application_sha256": "f5f4b3b68917483fade5d700883b4c89e58f1df897841188dc917563a8b6a1cf",
+  "version": "1.5.0-rc.1",
+  "scope": "Installed D11 Start window with a separate synthetic library",
+  "library_relative_to_localappdata": "ContainerLabDesktop-D11/test-libraries/132f76e85b804fc2bbf42365dbeb92ff",
+  "live_solver_pid": 19484,
+  "solver_exited": true,
+  "status": "Đã dừng lần tính; bản nháp và lịch sử trước được giữ.",
+  "prior": {
+    "lot_id": "a1a54f767c2541c48d1b3abbe211b3ea",
+    "name": "D11 solver cancellation synthetic",
+    "revision": 3,
+    "draft_revision": 3,
+    "history_run_ids": [
+      "PACK-86a8eb2482534dfbaeb0fccf19b86cb8"
+    ],
+    "history_sha256": "b5666bd8fa9a90ec65d43740c5f08d09c9a1a145692fd39cfa903e27b2002d91"
+  },
+  "after": {
+    "lot_id": "a1a54f767c2541c48d1b3abbe211b3ea",
+    "name": "D11 solver cancellation synthetic",
+    "revision": 3,
+    "draft_revision": 3,
+    "history_run_ids": [
+      "PACK-86a8eb2482534dfbaeb0fccf19b86cb8"
+    ],
+    "history_sha256": "b5666bd8fa9a90ec65d43740c5f08d09c9a1a145692fd39cfa903e27b2002d91"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "app_sha256": "bab723c01aa0550017601de0f91a6d53a09c06eb51b9312796f0774e8411861e",
+  "fixture_sha256": "08d694e6d85e2f5e79fa572fbf8bdcd727c1ac7ee4997aefd4491accd5ea0ca4",
+  "workbooks": {
+    "A": {
+      "file": "independent-e6b6aee3d32048fbb39ce891ff305c74-A.xlsx",
+      "sha256": "a8df0e7ec78ff2b68e5f66c3700068ddf838768ab876f7d7993ac02653c49d9d",
+      "run": "PACK-8ca6bc6363514f409f0b055436bffa3d",
+      "version": 4,
+      "verified_rows": 6,
+      "metadata": {
+        "Mã lô trong thư viện Desktop": "04d1de0b442849dca2a54dcd93351d3b",
+        "Phiên bản đầu vào trong thư viện": "4",
+        "Mã Job": "CARGO-20DC-1000.000-edc6ed3b765f2c654fd9722b2f74796e0b60f82ae1a928eb9a0359caa5eaa15c",
+        "Phiên bản Job": "1",
+        "Job SHA-256": "b8f7ccb7ff9685bea271f945f8eedc4753fc8f3701b0784315d90b2d36c6e758",
+        "Mã lần chạy": "PACK-8ca6bc6363514f409f0b055436bffa3d",
+        "Plan SHA-256": "316e7c5120ee7f8581e27a116a0bfe65b0cdebbcb8fa0941fa8562f4c8f5e55f"
+      }
+    },
+    "B": {
+      "file": "independent-e6b6aee3d32048fbb39ce891ff305c74-B.xlsx",
+      "sha256": "8acffaa445951b39e7de5b945a1ec1344fbfa85b8565aafaab60ba33b56b3752",
+      "run": "PACK-416bda0402b74929aba091eca0efa9ac",
+      "version": 3,
+      "verified_rows": 5,
+      "metadata": {
+        "Mã lô trong thư viện Desktop": "04d1de0b442849dca2a54dcd93351d3b",
+        "Phiên bản đầu vào trong thư viện": "3",
+        "Mã Job": "CARGO-20DC-1000.000-9f32e60be794a67e5aec5045b9caec5a273e5ba989e5d25342aa34335bacacf8",
+        "Phiên bản Job": "1",
+        "Job SHA-256": "56f41f1a79a12a98f86aa97f979f1cc2bdc194640ebd7c089d80be1f83415573",
+        "Mã lần chạy": "PACK-416bda0402b74929aba091eca0efa9ac",
+        "Plan SHA-256": "36818fcb7de24a0214f6d674aacd5c5b598e7f404117cb36ab630cb648db1f58"
+      }
+    }
+  }
+}

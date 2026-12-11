@@ -1,0 +1,7 @@
+# Subsequent owner-requested window test
+
+Owner-requested one-monitor alternative completed on installed 1.5.0-rc.1. Real 144 DPI, measured 1366 x 662 client pixels (910.67 x 441.33 DIP), keyboard/search/filter/projection/comparison-return checks passed. System display restored to 1920 x 1200 / 125%. Physical 1366 x 768 / 150% remains unobserved under the original R02 criteria. [Measurements](window-1366x768-150.json) · [Opening](matrix-window-1366x768-150-initial.png) · [Scrolled inspector](matrix-window-1366x768-150-detail.png)
+
+Independent visual review: the opening shows the summary and controls; cartons and the search and filter controls are below the visible area. Scrolling reveals all five cargo rows and the selected carton details. Tab from focused search to filter and grid, and focus return from comparison were exercised. Search was focused and populated through UI Automation. The 2D snapshot shows the selected footprint with the bottom of the scene outside the scrolling viewport.
+
+Subsequent rc.1 keyboard replay tabbed from opening through playback and camera to search, typed the UID, and cleared it. One row matched and all five returned. The optional reduced desktop work-area probe measured 1920 x 1008 instead of 1366 x 696; Windows settings were restored. See workarea-1366x768-150.json. The separate compact successor scope addresses visibility of cartons at the top scroll position.

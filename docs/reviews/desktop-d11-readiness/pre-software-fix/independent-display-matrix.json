@@ -1,0 +1,504 @@
+{
+  "app_sha256": "d3078eb0c8db3d932e3623533dace373ed43c3de9c479d78666cf10f4c780c46",
+  "fixture": "PACK-dbca16c9281340e28328ada7c12d9909",
+  "library_id": "2103ac87f3994c93bd6709bc27460b18",
+  "original": {
+    "display": {
+      "width": 1920,
+      "height": 1200,
+      "frequency": 60,
+      "bits": 32
+    },
+    "scale": "125% (Recommended)",
+    "contrast_flags": 126,
+    "contrast_scheme": ""
+  },
+  "cases": [
+    {
+      "id": "1366x768-100",
+      "physical_screen": {
+        "width": 1366,
+        "height": 768,
+        "frequency": 60,
+        "bits": 32
+      },
+      "dpi": 96,
+      "work_area_px": [
+        1366,
+        720
+      ],
+      "client_px": [
+        1366,
+        697
+      ],
+      "client_dip": [
+        1366.0,
+        697.0
+      ],
+      "non_client_height_px": 39.0,
+      "contrast_enabled": false,
+      "primary_ids": [
+        {
+          "id": "D7Back",
+          "name": "← Quay lại nhập hàng",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Compare",
+          "name": "So sánh lần tính",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Export",
+          "name": "Xuất Excel",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Play",
+          "name": "▶ Phát",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Next",
+          "name": "Bước tiếp ▶",
+          "initially_on_screen": true
+        },
+        {
+          "id": "ResultSearch",
+          "name": "Tìm mã kiện hoặc SKU",
+          "initially_on_screen": true
+        },
+        {
+          "id": "ResultFilter",
+          "name": "Lọc kiện theo trạng thái",
+          "initially_on_screen": true
+        }
+      ],
+      "keyboard_focus": [
+        "D7Compare",
+        "D7Export",
+        "D7Play",
+        "D7Previous",
+        "D7Next"
+      ],
+      "layout": "split",
+      "search_to_filter_focus": "ResultFilter",
+      "selected_detail": "STACK-B-002 · SKU CARTON-STACK-DEMO · Đã xếp\nKích thước đầu vào (mm): 580 × 430 × 300 · Kích thước xếp (mm): 580 × 430 × 300\nKhối lượng: 12.000 kg · Bắt buộc: Có\nTọa độ (mm): 5 × 5 × 300 · Đáy: 300 mm · Được đỡ bởi: STACK-A-001 · Hướng: XYZ",
+      "filtered_detail": "Kiện đang chọn bị ẩn bởi bộ lọc; phương án không thay đổi.",
+      "camera_warning": "Thứ tự và chuyển động chỉ để minh họa; đường đưa hàng chưa được kiểm tra, không chứng nhận an toàn bốc xếp.",
+      "projection": "Hình chiếu bằng (X/Y)",
+      "source_before": "Phương án của phiên bản đã lưu 1 · Bản nháp hiện tại khớp phiên bản đã lưu.  Nguồn: PACK-dbca16c9281340e28328ada7c12d9909",
+      "capture": "matrix-1366x768-100.png",
+      "focus_restored": "D7Compare",
+      "status": "PASS"
+    },
+    {
+      "id": "1366x768-125",
+      "physical_screen": {
+        "width": 1366,
+        "height": 768,
+        "frequency": 60,
+        "bits": 32
+      },
+      "dpi": 120,
+      "work_area_px": [
+        1366,
+        708
+      ],
+      "client_px": [
+        1366,
+        679
+      ],
+      "client_dip": [
+        1092.8,
+        543.2
+      ],
+      "non_client_height_px": 47.0,
+      "contrast_enabled": false,
+      "primary_ids": [
+        {
+          "id": "D7Back",
+          "name": "← Quay lại nhập hàng",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Compare",
+          "name": "So sánh lần tính",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Export",
+          "name": "Xuất Excel",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Play",
+          "name": "▶ Phát",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Next",
+          "name": "Bước tiếp ▶",
+          "initially_on_screen": true
+        },
+        {
+          "id": "ResultSearch",
+          "name": "Tìm mã kiện hoặc SKU",
+          "initially_on_screen": true
+        },
+        {
+          "id": "ResultFilter",
+          "name": "Lọc kiện theo trạng thái",
+          "initially_on_screen": true
+        }
+      ],
+      "keyboard_focus": [
+        "D7Compare",
+        "D7Export",
+        "D7Play",
+        "D7Previous",
+        "D7Next"
+      ],
+      "layout": "stacked",
+      "search_to_filter_focus": "ResultFilter",
+      "selected_detail": "STACK-B-002 · SKU CARTON-STACK-DEMO · Đã xếp\nKích thước đầu vào (mm): 580 × 430 × 300 · Kích thước xếp (mm): 580 × 430 × 300\nKhối lượng: 12.000 kg · Bắt buộc: Có\nTọa độ (mm): 5 × 5 × 300 · Đáy: 300 mm · Được đỡ bởi: STACK-A-001 · Hướng: XYZ",
+      "filtered_detail": "Kiện đang chọn bị ẩn bởi bộ lọc; phương án không thay đổi.",
+      "camera_warning": "Thứ tự và chuyển động chỉ để minh họa; đường đưa hàng chưa được kiểm tra, không chứng nhận an toàn bốc xếp.",
+      "projection": "Hình chiếu bằng (X/Y)",
+      "source_before": "Phương án của phiên bản đã lưu 1 · Bản nháp hiện tại khớp phiên bản đã lưu.  Nguồn: PACK-dbca16c9281340e28328ada7c12d9909",
+      "capture": "matrix-1366x768-125.png",
+      "focus_restored": "D7Compare",
+      "status": "PASS"
+    },
+    {
+      "requested": "1366x768 at 150%, high contrast = False",
+      "status": "OPEN",
+      "reason": "Timed out: actual Windows scale option 150%"
+    },
+    {
+      "id": "1920x1080-100",
+      "physical_screen": {
+        "width": 1920,
+        "height": 1080,
+        "frequency": 60,
+        "bits": 32
+      },
+      "dpi": 96,
+      "work_area_px": [
+        1920,
+        1032
+      ],
+      "client_px": [
+        1920,
+        1009
+      ],
+      "client_dip": [
+        1920.0,
+        1009.0
+      ],
+      "non_client_height_px": 39.0,
+      "contrast_enabled": false,
+      "primary_ids": [
+        {
+          "id": "D7Back",
+          "name": "← Quay lại nhập hàng",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Compare",
+          "name": "So sánh lần tính",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Export",
+          "name": "Xuất Excel",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Play",
+          "name": "▶ Phát",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Next",
+          "name": "Bước tiếp ▶",
+          "initially_on_screen": true
+        },
+        {
+          "id": "ResultSearch",
+          "name": "Tìm mã kiện hoặc SKU",
+          "initially_on_screen": true
+        },
+        {
+          "id": "ResultFilter",
+          "name": "Lọc kiện theo trạng thái",
+          "initially_on_screen": true
+        }
+      ],
+      "keyboard_focus": [
+        "D7Compare",
+        "D7Export",
+        "D7Play",
+        "D7Previous",
+        "D7Next"
+      ],
+      "layout": "split",
+      "search_to_filter_focus": "ResultFilter",
+      "selected_detail": "STACK-B-002 · SKU CARTON-STACK-DEMO · Đã xếp\nKích thước đầu vào (mm): 580 × 430 × 300 · Kích thước xếp (mm): 580 × 430 × 300\nKhối lượng: 12.000 kg · Bắt buộc: Có\nTọa độ (mm): 5 × 5 × 300 · Đáy: 300 mm · Được đỡ bởi: STACK-A-001 · Hướng: XYZ",
+      "filtered_detail": "Kiện đang chọn bị ẩn bởi bộ lọc; phương án không thay đổi.",
+      "camera_warning": "Thứ tự và chuyển động chỉ để minh họa; đường đưa hàng chưa được kiểm tra, không chứng nhận an toàn bốc xếp.",
+      "projection": "Hình chiếu bằng (X/Y)",
+      "source_before": "Phương án của phiên bản đã lưu 1 · Bản nháp hiện tại khớp phiên bản đã lưu.  Nguồn: PACK-dbca16c9281340e28328ada7c12d9909",
+      "capture": "matrix-1920x1080-100.png",
+      "focus_restored": "D7Compare",
+      "status": "PASS"
+    },
+    {
+      "id": "1920x1080-125",
+      "physical_screen": {
+        "width": 1920,
+        "height": 1080,
+        "frequency": 60,
+        "bits": 32
+      },
+      "dpi": 120,
+      "work_area_px": [
+        1920,
+        1020
+      ],
+      "client_px": [
+        1920,
+        991
+      ],
+      "client_dip": [
+        1536.0,
+        792.8
+      ],
+      "non_client_height_px": 47.0,
+      "contrast_enabled": false,
+      "primary_ids": [
+        {
+          "id": "D7Back",
+          "name": "← Quay lại nhập hàng",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Compare",
+          "name": "So sánh lần tính",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Export",
+          "name": "Xuất Excel",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Play",
+          "name": "▶ Phát",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Next",
+          "name": "Bước tiếp ▶",
+          "initially_on_screen": true
+        },
+        {
+          "id": "ResultSearch",
+          "name": "Tìm mã kiện hoặc SKU",
+          "initially_on_screen": true
+        },
+        {
+          "id": "ResultFilter",
+          "name": "Lọc kiện theo trạng thái",
+          "initially_on_screen": true
+        }
+      ],
+      "keyboard_focus": [
+        "D7Compare",
+        "D7Export",
+        "D7Play",
+        "D7Previous",
+        "D7Next"
+      ],
+      "layout": "split",
+      "search_to_filter_focus": "ResultFilter",
+      "selected_detail": "STACK-B-002 · SKU CARTON-STACK-DEMO · Đã xếp\nKích thước đầu vào (mm): 580 × 430 × 300 · Kích thước xếp (mm): 580 × 430 × 300\nKhối lượng: 12.000 kg · Bắt buộc: Có\nTọa độ (mm): 5 × 5 × 300 · Đáy: 300 mm · Được đỡ bởi: STACK-A-001 · Hướng: XYZ",
+      "filtered_detail": "Kiện đang chọn bị ẩn bởi bộ lọc; phương án không thay đổi.",
+      "camera_warning": "Thứ tự và chuyển động chỉ để minh họa; đường đưa hàng chưa được kiểm tra, không chứng nhận an toàn bốc xếp.",
+      "projection": "Hình chiếu bằng (X/Y)",
+      "source_before": "Phương án của phiên bản đã lưu 1 · Bản nháp hiện tại khớp phiên bản đã lưu.  Nguồn: PACK-dbca16c9281340e28328ada7c12d9909",
+      "capture": "matrix-1920x1080-125.png",
+      "focus_restored": "D7Compare",
+      "status": "PASS"
+    },
+    {
+      "id": "1920x1080-150",
+      "physical_screen": {
+        "width": 1920,
+        "height": 1080,
+        "frequency": 60,
+        "bits": 32
+      },
+      "dpi": 144,
+      "work_area_px": [
+        1920,
+        1008
+      ],
+      "client_px": [
+        1920,
+        974
+      ],
+      "client_dip": [
+        1280.0,
+        649.33
+      ],
+      "non_client_height_px": 56.0,
+      "contrast_enabled": false,
+      "primary_ids": [
+        {
+          "id": "D7Back",
+          "name": "← Quay lại nhập hàng",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Compare",
+          "name": "So sánh lần tính",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Export",
+          "name": "Xuất Excel",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Play",
+          "name": "▶ Phát",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Next",
+          "name": "Bước tiếp ▶",
+          "initially_on_screen": true
+        },
+        {
+          "id": "ResultSearch",
+          "name": "Tìm mã kiện hoặc SKU",
+          "initially_on_screen": true
+        },
+        {
+          "id": "ResultFilter",
+          "name": "Lọc kiện theo trạng thái",
+          "initially_on_screen": true
+        }
+      ],
+      "keyboard_focus": [
+        "D7Compare",
+        "D7Export",
+        "D7Play",
+        "D7Previous",
+        "D7Next"
+      ],
+      "layout": "split",
+      "search_to_filter_focus": "ResultFilter",
+      "selected_detail": "STACK-B-002 · SKU CARTON-STACK-DEMO · Đã xếp\nKích thước đầu vào (mm): 580 × 430 × 300 · Kích thước xếp (mm): 580 × 430 × 300\nKhối lượng: 12.000 kg · Bắt buộc: Có\nTọa độ (mm): 5 × 5 × 300 · Đáy: 300 mm · Được đỡ bởi: STACK-A-001 · Hướng: XYZ",
+      "filtered_detail": "Kiện đang chọn bị ẩn bởi bộ lọc; phương án không thay đổi.",
+      "camera_warning": "Thứ tự và chuyển động chỉ để minh họa; đường đưa hàng chưa được kiểm tra, không chứng nhận an toàn bốc xếp.",
+      "projection": "Hình chiếu bằng (X/Y)",
+      "source_before": "Phương án của phiên bản đã lưu 1 · Bản nháp hiện tại khớp phiên bản đã lưu.  Nguồn: PACK-dbca16c9281340e28328ada7c12d9909",
+      "capture": "matrix-1920x1080-150.png",
+      "focus_restored": "D7Compare",
+      "status": "PASS"
+    },
+    {
+      "id": "1366x768-125-contrast",
+      "physical_screen": {
+        "width": 1366,
+        "height": 768,
+        "frequency": 60,
+        "bits": 32
+      },
+      "dpi": 120,
+      "work_area_px": [
+        1366,
+        708
+      ],
+      "client_px": [
+        1366,
+        679
+      ],
+      "client_dip": [
+        1092.8,
+        543.2
+      ],
+      "non_client_height_px": 47.0,
+      "contrast_enabled": true,
+      "primary_ids": [
+        {
+          "id": "D7Back",
+          "name": "← Quay lại nhập hàng",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Compare",
+          "name": "So sánh lần tính",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Export",
+          "name": "Xuất Excel",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Play",
+          "name": "▶ Phát",
+          "initially_on_screen": true
+        },
+        {
+          "id": "D7Next",
+          "name": "Bước tiếp ▶",
+          "initially_on_screen": true
+        },
+        {
+          "id": "ResultSearch",
+          "name": "Tìm mã kiện hoặc SKU",
+          "initially_on_screen": true
+        },
+        {
+          "id": "ResultFilter",
+          "name": "Lọc kiện theo trạng thái",
+          "initially_on_screen": true
+        }
+      ],
+      "keyboard_focus": [
+        "D7Compare",
+        "D7Export",
+        "D7Play",
+        "D7Previous",
+        "D7Next"
+      ],
+      "layout": "stacked",
+      "search_to_filter_focus": "ResultFilter",
+      "selected_detail": "STACK-B-002 · SKU CARTON-STACK-DEMO · Đã xếp\nKích thước đầu vào (mm): 580 × 430 × 300 · Kích thước xếp (mm): 580 × 430 × 300\nKhối lượng: 12.000 kg · Bắt buộc: Có\nTọa độ (mm): 5 × 5 × 300 · Đáy: 300 mm · Được đỡ bởi: STACK-A-001 · Hướng: XYZ",
+      "filtered_detail": "Kiện đang chọn bị ẩn bởi bộ lọc; phương án không thay đổi.",
+      "camera_warning": "Thứ tự và chuyển động chỉ để minh họa; đường đưa hàng chưa được kiểm tra, không chứng nhận an toàn bốc xếp.",
+      "projection": "Hình chiếu bằng (X/Y)",
+      "source_before": "Phương án của phiên bản đã lưu 1 · Bản nháp hiện tại khớp phiên bản đã lưu.  Nguồn: PACK-dbca16c9281340e28328ada7c12d9909",
+      "capture": "matrix-1366x768-125-contrast.png",
+      "focus_restored": "D7Compare",
+      "status": "PASS"
+    }
+  ],
+  "restored": {
+    "display": {
+      "width": 1920,
+      "height": 1200,
+      "frequency": 60,
+      "bits": 32
+    },
+    "scale": "125% (Recommended)",
+    "contrast_flags": 126,
+    "contrast_scheme": "High Contrast Black",
+    "matches_original": false
+  },
+  "restore_errors": []
+}
