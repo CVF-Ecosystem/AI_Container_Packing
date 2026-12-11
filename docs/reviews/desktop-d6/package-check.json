@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0-rc.1",
+  "setup_sha256": "5a3f5343b1d8fdfc52ed307cd688a80564f22959ab8bd23bb4b7a368f2bcc8ef",
+  "app_sha256": "a502eb325f5275acd2f8d168666c9540ffa881724fe847f6419430570b3f4fc3",
+  "payload_sha256": "09fafdb133b539f7885736ff95df9d8bd0e746183b22eb0a3a30eb4262ef1ffa",
+  "verified_zip_files": 665,
+  "verified_source_files": 17,
+  "checked_installed_files_and_start_shortcut": false,
+  "installed_payload_id": null
+}

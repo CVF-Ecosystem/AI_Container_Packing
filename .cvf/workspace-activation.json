@@ -13,7 +13,7 @@
   },
   "sourcePolicy": "CORE_ONLY",
   "reviewer": "Sol, independent Local REVIEWER",
-  "authority": "Operator-authorized local intake, bounded M1 wheel / native verification, one-container integration, ISO presets, editable cargo, CSV and value-only XLSX import, the single-container utilization panel, explicit single-container partial packing, local run cancellation and timeout handling, selected-row width margin, per-row dimension modes, and XLSX result export and offline Windows delivery, independently reviewed by exact action; exact local measurement provenance, atomic active Job input, mixed required cargo, lateral reserve and Windows delivery successor; exact local native required candidate repair and packaged synthetic feedback rehearsal; exact independently assessed required candidate convergence; exact independently reviewed native Windows Desktop D1 action; exact independently reviewed separate D2 desktop library action; exact independently reviewed D3 cargo table action; exact independently reviewed D4 result inspection and comparison action; exact independently reviewed D5 local lot transfer, backup and recovery action",
+  "authority": "Operator-authorized local intake, bounded M1 wheel / native verification, one-container integration, ISO presets, editable cargo, CSV and value-only XLSX import, the single-container utilization panel, explicit single-container partial packing, local run cancellation and timeout handling, selected-row width margin, per-row dimension modes, and XLSX result export and offline Windows delivery, independently reviewed by exact action; exact local measurement provenance, atomic active Job input, mixed required cargo, lateral reserve and Windows delivery successor; exact local native required candidate repair and packaged synthetic feedback rehearsal; exact independently assessed required candidate convergence; exact independently reviewed native Windows Desktop D1 action; exact independently reviewed separate D2 desktop library action; exact independently reviewed D3 cargo table action; exact independently reviewed D4 result inspection and comparison action; exact independently reviewed D5 local lot transfer, backup and recovery action; exact independently reviewed local Windows Desktop D6 versioned candidate action",
   "actions": [
     {
       "packet": "docs/work_orders/packing-intake.md",
@@ -254,6 +254,17 @@
         "B05",
         "B06"
       ]
+    },
+    {
+      "packet": "docs/work_orders/desktop-d6.md",
+      "sha256": "0de1d22c5241bb8d58466584fc84dfd9c679e675d061e2a44ca38319f4db2d6f",
+      "criteria": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05"
+      ]
     }
   ],
   "supplemental": [
@@ -354,6 +365,10 @@
         {
           "path": "docs/reviews/desktop-d5/admission/review/SUPPLEMENTAL_ASSESSMENT.json",
           "sha256": "49b8861f87c5b5951a54de905e46306c78165168a283e9608b3ff36e62896c04"
+        },
+        {
+          "path": "docs/reviews/desktop-d6/admission/review/SUPPLEMENTAL_ASSESSMENT.json",
+          "sha256": "ef2642063f5ca04a33dc2b982789aca09a037f7c262d9df125d5389915dab827"
         }
       ]
     }
@@ -385,7 +400,8 @@
         "docs/work_orders/desktop-d2.md",
         "docs/work_orders/desktop-d3.md",
         "docs/work_orders/desktop-d4.md",
-        "docs/work_orders/desktop-d5.md"
+        "docs/work_orders/desktop-d5.md",
+        "docs/work_orders/desktop-d6.md"
       ],
       "criteria": [
         "A01",
@@ -720,17 +736,28 @@
             "B05",
             "B06"
           ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d6.md",
+          "sha256": "0de1d22c5241bb8d58466584fc84dfd9c679e675d061e2a44ca38319f4db2d6f",
+          "criteria": [
+            "R01",
+            "R02",
+            "R03",
+            "R04",
+            "R05"
+          ]
         }
       ],
       "disposition": "APPLIED",
       "reason": "Pinned Core verified the installed bundle against the trusted source identity.",
       "evidence": {
-        "path": "docs/reviews/desktop-d5/admission/independent-review.md",
-        "sha256": "b01b1e3d6628defb4db3f9e0e96d94ad259b6aafd4a30341f8878981481a673a"
+        "path": "docs/reviews/desktop-d6/admission/independent-review.md",
+        "sha256": "0e6bed3f905c2920012473e927764aa3f3f3f3672778e5f283a29d7d83907391"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/desktop-d5/admission/invocation-before.txt",
-        "sha256": "b3744ca11eec6750f6ec2e056c11edeaf808fd1a168292cb0f1eb02c82e54ecd"
+        "path": "docs/reviews/desktop-d6/admission/invocation-before.txt",
+        "sha256": "07af89aa39cf324820a74ca80029fc037b6fb953a39828dbb5c290a93b3baa25"
       },
       "invocationEvidence": [
         {
@@ -820,6 +847,10 @@
         {
           "path": "docs/reviews/desktop-d5/admission/review/CVF-DG-INST-01.json",
           "sha256": "bfc8ab6a3b4789a0728661200f9e4fbf644ffe30452566a6f211233a95a3ad5a"
+        },
+        {
+          "path": "docs/reviews/desktop-d6/admission/review/CVF-DG-INST-01.json",
+          "sha256": "768defcc5d7bd5072bb1f46b532352766f92e213023fb759fe5258e46251eda0"
         }
       ]
     },
@@ -849,7 +880,8 @@
         "docs/work_orders/desktop-d2.md",
         "docs/work_orders/desktop-d3.md",
         "docs/work_orders/desktop-d4.md",
-        "docs/work_orders/desktop-d5.md"
+        "docs/work_orders/desktop-d5.md",
+        "docs/work_orders/desktop-d6.md"
       ],
       "criteria": [
         "A01",
@@ -1184,17 +1216,28 @@
             "B05",
             "B06"
           ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d6.md",
+          "sha256": "0de1d22c5241bb8d58466584fc84dfd9c679e675d061e2a44ca38319f4db2d6f",
+          "criteria": [
+            "R01",
+            "R02",
+            "R03",
+            "R04",
+            "R05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "Trusted pre-dispatch verified synchronized continuity and authority for the exact D5 action.",
+      "reason": "Trusted pre-dispatch verified the synchronized WORK_ORDER and exact packet.",
       "evidence": {
-        "path": "docs/reviews/desktop-d5/admission/independent-review.md",
-        "sha256": "b01b1e3d6628defb4db3f9e0e96d94ad259b6aafd4a30341f8878981481a673a"
+        "path": "docs/reviews/desktop-d6/admission/independent-review.md",
+        "sha256": "0e6bed3f905c2920012473e927764aa3f3f3f3672778e5f283a29d7d83907391"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/desktop-d5/admission/invocation-before.txt",
-        "sha256": "b3744ca11eec6750f6ec2e056c11edeaf808fd1a168292cb0f1eb02c82e54ecd"
+        "path": "docs/reviews/desktop-d6/admission/invocation-before.txt",
+        "sha256": "07af89aa39cf324820a74ca80029fc037b6fb953a39828dbb5c290a93b3baa25"
       },
       "invocationEvidence": [
         {
@@ -1284,6 +1327,10 @@
         {
           "path": "docs/reviews/desktop-d5/admission/review/CVF-DG-CONT-01.json",
           "sha256": "d9aa28767ae50ec7ff0cd6171df76fe7de5769ff98cbbc3c25e1169e378c20bf"
+        },
+        {
+          "path": "docs/reviews/desktop-d6/admission/review/CVF-DG-CONT-01.json",
+          "sha256": "acff1f9f57a31b7e590e50e18f7c2da4734f2a61f902b87ebc2d84e70a7477ec"
         }
       ]
     },
@@ -1313,7 +1360,8 @@
         "docs/work_orders/desktop-d2.md",
         "docs/work_orders/desktop-d3.md",
         "docs/work_orders/desktop-d4.md",
-        "docs/work_orders/desktop-d5.md"
+        "docs/work_orders/desktop-d5.md",
+        "docs/work_orders/desktop-d6.md"
       ],
       "criteria": [
         "A01",
@@ -1648,17 +1696,28 @@
             "B05",
             "B06"
           ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d6.md",
+          "sha256": "0de1d22c5241bb8d58466584fc84dfd9c679e675d061e2a44ca38319f4db2d6f",
+          "criteria": [
+            "R01",
+            "R02",
+            "R03",
+            "R04",
+            "R05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "Trusted pre-dispatch verified the disclosed range and bounded D5 action.",
+      "reason": "Trusted pre-dispatch verified the disclosed finite local candidate range.",
       "evidence": {
-        "path": "docs/reviews/desktop-d5/admission/independent-review.md",
-        "sha256": "b01b1e3d6628defb4db3f9e0e96d94ad259b6aafd4a30341f8878981481a673a"
+        "path": "docs/reviews/desktop-d6/admission/independent-review.md",
+        "sha256": "0e6bed3f905c2920012473e927764aa3f3f3f3672778e5f283a29d7d83907391"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/desktop-d5/admission/invocation-before.txt",
-        "sha256": "b3744ca11eec6750f6ec2e056c11edeaf808fd1a168292cb0f1eb02c82e54ecd"
+        "path": "docs/reviews/desktop-d6/admission/invocation-before.txt",
+        "sha256": "07af89aa39cf324820a74ca80029fc037b6fb953a39828dbb5c290a93b3baa25"
       },
       "invocationEvidence": [
         {
@@ -1748,6 +1807,10 @@
         {
           "path": "docs/reviews/desktop-d5/admission/review/CVF-DG-RANGE-01.json",
           "sha256": "97774599de803b9e4e1460f0419c94f3c36f80d5b537f78a11f011e5448db5b9"
+        },
+        {
+          "path": "docs/reviews/desktop-d6/admission/review/CVF-DG-RANGE-01.json",
+          "sha256": "86f82a2289419bc606594ac770f0dd0272dd380887a4ad6e7e98e87d95703939"
         }
       ]
     },
@@ -1777,7 +1840,8 @@
         "docs/work_orders/desktop-d2.md",
         "docs/work_orders/desktop-d3.md",
         "docs/work_orders/desktop-d4.md",
-        "docs/work_orders/desktop-d5.md"
+        "docs/work_orders/desktop-d5.md",
+        "docs/work_orders/desktop-d6.md"
       ],
       "criteria": [
         "A01",
@@ -2112,17 +2176,28 @@
             "B05",
             "B06"
           ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d6.md",
+          "sha256": "0de1d22c5241bb8d58466584fc84dfd9c679e675d061e2a44ca38319f4db2d6f",
+          "criteria": [
+            "R01",
+            "R02",
+            "R03",
+            "R04",
+            "R05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "Trusted pre-dispatch verified the applicability of the exact D5 packet.",
+      "reason": "Trusted pre-dispatch verified applicability for the exact D6 packet.",
       "evidence": {
-        "path": "docs/reviews/desktop-d5/admission/independent-review.md",
-        "sha256": "b01b1e3d6628defb4db3f9e0e96d94ad259b6aafd4a30341f8878981481a673a"
+        "path": "docs/reviews/desktop-d6/admission/independent-review.md",
+        "sha256": "0e6bed3f905c2920012473e927764aa3f3f3f3672778e5f283a29d7d83907391"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/desktop-d5/admission/invocation-before.txt",
-        "sha256": "b3744ca11eec6750f6ec2e056c11edeaf808fd1a168292cb0f1eb02c82e54ecd"
+        "path": "docs/reviews/desktop-d6/admission/invocation-before.txt",
+        "sha256": "07af89aa39cf324820a74ca80029fc037b6fb953a39828dbb5c290a93b3baa25"
       },
       "invocationEvidence": [
         {
@@ -2212,6 +2287,10 @@
         {
           "path": "docs/reviews/desktop-d5/admission/review/CVF-DG-APPL-01.json",
           "sha256": "b8aa29ad2cc2516e5a8bbd1aceef2e96855dba2f351ff9ab7de1f62926b3ba5f"
+        },
+        {
+          "path": "docs/reviews/desktop-d6/admission/review/CVF-DG-APPL-01.json",
+          "sha256": "d175324b4061dbf87d9cfb1b1917cc0b4c81fab756f749be362ef5fa0090bd57"
         }
       ]
     },
@@ -2238,7 +2317,8 @@
         "docs/work_orders/desktop-d2.md",
         "docs/work_orders/desktop-d3.md",
         "docs/work_orders/desktop-d4.md",
-        "docs/work_orders/desktop-d5.md"
+        "docs/work_orders/desktop-d5.md",
+        "docs/work_orders/desktop-d6.md"
       ],
       "criteria": [
         "B01",
@@ -2546,17 +2626,28 @@
             "B05",
             "B06"
           ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d6.md",
+          "sha256": "0de1d22c5241bb8d58466584fc84dfd9c679e675d061e2a44ca38319f4db2d6f",
+          "criteria": [
+            "R01",
+            "R02",
+            "R03",
+            "R04",
+            "R05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "Trusted pre-dispatch verified the initial implementation action and its independent review route.",
+      "reason": "Trusted pre-dispatch verified the implementation and independent-review routing.",
       "evidence": {
-        "path": "docs/reviews/desktop-d5/admission/independent-review.md",
-        "sha256": "b01b1e3d6628defb4db3f9e0e96d94ad259b6aafd4a30341f8878981481a673a"
+        "path": "docs/reviews/desktop-d6/admission/independent-review.md",
+        "sha256": "0e6bed3f905c2920012473e927764aa3f3f3f3672778e5f283a29d7d83907391"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/desktop-d5/admission/invocation-before.txt",
-        "sha256": "b3744ca11eec6750f6ec2e056c11edeaf808fd1a168292cb0f1eb02c82e54ecd"
+        "path": "docs/reviews/desktop-d6/admission/invocation-before.txt",
+        "sha256": "07af89aa39cf324820a74ca80029fc037b6fb953a39828dbb5c290a93b3baa25"
       },
       "invocationEvidence": [
         {
@@ -2634,6 +2725,10 @@
         {
           "path": "docs/reviews/desktop-d5/admission/review/CVF-DG-ROUTE-01.json",
           "sha256": "3cd482440d8169eb6e247b2cae5a9b94877971c3a2e74eb0b2d78609ba1c75b1"
+        },
+        {
+          "path": "docs/reviews/desktop-d6/admission/review/CVF-DG-ROUTE-01.json",
+          "sha256": "1114edf52bb81ff016ff3bdc190854458e14ad9945a094aeeacd82e8e376618a"
         }
       ],
       "independenceEvidence": [
@@ -2677,7 +2772,8 @@
         "docs/work_orders/desktop-d2.md",
         "docs/work_orders/desktop-d3.md",
         "docs/work_orders/desktop-d4.md",
-        "docs/work_orders/desktop-d5.md"
+        "docs/work_orders/desktop-d5.md",
+        "docs/work_orders/desktop-d6.md"
       ],
       "criteria": [
         "A01",
@@ -3012,17 +3108,28 @@
             "B05",
             "B06"
           ]
+        },
+        {
+          "packet": "docs/work_orders/desktop-d6.md",
+          "sha256": "0de1d22c5241bb8d58466584fc84dfd9c679e675d061e2a44ca38319f4db2d6f",
+          "criteria": [
+            "R01",
+            "R02",
+            "R03",
+            "R04",
+            "R05"
+          ]
         }
       ],
       "disposition": "APPLIED",
-      "reason": "Trusted pre-dispatch verified the locked acceptance criteria, the enrolled milestone, and the owned remainder.",
+      "reason": "Trusted pre-dispatch verified exact milestone authority, local scope R01–R05 and owned R06 remainder.",
       "evidence": {
-        "path": "docs/reviews/desktop-d5/admission/independent-review.md",
-        "sha256": "b01b1e3d6628defb4db3f9e0e96d94ad259b6aafd4a30341f8878981481a673a"
+        "path": "docs/reviews/desktop-d6/admission/independent-review.md",
+        "sha256": "0e6bed3f905c2920012473e927764aa3f3f3f3672778e5f283a29d7d83907391"
       },
       "configuredInvocation": {
-        "path": "docs/reviews/desktop-d5/admission/invocation-before.txt",
-        "sha256": "b3744ca11eec6750f6ec2e056c11edeaf808fd1a168292cb0f1eb02c82e54ecd"
+        "path": "docs/reviews/desktop-d6/admission/invocation-before.txt",
+        "sha256": "07af89aa39cf324820a74ca80029fc037b6fb953a39828dbb5c290a93b3baa25"
       },
       "invocationEvidence": [
         {
@@ -3112,6 +3219,10 @@
         {
           "path": "docs/reviews/desktop-d5/admission/review/CVF-DG-COV-01.json",
           "sha256": "a9604858d8020489cfa94709fc048ff856a495d8092e03d86af3a63e929081ce"
+        },
+        {
+          "path": "docs/reviews/desktop-d6/admission/review/CVF-DG-COV-01.json",
+          "sha256": "fa511ea4c4076370c5264ecccdd21026daba7bdd92e72418688e79238b655e48"
         }
       ]
     }

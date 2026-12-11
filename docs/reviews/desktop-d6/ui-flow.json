@@ -1,0 +1,42 @@
+{
+    "app_sha256":  "a502eb325f5275acd2f8d168666c9540ffa881724fe847f6419430570b3f4fc3",
+    "synthetic_name":  "D6 UI SYNTHETIC PARTIAL",
+    "upgrade_library_id":  "0ca1f603e43246908dd825545b9bc945",
+    "fresh_library_id":  "546c124fb5b643c7a54ed7372dab1efb",
+    "restored_library_id":  "d1553a09fbf742d29d2e309905c53724",
+    "upgraded":  {
+                     "run":  "PACK-416bda0402b74929aba091eca0efa9ac",
+                     "evidence":  "Trạng thái: Hoàn tất  Đã xếp đủ các kiện mục tiêu.\nĐã xếp/tổng: 5/5  ·  Kiện bắt buộc ngoài: 0\nTải đã xếp: 30 kg  ·  Tải còn: 970 kg",
+                     "required_uid_has_shape":  true,
+                     "export_enabled":  true,
+                     "workbook":  "ui-upgrade.xlsx"
+                 },
+    "first":  {
+                  "run":  "PACK-f539275a94ac492b8404fcf906d06c42",
+                  "evidence":  "Trạng thái: Hoàn tất  Tải còn lại của phương án này không đủ cho bất kỳ kiện mục tiêu đang ở ngoài.\nĐã xếp/tổng: 2/3  ·  Kiện bắt buộc ngoài: 0\nTải đã xếp: 20 kg  ·  Tải còn: 0 kg",
+                  "required_uid_has_shape":  true,
+                  "export_enabled":  true,
+                  "workbook":  "ui-fresh.xlsx"
+              },
+    "impossible":  {
+                       "run":  "PACK-d8b8910daa744d7dab6184954cb276a0",
+                       "evidence":  "Trạng thái: Chưa thành công  Không thể xếp đủ kiện bắt buộc trong giới hạn kích thước và tải đã khai báo.\nĐã xếp/tổng: Không có/3  ·  Kiện bắt buộc ngoài: Không có\nTải đã xếp: Không có kg  ·  Tải còn: Không có kg",
+                       "required_uid_has_shape":  false,
+                       "export_enabled":  false,
+                       "workbook":  ""
+                   },
+    "reopened":  {
+                     "run":  "PACK-f539275a94ac492b8404fcf906d06c42",
+                     "evidence":  "Trạng thái: Hoàn tất  Tải còn lại của phương án này không đủ cho bất kỳ kiện mục tiêu đang ở ngoài.\nĐã xếp/tổng: 2/3  ·  Kiện bắt buộc ngoài: 0\nTải đã xếp: 20 kg  ·  Tải còn: 0 kg",
+                     "required_uid_has_shape":  true,
+                     "export_enabled":  true,
+                     "workbook":  "ui-reopened.xlsx"
+                 },
+    "restored":  {
+                     "run":  "PACK-f539275a94ac492b8404fcf906d06c42",
+                     "evidence":  "Trạng thái: Hoàn tất  Tải còn lại của phương án này không đủ cho bất kỳ kiện mục tiêu đang ở ngoài.\nĐã xếp/tổng: 2/3  ·  Kiện bắt buộc ngoài: 0\nTải đã xếp: 20 kg  ·  Tải còn: 0 kg",
+                     "required_uid_has_shape":  true,
+                     "export_enabled":  true,
+                     "workbook":  "ui-restored.xlsx"
+                 }
+}

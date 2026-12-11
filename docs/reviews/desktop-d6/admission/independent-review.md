@@ -1,0 +1,10 @@
+# Independent admission for Desktop D6
+
+Accepted for the local Windows release-candidate action R01–R05. D6 builds on the independently reviewed D5 local behavior and versioned installer strategy. The exact D5 baseline SHA-256 is `74b90cd0a862c0611172812494a342df83442163fc4c8f7020ef321c72139b1a`. The candidate boundary permits local synthetic install, isolated library upgrade/readback, native packing, transfer, recovery, Excel verification and support diagnostics. The earlier D1 environmental and D5 B07 records retain their owners and remain open. R06 remains with the independent reviewer and orchestrator pending a separate clean standard-account Windows x64 environment with network disconnected. Publication and deployment remain outside this action.
+
+- Exact packet SHA-256 `0de1d22c5241bb8d58466584fc84dfd9c679e675d061e2a44ca38319f4db2d6f`. Normalized acceptance section SHA-256 `35590a4c59cae32dee30ce26af4ea2648497d1bf8858412363e35fbdc1eccadb`. [Work order](../../../work_orders/desktop-d6.md) · [Acceptance specification](../../../specs/desktop-d6-criteria.md) · [D5 disposition](../../desktop-d5/independent-review.md)
+- The Core-only comparison confirmed the existing assessment. The trusted pre-dispatch invocation passed six controls before action enrollment. The expected `ACT_ACTION_MISSING` identified the independent binding needed here. [Core-only comparison](comparison-before.json) · [Invocation](invocation-before.txt) · [Before receipt](before/pre-dispatch.json)
+
+The exact returned installed candidate must preserve D5 records and prior programs, reopen a source-matched saved result and workbook, exercise native solve with explicit required-carton pass and impossible cases, recover a backed-up library, and expose the packaged guide, version and bounded diagnostic log. Record environment and disclose open tests before any broader readiness claim. No provider or supplemental source was used.
+
+Signed in text, /s/ Independent Local REVIEWER assigned to Desktop D6, 2026-12-11.

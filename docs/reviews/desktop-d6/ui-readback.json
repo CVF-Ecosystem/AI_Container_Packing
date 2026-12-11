@@ -1,0 +1,176 @@
+{
+  "installed_app_sha256": "a502eb325f5275acd2f8d168666c9540ffa881724fe847f6419430570b3f4fc3",
+  "expected_required_uid": "CT-001-001",
+  "workbooks": {
+    "upgraded": {
+      "workbook": "ui-upgrade.xlsx",
+      "sha256": "207164dbe05a03b2bf99af6c1158ee355b0f47b8aff6d71c2ac798f76ce8aac7",
+      "facts": {
+        "lot": "04d1de0b442849dca2a54dcd93351d3b",
+        "revision": "3",
+        "run": "PACK-416bda0402b74929aba091eca0efa9ac",
+        "plan": "36818fcb7de24a0214f6d674aacd5c5b598e7f404117cb36ab630cb648db1f58",
+        "mass": "30.000",
+        "payload": "1000.000",
+        "uids": [
+          {
+            "A": "CT-001-001",
+            "B": "000211",
+            "F": "Đã xếp",
+            "N": "0",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-001-002",
+            "B": "000211",
+            "F": "Đã xếp",
+            "N": "342",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-001",
+            "B": "000212",
+            "F": "Đã xếp",
+            "N": "684",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-002",
+            "B": "000212",
+            "F": "Đã xếp",
+            "N": "936",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-003",
+            "B": "000212",
+            "F": "Đã xếp",
+            "N": "1188",
+            "O": "0",
+            "P": "0"
+          }
+        ]
+      }
+    },
+    "first": {
+      "workbook": "ui-fresh.xlsx",
+      "sha256": "170711bbd7dcad0d54ddd6d171bea10b63654736dd1bda347a444effef12d97b",
+      "facts": {
+        "lot": "4de77074e9f846e18d30ef16189c4dc3",
+        "revision": "2",
+        "run": "PACK-f539275a94ac492b8404fcf906d06c42",
+        "plan": "79ea4e50ae6b8f1d9182597e89efc3267a818c84ad26352c7e39d7416c93343d",
+        "mass": "20.000",
+        "payload": "20.000",
+        "uids": [
+          {
+            "A": "CT-001-001",
+            "B": "000601",
+            "F": "Đã xếp",
+            "N": "0",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-001",
+            "B": "000602",
+            "F": "Đã xếp",
+            "N": "0",
+            "O": "424",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-002",
+            "B": "000602",
+            "F": "Chưa xếp",
+            "N": null,
+            "O": null,
+            "P": null
+          }
+        ]
+      }
+    },
+    "reopened": {
+      "workbook": "ui-reopened.xlsx",
+      "sha256": "406d04439b71f1a7dad81ae7c8539aea61e873b7c3934e55407cb6759778caad",
+      "facts": {
+        "lot": "4de77074e9f846e18d30ef16189c4dc3",
+        "revision": "2",
+        "run": "PACK-f539275a94ac492b8404fcf906d06c42",
+        "plan": "79ea4e50ae6b8f1d9182597e89efc3267a818c84ad26352c7e39d7416c93343d",
+        "mass": "20.000",
+        "payload": "20.000",
+        "uids": [
+          {
+            "A": "CT-001-001",
+            "B": "000601",
+            "F": "Đã xếp",
+            "N": "0",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-001",
+            "B": "000602",
+            "F": "Đã xếp",
+            "N": "0",
+            "O": "424",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-002",
+            "B": "000602",
+            "F": "Chưa xếp",
+            "N": null,
+            "O": null,
+            "P": null
+          }
+        ]
+      }
+    },
+    "restored": {
+      "workbook": "ui-restored.xlsx",
+      "sha256": "aef90a3939cffc80def10784399b8e1f73ccadc843e155c44fb51c1a42012727",
+      "facts": {
+        "lot": "4de77074e9f846e18d30ef16189c4dc3",
+        "revision": "2",
+        "run": "PACK-f539275a94ac492b8404fcf906d06c42",
+        "plan": "79ea4e50ae6b8f1d9182597e89efc3267a818c84ad26352c7e39d7416c93343d",
+        "mass": "20.000",
+        "payload": "20.000",
+        "uids": [
+          {
+            "A": "CT-001-001",
+            "B": "000601",
+            "F": "Đã xếp",
+            "N": "0",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-001",
+            "B": "000602",
+            "F": "Đã xếp",
+            "N": "0",
+            "O": "424",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-002",
+            "B": "000602",
+            "F": "Chưa xếp",
+            "N": null,
+            "O": null,
+            "P": null
+          }
+        ]
+      }
+    }
+  },
+  "impossible_view_matches_saved_run": true,
+  "restored_database_matches": true
+}

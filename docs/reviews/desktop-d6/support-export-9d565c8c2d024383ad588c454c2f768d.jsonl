@@ -1,0 +1,3 @@
+{"utc":"2026-12-11T06:27:17Z","category":"operation","code":"OPERATION_FAILED","outcome":"failure","version":"1.0.0-rc.1"}
+{"utc":"2026-12-11T06:27:20Z","category":"transfer","code":"TRANSFER_FAILED","outcome":"failure","version":"1.0.0-rc.1"}
+{"utc":"2026-12-11T06:27:21Z","category":"guide","code":"GUIDE_OPENED","outcome":"success","version":"1.0.0-rc.1"}

@@ -141,11 +141,16 @@ Nguồn quy tắc lập kế hoạch là chuẩn phát triển dự án của Co
     },
     {
       "id": "D6",
-      "state": "NOT_STARTED",
-      "gap": "Aggregate roadmap outcome is not fully independently accepted in this coverage record; prior evidence remains in continuity",
-      "owner": "Local project owner",
-      "destination": "docs/reviews/",
-      "evidence": []
+      "state": "BLOCKED",
+      "gap": "Local Windows x64 release candidate verified. Separate clean offline Windows installation R06 pending.",
+      "owner": "Independent Local reviewer and project orchestrator",
+      "destination": "docs/reviews/desktop-d6/",
+      "evidence": [
+        {
+          "path": "docs/reviews/desktop-d6/independent-review.md",
+          "sha256": "d26ca454e8acab0ff2231fce15970c103f4bc2455f6f22d8c382304c1f72584e"
+        }
+      ]
     }
   ],
   "supportingWork": [],

@@ -1,0 +1,463 @@
+{
+  "installed_executable_sha256": "a502eb325f5275acd2f8d168666c9540ffa881724fe847f6419430570b3f4fc3",
+  "post_upgrade_records": {
+    "lots": {
+      "rows": 1,
+      "sha256": "7ca4e3d5c7fb9f96c1c8c2916d2738c72f6f91b34d1c3566217fe14c9ced639d"
+    },
+    "input_versions": {
+      "rows": 4,
+      "sha256": "8571f9537f6e7e7f1f8078cd3bce7fc3e3cd3d331c6a3d943a2f49062d9cc87c"
+    },
+    "runs": {
+      "rows": 3,
+      "sha256": "12b884fd3bb7fa6c24172db4bf77c2da8a8b7167b5e819c630223c45c4b37df7"
+    }
+  },
+  "historical_workbooks": [
+    {
+      "file": "after-historical-r2.xlsx",
+      "sha256": "312b5422b6e816eb66df296a04d06633df93e3f9743b6d2fca4988d28d7d40c2",
+      "source": {
+        "lot": "04d1de0b442849dca2a54dcd93351d3b",
+        "revision": "2",
+        "run": "PACK-f3545119e27e42bc9f01339b11768f58",
+        "plan": "224a09e03971fe3f6ee0b3c5d6df7e149b359afa597cbc0ce3abd337db4d1688",
+        "mass": "30.000",
+        "payload": "1000.000",
+        "uids": [
+          {
+            "A": "CT-001-001",
+            "B": "000211",
+            "F": "Đã xếp",
+            "N": "0",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-001-002",
+            "B": "000211",
+            "F": "Đã xếp",
+            "N": "302",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-001",
+            "B": "000212",
+            "F": "Đã xếp",
+            "N": "604",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-002",
+            "B": "000212",
+            "F": "Đã xếp",
+            "N": "856",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-003",
+            "B": "000212",
+            "F": "Đã xếp",
+            "N": "1108",
+            "O": "0",
+            "P": "0"
+          }
+        ]
+      }
+    },
+    {
+      "file": "after-historical-r3.xlsx",
+      "sha256": "80345d76a7b21af69a207c4ad2fd92f86fa2701f199ec101713b34b9ab6db4fa",
+      "source": {
+        "lot": "04d1de0b442849dca2a54dcd93351d3b",
+        "revision": "3",
+        "run": "PACK-416bda0402b74929aba091eca0efa9ac",
+        "plan": "36818fcb7de24a0214f6d674aacd5c5b598e7f404117cb36ab630cb648db1f58",
+        "mass": "30.000",
+        "payload": "1000.000",
+        "uids": [
+          {
+            "A": "CT-001-001",
+            "B": "000211",
+            "F": "Đã xếp",
+            "N": "0",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-001-002",
+            "B": "000211",
+            "F": "Đã xếp",
+            "N": "342",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-001",
+            "B": "000212",
+            "F": "Đã xếp",
+            "N": "684",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-002",
+            "B": "000212",
+            "F": "Đã xếp",
+            "N": "936",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-003",
+            "B": "000212",
+            "F": "Đã xếp",
+            "N": "1188",
+            "O": "0",
+            "P": "0"
+          }
+        ]
+      }
+    },
+    {
+      "file": "after-historical-r4.xlsx",
+      "sha256": "c58940bc8905c22f9682bd931d602fe62fea95f90d4b7a666830d68a853691ee",
+      "source": {
+        "lot": "04d1de0b442849dca2a54dcd93351d3b",
+        "revision": "4",
+        "run": "PACK-8ca6bc6363514f409f0b055436bffa3d",
+        "plan": "316e7c5120ee7f8581e27a116a0bfe65b0cdebbcb8fa0941fa8562f4c8f5e55f",
+        "mass": "35.000",
+        "payload": "1000.000",
+        "uids": [
+          {
+            "A": "CT-001-001",
+            "B": "000211",
+            "F": "Đã xếp",
+            "N": "0",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-001-002",
+            "B": "000211",
+            "F": "Đã xếp",
+            "N": "342",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-001",
+            "B": "000212",
+            "F": "Đã xếp",
+            "N": "684",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-002",
+            "B": "000212",
+            "F": "Đã xếp",
+            "N": "936",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-003",
+            "B": "000212",
+            "F": "Đã xếp",
+            "N": "1188",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-004",
+            "B": "000212",
+            "F": "Đã xếp",
+            "N": "1440",
+            "O": "0",
+            "P": "0"
+          }
+        ]
+      }
+    }
+  ],
+  "native_cases": {
+    "input_rows": [
+      [
+        "000601",
+        "REQUIRED",
+        1,
+        300,
+        220,
+        180,
+        10,
+        0,
+        "true"
+      ],
+      [
+        "000602",
+        "OPTIONAL",
+        2,
+        250,
+        200,
+        120,
+        10,
+        0,
+        "false"
+      ]
+    ],
+    "required_uid": "CT-001-001",
+    "valid": {
+      "workbook": {
+        "lot": "052db8adc49e4519888002e98b8790a4",
+        "revision": "2",
+        "run": "PACK-de702c1110fc4efead17106ccdda3cd3",
+        "plan": "5cf20cc481c62bf30ff5affbfebd2fdac24da5baa8e306a68cfd22a1b90d99b0",
+        "mass": "20.000",
+        "payload": "20.000",
+        "uids": [
+          {
+            "A": "CT-001-001",
+            "B": "000601",
+            "F": "Đã xếp",
+            "N": "0",
+            "O": "0",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-001",
+            "B": "000602",
+            "F": "Đã xếp",
+            "N": "0",
+            "O": "424",
+            "P": "0"
+          },
+          {
+            "A": "CT-002-002",
+            "B": "000602",
+            "F": "Chưa xếp",
+            "N": null,
+            "O": null,
+            "P": null
+          }
+        ]
+      },
+      "sha256": "78cdb287d58a3767f3d62f010f7fded5b290bdda0c8f985bcff3419b61371dbe",
+      "placements": {
+        "CT-001-001": [
+          0,
+          0,
+          0
+        ],
+        "CT-002-001": [
+          0,
+          424,
+          0
+        ]
+      },
+      "job_sha256": "0da53396d6b2a73fb40bbd04d497fbcb08550043cc10eff467c2c06546114326",
+      "validated": true
+    },
+    "impossible": {
+      "payload_kg": 5,
+      "required_mass_kg": 10,
+      "run": "PACK-fd42153d84ab48499e2616ece5cf85cf",
+      "input_version": 3,
+      "required_visible_as_placed": false,
+      "export_refused": true,
+      "earlier_run_unchanged": true
+    }
+  },
+  "backup_recovery": {
+    "sha256": "11d13372150f285bc3029b00c964983e14edee7e251dfdea508e93680378611f",
+    "restored": {
+      "inserted": 2,
+      "ok": true,
+      "skipped": 0
+    },
+    "retry": {
+      "inserted": 0,
+      "ok": true,
+      "skipped": 2
+    },
+    "refusal": "Tệp không đọc được hoặc chưa đầy đủ. Hãy chọn lại bản đã xuất từ Container Lab.",
+    "records_preserved": true,
+    "restored_workbooks": [
+      {
+        "file": "recovered-historical-r2.xlsx",
+        "sha256": "b1a1d20a86c42e93b3d8d0d70c8caf21eb327fee8ca105f7e429a358b6fe39ed",
+        "source": {
+          "lot": "04d1de0b442849dca2a54dcd93351d3b",
+          "revision": "2",
+          "run": "PACK-f3545119e27e42bc9f01339b11768f58",
+          "plan": "224a09e03971fe3f6ee0b3c5d6df7e149b359afa597cbc0ce3abd337db4d1688",
+          "mass": "30.000",
+          "payload": "1000.000",
+          "uids": [
+            {
+              "A": "CT-001-001",
+              "B": "000211",
+              "F": "Đã xếp",
+              "N": "0",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-001-002",
+              "B": "000211",
+              "F": "Đã xếp",
+              "N": "302",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-001",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "604",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-002",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "856",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-003",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "1108",
+              "O": "0",
+              "P": "0"
+            }
+          ]
+        }
+      },
+      {
+        "file": "recovered-historical-r3.xlsx",
+        "sha256": "12ec5770c3ba9c0314569a64ac6fb55bcb8350b789b84463a5f2fdcc24b97907",
+        "source": {
+          "lot": "04d1de0b442849dca2a54dcd93351d3b",
+          "revision": "3",
+          "run": "PACK-416bda0402b74929aba091eca0efa9ac",
+          "plan": "36818fcb7de24a0214f6d674aacd5c5b598e7f404117cb36ab630cb648db1f58",
+          "mass": "30.000",
+          "payload": "1000.000",
+          "uids": [
+            {
+              "A": "CT-001-001",
+              "B": "000211",
+              "F": "Đã xếp",
+              "N": "0",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-001-002",
+              "B": "000211",
+              "F": "Đã xếp",
+              "N": "342",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-001",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "684",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-002",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "936",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-003",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "1188",
+              "O": "0",
+              "P": "0"
+            }
+          ]
+        }
+      },
+      {
+        "file": "recovered-historical-r4.xlsx",
+        "sha256": "0ee397b4422dbf4a21c28e55894f00575777c7d546255e69fed2eeaba9c45252",
+        "source": {
+          "lot": "04d1de0b442849dca2a54dcd93351d3b",
+          "revision": "4",
+          "run": "PACK-8ca6bc6363514f409f0b055436bffa3d",
+          "plan": "316e7c5120ee7f8581e27a116a0bfe65b0cdebbcb8fa0941fa8562f4c8f5e55f",
+          "mass": "35.000",
+          "payload": "1000.000",
+          "uids": [
+            {
+              "A": "CT-001-001",
+              "B": "000211",
+              "F": "Đã xếp",
+              "N": "0",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-001-002",
+              "B": "000211",
+              "F": "Đã xếp",
+              "N": "342",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-001",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "684",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-002",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "936",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-003",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "1188",
+              "O": "0",
+              "P": "0"
+            },
+            {
+              "A": "CT-002-004",
+              "B": "000212",
+              "F": "Đã xếp",
+              "N": "1440",
+              "O": "0",
+              "P": "0"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

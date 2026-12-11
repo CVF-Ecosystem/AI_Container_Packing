@@ -96,6 +96,10 @@
     "DESKTOP_D5": {
       "path": "docs/specs/desktop-d5-criteria.md",
       "heading": "## Desktop D5 acceptance criteria"
+    },
+    "DESKTOP_D6": {
+      "path": "docs/specs/desktop-d6-criteria.md",
+      "heading": "## Desktop D6 acceptance criteria"
     }
   },
   "repairControls": {

@@ -172,3 +172,5 @@ D5 spec and action prepared for independent admission. B01-B06 local installed o
 D5 Windows candidate submitted for independent review, local transfer fixture and exact SHA are in docs/reviews/desktop-d5; separate clean offline B07 and D1 remain open.
 
 D5 B01-B06 independently accepted on the exact installed Windows package; D5 overall remains open for B07 clean offline Windows receiver. Fixture and comparison instructions: docs/reviews/desktop-d5/receiver/README.md. D6 release readiness design can proceed independently of environment verification.
+
+D6 1.0.0-rc.1 local Windows candidate R01-R05 independently accepted. Signed result and exact-install proof: docs/reviews/desktop-d6/independent-review.md. Next: separate clean offline Windows verification of R06, D5 B07 and D1 environment. Development team owns the synthetic kits; field pilot follows internal release.

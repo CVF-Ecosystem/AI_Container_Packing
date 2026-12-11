@@ -185,6 +185,12 @@ public partial class MainWindow
         ;
         root.Children.Add(leftScroll);
         left.Children.Add(T("CONTAINER LAB",17,teal));
+#if DESKTOP_D6
+        var help = new Button();
+        Setup(help,"Trợ giúp và phiên bản","HelpAbout",false);
+        help.Click += delegate { DesktopSupport.Show(this); };
+        left.Children.Add(help);
+#endif
         Input(newName,"LotName");
         left.Children.Add(newName);
         Setup(create,"+ Tạo lô","CreateLot",true);

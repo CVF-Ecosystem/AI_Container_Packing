@@ -5,6 +5,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import re
 import subprocess
 import tempfile
 import zipfile
@@ -17,6 +18,8 @@ BASELINE = ROOT / 'release/Container-Lab-MVP-Windows-x64.zip'
 BASELINE_SHA = '98011e46c562c88beeaf3bce6d5adbee8eb53e3e4d6c1b3f75ccb4c5a11d1fdf'
 FRAMEWORK = Path(os.environ.get('WINDIR', 'C:/Windows')) / 'Microsoft.NET/Framework64/v4.0.30319'
 MANIFEST = ROOT / 'packaging/desktop.manifest'
+D6_VERSION = ROOT / 'desktop/d6/RELEASE_VERSION'
+D6_GUIDE = ROOT / 'desktop/d6/huong-dan.html'
 PRODUCT_PREFIXES = ('app/', 'runtime/python/', 'licenses/', '.cvf/runtime/m1-native/wheelhouse/')
 PRODUCT_FILES = {
     'packaging/start_windows_portable.py', 'probes/m1_native_probe.py',
@@ -48,7 +51,27 @@ def compile_exe(sources, output, references, extra=()):
     subprocess.run(command, cwd=ROOT, check=True)
 
 
-def write_payload(output, app, edition, source_dirs, sources):
+def read_candidate_version():
+    version = D6_VERSION.read_text(encoding='utf-8').strip()
+    component = r'(0|[1-9][0-9]{0,4})'
+    match = re.fullmatch(rf'{component}\.{component}\.{component}-rc\.([1-9][0-9]{{0,4}})', version)
+    if not match or any(int(part) > 65534 for part in match.groups()):
+        raise ValueError('Expected a Windows-compatible candidate version such as 1.0.0-rc.1')
+    return version, '.'.join(match.groups())
+
+
+def write_version_metadata(path, version, windows_version):
+    path.write_text(
+        'using System.Reflection;\n'
+        '[assembly: AssemblyProduct("Container Lab Desktop")]\n'
+        f'[assembly: AssemblyVersion("{windows_version}")]\n'
+        f'[assembly: AssemblyFileVersion("{windows_version}")]\n'
+        f'[assembly: AssemblyInformationalVersion("{version}")]\n',
+        encoding='utf-8',
+    )
+
+
+def write_payload(output, app, edition, source_dirs, sources, version):
     files = baseline_files()
     files['ContainerLab.exe'] = app.read_bytes()
     files['desktop/solver_bridge.py'] = (ROOT / 'desktop/solver_bridge.py').read_bytes()
@@ -63,9 +86,13 @@ def write_payload(output, app, edition, source_dirs, sources):
         'product': f'Container Lab Desktop {edition}',
         'baseline_zip_sha256': BASELINE_SHA,
         'checkout_head': subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip(),
-        'build_source_sha256': {path.relative_to(ROOT).as_posix(): digest(path.read_bytes()) for path in source_files},
-        'files': {name: {'bytes': len(data), 'sha256': digest(data)} for name, data in sorted(files.items())},
     }
+    if version is not None:
+        source_files.extend((D6_VERSION, D6_GUIDE))
+        files['huong-dan.html'] = D6_GUIDE.read_bytes()
+        manifest['version'] = version
+    manifest['build_source_sha256'] = {path.relative_to(ROOT).as_posix(): digest(path.read_bytes()) for path in source_files}
+    manifest['files'] = {name: {'bytes': len(data), 'sha256': digest(data)} for name, data in sorted(files.items())}
     files['PACKAGE-MANIFEST.json'] = (json.dumps(manifest, indent=2) + '\n').encode('utf-8')
     with zipfile.ZipFile(output, 'w') as archive:
         for name, data in sorted(files.items()):
@@ -74,8 +101,17 @@ def write_payload(output, app, edition, source_dirs, sources):
     return digest(files['ContainerLab.exe']), digest(output.read_bytes())
 
 
-def build(output, edition='D1'):
+def build(output=None, edition='D1'):
     release = RELEASE if edition == 'D1' else ROOT / ('release/desktop-' + edition.lower())
+    version = None
+    if edition == 'D6':
+        version, windows_version = read_candidate_version()
+        default = release / f'Container-Lab-Desktop-{version}-Windows-x64-Setup.exe'
+    elif edition == 'D1':
+        default = OUTPUT
+    else:
+        default = release / f'Container-Lab-Desktop-{edition}-Setup.exe'
+    output = output or default
     source_dirs = [ROOT / ('desktop' if edition == 'D1' else 'desktop/d2')]
     symbols = ['DESKTOP_' + edition]
     if edition != 'D1':
@@ -90,28 +126,35 @@ def build(output, edition='D1'):
     output.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix='.desktop-build-', dir=output.parent) as temporary:
         staging = Path(temporary)
+        generated_sources = []
+        if version is not None:
+            metadata = staging / 'ReleaseMetadata.cs'
+            write_version_metadata(metadata, version, windows_version)
+            generated_sources.append(metadata)
         app = staging / 'ContainerLab.exe'
-        compile_exe(sources, app, (
+        compile_exe(sources + generated_sources, app, (
             'WPF/PresentationCore.dll', 'WPF/PresentationFramework.dll', 'WPF/WindowsBase.dll',
             'System.Xaml.dll', 'System.Web.Extensions.dll', 'System.Windows.Forms.dll',
         ), (defines,))
         payload = staging / 'payload.zip'
-        app_sha, payload_sha = write_payload(payload, app, edition, source_dirs, sources)
+        app_sha, payload_sha = write_payload(payload, app, edition, source_dirs, sources, version)
         setup = staging / 'Container-Lab-Windows-x64-Setup.exe'
-        compile_exe([ROOT / 'packaging/DesktopSetup.cs'], setup, (
+        compile_exe([ROOT / 'packaging/DesktopSetup.cs'] + generated_sources, setup, (
             'Microsoft.CSharp.dll', 'System.IO.Compression.dll', 'System.IO.Compression.FileSystem.dll',
             'System.Windows.Forms.dll',
         ), (f'/resource:{payload},ContainerLab.Desktop.Payload', defines))
         setup_sha = digest(setup.read_bytes())
         setup.replace(output)
-    print(json.dumps({'installer': str(output), 'installer_sha256': setup_sha,
-                      'app_sha256': app_sha, 'payload_sha256': payload_sha}, indent=2))
+    result = {'installer': str(output), 'installer_sha256': setup_sha,
+              'app_sha256': app_sha, 'payload_sha256': payload_sha}
+    if version is not None:
+        result['version'] = version
+    print(json.dumps(result, indent=2))
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--edition', choices=('D1', 'D2', 'D3', 'D4', 'D5'), default='D1')
+    parser.add_argument('--edition', choices=('D1', 'D2', 'D3', 'D4', 'D5', 'D6'), default='D1')
     parser.add_argument('--output', type=Path)
     args = parser.parse_args()
-    default = OUTPUT if args.edition == 'D1' else ROOT / f'release/desktop-{args.edition.lower()}/Container-Lab-Desktop-{args.edition}-Setup.exe'
-    build(args.output or default, args.edition)
+    build(args.output, args.edition)

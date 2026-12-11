@@ -18,6 +18,18 @@ internal static class DesktopSetup
     private const string ProductName = "Container Lab Desktop " + Edition;
 #endif
 
+    private static string DisplayName
+    {
+        get
+        {
+#if DESKTOP_D6
+            return ProductName + " " + Application.ProductVersion;
+#else
+            return ProductName;
+#endif
+        }
+    }
+
     [STAThread]
     private static int Main(string[] args)
     {
@@ -31,7 +43,7 @@ internal static class DesktopSetup
             Install();
             if (!quiet)
             {
-                MessageBox.Show("Đã cài đặt. Mở " + ProductName + " từ menu Start.", ProductName,
+                MessageBox.Show("Đã cài đặt. Mở " + ProductName + " từ menu Start.", DisplayName,
                     MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
             return 0;
@@ -44,7 +56,7 @@ internal static class DesktopSetup
             }
             else
             {
-                MessageBox.Show("Cài đặt dừng. " + error.Message, ProductName,
+                MessageBox.Show("Cài đặt dừng. " + error.Message, DisplayName,
                     MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
             return 1;

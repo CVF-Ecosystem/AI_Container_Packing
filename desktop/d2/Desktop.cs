@@ -12,6 +12,10 @@ public class DesktopApp : Application
     static Mutex single;
     [STAThread] public static void Main()
     {
+#if DESKTOP_D6
+        try { DesktopSupport.LibraryRoot(); }
+        catch (ArgumentException) { MessageBox.Show("Thiết lập thư viện kiểm thử không hợp lệ. Ứng dụng chưa mở."); return; }
+#endif
         bool first;
         single = new Mutex(true, "Local\\ContainerLabDesktopD2", out first);
         if (!first)
@@ -302,6 +306,9 @@ public partial class MainWindow : Window
     }
     void ShowError(Exception e)
     {
+#if DESKTOP_D6
+        if (!(e is OperationCanceledException)) DesktopSupport.Record("operation", "OPERATION_FAILED");
+#endif
         if(!(e is OperationCanceledException)) status.Text="Không thể hoàn tất: "+e.Message;
     }
     static string DateText(string value)

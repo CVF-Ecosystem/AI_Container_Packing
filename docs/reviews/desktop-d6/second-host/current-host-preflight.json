@@ -1,0 +1,19 @@
+{
+    "os":  "Microsoft Windows 11 Home Single Language",
+    "version":  "10.0.26300",
+    "build":  "26300",
+    "architecture":  "x64",
+    "installation_id_sha256":  "267464719e6b37f28d61d560fe590b7770aed00f3780b179d49668912a0c7777",
+    "admin_account_observed":  false,
+    "available_development_tools":  [
+                                        "python.exe",
+                                        "py.exe",
+                                        "git.exe",
+                                        "node.exe",
+                                        "dotnet.exe"
+                                    ],
+    "non_loopback_adapters_up":  1,
+    "default_routes":  1,
+    "local_installation_already_present":  true,
+    "utc":  "2026-12-11T06:27:11.0217421Z"
+}

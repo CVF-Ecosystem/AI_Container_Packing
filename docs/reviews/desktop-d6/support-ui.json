@@ -1,0 +1,16 @@
+﻿{
+    "testLibraryId":  "9d565c8c2d024383ad588c454c2f768d",
+    "appSha256":  "A502EB325F5275ACD2F8D168666C9540FFA881724FE847F6419430570B3F4FC3",
+    "version":  "Container Lab Desktop · phiên bản 1.0.0-rc.1",
+    "guide":  "Đã yêu cầu mở hướng dẫn trên máy.",
+    "export":  "Đã lưu bản chẩn đoán. Bạn có thể tự gửi tệp khi cần hỗ trợ.",
+    "invalidLogRefused":  "Không lưu được bản chẩn đoán. Hãy chọn vị trí khác và thử lại.",
+    "entryCount":  3,
+    "codes":  [
+                  "OPERATION_FAILED",
+                  "TRANSFER_FAILED",
+                  "GUIDE_OPENED"
+              ],
+    "appUsableAfterRefusal":  true,
+    "exportSha256":  "E11ED6A80157AFF5D21AEFFF19FF5CFB9C42837FC5FFCEA17E2C224B797387A7"
+}

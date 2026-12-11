@@ -1,0 +1,28 @@
+{
+  "status": "STAGED_SECOND_HOST_UNOBSERVED",
+  "archive": "release/desktop-d6/Container-Lab-Desktop-1.0.0-rc.1-Offline-Verification.zip",
+  "archive_sha256": "fa94ab4796b3f0cd1f737cf89066558e788f3ca784b4364cc6913aedd4247eb2",
+  "entries": [
+    "cargo.csv",
+    "Container-Lab-Desktop-1.0.0-rc.1-Windows-x64-Setup.exe",
+    "Container-Lab-Desktop-D5-Setup.exe",
+    "example.cllot",
+    "expected.json",
+    "identity.json",
+    "README.md",
+    "replay.ps1",
+    "verify_installed.py",
+    "verify_received.py"
+  ],
+  "installer": {
+    "d5_setup_name": "Container-Lab-Desktop-D5-Setup.exe",
+    "d5_setup_sha256": "74b90cd0a862c0611172812494a342df83442163fc4c8f7020ef321c72139b1a",
+    "d5_app_sha256": "41d970154d2b59d258a5ca53afd9c6a0923093e5176ce1ef9fb3fd05950b840d",
+    "d6_setup_name": "Container-Lab-Desktop-1.0.0-rc.1-Windows-x64-Setup.exe",
+    "d6_setup_sha256": "5a3f5343b1d8fdfc52ed307cd688a80564f22959ab8bd23bb4b7a368f2bcc8ef",
+    "d6_app_sha256": "a502eb325f5275acd2f8d168666c9540ffa881724fe847f6419430570b3f4fc3",
+    "d6_payload_sha256": "09fafdb133b539f7885736ff95df9d8bd0e746183b22eb0a3a30eb4262ef1ffa",
+    "d6_version": "1.0.0-rc.1"
+  },
+  "replay": "Fresh and upgrade RPC checks passed on current host. Clean-offline preflight refused the current host; separate Windows installation not exercised."
+}

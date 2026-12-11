@@ -1,0 +1,17 @@
+{
+  "guide_sha256": "3c0c51e3c52b78bdaa814eff6b115c8d9569dce3413636869b043856427f4383",
+  "a4_pages": 1,
+  "headings": [
+    "Từ danh sách kiện đến phương án xếp",
+    "1. Tạo lô",
+    "2. Khai hàng và lưu bản nháp",
+    "3. Tính và đọc phương án",
+    "4. Sao lưu và phục hồi",
+    "5. Khi gặp lỗi"
+  ],
+  "widths_without_horizontal_scroll": [
+    360,
+    1280
+  ],
+  "network_requests": 0
+}

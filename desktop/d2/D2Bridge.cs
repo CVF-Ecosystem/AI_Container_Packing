@@ -23,8 +23,12 @@ internal static class D2Bridge
         Dictionary<string, object> args, CancellationToken token)
     {
         string root = AppDomain.CurrentDomain.BaseDirectory;
+#if DESKTOP_D6
+        string data = Path.Combine(DesktopSupport.LibraryRoot(), "data");
+#else
         string data = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
             "ContainerLabDesktop-D2", "data");
+#endif
 #if DESKTOP_D5
         string script = Path.Combine(root, "desktop", "d2", "transfer.py");
 #elif DESKTOP_D4

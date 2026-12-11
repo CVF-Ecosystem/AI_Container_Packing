@@ -94,6 +94,9 @@ public partial class MainWindow
         }
         catch (Exception e)
         {
+#if DESKTOP_D6
+            if (!(e is OperationCanceledException)) DesktopSupport.Record("transfer", "TRANSFER_FAILED");
+#endif
             if (!(e is OperationCanceledException)) transferStatus.Text = "Không thể hoàn tất: " + e.Message;
         }
         finally

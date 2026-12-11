@@ -8,7 +8,7 @@ Status: ACTIVE
 - Current mode: REVIEW
 - Active phase: REVIEW
 - Active role: ORCHESTRATOR
-- Next allowed move: Verify D5 B07 on a separate clean offline Windows receiver with the supplied fixture; prepare independent D6 release-readiness design. D1 environment remains open.
+- Next allowed move: Verify D6 R06, D5 B07 and D1 environment on a separate qualifying clean offline Windows x64 installation with the supplied synthetic kits.
 - Parked operator checkpoint: none
 
 ## Seven-Step Control Chain
@@ -702,3 +702,39 @@ D5 worker return: packaged fd74dede690d7a6a6754d99a56c334b5b9f109f81bd68ee950109
 Final D5 worker return replaces the interim candidate with installer 74b90cd0a862c0611172812494a342df83442163fc4c8f7020ef321c72139b1a. Earlier packaged round trip identified inconsistent Windows ctime between file path and opened handle; stable object identity, size and last-write time comparison resolved it. Malformed/truncated JSON now reports a Vietnamese recovery hint. Final package replay and evidence located under docs/reviews/desktop-d5/.
 
 CVF Agent Declaration | AI_Container_Packing_MVP | ../.Controlled-Vibe-Framework-CVF @ 0daaeb87f48f6599177a0a0b7b35ae61cf378623 | REVIEW; D5 scoped FREEZE for local B01-B06 | R2 ceiling | live evidence required YES | CLOSER / COMMIT_STEWARD / SESSION_SYNC_STEWARD | active handoff AGENT_HANDOFF_V1_2026-12-10.md | commit local acceptance only. B07 remains with independent reviewer and orchestrator pending separate clean offline receiver. Next independent design: D6. D1 remains open. Parked operator checkpoint none.
+
+CVF Agent Declaration | AI_Container_Packing_MVP | ../.Controlled-Vibe-Framework-CVF @ 0daaeb87f48f6599177a0a0b7b35ae61cf378623 | REVIEW, D6 intake/design | ceiling R2 | live evidence required YES | ORCHESTRATOR | active handoff AGENT_HANDOFF_V1_2026-12-10.md | prepare independent D6 release readiness; B07 and D1 environmental checks pending | parked none | BOOTSTRAP_MIGRATION_PENDING.
+
+CVF Agent Declaration | AI_Container_Packing_MVP | ../.Controlled-Vibe-Framework-CVF @ 0daaeb87f48f6599177a0a0b7b35ae61cf378623 | REVIEW, D6 design | ceiling R2 | live evidence required YES | SPEC_AUTHOR for read-only UI inspection | active handoff CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md | prepare D6 release readiness independently; D5 B07 and D1 environment remain open | parked none | BOOTSTRAP_MIGRATION_PENDING. Doctor 29/29; implementation awaits admission and BUILD acknowledgment.
+
+
+## CVF Agent Declaration — D6 scope preparation
+
+2026-12-11. Project AI_Container_Packing_MVP; pinned Core ../.Controlled-Vibe-Framework-CVF at 0daaeb87f48f6599177a0a0b7b35ae61cf378623; phase REVIEW with independent D6 intake/design, risk ceiling R2, live evidence required YES. Active handoff CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md. Parked operator checkpoint none. Next allowed move: verify D5 B07 on a separate clean offline Windows receiver with the supplied fixture; prepare independent D6 release-readiness design. D1 environment remains open. ORCHESTRATOR assigns SPEC_AUTHOR, then WORK_ORDER_AUTHOR for the exact D6 bounded packet. Doctor PASS 29/29; BOOTSTRAP_MIGRATION_PENDING. D6 local candidate inherits accepted D2–D5 local behaviors, while D1/D5 environmental checks remain with their existing owners. BUILD requires an independently admitted packet and acknowledgment.
+
+## CVF Agent Declaration — D6 independent review preparation
+
+2026-12-11. AI_Container_Packing_MVP; pinned Core ../.Controlled-Vibe-Framework-CVF at 0daaeb87f48f6599177a0a0b7b35ae61cf378623; phase REVIEW with D6 intake/design, risk ceiling R2, live governance evidence required YES. Independent REVIEWER in active handoff CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md. Next allowed move: verify D5 B07 on a separate clean offline Windows receiver with the supplied fixture; prepare independent D6 release-readiness design. D1 environment remains open. Parked checkpoint none. BOOTSTRAP_MIGRATION_PENDING. Workspace doctor passed 29/29; knowledge README indexed locally without provider use. Reviewer prepares the exact-action comparison and finite installed-package verification; admission requires synchronized WORK_ORDER and result review requires the returned package.
+CVF Agent Declaration | 2026-12-11 | AI_Container_Packing_MVP | ../.Controlled-Vibe-Framework-CVF @ 0daaeb87f48f6599177a0a0b7b35ae61cf378623 | REVIEW, D6 specification and packet preparation | R2 | live evidence required YES | ORCHESTRATOR / SESSION_SYNC_STEWARD | CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md | prepare independent D6 release-readiness design; verify D5 B07 separately; D1 environment open | parked none | BOOTSTRAP_MIGRATION_PENDING; doctor 29/29.
+
+## CVF Agent Declaration — D6 exact action admission
+
+2026-12-11. AI_Container_Packing_MVP; pinned Core ../.Controlled-Vibe-Framework-CVF at 0daaeb87f48f6599177a0a0b7b35ae61cf378623; phase WORK_ORDER, risk ceiling R2, live governance evidence required YES. Independent REVIEWER in active handoff CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md. Next allowed move: independently assess the D6 versioned local candidate packet before implementation. D1 environment, D5 B07 and D6 R06 remain open. Parked checkpoint none. BOOTSTRAP_MIGRATION_PENDING. Acknowledge the synchronized WORK_ORDER transition. Own exact candidate admission for R01–R05; orchestrator owns BUILD dispatch. Doctor passed 29/29. No provider calls.
+D6 BUILD acknowledgment | ORCHESTRATOR to IMPLEMENTATION_WORKER | pinned Core and R2 unchanged; independent exact-action admission passed; selected R01-R05. R06 retained with independent reviewer and orchestrator. Local guide, package, UI and synthetic checks authorized.
+
+CVF Agent Declaration | 2026-12-11 | AI_Container_Packing_MVP | ../.Controlled-Vibe-Framework-CVF @ 0daaeb87f48f6599177a0a0b7b35ae61cf378623 | BUILD | ceiling R2 | live evidence required YES | IMPLEMENTATION_WORKER for D6 versioned packaging and exact package verification | active handoff CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md | implement and verify admitted D6 R01-R05; R06, D5 B07 and D1 environment open | parked none. Acknowledge independent D6 admission and trusted pre-dispatch exit 0; BOOTSTRAP_MIGRATION_PENDING.
+
+CVF Agent Declaration | 2026-12-11 | AI_Container_Packing_MVP | ../.Controlled-Vibe-Framework-CVF @ 0daaeb87f48f6599177a0a0b7b35ae61cf378623 | BUILD | ceiling R2 | live governance evidence YES | IMPLEMENTATION_WORKER for D6 UI, diagnostics and isolated UI testing | active handoff this file | implement and verify admitted D6 R01-R05; D1, D5 B07 and D6 R06 open | parked none | BOOTSTRAP_MIGRATION_PENDING. Acknowledge independent admission and orchestrator BUILD acknowledgment.
+
+
+## CVF Agent Declaration — D6 build verification preparation
+
+2026-12-11. AI_Container_Packing_MVP; pinned Core ../.Controlled-Vibe-Framework-CVF at 0daaeb87f48f6599177a0a0b7b35ae61cf378623; phase BUILD, risk ceiling R2, live evidence required YES. Independent REVIEWER in active handoff CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md. Next allowed move: implement and verify the admitted D6 local candidate R01-R05; independent review follows. D6 R06, D5 B07 and D1 environment remain open. Parked checkpoint none. BOOTSTRAP_MIGRATION_PENDING. Acknowledge the synchronized BUILD handoff and trusted independent admission 7/7. Prepare and verify developer replay for R02–R04 and the separately held receiver. Product implementation remains with the workers. Workspace doctor passed 29/29. No provider calls.
+CVF Agent Declaration | 2026-12-11 | AI_Container_Packing_MVP | ../.Controlled-Vibe-Framework-CVF @ 0daaeb87f48f6599177a0a0b7b35ae61cf378623 | BUILD | ceiling R2 | live evidence required YES | IMPLEMENTATION_WORKER for D6 installed footprint | active handoff CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md | record exact candidate paths under the existing installed verification scope | parked none. D6 BUILD acknowledgment retained; doctor PASS 29/29; BOOTSTRAP_MIGRATION_PENDING.
+
+D6 worker return | R01 package and installed guide verified; R05 support window exercised. Worker-return passed. Transition to independent REVIEW for installed flow and final disposition. R06 pending.
+
+## CVF Agent Declaration — D6 final independent installed review
+
+2026-12-11. AI_Container_Packing_MVP; pinned Core ../.Controlled-Vibe-Framework-CVF at 0daaeb87f48f6599177a0a0b7b35ae61cf378623; phase REVIEW, risk ceiling R2, live governance evidence required YES. Independent REVIEWER in active handoff CVF_SESSION/handoffs/AGENT_HANDOFF_V1_2026-12-10.md. Next allowed move: independently review installed D6 R01-R05 and reconcile local evidence. D6 R06, D5 B07 and D1 environment remain open. Parked checkpoint none. BOOTSTRAP_MIGRATION_PENDING. Acknowledge the synchronized REVIEW transition and worker return. Verify exact installer SHA-256 5a3f5343b1d8fdfc52ed307cd688a80564f22959ab8bd23bb4b7a368f2bcc8ef. Doctor passed 29/29. No provider calls or product implementation by this reviewer.
+D6 CLOSER and SESSION_SYNC_STEWARD | R01-R05 local candidate accepted following independent review. D6 overall partial: R06 awaits the separate clean offline Windows receiver. D5 B07 and D1 environmental checks retain existing ownership. Version 1.0.0-rc.1. See docs/reviews/desktop-d6/closure-evidence.md and second-host/README.md. Local COMMIT_STEWARD owns checked delivery.
